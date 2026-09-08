@@ -57,7 +57,7 @@ county_finance_clean[, fips := paste0(sprintf("%02d", as.integer(FIPS_CODE_STATE
 
 setkey(county_finance_clean, fips, YEAR4)
 
-county_finance_clean <- county_finance_clean[YEAR4 >= 2002 & YEAR4 <= 2022]
+county_finance_clean <- county_finance_clean[YEAR4 >= 2001 & YEAR4 <= 2022]
 
 jail_construction_covariates <- read_csv("jail_construction_covariates.csv")
 full_dt <- merge(jail_construction_covariates, county_finance_clean, by = "fips")
@@ -72,38 +72,55 @@ full_dt <- merge(full_dt, defl, by = "YEAR4", all.x = TRUE)
 setDT(full_dt)
 full_dt[, n_year := .N, by = fips]
 
-# 2. turn nominal dollars into real dollars
-real_names <- paste0(dt, "_real")
-setDT(full_dt)
-full_dt[, (real_names) := lapply(.SD, function(x) x / (defl / 100)),
-                     .SDcols = dt]
+# 2. filter to only counties that have complete data or no gap more than one year
+setorder(full_dt, fips, YEAR4)
+full_dt <- full_dt[n_year > 9]
+complete_dt <- full_dt[, if (max(diff(YEAR4)) <= 2) .SD, by = fips]
+uniqueN(complete_dt$fips)
 
-# 3. divide by population
+# 3. Interpolate missing years for counties with one-year gaps
+setorder(complete_dt, fips, YEAR4)
+
+interp_vars <- c(dt, "POPULATION")
+
+complete_dt[, (interp_vars) := lapply(.SD, function(x) {
+  approx(
+    x = YEAR4,
+    y = x,
+    xout = YEAR4,
+    rule = 1
+  )$y
+}), by = fips, .SDcols = interp_vars]
+
+# 3.5 investigate the NAs in expenditure data 
+
+nas <- complete_dt[
+  complete_dt[, rowSums(is.na(.SD)) > 0, .SDcols = dt]
+]
+
+nas[, c("fips", "YEAR4", dt), with = FALSE] # they all lack correction expenditure data for 2022
+
+# 4. turn nominal dollars into real dollars
+real_names <- paste0(dt, "_real")
+setDT(complete_dt)
+complete_dt[, (real_names) := lapply(.SD, function(x) x / (defl / 100)),
+        .SDcols = dt]
+
+# 5. divide by population
 pc_names <- paste0(real_names, "_pc")
 
-full_dt[, (pc_names) := lapply(.SD, function(x)
+complete_dt[, (pc_names) := lapply(.SD, function(x)
   fifelse(POPULATION > 0, x * 1000 / POPULATION, NA_real_)),
   .SDcols = real_names]
 
-# 4. share of the county's total spending
+# 6. share of the county's total spending
 exp_real_names <- c( "CORRECT_TOTAL_EXP_real", "CORRECT_DIRECT_EXP_real", "CORRECT_CURRENT_EXP_real", "CORRECT_CAP_OUTLAY_real",  "CORRECT_CONSTRUCT_real",       
                      "POLICE_PROT_TOTAL_EXP_real", "JUDICIAL_TOTAL_EXPEND_real", "HEALTH_TOTAL_EXPEND_real", "TOTAL_HOSPITAL_TOTAL_EXP_real", "HOUS___COM_TOTAL_EXP_real",    
                      "ELEM_EDUC_TOTAL_EXP_real", "PARKS___REC_TOTAL_EXP_real", "PUBLIC_WELF_TOTAL_EXP_real", "WELF_VEND_PMTS_MEDICAL_real")
 share_names <- paste0(exp_real_names, "_share")
 
-full_dt[, (share_names) := lapply(.SD, function(x) x / GENERAL_EXPENDITURE_real),
+complete_dt[, (share_names) := lapply(.SD, function(x) x / GENERAL_EXPENDITURE_real),
         .SDcols = exp_real_names]
 
-# 5. filter to only counties that have complete data or no gap more than one year
-setorder(full_dt, fips, YEAR4)
-full_dt <- full_dt[n_year > 9]
-complete_dt <- full_dt[, if (max(diff(YEAR4)) <= 2) .SD, by = fips]
-uniqueN(complete_dt$fips)
-fwrite(complete_dt, "jail_construction_cov_exp_2002_2022.csv")
-
-# 6. interpolate for counties that have missing years
-
-
-
-
+fwrite(complete_dt, "jail_construction_cov_exp_2001_2022.csv")
 
