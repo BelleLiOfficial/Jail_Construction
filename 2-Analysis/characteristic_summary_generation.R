@@ -2,9 +2,18 @@
 # Groups: Defeated | Pending | Passed - Jail Expansion | Passed - New Jail
 
 library(data.table)
+library(here)
 
-infile  <- "jail_construction_cov_exp_2002_2022.csv"
-outfile <- "jail_group_summary_complete.csv"
+infile <- here(
+  "1-Data-Management",
+  "1-Dataset",
+  "jail_construction_cov_exp_2002_2022.csv"
+)
+
+outfile <- here(
+  "4-Tables",
+  "jail_group_summary_complete.csv"
+)
 
 cont <- c(pop_2000            = "Population, 2000",
           median_hh_income    = "Median household income ($)",

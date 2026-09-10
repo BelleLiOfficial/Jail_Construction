@@ -1,9 +1,10 @@
 # Add county government expanditure data from the Government Finance Database to the jail construction data
 library(data.table)
 library(readr)
+library(here)
 
 # ---- Load and convert by reference -------------------------
-load("37641-0001-Data.rda")
+load(here("1-Data-Management", "1-Dataset","government_finance.rda"))
 ls()
 county_finance <- setDT(da37641.0001)
 
@@ -57,7 +58,7 @@ county_finance_clean[, fips := paste0(sprintf("%02d", as.integer(FIPS_CODE_STATE
 
 setkey(county_finance_clean, fips, YEAR4)
 
-county_finance_clean <- county_finance_clean[YEAR4 >= 2001 & YEAR4 <= 2022]
+county_finance_clean <- county_finance_clean[YEAR4 >= 2002 & YEAR4 <= 2022]
 
 jail_construction_covariates <- read_csv("jail_construction_covariates.csv")
 full_dt <- merge(jail_construction_covariates, county_finance_clean, by = "fips")
@@ -122,5 +123,5 @@ share_names <- paste0(exp_real_names, "_share")
 complete_dt[, (share_names) := lapply(.SD, function(x) x / GENERAL_EXPENDITURE_real),
         .SDcols = exp_real_names]
 
-fwrite(complete_dt, "jail_construction_cov_exp_2001_2022.csv")
+fwrite(complete_dt, here("1-Data-Management", "1-Dataset","jail_construction_cov_exp_2002_2022.csv"))
 
