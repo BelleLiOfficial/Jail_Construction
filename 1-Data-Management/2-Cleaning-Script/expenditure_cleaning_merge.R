@@ -34,10 +34,15 @@ dt <- c(
   "PUBLIC_WELF_TOTAL_EXP",
   # medicaid
   "WELF_VEND_PMTS_MEDICAL",
-  # denominator and debt
-  "GENERAL_EXPENDITURE",
-  "DIRECT_GENERAL_EXPEND", "GENERAL_CURRENT_EXPEND", 
-  "GENERAL_CAPITAL_OUTLAY", "GENERAL_CONSTRUCTION",
+  # total county revenue
+  "TOTAL_REVENUE",
+  # intergovernmental revenue
+  "TOTAL_IG_REVENUE",
+  # Negative controls: water utilities, sewerage, financial administration, central staff services
+  "WATER_UTIL_TOTAL_EXP",
+  "SEWERAGE_TOTAL_EXPEND",
+  "FIN_ADMIN_TOTAL_EXP",
+  "CEN_STAFF_TOTAL_EXPEND",
   # Long-term debt outstanding at the end of the fiscal year. The balance still owed. 
   "TOTAL_LTD_OUT",
   # Long-term debt issued during the fiscal year. New borrowing.
@@ -60,12 +65,12 @@ setkey(county_finance_clean, fips, YEAR4)
 
 county_finance_clean <- county_finance_clean[YEAR4 >= 2002 & YEAR4 <= 2022]
 
-jail_construction_covariates <- read_csv("jail_construction_covariates.csv")
+jail_construction_covariates <- read_csv(here("1-Data-Management", "1-Dataset","jail_construction_cov.csv"))
 full_dt <- merge(jail_construction_covariates, county_finance_clean, by = "fips")
 
 # ---- Per capita and budget shares --------------------------
 # 1. attach the deflator (a csv with two columns: YEAR4 and defl)
-defl <- read_csv("price_deflator.csv")
+defl <- read_csv(here("1-Data-Management", "1-Dataset","price_deflator.csv"))
 setDT(defl)
 setnames(defl, c("YEAR4", "defl"))
 defl[, YEAR4 := as.integer(substr(YEAR4, 1, 4))]
@@ -113,15 +118,6 @@ pc_names <- paste0(real_names, "_pc")
 complete_dt[, (pc_names) := lapply(.SD, function(x)
   fifelse(POPULATION > 0, x * 1000 / POPULATION, NA_real_)),
   .SDcols = real_names]
-
-# 6. share of the county's total spending
-exp_real_names <- c( "CORRECT_TOTAL_EXP_real", "CORRECT_DIRECT_EXP_real", "CORRECT_CURRENT_EXP_real", "CORRECT_CAP_OUTLAY_real",  "CORRECT_CONSTRUCT_real",       
-                     "POLICE_PROT_TOTAL_EXP_real", "JUDICIAL_TOTAL_EXPEND_real", "HEALTH_TOTAL_EXPEND_real", "TOTAL_HOSPITAL_TOTAL_EXP_real", "HOUS___COM_TOTAL_EXP_real",    
-                     "ELEM_EDUC_TOTAL_EXP_real", "PARKS___REC_TOTAL_EXP_real", "PUBLIC_WELF_TOTAL_EXP_real", "WELF_VEND_PMTS_MEDICAL_real")
-share_names <- paste0(exp_real_names, "_share")
-
-complete_dt[, (share_names) := lapply(.SD, function(x) x / GENERAL_EXPENDITURE_real),
-        .SDcols = exp_real_names]
 
 fwrite(complete_dt, here("1-Data-Management", "1-Dataset","jail_construction_cov_exp_2002_2022.csv"))
 
