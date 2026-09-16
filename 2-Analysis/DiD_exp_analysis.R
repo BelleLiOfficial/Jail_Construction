@@ -1,6 +1,5 @@
 # Event studies on expenditures by project type and prior defeated proposal
 
-
 library(did)
 library(data.table)
 library(ggplot2)
@@ -43,7 +42,12 @@ outcomes <- c(
   "ELEM_EDUC_TOTAL_EXP_real_pc",
   "PARKS___REC_TOTAL_EXP_real_pc",
   "PUBLIC_WELF_TOTAL_EXP_real_pc",
-  "health_social_pc"
+  "health_social_pc",
+  "TOTAL_REVENUE",
+  "TOTAL_IG_REVENUE",
+  "TOTAL_LTD_OUT",
+  "TOTAL_LTD_ISSUED",
+  "TOTAL_EXPENDITURE"
 )
 
 
@@ -137,3 +141,12 @@ for (project in c("Jail Expansion", "New Jail")) {
     }
   }
 }
+
+# Trouble shoot the Xformul = urbanicity issue: sparse
+dcast(
+  dt[, .(N_counties = uniqueN(id)),
+    by = .(first_year, urbanicity)],
+  first_year ~ urbanicity,
+  value.var = "N_counties",
+  fill = 0
+)

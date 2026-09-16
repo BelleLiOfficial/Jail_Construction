@@ -46,7 +46,9 @@ dt <- c(
   # Long-term debt outstanding at the end of the fiscal year. The balance still owed. 
   "TOTAL_LTD_OUT",
   # Long-term debt issued during the fiscal year. New borrowing.
-  "TOTAL_LTD_ISSUED"
+  "TOTAL_LTD_ISSUED",
+  # Total expenditure
+  "TOTAL_EXPENDITURE"
 )
 
 keep <- c(id, dt)
