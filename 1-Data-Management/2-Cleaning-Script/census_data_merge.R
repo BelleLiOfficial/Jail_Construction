@@ -164,11 +164,11 @@ lookup <- c(
 census_urban[, urbanicity := lookup[as.character(urbanicity)]]
 
 
-# --- merge onto 2000 jail population and jail incarceration rate --------
+# --- merge onto jail population and jail rated capacity --------
 
 jail_2000 <- incarceration_trends[
   year == 2000,
-  .(county_fips, total_jail_pop)
+  .(county_fips, total_jail_pop, jail_rated_capacity)
 ]
 
 setnames(jail_2000, "county_fips", "fips")
@@ -179,7 +179,8 @@ jail_2000[, fips := sprintf("%05d", as.integer(fips))]
 census_urban_jail_incarceration <- merge(
   census_urban,
   jail_2000,
-  by = "fips"
+  by = "fips",
+  all.x = TRUE
 )
 
 census_urban_jail_incarceration[
@@ -192,6 +193,11 @@ setnames(
   "total_jail_pop_2000"
 )
 
+setnames(
+  census_urban_jail_incarceration,
+  "jail_rated_capacity",
+  "jail_rated_capacity_2000"
+)
 
 # --- merge onto jail construction data ----------------------------------
 

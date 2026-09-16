@@ -1,0 +1,30 @@
+
+Call:
+aggte(MP = m, type = "dynamic", min_e = -5, max_e = 5, na.rm = TRUE)
+
+Reference: Callaway, Brantly and Pedro H.C. Sant'Anna.  "Difference-in-Differences with Multiple Time Periods." Journal of Econometrics, Vol. 225, No. 2, pp. 200-230, 2021. <https://doi.org/10.1016/j.jeconom.2020.12.001>, <https://arxiv.org/abs/1803.09015> 
+
+
+Overall summary of ATT's based on event-study/dynamic aggregation:  
+    ATT    Std. Error     [ 95%  Conf. Int.] 
+ 0.6776        1.4493     -2.163      3.5182 
+
+
+Dynamic Effects:
+ Event time Estimate Std. Error [95% Simult.  Conf. Band] 
+         -5  -1.7221     1.1668       -4.7168      1.2726 
+         -4   1.9216     0.9850       -0.6065      4.4497 
+         -3  -0.4927     0.8723       -2.7315      1.7460 
+         -2  -2.2031     1.0660       -4.9391      0.5328 
+         -1   0.9845     1.1234       -1.8988      3.8678 
+          0   1.2355     1.2304       -1.9224      4.3934 
+          1  -0.5208     1.1736       -3.5329      2.4914 
+          2   1.8145     2.0643       -3.4837      7.1126 
+          3   2.4665     1.9687       -2.5862      7.5193 
+          4   0.6851     1.8694       -4.1128      5.4830 
+          5  -1.6152     1.9128       -6.5244      3.2940 
+---
+Signif. codes: `*' confidence band does not cover 0
+
+Control Group:  Not Yet Treated,  Anticipation Periods:  1
+Estimation Method:  Doubly Robust

@@ -2,10 +2,10 @@ library(data.table)
 library(here)
 
 dt <- fread(here("1-Data-Management", "1-Dataset",
-                 "jail_construction_cov_exp_2002_2022.csv"),
+                 "jail_construction_cov_2002_2022.csv"),
             colClasses = list(character = "fips"))
 
-out <- here("4-Tables", "jail_group_demograohic_summary.csv")
+out <- here("4-Tables", "jail_group_demograohic_summary_with_exp_data.csv")
 
 cont <- c(
   pop_2000 = "Population, 2000",
@@ -17,6 +17,7 @@ cont <- c(
   poc_rate = "Residents of color (proportion)",
   total_jail_pop_2000 = "Jail population, 2000",
   jail_incar_pct_2000 = "Jail incarceration percentage, 2000 (%)",
+  jail_rated_capacity_2000 = "Jail rated capacity, 2000",
   first_year = "Year of first project"
 )
 

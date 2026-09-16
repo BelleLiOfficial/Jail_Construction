@@ -1,4 +1,4 @@
-# Add county government expanditure data from the Government Finance Database to the jail construction data
+# Add county government expanditure data from the Government Finance Database to the jail construction data with covariates
 library(data.table)
 library(readr)
 library(here)
