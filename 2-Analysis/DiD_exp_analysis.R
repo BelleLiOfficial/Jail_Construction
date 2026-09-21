@@ -1,4 +1,7 @@
-# Event studies on expenditures by project type and prior defeated proposal
+# A staggered difference-in-differences design was used to estimate changes in county 
+# correction + policing expenditures,  public health expenditures, and CRI following 
+# the year a jail construction plan was approved, using not-yet-treated counties as 
+# the comparison group.
 
 library(did)
 library(data.table)
@@ -10,16 +13,12 @@ options(max.print = 100000)
 dt <- fread(here("1-Data-Management", "1-Dataset",
                  "jail_construction_cov_exp_2002_2022.csv"))
 
-# Convert urbanicity to factor and check NA
-dt[, urbanicity := factor(urbanicity)]
-sum(is.na(dt$urbanicity))
-
 # Combine correction + police spending
 dt[, correction_police_pc :=
      CORRECT_TOTAL_EXP_real_pc + POLICE_PROT_TOTAL_EXP_real_pc]
 
-# Combine health + social welfare spending
-health_vars <- c(
+# Combine health + social service spending
+health_social_vars <- c(
   "HEALTH_TOTAL_EXPEND_real_pc",
   "TOTAL_HOSPITAL_TOTAL_EXP_real_pc",
   "HOUS___COM_TOTAL_EXP_real_pc",
@@ -30,34 +29,30 @@ health_vars <- c(
 dt[, health_social_pc :=
      fifelse(rowSums(!is.na(.SD)) == 0, NA_real_,
              rowSums(.SD, na.rm = TRUE)),
-   .SDcols = health_vars]
+   .SDcols = health_social_vars]
+
+# Calculate the CRI
+
+dt[, cri := (HEALTH_TOTAL_EXPEND_real +
+             TOTAL_HOSPITAL_TOTAL_EXP_real +
+             HOUS___COM_TOTAL_EXP_real +
+             PUBLIC_WELF_TOTAL_EXP_real +
+             PARKS___REC_TOTAL_EXP_real -
+             CORRECT_TOTAL_EXP_real - 
+             POLICE_PROT_TOTAL_EXP_real)/TOTAL_EXPENDITURE]
 
 # Outcomes
 outcomes <- c(
   "correction_police_pc",
-  "JUDICIAL_TOTAL_EXPEND_real_pc",
   "HEALTH_TOTAL_EXPEND_real_pc",
-  "TOTAL_HOSPITAL_TOTAL_EXP_real_pc",
-  "HOUS___COM_TOTAL_EXP_real_pc",
-  "ELEM_EDUC_TOTAL_EXP_real_pc",
-  "PARKS___REC_TOTAL_EXP_real_pc",
-  "PUBLIC_WELF_TOTAL_EXP_real_pc",
-  "health_social_pc",
-  "TOTAL_REVENUE",
-  "TOTAL_IG_REVENUE",
-  "TOTAL_LTD_OUT",
-  "TOTAL_LTD_ISSUED",
-  "TOTAL_EXPENDITURE"
+  "cri"
 )
 
 
 for (project in c("Jail Expansion", "New Jail")) {
-  
-  for (defeat in c(0, 1)) {
     
     d <- copy(dt[
-      (is.na(first_year) | first_project == project) &
-        defeat_before_pass == defeat
+      (is.na(first_year) | first_project == project)
     ])
     
     d[, treat_year := fifelse(is.na(first_year), 0L, as.integer(first_year))]
@@ -66,8 +61,7 @@ for (project in c("Jail Expansion", "New Jail")) {
     fig_dir <- here(
       "3-Figures",
       "DID",
-      gsub(" ", "_", project),
-      paste0("defeat_before_pass_", defeat)
+      gsub(" ", "_", project)
     )
     
     dir.create(fig_dir, recursive = TRUE, showWarnings = FALSE)
@@ -77,7 +71,6 @@ for (project in c("Jail Expansion", "New Jail")) {
       cat(
         "\n\n",
         project,
-        " | defeat_before_pass = ", defeat,
         " | ", y,
         "\n",
         sep = ""
@@ -114,15 +107,16 @@ for (project in c("Jail Expansion", "New Jail")) {
       capture.output(summary(e), file = file.path(fig_dir, paste0(y, "_event_study.txt")))
       
       # Plot
+      y_lab <- if (y == "cri") "ATT on CRI" else "ATT on Real Per-Capita Expenditure"
+      
       p <- ggdid(e) +
         labs(
           title = paste0(
             project,
-            " | Defeat Before Pass = ", defeat,
             "\n", y
           ),
           x = "Years Relative to Plan Approval",
-          y = "ATT on Real Per-Capita Expenditure"
+          y = y_lab
         ) +
         scale_x_continuous(
           breaks = -5:5,
@@ -140,7 +134,6 @@ for (project in c("Jail Expansion", "New Jail")) {
       )
     }
   }
-}
 
 # Trouble shoot the Xformul = urbanicity issue: sparse
 dcast(
