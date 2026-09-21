@@ -106,6 +106,20 @@ for (project in c("Jail Expansion", "New Jail")) {
       
       capture.output(summary(e), file = file.path(fig_dir, paste0(y, "_event_study.txt")))
       
+      # Single aggregated ATT over first 5 treatment periods
+      att5 <- aggte(
+        m,
+        type = "dynamic",
+        min_e = 0,
+        max_e = 4,
+        na.rm = TRUE
+      )
+      
+      capture.output(
+        summary(att5),
+        file = file.path(fig_dir, paste0(y, "_5yr_aggregated_ATT.txt"))
+      )
+      
       # Plot
       y_lab <- if (y == "cri") "ATT on CRI" else "ATT on Real Per-Capita Expenditure"
       
@@ -134,12 +148,3 @@ for (project in c("Jail Expansion", "New Jail")) {
       )
     }
   }
-
-# Trouble shoot the Xformul = urbanicity issue: sparse
-dcast(
-  dt[, .(N_counties = uniqueN(id)),
-    by = .(first_year, urbanicity)],
-  first_year ~ urbanicity,
-  value.var = "N_counties",
-  fill = 0
-)
