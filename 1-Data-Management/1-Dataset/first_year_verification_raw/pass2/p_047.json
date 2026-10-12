@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "28163",
+  "id": "781",
+  "state": "MS",
+  "county": "Yazoo County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: Amount unknown (2007)",
+  "pass1_notes": "The county's current facility is the Yazoo County Regional Correctional Facility. No source found giving its approval, financing or construction dates. A 1999 state bill (HB1444) to authorize a correctional facility in Yazoo County died in committee.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "30013",
+  "id": "829",
+  "state": "MT",
+  "county": "Cascade County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: Amount unknown (2021)",
+  "pass1_notes": "The 2021 'expansion' seems to be a reallocation, not construction. On May 11, 2021 commissioners voted unanimously to drop their lawsuit and change the agreement so the state DOC would vacate its 152-bed half of the county detention facility. That freed about 100 beds for county inmates. No construction approval was found; if Vera counts this capacity change, 2021 would match.",
+  "pass1_urls": [
+   "https://theelectricgf.com/2021/05/11/county-approves-state-exit-from-jail/",
+   "https://news.mt.gov/Department-of-Corrections/Montana-Department-of-Corrections-to-vacate-Great-Falls-Regional-Prison-at-request-of-Cascade-County-Sheriff"
+  ]
+ },
+ {
+  "fips": "30031",
+  "id": "833",
+  "state": "MT",
+  "county": "Gallatin County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $44.6M (2011)",
+  "pass1_notes": "The sources conflict. A Bozeman Daily Chronicle guest editorial says 'Back in 2011, Gallatin County voters approved a bond to rebuild our current modern jail', but a Chamber post says the detention center was built in 2010. The May 22, 2007 commission minutes already show site survey work for a 'Law & Justice Proposed Detention Center Site', which suggests an earlier approval. A $20M jail bond was narrowly defeated at an undated election (after 2002), and an $18M bond was defeated in 2002. The article reporting that defeat returned HTTP 429. No reliable dated approval was found, and the editorial alone is not reliable enough to confirm 2011.",
+  "pass1_urls": [
+   "https://www.bozemandailychronicle.com/news/gallatin-county-detention-center-guest-editorial/article_1c4b5ef2-d28b-46c8-ba4f-2800d7016375.html",
+   "https://bozemanchamber.com/blog/bozeman-area-chamber-of-commerce-endorses-gallatin-county-law-and-justice-center",
+   "https://cmsarchive.civicplus.com/GallatinCounty/GallatinCoMT_Minutes/2007 Minutes/S00F398A6/default.htm"
+  ]
+ },
+ {
+  "fips": "30085",
+  "id": "837",
+  "state": "MT",
+  "county": "Roosevelt County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $15.9M (2014)",
+  "pass1_notes": "No source found on a county-approved new Roosevelt County jail. The Glasgow Courier noted Valley County was housing Roosevelt County prisoners in 2013. The only new-jail project found in the county is the Fort Peck Tribes' $14M adult detention center in Poplar. It was funded by a $12.7M DOJ grant, broke ground Sept 2010 and was scheduled to open April 2012. That is a tribal facility, not a county one, and it is not confirmed to be Vera's project. Used 4 searches.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2010/09/17/fort-peck-tribe-breaks-ground-on-14-million-jail-in-poplar/"
+  ]
+ }
+]

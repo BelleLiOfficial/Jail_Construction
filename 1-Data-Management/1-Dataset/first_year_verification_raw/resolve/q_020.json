@@ -1,0 +1,73 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "08069",
+  "id": "164",
+  "state": "CO",
+  "county": "Larimer County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2014,
+  "tooltip": "Defeated Jail Expansion: Amount unknown (2003) | Defeated Jail Expansion: $116.7M (2006) | Jail Expansion: Amount unknown (2014) | Jail Expansion: $98.2M (2019)",
+  "research_status": "pass2_confirmed",
+  "approved_year": 2014,
+  "approval_event": "Voters passed Larimer County Ballot Issue 1B (jail sales tax) in the Nov 4, 2014 general election. It extended the 0.15% jail sales and use tax to Dec 31, 2039. Commissioners had referred it to the ballot in Aug 2014.",
+  "approval_date": "2014-11-04",
+  "evidence_quote": "\"Larimer County Jail Sales Tax\" - PASS",
+  "source_urls": [
+   "https://www.kunc.org/politics/2014-11-05/what-happened-on-the-ballot-in-boulder-and-larimer",
+   "https://bizwest.com/?p=320950",
+   "https://www.larimer.gov/sites/default/files/uploads/2017/2014_general.pdf"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "I found no 2014 construction approval. The only 2014 jail action found was Ballot Issue 1B. Commissioners certified it in Aug 2014 (BizWest, Aug 20, 2014: 'a sales and use tax funding jail operations that expires Dec. 31, 2014'). It extended the 0.15% sales tax 'previously approved for operating the addition to the Larimer County jail' for 25 years. That is an operations tax, not approval to build, and I could not confirm the result because the 2014 results PDF was unreadable. Vera's 2014 'Jail Expansion: Amount unknown' entry may be this tax extension, which would mean a possible miscoding in Vera. Other projects: the 2003 and 2006 proposals were defeated, so they do not count. The 2019 $75M/250-bed expansion was approved by commissioners in July 2019 (CPR, July 16, 2019), which matches Vera's 2019 year and is not earlier than the target.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2014,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "The only 2014 jail action found is the voter-approved extension of the 0.15% sales and use tax 'previously approved for operating the addition to the Larimer County jail' to Dec 31, 2039 (ballot text summarized from the Larimer 2014 general election document). KUNC's Nov 5, 2014 roundup lists it as passing. Vera's 2014 'Jail Expansion: Amount unknown' almost certainly corresponds to this measure, so the approval year equals vera_year. Caveat: this is an operations tax extension, not a construction approval, so Vera may have miscoded it as an expansion. The 2003 and 2006 proposals were defeated and do not count. The 2019 $75M expansion was approved by commissioners in July 2019. The bizwest page and the county PDF could not be fetched directly in pass 2 (rate limit / HTML wrapper).",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "08069",
+  "county": "Larimer County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval",
+   "vera_entry_questionable",
+   "defeat_ordering"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "2014 sample ballot, Ballot Issue 1B: \"CONTINUE LARIMER COUNTY JAIL COUNTYWIDE SALES AND USE TAX ... SHALL THE FIFTEEN ONE-HUNDREDTHS OF ONE PERCENT LARIMER COUNTY SALES AND USE TAX PREVIOUSLY APPROVED FOR OPERATING THE ADDITION TO THE LARIMER COUNTY JAIL BE EXTENDED TWENTY-FIVE YEARS TO AND INCLUDING DECEMBER 31, 2039 ... ALLOWING THE REVENUES TO BE USED FOR OPERATING THE LARIMER COUNTY JAIL\". KUNC Nov 5, 2014: \"Ballot Issue 1B\" / \"Larimer County Jail Sales Tax\" - PASS. BizWest Aug 20, 2014: \"sales and use tax funding jail operations\"; BizWest Jul 29, 2011: current tax is \"actually two separate 0.20 percent sales taxes\" that pay for \"completed construction projects, jail operation and maintenance.\"",
+  "evidence_urls": [
+   "https://www.larimer.gov/sites/default/files/uploads/2017/2014_general.pdf",
+   "https://www.kunc.org/politics/2014-11-05/what-happened-on-the-ballot-in-boulder-and-larimer",
+   "https://bizwest.com/?p=320950",
+   "https://bizwest.com/?p=266449"
+  ],
+  "defeat_order_note": "The tooltip lists Defeated entries in 2003 and 2006 ($116.7M), both before the 2014 Passed entry, so defeat_before_pass = 1 under Vera's ordering. If Vera's 2014 'Jail Expansion' is really the operations-tax extension for an existing jail addition, that addition was approved and built under an earlier voter-approved tax. The BizWest 2011 and 2014 articles show it was already funding 'completed construction projects' before 2011. In that case the passed project predates the 2003 and 2006 defeats, and the defeat_before_pass = 1 coding would not reflect a defeat before approval of the same project.",
+  "rationale": "I extracted the 2014 ballot text from the county PDF and confirmed the KUNC result, so the facts are verified. The 2014 measure is an extension of an operations sales tax 'previously approved for operating the addition to the Larimer County jail.' It is not approval to build a new jail or expansion, so it does not meet the construction-approval rule. Vera's 'Jail Expansion: Amount unknown (2014)' most likely codes this measure. If so, year = vera_year and first_year = 2014 is consistent with the source, but the entry looks miscoded as an expansion. The 'addition' it funds was approved much earlier. The 2011 article describes a 0.40% tax (two 0.20% taxes) already paying for completed construction, but I found no dated source for the original approval. I also found no construction approval of any kind in 2014. The 2019 $75M expansion was a commissioner approval in July 2019 and is a separate later entry. I do not propose a year change. I flag the record as vera_entry_questionable and the confirmation as not a construction approval, and the defeat_before_pass ordering is questionable. Searches used: 2."
+ },
+ "judge_votes": {}
+}

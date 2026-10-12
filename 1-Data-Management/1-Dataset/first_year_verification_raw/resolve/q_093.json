@@ -1,0 +1,70 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "47079",
+  "id": "1214",
+  "state": "TN",
+  "county": "Henry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: Amount unknown (2008)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.wkms.org/news-archive/2009-06-12/henry-county-jail-nets-a-million"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "No source found on the 2008 jail expansion in Paris, TN or its approval. Results were mostly about Henry Counties in other states (IA, VA, AL, GA). A 2009 WKMS piece covers jail revenue only. Used 4 searches.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2008,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2: searched for news and commission records and checked the TN Comptroller audits for Henry County, TN (FY06, FY09, FY10, FY12). FY09 debt schedule lists 'Jail Renovation Projects  300,000  3.9  11-26-07  11-26-10' (https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2009/county/FY09Henry.pdf). This note may have financed the 2008 jail work, but it is labeled renovation, not expansion, so it is not used as a bound. Older jail debt dates from 1999 (a $4,944,998 'Jail Renovation Projects' loan dated 5-25-1999 and a $190,000 note dated 10-14-1999) and is an earlier project. The 2003 OREA TN jails report shows Henry County Jail capacity at 72 and then 80. No construction commitments for the jail appear in FY06 or FY09. No news source was found that dates commission approval. Used 5 searches.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "47079",
+  "county": "Henry County",
+  "outcome": "concern",
+  "issue_types": [
+   "missed_evidence",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "FY07 audit, Note B 'Subsequent Events': \"On November 26, 2007, Henry County issued a $300,000 capital outlay note at an interest rate of 3.9 percent for a jail renovation project.\" FY09 debt schedule: \"Jail Renovation Projects  300,000  3.9  11-26-07  11-26-10\". FY08 General Capital Projects Fund: \"Administration of Justice Projects / Building Construction $ 96,085\".",
+  "evidence_urls": [
+   "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2007/county/FY07henry.pdf",
+   "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2008/county/FY08henry.pdf",
+   "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2009/county/FY09Henry.pdf",
+   "https://www.wkms.org/news-archive/2009-06-12/henry-county-jail-nets-a-million"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "I confirmed what the notes say. The WKMS 2009 piece covers only jail revenue (about 88 state inmates; nearly $1M net) and says nothing about construction. The FY09 debt-schedule line is accurate. New finding: the FY07 audit (FY07henry.pdf, not checked in pass 2) has a dated subsequent-events note saying the $300,000 note issued 11-26-2007 was 'for a jail renovation project'. The FY05, FY07, FY08 and FY10 audits show no other jail capital financing between 2000 and 2010. The 1999 loans ($4,944,998 and $190,000 'Jail Renovation Projects') belong to an earlier project. So this 2007 note is the only candidate for Vera's 'Jail Expansion: Amount unknown (2008)'. If it is the same project, the financing approval would make first approval 2007 (corrected), or at least bounded at 2007. I am not proposing a change because the audits call it a 'renovation', not an expansion. Nothing ties it to added beds, and $300K is small. Even so, it is a better lead than the record suggests, and the analyst should decide on identity. Both searches (Paris Post-Intelligencer and commission angles) returned only Henry Counties in IA, VA and AL. Search budget for this county is used up. The auto-flag ($0/unknown amount) is addressed: the project identity really is ambiguous."
+ },
+ "judge_votes": {}
+}

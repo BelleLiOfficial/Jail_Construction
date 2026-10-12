@@ -1,0 +1,79 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "26081",
+  "id": "672",
+  "state": "MI",
+  "county": "Kent County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $36.9M (2012)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2009,
+  "approval_event": "In November 2009 the county approved $26M in millage (jail tax) funds for the jail renovation/replacement project at 701 Ball Ave. Groundbreaking was May 20, 2010.",
+  "approval_date": "2009-11",
+  "evidence_quote": "Kent County plans to demolish and rebuild several outdated buildings on its campus at 701 Ball Ave. using $26 million in millage funds approved in November 2009. (Rapid Growth Media, May 6, 2010)",
+  "source_urls": [
+   "https://www.rapidgrowthmedia.com/devnews/KCjail0506.aspx",
+   "https://www.corrections1.com/archive/articles/mich-jail-renovation-means-50-75-fewer-beds-p0hAbfLJVzNVsX6F/",
+   "https://correctionalnews.com/?p=23036"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Context only: TowerPinkster's design contract was awarded Feb 2009, construction started June 2010 ($27M budget), and completion was Dec 2012. A June 2009 Grand Rapids Press article (via Corrections1) describes planned renovations, to be finished around 2011, as already decided. On Aug 5, 2008, voters renewed the existing 0.7893-mill corrections millage for 2010-2029 'to expand, operate, and maintain' the facilities. That is a renewal of a general millage dating from 1990, not a project-specific approval. The actual board approval was likely 2008-2009 but I could not document it, because the Kent County BOC minutes PDF was 403-blocked.",
+  "verdict": "revise",
+  "verifier_final_year": 2008,
+  "verifier_reason": "The Rapid Growth sentence 'millage funds approved in November 2009' does not say who approved the funds. No Kent County jail ballot took place in Nov 2009, and no board vote from Nov 2009 was found. The phrase most likely misdates the millage itself. Two independent sources tie the project's funding to the voter-approved millage renewal of Aug 2008. Fox17 (Dec 10, 2012), on the jail that opened Dec 2012, says 'The renovation project was funded by the renewal of a 1990 millage approved by the taxpayers in 2008.' Spectrum News says 'Voters renewed the millage in 2008, which funded additional bed space and video court infrastructure.' The project added six pods and raised capacity from 1,215 to about 1,275 beds. The Aug 2008 ballot language was 'to expand, operate, and maintain'. The design contract followed in Feb 2009 and groundbreaking in May 2010. Under the rule that a passed millage referendum funding the project counts, the earliest approval is 2008. Caveat: the 2008 vote renewed a general corrections millage, so whether it was specific to this project is debatable. Either way, the Nov 2009 date is not documented as a formal approval.",
+  "verifier_quote": "\"The renovation project was funded by the renewal of a 1990 millage approved by the taxpayers in 2008.\" (Fox17, Dec 10 2012); \"Voters renewed the millage in 2008, which funded additional bed space and video court infrastructure.\" (Spectrum News)",
+  "verifier_sources": [
+   "https://fox17online.com/2012/12/10/public-tours-new-jail-in-kent-county/",
+   "https://spectrumlocalnews.com/mi/michigan/news/2026/09/01/kent-county-jail-millage-renewal--november-ballot",
+   "https://www.rapidgrowthmedia.com/devnews/KCjail0506.aspx"
+  ],
+  "final_status": "corrected",
+  "final_year": 2008,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "There was no Kent County jail ballot in Nov 2009; the only corrections millage vote was the Aug 5, 2008 renewal. So 'approved in November 2009' most likely means the Board of Commissioners approving the $26M project and funding allocation. Only one source dates it, and the Kent County minutes site returns 403, so this is medium confidence. Supporting context: the TowerPinkster design contract was awarded Feb 2009. A June 11, 2009 Grand Rapids Press article (via Corrections1) describes renovations as planned, with completion in 2011 and bond financing still being weighed. A May 20, 2010 Correctional News article says the '$27 million renovation project is underway'. Alternative reading: the Aug 2008 millage renewal (ballot language 'to expand, operate, and maintain'; Spectrum News says it 'funded additional bed space') could be argued as 2008. However, it was a renewal of the 1990 general jail millage, not a project-specific approval, so it was not used.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "26081",
+  "county": "Kent County",
+  "outcome": "concern",
+  "issue_types": [
+   "date_error",
+   "not_formal_approval",
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Fox17 (Dec 10, 2012): \"The renovation project broke ground back in May in 2010, but has been in the works for years.\" ... \"almost seven full years , 84 months, 364 weeks and over 2500 days from start to finish\" ... \"The renovation project was funded by the renewal of a 1990 millage approved by the taxpayers in 2008.\" Rapid Growth Media (May 6, 2010): \"using $26 million in millage funds approved in November 2009.\" Corrections1/Grand Rapids Press (Jun 11, 2009): \"the Kent County Commission's political decision to not ask voters in August\" for \"an increase in the existing 0.7893-mill jail tax.\" Spectrum News: \"Voters renewed the millage in 2008, which funded additional bed space and video court infrastructure.\"",
+  "evidence_urls": [
+   "https://fox17online.com/2012/12/10/public-tours-new-jail-in-kent-county/",
+   "https://www.rapidgrowthmedia.com/devnews/KCjail0506.aspx",
+   "https://www.corrections1.com/archive/articles/mich-jail-renovation-means-50-75-fewer-beds-p0hAbfLJVzNVsX6F/",
+   "https://spectrumlocalnews.com/mi/michigan/news/2026/09/01/kent-county-jail-millage-renewal--november-ballot",
+   "https://correctionalnews.com/?p=33907",
+   "https://correctionalnews.com/?p=23036"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The record contradicts itself. final_year and verifier_final_year are 2008, from the Aug 5, 2008 voter renewal of the corrections millage. But approved_year, approval_event, approval_date and evidence_quote all describe a 'November 2009' millage approval, and notes_pass2 says the 2008 reading 'was not used'. The coded year and the documented event need to be reconciled. I read both sources. Fox17 explicitly says the project was funded by the millage taxpayers approved in 2008, and Spectrum agrees. The June 2009 Grand Rapids Press shows the commission chose to put only a same-rate renewal on the August 2008 ballot, which is why the renovation was scaled down. That links the 2008 vote to this project, so a 'millage referendum passing' that funded it supports 2008. The weakness is that this was a renewal of a general 1990 operating and capital jail millage, not a project-specific proposal. The design contract (Feb 2009) came after it, and in June 2009 bond financing was still undecided. Rapid Growth's 'approved in November 2009' does not say who approved, and no Nov 2009 ballot existed, so it most likely means a Board project or budget approval that I could not verify (Kent minutes are blocked by Cloudflare). On the auto flags: the groundbreaking (May 20, 2010) is context only, not the coded event. The 2009-11 date differs from 2008 because of the inconsistency described above. Both readings fall before Vera's 2012 (Dec 2012 opening; $27M construction, about $36.9M total), so 'corrected' is right either way. I recommend keeping 2008 but rewriting approval_event, approval_date and evidence_quote to the Aug 5, 2008 millage renewal using the Fox17 quote, with Nov 2009 noted as the alternative. If the analyst rejects general-millage renewals, use 2009. Three searches found no earlier project-specific approval, although the sheriff's 'almost seven years' implies planning from about 2006."
+ },
+ "judge_votes": {}
+}

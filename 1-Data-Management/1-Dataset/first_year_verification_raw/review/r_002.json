@@ -1,0 +1,242 @@
+{
+ "status": "corrected",
+ "records": [
+  {
+   "fips": "04025",
+   "id": "44",
+   "state": "AZ",
+   "county": "Yavapai County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $34.1M (2003) | New Jail: $73.0M (2021)",
+   "vera_year": 2003,
+   "final_year": 1999,
+   "final_status": "corrected",
+   "pass_": 2,
+   "upper_bound": null,
+   "approved_year": 1999,
+   "approval_event": "In November 1999 Yavapai County voters formed the Yavapai County Jail District and approved a dedicated excise tax of up to 1/4 cent for building, operating and financing county jails. In December 1999 the Board adopted Resolution 1999-1 setting the initial 1/5-cent tax. The first phase of the construction program it funded was the 480-bed Camp Verde Jail expansion.",
+   "approval_date": "",
+   "evidence_quote": "In November of 1999, the Yavapai County Jail District was formed when the citizens approved a dedicated excise tax of up to 1/4 cent for the purpose of constructing, operating, maintaining and financing County jail facilities. In December of 1999, the Board adopted Resolution No.1999-1 establishing the initial excise tax of 1/5 cent. ... The excise tax is being used to construct new, efficient jail facilities and to pay for additional staff and other operating costs of the jail system. The first phase of the jail construction is to increase the size of the Camp Verde Jail Facility by 480 beds. Construction of this phase began in January of 2002 and will be completed in the fall of 2003.",
+   "source_urls": [
+    "https://www.azauditor.gov/sites/default/files/2023-11/Yavapai_County_June_30_2003_Financial_Report.pdf",
+    "https://journalaz.com/?p=3682"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 1999,
+   "verifier_reason": "The FY2003 Yavapai CAFR (dated November 3, 2003) contains the quote word for word. In November 1999 voters approved a dedicated jail-district excise tax 'for the purpose of constructing ... County jail facilities', and in December 1999 the Board adopted Resolution 1999-1. Under the coding rule, a passed sales-tax referendum or the adoption of a jail tax counts. The CAFR names the Camp Verde 480-bed expansion as the first phase of the construction program this tax funds; it was financed by Jail District revenue bonds issued Feb 13, 2002 and opened fall 2003, matching Vera's 2003. Caveat: the 1999 vote approved a construction program, not one named building, and the CAFR cost (~$20M) is below Vera's $34.1M. Even so, it is the same Camp Verde expansion, and I found no earlier approval.",
+   "verifier_quote": "In November of 1999, the Yavapai County Jail District was formed when the citizens approved a dedicated excise tax of up to 1/4 cent for the purpose of constructing, operating, maintaining and financing County jail facilities. In December of 1999, the Board adopted Resolution No.1999-1 establishing the initial excise tax of 1/5 cent. ... The first phase of the jail construction is to increase the size of the Camp Verde Jail Facility by 480 beds. Construction of this phase began in January of 2002 and will be completed in the fall of 2003.",
+   "verifier_sources": [
+    "https://www.azauditor.gov/sites/default/files/2023-11/Yavapai_County_June_30_2003_Financial_Report.pdf"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "I found no dated source for the early-2000s Camp Verde jail expansion or for when voters first approved the quarter-cent Jail District sales tax; 3 searches were used. The other project, the New Jail (Prescott justice center), was approved through a property-tax increase in 2019, after voters rejected jail sales-tax increases in 2014 and later. That is later than 2003, so the first project should not change.",
+   "notes_pass2": "The source is the Yavapai County FY2003 CAFR, dated November 3, 2003. The 1999 voter-approved jail tax was explicitly for building jail facilities, and the Camp Verde 480-bed expansion (opened fall 2003, matching Vera's 2003) was its first phase. The 1999 vote approved a construction program, not one named building, so confidence is medium. If that is too general, use the bound 2002 (bonds issued and construction started). The CAFR puts the expansion at about $20M, while Vera lists $34.1M. Journal AZ (Aug 13, 2014) independently confirms the district was created in 1999. The 2021 New Jail (Prescott) was approved in 2019, which is later.",
+   "auto_flags": []
+  },
+  {
+   "fips": "06007",
+   "id": "97",
+   "state": "CA",
+   "county": "Butte County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Defeated Jail Expansion: $60.5M (2007) | Jail Expansion: $40.5M (2019)",
+   "vera_year": 2019,
+   "final_year": 2015,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2015,
+   "approval_event": "Board of Supervisors unanimously approved documents/application seeking up to $40M in SB 863 state jail construction financing to restructure and expand Butte County Jail; BSCC conditionally awarded $40M Nov 12, 2015",
+   "approval_date": "2015-08-11 (Tuesday before Aug 12, 2015 article)",
+   "evidence_quote": "Butte County supervisors approve seeking $40 million for jail expansion ... the board unanimously approved documents that should help secure state funding (NSPR, Aug 12, 2015)",
+   "source_urls": [
+    "https://www.mynspr.org/news/2015-08-12/butte-county-supervisors-approve-seeking-40-million-for-jail-expansion",
+    "https://www.mynspr.org/news/2015-11-13/state-approves-500m-for-new-jails-butte-county-awarded-40m",
+    "https://krcrtv.com/archive/overcrowded-outdated-jail-spurs-butte-co-to-find-funds-for-new-one"
+   ],
+   "confidence": "high",
+   "verdict": "accept",
+   "verifier_final_year": 2015,
+   "verifier_reason": "I read the NSPR article of Aug 12, 2015. It confirms the Board of Supervisors unanimously approved the documents for the up-to-$40M SB 863 state financing application to restructure and expand the jail. That is a formal approval of financing for the project. The NSPR article of Nov 13, 2015 confirms the conditional $40M award, which matches Vera's $40.5M (2019) entry, so this is the same project. An earlier formal action also falls in 2015: NSPR (June 24, 2015) reports the board unanimously approved a revised jail-expansion proposal (614 to 666 beds), so the year is unchanged. One unresolved risk: Chico News & Review search snippets say the sheriff tried unsuccessfully in 2013 to get SB 1022 funding. SB 1022 applications normally required a board resolution, but I found no source confirming a 2013 board vote or that Butte formally submitted an application. The ACLU NorCal BSCC PDF that might settle it was too large to read. The 2007 project was defeated and does not count.",
+   "verifier_quote": "Plans to restructure and expand the Butte County Jail took moved forward Tuesday with the County Board of Supervisors unanimously approving documents that should help secure state funding ... Tuesday's action should make the county eligible for as much as $40 million in state funds (NSPR, published August 12, 2015)",
+   "verifier_sources": [
+    "https://www.mynspr.org/news/2015-08-12/butte-county-supervisors-approve-seeking-40-million-for-jail-expansion",
+    "https://www.mynspr.org/news/2015-11-13/state-approves-500m-for-new-jails-butte-county-awarded-40m",
+    "https://www.mynspr.org/post/new-butte-county-jail-closer-reality"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Vera's $40.5M (2019) matches the $40M SB 863 award (Nov 2015) for the same jail expansion; 2019 likely reflects construction contract/start (board later approved $33M Slater & Son construction contract). Board approved the funding application in Aug 2015. A 2013 SB 1022 attempt was reportedly unsuccessful; no evidence found of a board vote then, so it isn't counted. The 2007 project was defeated and doesn't count.",
+   "notes_pass2": "",
+   "auto_flags": []
+  },
+  {
+   "fips": "06013",
+   "id": "100",
+   "state": "CA",
+   "county": "Contra Costa County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $102.4M (2022)",
+   "vera_year": 2022,
+   "final_year": 2013,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2015,
+   "approval_event": "Board of Supervisors voted 3-1 to approve the sheriff's West County Detention Facility (Richmond) expansion proposal and SB 863 state grant application. It did not approve county matching funds then. The project was re-approved 4-1 in Feb 2017 for SB 844 ($70M award June 2017) and local funds approved June 2017.",
+   "approval_date": "2015-08-18",
+   "evidence_quote": "Supes approve jail expansion in Richmond, but not funding ... allows the sheriff's office to apply for a competitive state grant offering up to $80 million (KTVU, Aug 21, 2015)",
+   "source_urls": [
+    "https://www.ktvu.com/news/supes-approve-jail-expansion-in-richmond-but-not-funding.amp",
+    "https://dvcinquirer.com/?p=2865875",
+    "https://www.nbcbayarea.com/news/local/tensions-flair-over-proposed-95-million-expansion-of-west-county-jail/40030/?amp=1"
+   ],
+   "confidence": "medium",
+   "verdict": "revise",
+   "verifier_final_year": 2013,
+   "verifier_reason": "The 2015 vote is real. KTVU (Aug 21, 2015) says the board 'voted Tuesday to approve a proposal to expand a jail in Richmond', with Gioia the sole dissenter, which allowed an $80M state grant application. DVC Inquirer (Sept 24, 2015) confirms the 3-1 vote. However, an earlier approval of the same kind exists for the same facility. Richmond Confidential (Oct 18, 2013) and KQED (Oct 22, 2013) report that at the previous Tuesday's board meeting the sheriff 'got the green light to submit a proposal to the state' for an $80M SB 1022 grant. That proposal would have added a new wing with 240 cells and re-entry services at the West County Detention Facility, the same project later re-scoped under SB 863 (2015) and SB 844 (2017). Under the rule, an approved earlier version of the same facility counts, and the claim itself treats approval of a grant application without county funds as approval, so the earliest year is 2013. Caveat: the 2013 articles do not give a vote tally or resolution number, though SB 1022 applications ordinarily required a board resolution. If the 2013 'green light' is judged too informal, fall back to 2015. If approval must include county financing, use 2017.",
+   "verifier_quote": "While Livingston got the green light to submit a proposal to the state, some supervisors are proceeding with caution. ... The main point of contention is whether to add 240 more jail cells, which the Sheriff's Department is pushing for. (Richmond Confidential, October 18, 2013)",
+   "verifier_sources": [
+    "https://richmondconfidential.org/2013/10/18/sheriff-pursues-state-funding-to-expand-cells-and-services-at-west-county-jail/",
+    "https://www.kqed.org/news/115687/contra-costa-sheriff-pursues-state-funding-to-expand-west-county-jail",
+    "https://www.ktvu.com/news/supes-approve-jail-expansion-in-richmond-but-not-funding.amp",
+    "https://dvcinquirer.com/?p=2865875"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Two independent sources date the first approval: KTVU (Aug 21, 2015) and DVC Inquirer (Sept 24, 2015: 'Last month the proposal passed through the CCCBS with a 3-1 vote'). The 2015 vote approved the same WCDF expansion, later re-scoped, so it counts as an earlier approved version. Caveat: the 2015 vote did not approve financing, and the 2015 SB 863 application was not funded. If approval must include financing, use Feb 2017 (4-1 project vote; NBC Bay Area, Feb 7, 2017). Vera's 2022 likely reflects construction or financing.",
+   "notes_pass2": "",
+   "auto_flags": [
+    "approval_date 2015-08-18 differs from final year 2013."
+   ]
+  },
+  {
+   "fips": "06023",
+   "id": "103",
+   "state": "CA",
+   "county": "Humboldt County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $28.5M (2018)",
+   "vera_year": 2018,
+   "final_year": 2015,
+   "final_status": "corrected",
+   "pass_": 2,
+   "upper_bound": null,
+   "approved_year": 2015,
+   "approval_event": "On August 25, 2015 the Humboldt County Board of Supervisors adopted Resolution No. 15-89. It authorized the Sheriff's Office to apply to the BSCC for SB 863 jail construction funding for the jail expansion / Community Corrections Reentry Resource Center and committed county matching funds, as the BSCC's readiness-to-proceed requirement demanded. BSCC made a $20M conditional award in November 2015.",
+   "approval_date": "",
+   "evidence_quote": "BOARD OF SUPERVISORS, COUNTY OF HUMBOLDT, STATE OF CALIFORNIA Certified copy of portion of proceedings, Meeting of August 25, 2015 RESOLUTION NO. 15-89 RESOLUTION AUTHORIZING THE HUMBOLDT COUNTY SHERIFF'S OFFICE TO SUBMIT AN APPLICATION AND PROPOSAL FOR SB 863 CONSTRUCTION OF ADULT LOCAL CRIMINAL JUSTICE FACILITIES ... WHEREAS, the County of Humboldt has a critical need to expand its jail and other criminal justice facilities and is ready to seek competitive bidding",
+   "source_urls": [
+    "https://www.aclunc.org/docs/bscc/humboldt_county.pdf",
+    "https://www.northcoastjournal.com/news-2/county-nabs-20-million-for-new-transitional-jail-facility-3402092/"
+   ],
+   "confidence": "high",
+   "verdict": "accept",
+   "verifier_final_year": 2015,
+   "verifier_reason": "I OCR'd the ACLU NorCal-hosted SB 863 packet. Page 1 is the certified Board of Supervisors Resolution No. 15-89 from the August 25, 2015 meeting. It authorizes the Sheriff to apply for SB 863 construction financing for the Humboldt Community Corrections Reentry Resource Center at HCCF, and the proposal attests that the resolution identifies and authorizes the county's matching funds. That is a vote to apply for a state construction grant with a county match, so it counts. The $20M request and 44 beds match Vera's $28.5M 'Jail Expansion' (2018). The earlier October 2013 SB 1022 proposal was a different 80-bed minimum-security housing building on the parking lot between Fourth and Fifth streets (Corrections1, Oct 25, 2013). It was not funded, and I found no Board approval of it, so it does not move the year earlier.",
+   "verifier_quote": "BOARD OF SUPERVISORS, COUNTY OF HUMBOLDT, STATE OF CALIFORNIA Certified copy of portion of proceedings, Meeting of August 25, 2015 RESOLUTION NO. 15-89 RESOLUTION AUTHORIZING THE HUMBOLDT COUNTY SHERIFF'S OFFICE TO SUBMIT AN APPLICATION AND PROPOSAL FOR SB 863 CONSTRUCTION OF ADULT LOCAL CRIMINAL JUSTICE FACILITIES ... WHEREAS, the County of Humboldt has a critical need to expand its jail and other criminal justice facilities and is ready to seek competitive bidding ... the County included a Board of Supervisors' resolution doing the following: 1) identifying and authorizing an adequate amount of available matching funds to satisfy the counties' contribution",
+   "verifier_sources": [
+    "https://www.aclunc.org/docs/bscc/humboldt_county.pdf",
+    "https://www.corrections1.com/products/corrections/articles/calif-county-asks-for-state-funds-to-expand-jail-lHS9O43ouCk4IKDA/"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Likely approval year is 2015 (SB 863 application/award), but not verified. North Coast Journal (Nov 13, 2015) says the CAO 'expects the board of supervisors to officially accept the state funding award in the coming weeks' (late 2015/early 2016), which is future tense, not a dated approval. KRCR (Mar 1, 2023) reports the board approved the ~$30M expansion (likely a construction-stage approval). A 2013 SB 1022 application (Oct 2013, 80 beds, adjacent parking lot) was not funded; no board vote was found for it. Board minutes from Aug-Dec 2015 should settle this.",
+   "notes_pass2": "The source is the county's SB 863 proposal packet hosted by ACLU NorCal; I OCR'd it from a scan, so the quote has been lightly normalized. Page 1 is the certified copy of Resolution 15-89. The proposal also attests to a Board resolution identifying and authorizing matching funds. On Aug 19, 2015 the CCP Executive Committee voted $500,000 in one-time cash match. BSCC made a $20M conditional award in Nov 2015 (North Coast Journal, Nov 13, 2015), and a Nov 2022 CCP record says HCSO was granted the award in 2016. The Board approved the construction stage around 2022-2023 (KRCR). An earlier SB 1022 application in Oct 2013 (80 beds, different site) was not funded, and I found no Board approval for it, so it is not counted.",
+   "auto_flags": []
+  },
+  {
+   "fips": "06029",
+   "id": "105",
+   "state": "CA",
+   "county": "Kern County",
+   "first_project": "New Jail",
+   "tooltip": "Defeated Jail Expansion: Amount unknown (2012) | New Jail: $159.9M (2018)",
+   "vera_year": 2018,
+   "final_year": 2012,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2012,
+   "approval_event": "Kern County Board of Supervisors voted to accept a $100M state (AB 900) grant for a new ~800-bed jail at the Lerdo pre-trial facility and committed over $22M in matching funds",
+   "approval_date": "2012-08-28",
+   "evidence_quote": "The Kern County Board of Supervisors voted yesterday to accept a $100 million state grant ... As a condition of the grant, the county also committed over $22 million in matching funds (article published August 29, 2012)",
+   "source_urls": [
+    "https://www.kvpr.org/government-politics/2012-08-29/kern-county-to-pursue-new-jail-with-100-million-grant",
+    "https://www.bakersfield.com/news/state-awards-county-100-million-for-jail-expansion/article_fcf1232e-3c33-5452-b3b9-5d7ede15e10b.html",
+    "https://www.theloopnewspaper.com/story/2014/09/13/local-news/2014-to-15-county-budget/943.html"
+   ],
+   "confidence": "high",
+   "verdict": "accept",
+   "verifier_final_year": 2012,
+   "verifier_reason": "The KVPR article (Aug 29, 2012) confirms a formal Board of Supervisors vote to accept the $100M AB 900 grant for a new Lerdo jail and commit more than $22M in matching funds. That is a formal financing approval for the project Vera lists in 2018. Caveat: KVPR also says Kern was 'previously awarded a similar grant in 2008' that it later rejected (Bakersfield Californian: a new medium-max wing at Lerdo, given up in June 2011). AB 900 applications normally needed a board resolution, so there may be an earlier approval in 2007-2009 of an earlier version of the same Lerdo facility. Two searches did not find one; the Bakersfield.com article returned 429 and the BSCC page failed on a certificate error. With the evidence available, 2012 stands, but it may be too late.",
+   "verifier_quote": "The Kern County Board of Supervisors voted yesterday to accept a $100 million state grant ... the county also committed over $22 million in matching funds ... The county had previously been awarded a similar grant in 2008, but had to reject the funding (Published August 29, 2012)",
+   "verifier_sources": [
+    "https://www.kvpr.org/government-politics/2012-08-29/kern-county-to-pursue-new-jail-with-100-million-grant"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Vera's 2018 likely reflects financing or the start of construction; the facility opened later, with a ribbon-cutting reported in 2025. KVPR also says 'The county had previously been awarded a similar grant in 2008, but had to reject the funding', and another report says Kern gave up a $100M award in June 2011 over the match and operating costs. No source found showing a formal board approval in 2008, so 2012 is used. The 2008 AB 900 application may have had a board resolution, which would make the year earlier. The tooltip's 'Defeated Jail Expansion (2012)' probably refers to that 2011 rejection; it is defeated, so first_project does not change.",
+   "notes_pass2": "",
+   "auto_flags": [
+    "A defeated proposal in the tooltip ([2012]) is in or after the coded approval year 2012: check ordering / whether the approval is really after the defeat (affects defeat_before_pass).",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "06031",
+   "id": "106",
+   "state": "CA",
+   "county": "Kings County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $45.7M (2006) | Jail Expansion: Amount unknown (2013) | Jail Expansion: $57.5M (2016)",
+   "vera_year": 2006,
+   "final_year": 2005,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2005,
+   "approval_event": "County approved lease revenue bond financing ($11.4M) to finish building the new jail. Earlier financing came from a tobacco settlement securitization that the Board of Supervisors approved without a ballot (undated).",
+   "approval_date": "2005",
+   "evidence_quote": "took lease revenue bonds in 2005 for the $11.4 million needed to finish building the new jail",
+   "source_urls": [
+    "https://vera.org/in-our-backyards-stories/funding-jail-expansion-in-californias-central-valley"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 2005,
+   "verifier_reason": "Vera's own story confirms that Kings County issued lease revenue bonds in 2005 to finish building the new jail. That is a formal financing approval for the same new jail Vera lists in 2006, so the approval came before 2006. Caveat: the same article says the board earlier traded tobacco settlement payments for $18M 'to build a new jail', and describes the lease revenue bonds as coming 'later'. The true earliest approval is therefore before 2005 (probably about 2002-2004), but no readable source dates it; the Kings County PDF returned 403. Treat 2005 as an upper bound. The 2000 sales-tax measure was defeated, so it does not count.",
+   "verifier_quote": "\u2026when Kings County issued lease revenue bonds in 2005 for the $11.4 million needed to finish building the new jail.",
+   "verifier_sources": [
+    "https://vera.org/in-our-backyards-stories/funding-jail-expansion-in-californias-central-valley"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "2005 is an upper bound. Vera's own story says that after sales-tax measures failed (2000 and two more tries), the board traded more than 20 years of future tobacco settlement payments for $18M in cash to build the new jail. That securitization approval came before the 2005 lease revenue bonds, but no source gives its year (it could be about 2002-2004). Only one source (Vera), so treat this as tentative. The later 2013 and 2016 expansions came after, so first_project does not change.",
+   "notes_pass2": "",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  }
+ ]
+}

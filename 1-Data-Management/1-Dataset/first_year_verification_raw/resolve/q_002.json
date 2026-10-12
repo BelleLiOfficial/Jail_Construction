@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "01089",
+  "id": "19",
+  "state": "AL",
+  "county": "Madison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $117.0M (2009) | New Jail (Pending): Amount unknown (2021)",
+  "research_status": "corrected",
+  "approved_year": 2002,
+  "approval_event": "Huntsville city and Madison County leaders voted in July 2002 to merge the city and county jails. That consolidation produced the city-county jail addition (8 stories, 900 beds). The construction contract was awarded in February 2004, and construction is reported to have begun in 2003.",
+  "approval_date": "2002-07",
+  "evidence_quote": "City and county leaders voted in July 2002 to merge the county and city jails, which held 702 inmates at the time. ... A 24-point-36 (m) million dollar contract was awarded in February 2004 to build an eight-story jail addition with 900 inmate beds.",
+  "source_urls": [
+   "https://www.apr.org/2007-03-01/madison-co-sheriff-is-moving-inmates",
+   "https://www.apr.org/2010-05-05/visitors-to-tour-expanded-80-million-ala-jail"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Vera's 2009 most likely reflects late financing or cost overruns, or completion (the expansion opened in 2010). Two AP/APR reports (2007, 2010) show the project was formally under way years before 2009. The 2010 report says: 'The 900-bed, $80 million city-county facility is ready for occupancy after a construction project that began in 2003.' The July 2002 vote is described as a vote to merge the jails, not explicitly to approve the addition. If that vote is not accepted as project approval, the firm fallback is 2004 (the dated $24.36M construction contract award), which still contradicts 2009. The 2021 pending new jail has not passed and is not relevant.",
+  "verdict": "accept",
+  "verifier_final_year": 2002,
+  "verifier_reason": "Both cited APR/AP sources load and match the quotes. The 2007 AP report says city and county leaders voted in July 2002 to merge the jails, and that a $24.36M contract was awarded in February 2004 for the 8-story, 900-bed addition. The 2010 AP report describes the 900-bed, $80M city-county facility as 'a construction project that began in 2003', and Lee Builders finished it in September 2009. This is the same project as Vera's 2009 'Jail Expansion' ($117M). Vera's figure likely includes the more than $50M in overruns and financing, and Vera's 2009 is the completion year, not the approval. The July 2002 vote is a formal joint vote by the governing bodies, and the addition is described as following from it, so 2002 is accepted as the earliest approval. Caveat: no source I read says explicitly that the 2002 vote approved building the addition. If a stricter reading is applied, the fallback is 2003 (construction began) or 2004 (the dated contract award). Every reading contradicts 2009. Two searches found no earlier approval. The 2010 county commission '30-year deal' is an operating agreement, not the project approval.",
+  "verifier_quote": "City and county leaders voted in July 2002 to merge the county and city jails, which held 702 inmates at the time. ... A 24-point-36 (m) million dollar contract was awarded in February 2004 ... to build an eight-story jail addition with 900 inmate beds. [APR 2010-05-10:] The 900-bed, $80 million city-county facility is ready for occupancy after a construction project that began in 2003.",
+  "verifier_sources": [
+   "https://www.apr.org/2007-03-01/madison-co-sheriff-is-moving-inmates",
+   "https://www.apr.org/2010-05-05/visitors-to-tour-expanded-80-million-ala-jail",
+   "https://www.apr.org/2010-05-10/sheriff-ready-to-run-newly-expanded-ala-jail",
+   "https://correctionalnews.com/2010/04/05/madison-county-commission-approves-30-year-deal-city-new-bjailb/"
+  ],
+  "final_year": 2002,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "01089",
+  "county": "Madison County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "APR 2007: \"City and county leaders voted in July 2002 to merge the county and city jails, which held 702 inmates at the time.\" ... \"A 24-point-36 (m) million dollar contract was awarded in February 2004\". APR 2010-05-10: \"900-bed, $80 million city-county facility\" ... \"after a construction project that began in 2003\".",
+  "evidence_urls": [
+   "https://www.apr.org/2007-03-01/madison-co-sheriff-is-moving-inmates",
+   "https://www.apr.org/2010-05-05/visitors-to-tour-expanded-80-million-ala-jail",
+   "https://www.apr.org/2010-05-10/sheriff-ready-to-run-newly-expanded-ala-jail",
+   "https://correctionalnews.com/2010/04/05/madison-county-commission-approves-30-year-deal-city-new-bjailb/"
+  ],
+  "defeat_order_note": "No Defeated entries. The 2021 entry is Pending, so it is irrelevant to defeat_before_pass.",
+  "rationale": "I read the cited quotes in the APR/AP articles and they are accurate. The project is clearly the same as Vera's 2009 'Jail Expansion' ($117.0M): the 900-bed, 8-story city-county addition, finished by Lee Builders in Sept 2009, with more than $50M in overruns. Vera's 2009 is the completion year. The auto-flag ($0.0M/unknown) is triggered by the 2021 '(Pending): Amount unknown' entry, not the passed 2009 entry, which has a stated $117.0M, so project identity is not ambiguous. My concern is the coded event. The July 2002 vote is described only as a vote 'to merge the county and city jails'. No source I read says it approved building, or financing, the addition. The financing went through the city's Public Building Authority, but I found no date for its bond or resolution. Under a strict reading of the rule, the earliest proven milestone is construction under way in 2003, which is an upper bound. The February 2004 contract award comes after that. The defensible range is therefore 2002\u20132003. Coding 2002 is reasonable if the merger decision is read as the decision to build the shared addition, but it is an inference. The fallback is bounded with upper_bound 2003. Two searches found no earlier approval and no Huntsville City Council or PBA bond-resolution date. I propose no change, but the record should carry a caveat."
+ },
+ "judge_votes": {}
+}

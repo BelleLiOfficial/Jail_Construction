@@ -1,0 +1,74 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "40147",
+  "id": "1100",
+  "state": "OK",
+  "county": "Washington County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $22.9M (2010)",
+  "research_status": "corrected",
+  "approved_year": 2009,
+  "approval_event": "Voters passed a 0.50% county sales tax for a new jail (Washington County Detention Facility)",
+  "approval_date": "2009-06-09",
+  "evidence_quote": "\".50% Sales Tax For New Jail\" \u2014 Yes: 3939, No: 1854 (News On 6 election results, June 9, 2009); AP June 10, 2009: \"In Washington County, voters passed a measure that will create a quarter-cent sales tax for a new county jail there.\"",
+  "source_urls": [
+   "https://www.newson6.com/story/5e36727d2f69d76f620831e4/tuesdays-election-results",
+   "https://www.publicradiotulsa.org/post/new-oklahoma-jails"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Two independent sources date the passing vote to June 9, 2009. A Bond Buyer article (Sept 9, 2008) reported commissioners placed a $13.1M bond and 0.5% sales tax for an $18.7M jail on the Nov. 4, 2008 ballot; I could not find that vote's outcome. The June 2009 vote for the same new jail suggests the 2008 measure did not pass or was withdrawn. If it actually passed in Nov 2008, approved_year would be 2008. The state auditor's reports (sai.ok.gov) were unreachable, but search summaries say the tax took effect July 1, 2009.",
+  "verdict": "accept",
+  "verifier_final_year": 2009,
+  "verifier_reason": "I read both cited sources. News On 6 (timestamp June 9, 2009) lists the Washington County '.50% Sales Tax For New Jail' as passing 3939 to 1854, and the AP/Public Radio Tulsa story of June 10, 2009 says voters passed a jail sales tax. That is a formal referendum approval. The Bond Buyer (Sept 9, 2008) confirms commissioners put a $13.1M bond plus 0.5% sales tax for an $18.7M jail on the Nov 4, 2008 ballot. I could not find that vote's outcome: two searches turned up nothing, and the SAI audit PDFs reset the connection. A second voter referendum on the same jail tax seven months later, plus a later jail cost of $14.5M (down from $18.7M), strongly suggests the 2008 measure failed, so 2009 stands. Residual risk: if the Nov 2008 measure actually passed, the answer would be 2008.",
+  "verifier_quote": "WASHINGTON COUNTY \".50% Sales Tax For New Jail\" Yes 3939, No 1854 (News On 6, June 9, 2009); \"In Washington County, voters passed a measure that will create a quarter-cent sales tax for a new county jail there.\" (AP, June 10, 2009)",
+  "verifier_sources": [
+   "https://www.bondbuyer.com/news/voters-face-jail-bonds",
+   "https://www.publicradiotulsa.org/local-regional/2010-08-03/jail-agreement-in-bartlesville"
+  ],
+  "final_year": 2009,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "40147",
+  "county": "Washington County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists",
+   "defeat_ordering"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "News On 6 (dated June 9, 2009 05:33 PM), Washington County: \".50% Sales Tax For New Jail\" 3,939 yes, 1,854 no. Public Radio Tulsa/AP (June 10, 2009): \"In Washington County, voters passed a measure that will create a quarter-cent sales tax for a new county jail there.\" Bond Buyer (Sept 9, 2008): \"Washington County commissioners have placed on the Nov. 4 ballot a $13.1 million bond issue\" ... \"and an increase in the county sales tax of 0.5% to finance a $18.7 million jail.\"",
+  "evidence_urls": [
+   "https://www.newson6.com/story/5e36727d2f69d76f620831e4/tuesdays-election-results",
+   "https://www.publicradiotulsa.org/post/new-oklahoma-jails",
+   "https://www.bondbuyer.com/news/voters-face-jail-bonds",
+   "https://www.publicradiotulsa.org/local-regional/2010-08-03/jail-agreement-in-bartlesville"
+  ],
+  "defeat_order_note": "Vera's tooltip has no Defeated entry. A Nov 4, 2008 ballot measure (a $13.1M bond plus a 0.5% sales tax for an $18.7M jail) came before the June 9, 2009 passing vote, and its outcome is still unknown. If it was defeated, Vera omitted a defeat that preceded the passed project, so defeat_before_pass would arguably be 1, not 0.",
+  "rationale": "I read both cited sources. The June 9, 2009 referendum (3,939 to 1,854) is a valid formal approval of the jail tax, and the project matches Vera's 2010 New Jail entry (the 2010 AP item cites a new $14.5M detention center). The unresolved problem is the Nov 4, 2008 ballot measure for the same jail, which the Bond Buyer article confirms. I used two searches and found no result for it. The SAI audit PDFs reset the connection on WebFetch, and curl timed out. A second jail-tax vote seven months later and a lower cost ($18.7M to $14.5M) suggest the 2008 measure failed or was withdrawn, so 2009 is the best supported year and I propose no change. But the outcome bears on both study variables: if it passed, first_year should be 2008; if it failed, defeat_before_pass is probably mis-set by Vera's omission. One small inconsistency remains: News On 6 says .50% and the AP says a quarter-cent. Recommend checking the Washington County (OK) Election Board results for Nov 4, 2008, or an SAI FY2009/2010 report, when it is reachable."
+ },
+ "judge_votes": {}
+}

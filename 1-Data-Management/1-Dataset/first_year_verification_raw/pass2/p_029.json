@@ -1,0 +1,51 @@
+[
+ {
+  "fips": "21029",
+  "id": "552",
+  "state": "KY",
+  "county": "Bullitt County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $7.9M (2017)",
+  "pass1_notes": "No source found on approval of the 2017 $7.9M jail expansion. An unreliable aggregator jail-history page says voters approved a $13M bond referendum in 2006 for a new jail that opened in 2010. That is a different, earlier facility not in Vera's tooltip and isn't verified, so it was not used. Fiscal court agendas checked (11/1/2016, 5/20/2014) had no expansion item. Used 4 searches.",
+  "pass1_urls": [
+   "https://bullittjailroster.org/jail-history/"
+  ]
+ },
+ {
+  "fips": "21037",
+  "id": "553",
+  "state": "KY",
+  "county": "Campbell County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $21.1M (2005) | Jail Expansion: $9.8M (2016)",
+  "pass1_notes": "Architect page: Phase I Restricted Custody building was completed fall 2005; Phase III jail addition started winter 2005 and was completed summer 2007. PLN reports county officials 'planning to add 256 beds' around the class action filed 4/29/2005 and settled 11/30/2005. No dated fiscal court approval or bond vote was found, so 2004 vs 2005 can't be determined. The 2016 project ($9.8M, approved around 2014-15) is later. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.brandstettercarroll.com/projects/campbell-county-correctional-system/",
+   "https://prisonlegalnews.org/news/2006/sep/15/kentucky-county-jail-settles-lawsuit-alleging-overcrowded-conditions"
+  ]
+ },
+ {
+  "fips": "21041",
+  "id": "554",
+  "state": "KY",
+  "county": "Carroll County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $1.8M (2002)",
+  "pass1_notes": "No source found on the 2002 Carroll County Regional Detention Center expansion or its approval. Results were mostly other Carroll Counties (GA, MD) or a recent feasibility study. Used 4 searches.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "21047",
+  "id": "555",
+  "state": "KY",
+  "county": "Christian County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: Amount unknown (2007)",
+  "pass1_notes": "No source found on the 2007 Christian County Jail expansion or a fiscal court approval or bond for it. Kentucky New Era results covered later budgets only (a 2015 article says the jail building was 21 years old). Used 4 searches.",
+  "pass1_urls": []
+ }
+]

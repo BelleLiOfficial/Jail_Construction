@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "01117",
+  "id": "30",
+  "state": "AL",
+  "county": "Shelby County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion (Pending): $18.2M (2020) | Jail Expansion: Amount unknown (Unavailable) | New Jail: $34.9M (2002)",
+  "research_status": "confirmed",
+  "approved_year": 2002,
+  "approval_event": "Shelby County Commission awarded the construction bid (~$14.673M, B.L. Harbert) for a new adult jail and Sheriff's Operation Center on McDow Road, Columbiana. The project was paid from money the county had set aside, with no borrowing.",
+  "approval_date": "2002 (search index dates the article to July 2002; it says the bid was awarded 'Monday night')",
+  "evidence_quote": "the county commission granted a bid Monday night to B.L. Harbert for the jail and SOC, which will be located at the end of McDow Road near the Juvenile Detention Center in Columbiana",
+  "source_urls": [
+   "https://www.shelbycountyreporter.com/?p=14969",
+   "https://www.shelbycountyreporter.com/?p=14973"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "The Shelby County Reporter page returned 403, so the quote and the 2002 date come from the search engine's index of the article, not a direct read. The approval found is a construction contract award. A commissioner said the county had 'set aside money to do this years earlier', so a formal project decision before 2002 is possible but was not found. The ~$14.7M contract is smaller than Vera's $34.9M, which may cover the full jail plus SOC. The 2020 expansion in the tooltip is pending and later, so no first-project change.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2002,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "01117",
+  "county": "Shelby County",
+  "outcome": "concern",
+  "issue_types": [
+   "unsupported_confirmation",
+   "earlier_approval_exists"
+  ],
+  "source_check": "unreadable",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Not read directly. Both Shelby County Reporter pages (?p=14969, ?p=14973) returned HTTP 403. My search-tool results summarize p=14969, titled 'County Commission awards bid for jail, Sheriff's Operation Center' and dated July 2002: the accepted Harbert bid was $14.673 million, and Commissioner Don Armstrong made the motion. The companion editorial 'Kudos to county commission' says no money will be borrowed. These are search-index summaries, not page text I read.",
+  "evidence_urls": [
+   "https://www.shelbycountyreporter.com/?p=14969",
+   "https://www.shelbycountyreporter.com/?p=14973"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip. The 2020 expansion is Pending and the 'Amount unknown (Unavailable)' expansion is undated; neither is the first passed project.",
+  "rationale": "No source page could be read (403), so the confirmation rests entirely on search-index text. That text does consistently date a commission construction-bid award for the McDow Road jail and SOC to July 2002. A construction contract award is a valid formal action, but the rule also treats it as bound-type evidence: the decision to build is often made earlier. The county had 'set aside money' years earlier, so there was likely a pre-2002 commission decision (site, architect or project approval). My 2 searches found no dated pre-2002 approval. Vera's $34.9M likely reflects the total project in inflated dollars. The $14.7M contract is about $25M after inflation, so the gap suggests extra soft and equipment costs; it does not point to a different project. The auto-flagged 'Amount unknown (Unavailable)' entry is a separate undated expansion and does not affect the 2002 entry. first_year 2002 is not contradicted, but 'confirmed' is weakly supported and should arguably be unverified, or confirmed at low confidence."
+ },
+ "judge_votes": {}
+}

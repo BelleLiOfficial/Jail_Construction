@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "13297",
+  "id": "320",
+  "state": "GA",
+  "county": "Walton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $47.6M (2003) | New Jail (Pending): Amount unknown (2021)"
+ },
+ {
+  "fips": "16001",
+  "id": "328",
+  "state": "ID",
+  "county": "Ada County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: Amount unknown (2004) | Jail Expansion: $8.8M (2007) | Jail Expansion (Pending): $53.9M (2020) | Jail Expansion (Pending): $44.0M (2021)"
+ },
+ {
+  "fips": "16027",
+  "id": "333",
+  "state": "ID",
+  "county": "Canyon County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Defeated New Jail: $66.2M (2010) | Defeated New Jail: $112.8M (2006) | Defeated New Jail: $67.3M (2009) | Defeated New Jail: $229.4M (2019) | Jail Expansion: $15.2M (2020)"
+ },
+ {
+  "fips": "16055",
+  "id": "343",
+  "state": "ID",
+  "county": "Kootenai County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Defeated Jail Expansion: $83.3M (2009) | Jail Expansion: $15.4M (2017) | Jail Expansion (Pending): $37.5M (2022)"
+ },
+ {
+  "fips": "16065",
+  "id": "344",
+  "state": "ID",
+  "county": "Madison County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $5.8M (2003)"
+ }
+]

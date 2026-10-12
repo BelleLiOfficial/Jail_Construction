@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "35017",
+  "id": "898",
+  "state": "NM",
+  "county": "Grant County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $13.9M (2011)"
+ },
+ {
+  "fips": "35025",
+  "id": "899",
+  "state": "NM",
+  "county": "Lea County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005)"
+ },
+ {
+  "fips": "35045",
+  "id": "901",
+  "state": "NM",
+  "county": "San Juan County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $33.4M (2005)"
+ },
+ {
+  "fips": "36007",
+  "id": "905",
+  "state": "NY",
+  "county": "Broome County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $9.0M (2015)"
+ },
+ {
+  "fips": "36013",
+  "id": "906",
+  "state": "NY",
+  "county": "Chautauqua County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $26.6M (2004)"
+ }
+]

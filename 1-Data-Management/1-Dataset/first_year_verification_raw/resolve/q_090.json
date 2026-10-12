@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "47011",
+  "id": "1184",
+  "state": "TN",
+  "county": "Bradley County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005) | Jail Expansion: $3.9M (2018)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.tennessee.gov/content/dam/tn/correction/documents/JailJuly2005.pdf",
+   "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "The 2006 OREA report (Appendix A, projects built or started since July 2002) lists Bradley as a totally new jail with a justice center ($39,215 per bed). The TDOC July 2005 jail summary notes a 'New Justice Center' with 408 certified beds, up from 117 in 2003-04. That supports a new jail opening around 2005. I found no dated commission vote or bond approval, and approval was likely earlier (around 2001-2003).",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2005,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2: The 2006 OREA Appendix lists Bradley only as a totally new jail/justice center ($39,215 per bed), with no date. A 2013 Chattanoogan article says the jail 'was built to handle 408 inmates'. A 2026 Chattanoogan article says the old Walnut St jail was built in 1976 and later abandoned. I found no dated commission vote, bond resolution, architect or contractor page, or Cleveland Daily Banner archive for the justice complex at 2290 Blythe Ave. Approval probably came around 2001-2003, but nothing proves it. The TDOC jail summary PDF URLs now return 404, and comptroller county audits before FY2020 aren't available at the guessed URLs. The Banner archives or commission minutes from 2000-2004 are needed.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "47011",
+  "county": "Bradley County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "2006 OREA report, \"APPENDIX A: COUNTY JAIL CONSTRUCTION PROJECTS SINCE JULY 2002 / OREA County Sheriff Survey Results Summary \u2013 Built or started last 3 yrs.\" row: \"Bradley X Yes $39,215\" (survey July 2005).",
+  "evidence_urls": [
+   "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf",
+   "https://www.mymix1041.com/?p=7962",
+   "https://www.bradleysheriff.com/agency-overview"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "I confirmed the OREA row. It shows the totally new jail/justice center with a cost per bed already computed (not 'Under Construction') as of the July 2005 survey. That fits the Vera 2005 entry but is not a strict bound below 2005. The TDOC July 2005 PDF URL now returns 404, as do the variants I tried. Lead: a WebSearch result summary attributed to a local radio post (mymix1041.com/?p=7962) a statement that the BCSO jail moved in 2004 to the Justice Center on Blythe Avenue. If verified, that would support bounded with upper_bound 2004 as a weak opening-based bound. I could not verify it: the post now redirects to the station homepage, and the BCSO agency-overview page gives no date. I propose no change because I could not read that text myself. 2 WebSearches used."
+ },
+ "judge_votes": {}
+}

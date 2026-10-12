@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "37109",
+  "id": "969",
+  "state": "NC",
+  "county": "Lincoln County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $10.9M (2020)",
+  "pass1_notes": "The FY2019-20 budget ordinance (June 2019 minutes) appropriated Capital Reserve funds ($1,065,000 capital outlay) for 'a new Courthouse, Jail Expansion and new Emergency Management Facility'. This is a reserve set-aside, not a formal project approval. A 2022 bid notice sought a CM for a 140+ bed expansion with Moseley Architects. No dated formal project or financing approval was found.",
+  "pass1_urls": [
+   "https://www.lincolncountync.gov/Archive/ViewFile/Item/984"
+  ]
+ },
+ {
+  "fips": "37119",
+  "id": "973",
+  "state": "NC",
+  "county": "Mecklenburg County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $24.8M (2008)",
+  "pass1_notes": "Couldn't tell which Vera project the $24.8M (2008) figure refers to. Candidates: the $17M 320-bed Jail-North Annex, which construction began in FY2008 and opened in August 2009, and the 748 beds (640 adult plus 108 youthful offender) already under construction at Spector Drive in September 2008, per mandatory referral MR08-37. On Aug 14, 2007 the BOCC directed the County Manager to do due diligence on a privately built and leased facility. That is not a project approval. The FY2008 sheriff annual report says the BOCC approved $360M for a 1,700-bed jail, but that project was later postponed and is not the $24.8M one. Commission minutes on localdocs.charlotte.edu could not be reached (DNS failure). No dated approval found for the target project.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2009/12/01/320-bed-charlotte-jail-annex-defuses-overcrowding/",
+   "https://ww.charmeck.org/planning/MandatoryReferral/FinalReports/MR08-37.pdf",
+   "https://www.wfae.org/local-news/2011-06-21/meck-co-sheriff-say-new-jail-not-necessary-for-now"
+  ]
+ },
+ {
+  "fips": "37125",
+  "id": "975",
+  "state": "NC",
+  "county": "Moore County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $48.3M (2009)",
+  "pass1_notes": "Only dated evidence: Correctional News (Sept 21, 2010) reports the board 'awarded a $27 million contract to D.H. Griffin Construction' for the Detention Center-Public Safety complex on a 3-2 vote, continuing a 3-2 trend on jail issues. That is a contract award, not the earliest approval. The earlier project approval or financing vote (likely 2008-2009) was not found. 4 searches used.",
+  "pass1_urls": [
+   "https://correctionalnews.com/?p=31550"
+  ]
+ },
+ {
+  "fips": "37129",
+  "id": "977",
+  "state": "NC",
+  "county": "New Hanover County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $85.2M (2003) | Jail Expansion: Amount unknown (2007) | Defeated Jail Expansion: $7.9M (2008)",
+  "pass1_notes": "The new 648-bed Blue Clay Road detention center (about $48-50M) opened in 2004, 'two years behind schedule'. That suggests approval came well before 2003, likely in the late 1990s to 2000, but no dated approval vote or financing record was found. The 2008 $5.4M land purchase relates to the later expansion. 4 searches used. Commission minutes from about 1998-2001 (NHC Laserfiche) or StarNews archives would be needed.",
+  "pass1_urls": [
+   "https://portcitydaily.com/local-news/2018/08/16/whatever-happened-to-new-hanover-countys-5-4-million-land-purchase-for-jail-expansion/",
+   "https://jmthompson.com/projects/new-hanover-county-jail/"
+  ]
+ }
+]

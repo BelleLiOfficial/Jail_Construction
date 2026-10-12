@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "27035",
+  "id": "705",
+  "state": "MN",
+  "county": "Crow Wing County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $27.4M (2007)"
+ },
+ {
+  "fips": "27067",
+  "id": "716",
+  "state": "MN",
+  "county": "Kandiyohi County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: $3.0M (2021)"
+ },
+ {
+  "fips": "27123",
+  "id": "732",
+  "state": "MN",
+  "county": "Ramsey County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003)"
+ },
+ {
+  "fips": "27139",
+  "id": "736",
+  "state": "MN",
+  "county": "Scott County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005)"
+ },
+ {
+  "fips": "27141",
+  "id": "737",
+  "state": "MN",
+  "county": "Sherburne County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $25.7M (2005) | Defeated Jail Expansion: Amount unknown (2019)"
+ }
+]

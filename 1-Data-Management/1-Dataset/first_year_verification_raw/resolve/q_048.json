@@ -1,0 +1,70 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "24033",
+  "id": "635",
+  "state": "MD",
+  "county": "Prince George County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: Amount unknown (2015)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.princegeorgescountymd.gov/sites/default/files/Department-of-Corrections.pdf"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "I could not identify the 2015 'Jail Expansion' project. The county's later CIP documents (FY2020+) say the Detention Center 'is operating at capacity and an expansion of the facility is required'. They list housing unit renovations, a Medical Unit Renovation and Expansion, a Central Control/Administrative Wing Expansion and a Community Corrections Complex, but I found no dated approval tied to 2015. The CIP PDFs returned 403. The 4-search limit was reached.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2015,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "I still could not identify the 2015 'Jail Expansion'. All Prince George's County CIP PDFs (DocumentCenter/View/27324, 34976, 29038 and sites/default/files/Department-of-Corrections.pdf) return HTTP 403 to both WebFetch and curl. Search snippets of the FY2020+ CIPs say the Detention Center 'is operating at capacity and an expansion of the facility is required'. They list Housing Unit renovations (Phase 3 began January 2020), a Medical Unit Renovation and Expansion (later deleted as completed), a Central Control/Administrative Wing Expansion (still in design in FY2026-31) and a Community Corrections Complex (new in FY2021). None is tied to a 2015 approval. Some search hits concern Prince George County, VA (Riverside Regional Jail), which is a different jurisdiction. The next step is the FY2016-2021 approved CIP book or 2014-15 County Council CB/CR resolutions, accessed from a non-blocked network.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "24033",
+  "county": "Prince George County",
+  "outcome": "concern",
+  "issue_types": [
+   "missed_evidence",
+   "vera_entry_questionable"
+  ],
+  "source_check": "unreadable",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "DLS, Analysis of the FY 2016 Maryland Executive Budget, 2015 (ZB02 Local Jails): \"The fiscal 2016 capital budget includes nearly $829,000 to fund the design for two projects: renovation and expansion of the Prince George's County medical unit and renovation of the Montgomery County Pre-Release Center Dietary Center.\" ... \"Prince George's County Medical Unit Renovation and Expansion ... The main purpose of the expansion is to double capacity ... The total project cost is estimated to be $12.3 million, with $6.2 million funded by the State.\" (The funding table shows a Prior Appropriation of $0.000 and a Matching Fund of 49.8%.) FY2018 analysis: \"construction is now expected to begin in October 2017 with completion in March 2019.\"",
+  "evidence_urls": [
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2016fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2018fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2019fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2012fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The cited county CIP PDF and the DocumentCenter copies still return 403. The Maryland Department of Legislative Services (DLS) capital analyses for local jails (ZB02), which earlier passes did not use, identify a likely candidate for Vera's 'Jail Expansion: Amount unknown (2015)'. It is the Prince George's County Correctional Center Medical Unit Renovation and Expansion, a $12.3-13.0M project about 50% state-funded with a county match. Its first state authorization was design money in the FY2016 capital budget, adopted in the 2015 session, with no prior appropriation. That timing matches Vera's 2015. The FY2016 analysis also confirms the 'expansion' wording ('double capacity'). However, the dated action is a state budget authorization, not a County Council vote. The county's matching commitment, probably in its FY2016 CIP adopted around mid-2015 or possibly an earlier CIP, could not be read. So I am not proposing 'confirmed 2015', and the project match is an inference. Separately, the FY2012 analysis (March 2011) says Prince George's had 'received State funding to address capacity needs', which points to an earlier, different capacity project around 2008-2011. That supports the auto-flag that the project's identity is ambiguous. I used 2 WebSearches. Recommendation: keep unverified unless the FY2016 county CIP or a 2014-15 CR resolution is obtained. If the Medical Unit is accepted as Vera's project, 2015 is the earliest documented approval of financing (by the state)."
+ },
+ "judge_votes": {}
+}

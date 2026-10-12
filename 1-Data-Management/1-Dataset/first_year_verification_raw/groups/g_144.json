@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "38101",
+  "id": "1012",
+  "state": "ND",
+  "county": "Ward County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Defeated Jail Expansion: $31.0M (2006) | Jail Expansion: $49.0M (2015)"
+ },
+ {
+  "fips": "38105",
+  "id": "1013",
+  "state": "ND",
+  "county": "Williams County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $23.3M (2008) | Jail Expansion: $25.6M (2017)"
+ },
+ {
+  "fips": "39013",
+  "id": "1019",
+  "state": "OH",
+  "county": "Belmont County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $18.9M (2008) | Jail Expansion (Pending): $25.6M (2022)"
+ },
+ {
+  "fips": "39017",
+  "id": "1018",
+  "state": "OH",
+  "county": "Butler County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $69.7M (2002) | Jail Expansion: $7.6M (2021)"
+ },
+ {
+  "fips": "39025",
+  "id": "1022",
+  "state": "OH",
+  "county": "Clermont County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003) | New Jail: Amount unknown (2006) | Jail Expansion: Amount unknown (2015)"
+ }
+]

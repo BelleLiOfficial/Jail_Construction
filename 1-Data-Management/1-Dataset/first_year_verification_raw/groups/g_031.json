@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "27145",
+  "id": "738",
+  "state": "MN",
+  "county": "Stearns County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011) | Jail Expansion (Pending): $49.3M (2022)"
+ },
+ {
+  "fips": "27171",
+  "id": "745",
+  "state": "MN",
+  "county": "Wright County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: Amount unknown (2009)"
+ },
+ {
+  "fips": "28017",
+  "id": "748",
+  "state": "MS",
+  "county": "Chickasaw County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $11.2M (2007)"
+ },
+ {
+  "fips": "28033",
+  "id": "751",
+  "state": "MS",
+  "county": "DeSoto County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $18.9M (2012) | Jail Expansion: $11.3M (2014)"
+ },
+ {
+  "fips": "28045",
+  "id": "752",
+  "state": "MS",
+  "county": "Hancock County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $51.9M (2012)"
+ }
+]

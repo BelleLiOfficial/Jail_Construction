@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "21227",
+  "id": "590",
+  "state": "KY",
+  "county": "Warren County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: Amount unknown (2016)",
+  "pass1_notes": "No evidence found of a 2016 Warren County Regional Jail expansion. A BG Daily News article (2025) says: 'Original portions of the jail were constructed in 1987, with additions completed in 2001.' It also says a 2019 study estimated a 225-bed addition at $12M, and that the fiscal court only voted in 2025 to seek a feasibility study. The Vera 2016 entry may be a proposal that was never approved.",
+  "pass1_urls": [
+   "https://www.bgdailynews.com/2025/07/11/news_fiscalcourt071125"
+  ]
+ },
+ {
+  "fips": "22015",
+  "id": "596",
+  "state": "LA",
+  "county": "Bossier Parish",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: Amount unknown (2004) | New Jail: $35.3M (2005)",
+  "pass1_notes": "Bossier Maximum Security Facility. Correctional News (2006) says it was funded by a 'voter-approved $40 million bond measure that provided $27 million for jail construction', with construction starting May 2003 and completing August 2005, and that the police jury signed off. That puts the approval in or before 2003, earlier than Vera's 2004, but no source dates the bond election. The LLA police jury audit PDFs are scanned images and unreadable. Likely needs a correction to about 2001-2003 if the election date can be found.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2006/04/06/facility-the-month-bossier-parish-maximum-security-jail/"
+  ]
+ },
+ {
+  "fips": "22035",
+  "id": "600",
+  "state": "LA",
+  "county": "East Carroll Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $13.5M (2009)",
+  "pass1_notes": "No source found for a 2009 ($13.5M) expansion or its approval. Riverbend/East Carroll Detention Center was built in 1995. A student memo mentions a '$16 Million dollar bond from the parish' tied to the sheriff regaining control around 2013, but it is undated and its link to the 2009 project is unclear.",
+  "pass1_urls": [
+   "https://en.wikipedia.org/wiki/East_Carroll_Detention_Center",
+   "https://www.incarcerationtransparency.org/wp-content/uploads/2020/03/Student-Memo-on-East-Carroll-Riverbend-Detention-Center.docx"
+  ]
+ },
+ {
+  "fips": "22063",
+  "id": "608",
+  "state": "LA",
+  "county": "Livingston Parish",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $26.3M (2009)",
+  "pass1_notes": "The Advocate (via search snippet; the page returned 429) says the council paid $18M for the Livingston Parish Detention Center, which opened in 2009, after voters agreed to rededicate 25% of a 1-cent road sales tax to the jail. The 1-cent tax was first approved in 1997 and 'renewed in 2006' (WAFB). That rededication was likely part of the 2006 renewal, but no source confirms its date or a council bond vote. Not corrected.",
+  "pass1_urls": [
+   "https://www.theadvocate.com/baton_rouge/news/communities/livingston-jail-short-on-revenue/article_ac19bfcf-ec00-5961-980e-72f2c9fbc3c0.html",
+   "https://www.wafb.com/2020/10/26/livingston-parish-president-layton-ricks-asks-voters-renew-one-cent-sales-tax-roads-jail/"
+  ]
+ }
+]

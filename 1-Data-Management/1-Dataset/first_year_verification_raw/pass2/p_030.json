@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "21049",
+  "id": "556",
+  "state": "KY",
+  "county": "Clark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: Amount unknown (2015)",
+  "pass1_notes": "4 searches. No dated fiscal court approval of a 2015 jail expansion found. Clark County Detention Center (Winchester) was built in 1992. A 2017 Winchester Sun article says Jailer Frank Doyle (in office since Jan 2015) added beds to raise capacity. This may be internal reconfiguration rather than an approved construction project. No vote, bond or financing for an expansion was found.",
+  "pass1_urls": [
+   "https://winchestersun.com/?p=56996"
+  ]
+ },
+ {
+  "fips": "21059",
+  "id": "559",
+  "state": "KY",
+  "county": "Daviess County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $14.9M (2003)",
+  "pass1_notes": "4 searches. Current sources say the main Daviess County Detention Center building (70,800 sq ft) was built in 2001, and its capacity rose to 482 in 2005. That suggests the new jail was approved around 1998-2000, before Vera's 2003. No dated approval source found: the 1999-2001 Messenger-Inquirer archives are not indexed. All indexed coverage is about the 2023-2026 renovation/expansion ($60.55M contract, Aug 2026).",
+  "pass1_urls": [
+   "https://www.messenger-inquirer.com/news/local/daviess-jail-to-undergo-renovation-expansion-project/article_89b58cfa-e023-564a-9994-a1287d873308.html"
+  ]
+ },
+ {
+  "fips": "21101",
+  "id": "565",
+  "state": "KY",
+  "county": "Henderson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $8.6M (2004)",
+  "pass1_notes": "4 searches. No source found for an approximately 2004 $8.6M expansion of the Henderson County (KY) Detention Center, which opened in 1996. The search found only later projects: a roughly $2M kitchen/dorm addition (groundbreaking 2017, bonds approved by fiscal court, 'in the works for more than three years') and a proposed 100-bed $7.5M addition in 2025. Neither is the Vera 2004 project. ENR and Las Vegas Sun results are about Henderson, NV.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2017/03/22/henderson-county-breaks-ground-addition/"
+  ]
+ },
+ {
+  "fips": "21107",
+  "id": "566",
+  "state": "KY",
+  "county": "Hopkins County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: Amount unknown (2016)",
+  "pass1_notes": "4 searches. No 2014-2016 jail expansion approval found for Hopkins County KY (Madisonville). The current jailer's bio mentions an earlier expansion that added over 100 beds while he was in facility maintenance (roughly 2004-2006), which is not dated and may be a different project. The 2013 '$16 million jail bond' results are from KETR and concern Hopkins County, TX, so they are not relevant.",
+  "pass1_urls": [
+   "https://hopkinscounty.ky.gov/index.php/elected-officials/county-jailer"
+  ]
+ }
+]

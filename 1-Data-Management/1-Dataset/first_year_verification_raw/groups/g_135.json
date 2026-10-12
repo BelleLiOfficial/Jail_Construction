@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "37023",
+  "id": "940",
+  "state": "NC",
+  "county": "Burke County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $27.0M (2019)"
+ },
+ {
+  "fips": "37025",
+  "id": "941",
+  "state": "NC",
+  "county": "Cabarrus County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $152.3M (2010)"
+ },
+ {
+  "fips": "37027",
+  "id": "942",
+  "state": "NC",
+  "county": "Caldwell County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $8.5M (2002)"
+ },
+ {
+  "fips": "37035",
+  "id": "945",
+  "state": "NC",
+  "county": "Catawba County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $20.9M (2007) | Jail Expansion: $38.2M (2021)"
+ },
+ {
+  "fips": "37037",
+  "id": "946",
+  "state": "NC",
+  "county": "Chatham County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005) | Jail Expansion: $144.4M (2014)"
+ }
+]

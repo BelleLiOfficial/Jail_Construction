@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "40051",
+  "id": "1076",
+  "state": "OK",
+  "county": "Grady County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $30.5M (2002) | Defeated Jail Expansion: $43.2M (2004) | Jail Expansion: $4.7M (2019)"
+ },
+ {
+  "fips": "40065",
+  "id": "1078",
+  "state": "OK",
+  "county": "Jackson County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $11.3M (2002)"
+ },
+ {
+  "fips": "40079",
+  "id": "1080",
+  "state": "OK",
+  "county": "Le Flore County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $19.6M (2003)"
+ },
+ {
+  "fips": "40083",
+  "id": "1048",
+  "state": "OK",
+  "county": "Logan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $11.0M (2006) | Jail Expansion: $11.1M (2013)"
+ },
+ {
+  "fips": "40091",
+  "id": "1084",
+  "state": "OK",
+  "county": "McIntosh County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $10.4M (2007)"
+ }
+]

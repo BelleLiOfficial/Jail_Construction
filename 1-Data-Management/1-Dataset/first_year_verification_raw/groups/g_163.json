@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "48113",
+  "id": "1299",
+  "state": "TX",
+  "county": "Dallas County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $92.1M (2008) | New Jail: Amount unknown (2015)"
+ },
+ {
+  "fips": "48121",
+  "id": "1301",
+  "state": "TX",
+  "county": "Denton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $22.5M (2003) | Jail Expansion: $43.7M (2008)"
+ },
+ {
+  "fips": "48135",
+  "id": "1304",
+  "state": "TX",
+  "county": "Ector County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $30.3M (2020)"
+ },
+ {
+  "fips": "48141",
+  "id": "1306",
+  "state": "TX",
+  "county": "El Paso County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $57.0M (2012)"
+ },
+ {
+  "fips": "48157",
+  "id": "1311",
+  "state": "TX",
+  "county": "Fort Bend County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $96.5M (2009)"
+ }
+]

@@ -1,0 +1,69 @@
+{
+ "why": "consistency: exact year appears to rest on a contract/bid award or bond issuance (an upper bound under the rule) \u2014 decide exact vs bounded",
+ "record": {
+  "fips": "48303",
+  "id": "1346",
+  "state": "TX",
+  "county": "Lubbock County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $158.2M (2010) | Jail Expansion (Pending): $42.9M (2022)",
+  "research_status": "corrected",
+  "approved_year": 2003,
+  "approval_event": "Lubbock County commissioners issued $83 million in bonds for the new jail (Lubbock County Detention Center) in 2003. The construction bid was awarded in May 2005 and the jail was completed in 2010.",
+  "approval_date": "2003",
+  "evidence_quote": "In 2003, commissioners issued $83 million in bonds for the new jail.",
+  "source_urls": [
+   "https://www.kcbd.com/story/3382031/lubbock-county-commissioners-award-bid-for-jail-construction/",
+   "https://lubbockcriminaldefense.com/wp-content/uploads/2018/07/Caprock-Chronicles_-As-Lubbock-grew-so-did-its-jails.pdf"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "KCBD (May 23, 2005) explicitly dates the commissioners' approval of financing (bond issuance) to 2003. The commissioners' decision to build, or to authorize the bonds, may have come in late 2002, but I found no dated source for that. The Caprock Chronicles piece confirms the 2010 completion (the $100M, 1,512-bed detention center). The 2003 date rests on one news source. Verifier should check 2002-2003 commissioners minutes or Avalanche-Journal coverage if possible.",
+  "verdict": "accept",
+  "verifier_final_year": 2003,
+  "verifier_reason": "KCBD (2005) states that commissioners issued $83 million in bonds for the new jail in 2003. That is commissioners approving financing for the same detention center that was bid in 2005 and completed in 2010. One search turned up no dated earlier approval, such as a 2002 order. There is some risk the decision itself came in late 2002, but nothing I found supports that.",
+  "verifier_quote": "In 2003, commissioners issued $83 million in bonds for the new jail.",
+  "verifier_sources": [
+   "https://www.kcbd.com/story/3382031/lubbock-county-commissioners-award-bid-for-jail-construction/"
+  ],
+  "final_year": 2003,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "48303",
+  "county": "Lubbock County",
+  "outcome": "ok",
+  "issue_types": [],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "KCBD (May 23, 2005): \"In 2003, commissioners issued $83 million in bonds for the new jail.\" Caprock Chronicles (A-J, Jul 14, 2018): \"In 2010, the state-of-the-art Lubbock County Detention Center was completed. Located six miles north of downtown Lubbock on Holly Avenue, the $100 million, half-million-square-foot space can accommodate 1,512 prisoners\"",
+  "evidence_urls": [
+   "https://www.kcbd.com/story/3382031/lubbock-county-commissioners-award-bid-for-jail-construction/",
+   "https://lubbockcriminaldefense.com/wp-content/uploads/2018/07/Caprock-Chronicles_-As-Lubbock-grew-so-did-its-jails.pdf",
+   "https://www.kcbd.com/story/8618782/the-history-behind-a-century-of-lubbock-county-jails/"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip. The 2022 pending expansion is later.",
+  "rationale": "KCBD (dated May 23, 2005) states that commissioners issued $83M in bonds for the new jail in 2003. Commissioners' court financing action counts as a formal approval under the rule. I extracted the Caprock Chronicles PDF text, which confirms the same detention center was completed in 2010, matching Vera's $158.2M (2010). A 2008 KCBD piece gives about $96M, 90% complete. The auto-flag ('completed') refers only to context, not to the coded event, which is the 2003 bond issuance. Two searches found no dated earlier approval, such as a 2002 commissioners' order or a notice of intent. The decision could have been made in late 2002, but there is no evidence for that, so 2003 stands. The one weakness is that the date rests on a single news source."
+ },
+ "judge_votes": {}
+}

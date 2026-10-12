@@ -1,0 +1,125 @@
+{
+ "why": "applied change with a dissenting judge naming another year",
+ "record": {
+  "fips": "37023",
+  "id": "940",
+  "state": "NC",
+  "county": "Burke County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $27.0M (2019)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2015,
+  "approval_event": "Board of Commissioners adopted a resolution on November 17, 2015 to proceed with construction of a new jail on Government Drive. A new board rescinded it 3-2 on May 17, 2016. On April 18, 2017 a reconstituted board approved the schematic design for the jail on the same Government Drive site, 3-2. The project was financed by $21.075M Limited Obligation Bonds, Series 2017.",
+  "approval_date": "",
+  "evidence_quote": "Motion: In accordance with notice previously given, I move to rescind the resolution to proceed with construction of a new jail on Government Drive, which resolution was adopted by the Board at its regular meeting of November 17, 2015. (Burke County BOC minutes, May 17, 2016). Later: \"Motion: To approve schematic design plans for construction of a 256-bed jail on the Government Drive site, approve architect's fee as amended, and authorize the County Manager to execute related documentation. RESULT: APPROVED [3 TO 2]\" (BOC minutes, April 18, 2017)",
+  "source_urls": [
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_05172016-65",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_04182017-77",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_04192016-64"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Used 4 searches. The only dated source is WBTV, July 2019. It describes the 264-bed jail as already under construction, so approval came before 2019, but no source dating the commissioners' approval or financing was found. Many results were about Burke County, GA. A 1991 NC session law (SL 1991-137) let Burke contract for an earlier detention facility, which is an unrelated earlier project. Next step: Burke County BOC minutes and News Herald coverage from about 2015-2017.",
+  "verdict": "accept",
+  "verifier_final_year": 2015,
+  "verifier_reason": "I downloaded the cited minutes PDFs and extracted the text myself. The May 17, 2016 minutes contain the rescission motion verbatim, which names the resolution adopted Nov 17, 2015. The April 18, 2017 minutes contain the 3-2 schematic approval for a 256-bed jail on Government Drive. I then pulled the 2015 BOC minutes from burkenc.org AgendaCenter; the online minutes start in 2015. The Nov 17, 2015 minutes contain the approval motion itself: 'To approve the construction of a 256-bed jail on Government Drive', approved 4 to 1. It is the same project as Vera's $27M 2019 jail, built at 130 Government Dr. Earlier actions do not count as approval to build. FY14-15 appropriated $1.1M (Surveying/Architectural/Engineering) for design. The June 16, 2015 Capital Project Ordinance 2015-07 for a Jail/Justice Center recorded that design money, with scope and cost still undecided. Either way it also falls in 2015. Under the rule, an approved earlier version of the same facility counts even though it was later rescinded and re-approved in 2017.",
+  "verifier_quote": "Chairman Carswell asked if the motion \"to approve the construction of a 256-bed jail on Government Drive\" is correct. Vice Chairman Abele concurred. Motion: To approve the construction of a 256-bed jail on Government Drive. RESULT: APPROVED [4 TO 1] (Burke County BOC minutes, November 17, 2015 (Regular))",
+  "verifier_sources": [
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_11172015-286",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_06162015-271",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_05172016-65",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_04182017-77"
+  ],
+  "final_status": "corrected",
+  "final_year": 2014,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "The Nov 17, 2015 resolution to build at Government Drive is the earliest dated formal approval found. The facility actually built (264 beds, Government Drive) uses the same site and design lineage, though the 2015 vote was rescinded in May 2016 and re-approved in April 2017. If rescinded approvals should not count, use 2017. April 19, 2016 minutes: 'the Board has already voted to build a jail on Government Drive'. May 17, 2016 minutes: Vice Chair Brittain said that around 2013 'the Board had come to the conclusion to build a jail', and earlier downtown and justice-center options were explored. No formal earlier vote was found because pre-2016 minutes are not online (the AgendaCenter starts in 2016). The 1991 session law concerns the earlier BCDCF and is unrelated.",
+  "review_change": "earlier_approval_exists,missed_evidence",
+  "review_prev_status": "corrected",
+  "review_prev_year": 2015,
+  "review_prev_bound": null,
+  "review_quote": "Burke County BOC minutes, September 16, 2014 (Regular): \"UPON MOTION of Commissioner Brittain with Chairman Carswell, Vice Chairman Taylor and Commissioners Abele and Brittain voting for and Commissioner Carroll voting against, the Board approved the Regional Jail Facility Closing Agreement and authorized the Chairman to execute the Agreement on behalf of the Board.\" Agreement text: \"1. Burke will begin construction on its new confinement facility ( the \" Burke Facility \"), with construction to begin as soon as reasonably possible, and to be diligently prosecuted until completed. 2. The process of designing and building the Burke Facility is anticipated to take between 36 and 40 months and will create a facility with an estimated 250 beds for inmates\". (Coded 2015 event also verified, Nov 17, 2015: \"Motion: To approve the construction of a 256-bed jail on Government Drive. RESULT: APPROVED [4 TO 1]\")",
+  "review_urls": [
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_09162014-336",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_11172015-286",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_05202014-304",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_07012014-330",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_05172016-65",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_04182017-77"
+  ],
+  "review_rationale": "I read the cited minutes PDFs myself. The Nov 17, 2015 approval (4-1), the May 17, 2016 rescission (3-2) and the April 18, 2017 schematic approval (3-2) all check out. However, the notes say pre-2015/2016 minutes are not online, and that is wrong: the burkenc.org AgendaCenter has the full 2013 and 2014 minutes. I read them. On Sept 16, 2014 the Board voted 4-1 to approve the Regional Jail Facility Closing Agreement with Catawba. Its first operative term commits Burke to 'begin construction on its new confinement facility ... as soon as reasonably possible', a facility of about 250 beds to be designed and built in 36-40 months. Carroll's dissent was explicitly about the cost of financing a new jail. This is the same facility later sited and scoped in 2015 as the 256-bed Government Drive jail (built at 264 beds; Vera $27M, 2019). Earlier 2014 steps do not count under the rule: the May 20, 2014 authorization of an architect contract (design) and the FY14-15 budget's $1.1M for A&E. The March 2014 and Feb 2013 work sessions record that 'No action was taken'; the July 1, 2014 minutes confirm no vote was taken in March 2014. So the Sept 2014 vote is the earliest formal board commitment to build. Judgment note: if an intergovernmental closing agreement is not treated as project approval, the earliest is the Nov 17, 2015 vote, and the coded 2015 stands. The agreement let Burke walk away ('should Burke determine not to build'), but the 2015 approval was itself later rescinded, so neither was irrevocable.",
+  "review_judges": "2/3",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "37023",
+  "county": "Burke County",
+  "outcome": "change",
+  "issue_types": [
+   "earlier_approval_exists",
+   "missed_evidence"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2014,
+  "proposed_bound": null,
+  "evidence_quote": "Burke County BOC minutes, September 16, 2014 (Regular): \"UPON MOTION of Commissioner Brittain with Chairman Carswell, Vice Chairman Taylor and Commissioners Abele and Brittain voting for and Commissioner Carroll voting against, the Board approved the Regional Jail Facility Closing Agreement and authorized the Chairman to execute the Agreement on behalf of the Board.\" Agreement text: \"1. Burke will begin construction on its new confinement facility ( the \" Burke Facility \"), with construction to begin as soon as reasonably possible, and to be diligently prosecuted until completed. 2. The process of designing and building the Burke Facility is anticipated to take between 36 and 40 months and will create a facility with an estimated 250 beds for inmates\". (Coded 2015 event also verified, Nov 17, 2015: \"Motion: To approve the construction of a 256-bed jail on Government Drive. RESULT: APPROVED [4 TO 1]\")",
+  "evidence_urls": [
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_09162014-336",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_11172015-286",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_05202014-304",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_07012014-330",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_05172016-65",
+   "https://www.burkenc.org/AgendaCenter/ViewFile/Minutes/_04182017-77"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I read the cited minutes PDFs myself. The Nov 17, 2015 approval (4-1), the May 17, 2016 rescission (3-2) and the April 18, 2017 schematic approval (3-2) all check out. However, the notes say pre-2015/2016 minutes are not online, and that is wrong: the burkenc.org AgendaCenter has the full 2013 and 2014 minutes. I read them. On Sept 16, 2014 the Board voted 4-1 to approve the Regional Jail Facility Closing Agreement with Catawba. Its first operative term commits Burke to 'begin construction on its new confinement facility ... as soon as reasonably possible', a facility of about 250 beds to be designed and built in 36-40 months. Carroll's dissent was explicitly about the cost of financing a new jail. This is the same facility later sited and scoped in 2015 as the 256-bed Government Drive jail (built at 264 beds; Vera $27M, 2019). Earlier 2014 steps do not count under the rule: the May 20, 2014 authorization of an architect contract (design) and the FY14-15 budget's $1.1M for A&E. The March 2014 and Feb 2013 work sessions record that 'No action was taken'; the July 1, 2014 minutes confirm no vote was taken in March 2014. So the Sept 2014 vote is the earliest formal board commitment to build. Judgment note: if an intergovernmental closing agreement is not treated as project approval, the earliest is the Nov 17, 2015 vote, and the coded 2015 stands. The agreement let Burke walk away ('should Burke determine not to build'), but the 2015 approval was itself later rescinded, so neither was irrevocable.",
+  "judge_votes": {
+   "source": {
+    "support": false,
+    "alternative_year": 2015,
+    "reason": "On source fidelity the auditor is right. WebFetch failed on the 36MB file because of its size, so I downloaded the official burkenc.org minutes PDFs directly and extracted their text. The Sept 16, 2014 minutes contain the quoted 4-1 vote approving the Regional Jail Facility Closing Agreement, word for word. The agreement terms quoted (begin construction as soon as reasonably possible; about 250 beds; 36-40 months) are also accurate. The auditor is also right that 2014 minutes are online, and that the May 2014 architect contract and the March 2014 non-vote do not count. Even so, I oppose treati",
+    "quote_read": "Sept 16, 2014 (Regular) minutes, p.473-476: \"Vice Chairman Taylor ... also commented on the unknown cost of a new jail and whether a property tax rate increase is needed or not.\" \"Commissioner Brittain expressed appreciation to everyone that developed the agreement, regardless of what happens in the future.\" \"UPON MOTION of Commissioner Brittain with Chairman Carswell, Vice Chairman Taylor and Com"
+   },
+   "rule": {
+    "support": true,
+    "alternative_year": null,
+    "reason": "I downloaded and extracted the burkenc.org AgendaCenter minutes myself. The Sept 16, 2014 4-1 vote approving the Burke-Catawba Facility Closing Agreement is real. Its first operative term formally commits Burke to \"begin construction on its new confinement facility ... as soon as reasonably possible\" and to complete it. It specifies a facility of about 250 beds, designed and built in 36-40 months. This is a governing-body vote adopting a binding commitment to build the new jail, which is at least as strong as other approvals the rule accepts, such as a vote to apply for a state grant with a co",
+    "quote_read": "Burke County BOC minutes, September 16, 2014 (Regular), p.474: \"UPON MOTION of Commissioner Brittain with Chairman Carswell, Vice Chairman Taylor and Commissioners Abele and Brittain voting for and Commissioner Carroll voting against, the Board approved the Regional Jail Facility Closing Agreement and authorized the Chairman to execute the Agreement on behalf of the Board.\" Agreement: \"1. Burke wi"
+   },
+   "project": {
+    "support": true,
+    "alternative_year": null,
+    "reason": "I support the change, though the call is close. I downloaded the cited burkenc.org minutes PDFs and extracted their text myself. The Sept 16, 2014 4-1 vote approving the Regional Jail Facility Closing Agreement with Catawba is exactly as quoted. The agreement's first operative term commits Burke to \"begin construction on its new confinement facility\" as soon as reasonably possible. It sets a scope of about 250 beds and a 36-40 month design-build timeline. It is not a study, an official's statement, a design contract or a site purchase. It is a governing-body vote binding the county to build a ",
+    "quote_read": "Burke County BOC minutes, September 16, 2014 (Regular), p.474: \"UPON MOTION of Commissioner Brittain with Chairman Carswell, Vice Chairman Taylor and Commissioners Abele and Brittain voting for and Commissioner Carroll voting against, the Board approved the Regional Jail Facility Closing Agreement and authorized the Chairman to execute the Agreement on behalf of the Board.\" Agreement: \"1. Burke wi"
+   }
+  }
+ },
+ "judge_votes": {
+  "source": {
+   "support": false,
+   "alternative_year": 2015,
+   "reason": "On source fidelity the auditor is right. WebFetch failed on the 36MB file because of its size, so I downloaded the official burkenc.org minutes PDFs directly and extracted their text. The Sept 16, 2014 minutes contain the quoted 4-1 vote approving the Regional Jail Facility Closing Agreement, word for word. The agreement terms quoted (begin construction as soon as reasonably possible; about 250 beds; 36-40 months) are also accurate. The auditor is also right that 2014 minutes are online, and that the May 2014 architect contract and the March 2014 non-vote do not count. Even so, I oppose treati",
+   "quote_read": "Sept 16, 2014 (Regular) minutes, p.473-476: \"Vice Chairman Taylor ... also commented on the unknown cost of a new jail and whether a property tax rate increase is needed or not.\" \"Commissioner Brittain expressed appreciation to everyone that developed the agreement, regardless of what happens in the future.\" \"UPON MOTION of Commissioner Brittain with Chairman Carswell, Vice Chairman Taylor and Com"
+  },
+  "rule": {
+   "support": true,
+   "alternative_year": null,
+   "reason": "I downloaded and extracted the burkenc.org AgendaCenter minutes myself. The Sept 16, 2014 4-1 vote approving the Burke-Catawba Facility Closing Agreement is real. Its first operative term formally commits Burke to \"begin construction on its new confinement facility ... as soon as reasonably possible\" and to complete it. It specifies a facility of about 250 beds, designed and built in 36-40 months. This is a governing-body vote adopting a binding commitment to build the new jail, which is at least as strong as other approvals the rule accepts, such as a vote to apply for a state grant with a co",
+   "quote_read": "Burke County BOC minutes, September 16, 2014 (Regular), p.474: \"UPON MOTION of Commissioner Brittain with Chairman Carswell, Vice Chairman Taylor and Commissioners Abele and Brittain voting for and Commissioner Carroll voting against, the Board approved the Regional Jail Facility Closing Agreement and authorized the Chairman to execute the Agreement on behalf of the Board.\" Agreement: \"1. Burke wi"
+  },
+  "project": {
+   "support": true,
+   "alternative_year": null,
+   "reason": "I support the change, though the call is close. I downloaded the cited burkenc.org minutes PDFs and extracted their text myself. The Sept 16, 2014 4-1 vote approving the Regional Jail Facility Closing Agreement with Catawba is exactly as quoted. The agreement's first operative term commits Burke to \"begin construction on its new confinement facility\" as soon as reasonably possible. It sets a scope of about 250 beds and a 36-40 month design-build timeline. It is not a study, an official's statement, a design contract or a site purchase. It is a governing-body vote binding the county to build a ",
+   "quote_read": "Burke County BOC minutes, September 16, 2014 (Regular), p.474: \"UPON MOTION of Commissioner Brittain with Chairman Carswell, Vice Chairman Taylor and Commissioners Abele and Brittain voting for and Commissioner Carroll voting against, the Board approved the Regional Jail Facility Closing Agreement and authorized the Chairman to execute the Agreement on behalf of the Board.\" Agreement: \"1. Burke wi"
+  }
+ }
+}

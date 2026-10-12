@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "05125",
+  "id": "85",
+  "state": "AR",
+  "county": "Saline County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $12.9M (2007) | Jail Expansion (Pending): $1.6M (2022)",
+  "pass1_notes": "Used 4 searches. Most results were about Saline County, Kansas. Nothing was found on approval or funding of the 2007 new jail (Saline County Detention Center, Benton). KATV quotes the county judge saying the last expansion was in 2014. The current 82-bed expansion is ARPA-funded and due in Oct 2025, which matches the pending 2022 item.",
+  "pass1_urls": [
+   "https://katv.com/news/local/county-jail-expansion-in-saline-aims-to-match-rapid-population-growth-ensure-safety-sheriff-rodney-wright-eighty-two-beds-temporary-solution-project-quorum-court-judge-matt-brumley-expand-medical-facilities-one-hundred-thousand-dollars-not-raising-taxes"
+  ]
+ },
+ {
+  "fips": "04005",
+  "id": "37",
+  "state": "AZ",
+  "county": "Coconino County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: $4.9M (2021)",
+  "pass1_notes": "Searches turned up only the March 19, 2025 Board / Jail District vote authorizing up to $10M in district revenue bonds for a ~$20M, 24-bed medical housing unit and intake remodel at the Flagstaff jail. That source is an AI-generated meeting summary. The project differs from Vera's $4.9M (2021) entry in cost and is later, so it was not used. Whether the 2021 entry is an earlier, smaller version of the same project could not be determined. Used 3 WebSearch calls.",
+  "pass1_urls": [
+   "https://citizenportal.ai/articles/6631429/Coconino-County/Arizona/Coconino-County-approves-steps-to-finance-new-jail-medical-unit-board-backs-10-million-bond-plan",
+   "https://azdailysun.com/news/local/coconino-board-of-supervisors-receives-updates-on-major-projects-across-the-county/article_4aa9cef4-a64b-48fb-986e-b55eba8722b3.html"
+  ]
+ },
+ {
+  "fips": "04015",
+  "id": "40",
+  "state": "AZ",
+  "county": "Mohave County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $103.6M (2010)",
+  "pass1_notes": "Arizona Capitol Times (June 8, 2007): the BOS would hold a public hearing July 23, 2007 on the proposed 266,000 sq ft jail (design-build-finance, $48-65M), with a vote on a resolution set for August 20, 2007. No source confirms that the resolution was adopted. ENR: construction started August 2008, target completion October 2010, $72M. So approval was likely 2007, but this is unconfirmed, and Vera's 2010 appears to be the completion year.",
+  "pass1_urls": [
+   "http://azcapitoltimes.com/news/2007/06/08/public-hearing-for-proposed-kingman-jail-july-23/",
+   "https://enr.com/articles/23548-9-mohave-county-correctional-facility"
+  ]
+ },
+ {
+  "fips": "04019",
+  "id": "41",
+  "state": "AZ",
+  "county": "Pima County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $43.8M (2005)",
+  "pass1_notes": "Okland lists the Pima County jail expansion (about 510 beds) as completed May 2005, built in two phases over three years. Vera's 2005 is likely the completion year. A search snippet of the Pima County bond-status page said that in May 1997 voters approved $257M in GO bonds, with 'A new adult detention facility' among the completed projects. This expansion was probably funded by the 1997 bond, but the page now returns 404 and no source explicitly ties that bond to this expansion. The May 2004 bond package showed no jail item.",
+  "pass1_urls": [
+   "https://okland.com/markets/justice/pima-county-jail-expansion",
+   "https://aecom.com/projects/pima-county-justice-facility-expansion/"
+  ]
+ }
+]

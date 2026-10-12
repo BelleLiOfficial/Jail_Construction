@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "17037",
+  "id": "355",
+  "state": "IL",
+  "county": "DeKalb County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $43.7M (2018) | Defeated Jail Expansion: $45.0M (2018)"
+ },
+ {
+  "fips": "17043",
+  "id": "356",
+  "state": "IL",
+  "county": "DuPage County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $95.9M (2002)"
+ },
+ {
+  "fips": "17089",
+  "id": "361",
+  "state": "IL",
+  "county": "Kane County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "Defeated Jail Expansion: $20.9M (2002) | New Jail: $94.7M (2008)"
+ },
+ {
+  "fips": "17093",
+  "id": "363",
+  "state": "IL",
+  "county": "Kendall County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005)"
+ },
+ {
+  "fips": "17097",
+  "id": "365",
+  "state": "IL",
+  "county": "Lake County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $21.3M (2003)"
+ }
+]

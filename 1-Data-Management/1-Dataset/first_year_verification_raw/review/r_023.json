@@ -1,0 +1,232 @@
+{
+ "status": "corrected",
+ "records": [
+  {
+   "fips": "40005",
+   "id": "1064",
+   "state": "OK",
+   "county": "Atoka County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $3.1M (2006)",
+   "vera_year": 2006,
+   "final_year": 2002,
+   "final_status": "corrected",
+   "pass_": 2,
+   "upper_bound": null,
+   "approved_year": 2002,
+   "approval_event": "Atoka County voters passed a five-year one-half cent sales tax on August 27, 2002 to build and maintain a new county jail",
+   "approval_date": "",
+   "evidence_quote": "The voters of Atoka County passed a one-half cent sales tax on August 27, 2002. All proceeds of the sales tax are designated for the purpose of building and maintaining a new jail for Atoka County. The sales tax is to be collected for a period of five years.",
+   "source_urls": [
+    "https://www.sai.ok.gov/Search%20Reports/database/AtokaCo07FINAL.pdf"
+   ],
+   "confidence": "high",
+   "verdict": "accept",
+   "verifier_final_year": 2002,
+   "verifier_reason": "The State Auditor's server timed out on direct fetches, and the archive copy was blocked. I instead read the text of the same FY2007 Atoka County audit, downloaded earlier in this environment from the cited URL (its cover reads 'COUNTY AUDIT ATOKA COUNTY FOR THE FISCAL YEAR ENDED JUNE 30, 2007'). Its sales tax note contains the quote word for word. The same audit shows a 'Jail Sales Tax' fund that spent $625,757 in FY2007. That is consistent with the five-year tax paying for the $3.1M new jail Vera lists in 2006. A voter-passed sales tax dedicated to building a new jail counts as a formal approval. One search found no earlier Atoka jail tax or bond election; the later 2013 tax is for operations.",
+   "verifier_quote": "The voters of Atoka County passed a one-half cent sales tax on August 27, 2002. All proceeds of the sales tax are designated for the purpose of building and maintaining a new jail for Atoka County. The sales tax is to be collected for a period of five years.",
+   "verifier_sources": [
+    "https://www.sai.ok.gov/Search%20Reports/database/AtokaCo07FINAL.pdf"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "No source found on approval of the $3.1M new jail or any jail sales tax or bond election from the 2000s. The 2013 half-cent sales tax for sheriff and jail operations comes after the Vera year and is unrelated to construction. The State Auditor (SAI) audit PDFs and the OSU county sales-tax reports returned errors or 403 responses, so they could not be checked.",
+   "notes_pass2": "Source is the Oklahoma State Auditor & Inspector audit of Atoka County for FY ending June 30, 2007, Note 9 (Sales Tax). The same audit shows a 'Jail Sales Tax' fund with $625,757 spent in FY2007. Vera's 2006 date for the $3.1M new jail is probably construction or completion funded by this tax. The 2013 half-cent sales tax is for operations and is unrelated.",
+   "auto_flags": []
+  },
+  {
+   "fips": "40013",
+   "id": "1066",
+   "state": "OK",
+   "county": "Bryan County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $3.8M (2011)",
+   "vera_year": 2011,
+   "final_year": 2010,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2010,
+   "approval_event": "Countywide election (Nov 2, 2010) approving reallocation of permanent 1/4% sales tax, partly to retire proposed debt for remodeling the Bryan County Jail",
+   "approval_date": "2010-11-02",
+   "evidence_quote": "The voters of Bryan County approved a reallocation of the permanent one-fourth percent (1/4%) sales tax ... to provide revenue for the retirement of the proposed indebtedness for the remodeling of the Bryan County Jail.",
+   "source_urls": [
+    "https://www.sai.ok.gov/Search%20Reports/database/BryanCoOp17WebFinal.pdf",
+    "https://www.sai.ok.gov/Search%20Reports/database/BryanCoOp18WebFinal.pdf",
+    "https://www.sai.ok.gov/Search%20Reports/database/BryanCoFin13WebFinal.pdf"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 2010,
+   "verifier_reason": "I could not open any of the cited SAI audit PDFs (each fetch failed with ECONNRESET, as did FY2011). Two separate searches did return index text from the Oklahoma State Auditor's Bryan County operational audits (FY2017 and FY2018), and both agree with the claim. They say that on November 2, 2010, Bryan County voters approved reallocating the permanent 1/4% sales tax, in part to retire proposed debt for remodeling the Bryan County Jail, with the money tracked in a 'Jail Renovation Note fund'. A voter-approved sales tax that pays off the project's debt counts as formal approval of financing. That makes the claimed 2010 approval for Vera's 2011 Bryan County jail project hold up. The 2011 Vera date fits the note financing and construction coming after the vote. I could not confirm that the scope matches Vera's $3.8M 'Jail Expansion', since the audits call it a remodel/renovation. I found no earlier approval: the other Bryan County tax results were the 2012 fire/EMS tax and a 2024 sheriff tax, both unrelated. The Bond Buyer 'Jail Tax Vote Looms in 2010' article is about Oklahoma County, not Bryan County.",
+   "verifier_quote": "Search-index summary of the SAI Bryan County FY2017/FY2018 audits (paraphrased by the search tool, not the original audit wording): the November 2, 2010 vote approved a reallocation of an existing quarter-cent sales tax, with proceeds going to the sheriff's office, county roads and bridges, and paying off debt for the jail remodel ... tracked in a Jail Renovation Note fund.",
+   "verifier_sources": [
+    "https://www.sai.ok.gov/Search%20Reports/database/BryanCoOp17WebFinal.pdf",
+    "https://www.sai.ok.gov/Search%20Reports/database/BryanCoOp18WebFinal.pdf"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "State Auditor (SAI) county audits date the election to November 2, 2010 and say the proceeds fund a 'Jail Renovation Note fund'. The audit PDFs reset on direct fetch, so the quote comes from search-indexed audit text that appears in several SAI audits. Caveat: the audits call the project a 'remodeling'/'renovation' of the jail, while Vera calls it a $3.8M 'Jail Expansion (2011)'. They are very likely the same project, since the note financing would have followed in 2011, but I could not confirm the dollar amount.",
+   "notes_pass2": "",
+   "auto_flags": []
+  },
+  {
+   "fips": "40051",
+   "id": "1076",
+   "state": "OK",
+   "county": "Grady County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $30.5M (2002) | Defeated Jail Expansion: $43.2M (2004) | Jail Expansion: $4.7M (2019)",
+   "vera_year": 2002,
+   "final_year": 1999,
+   "final_status": "corrected",
+   "pass_": 2,
+   "upper_bound": null,
+   "approved_year": 1999,
+   "approval_event": "On November 1, 1999 Grady County agreed with the Grady County Industrial Authority (a county public trust) for the GCIA to build a jail on county-owned land, financed by a county lease of the jail running July 1, 2000 to October 31, 2029. This is a lease-revenue financing approval of the new jail that became the Grady County Law Enforcement Center.",
+   "approval_date": "",
+   "evidence_quote": "November 1, 1999, GCIA entered into an agreement with Grady County to construct a jail on Grady County owned property. Grady County then entered into a lease, for the Grady County Jail, with the GCIA for the period of July 1, 2000 to October 31, 2029.",
+   "source_urls": [
+    "https://www.sai.ok.gov/Search%20Reports/database/GradyCoCriminalJusticeAuthorityFINAL.pdf"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 1999,
+   "verifier_reason": "I read the cited OSAI Special Audit of the Grady County Criminal Justice Authority (Jan 2005-Nov 2008), and the quote is there word for word. On Nov 1, 1999 the county agreed with GCIA, the county's industrial-authority trust, for GCIA to build the jail on county land. The county then leased the jail from GCIA for July 2000 through Oct 2029. This is lease-revenue financing that the county approved, so it counts as formal approval. The same audit identifies the facility as the Grady County Law Enforcement Center (GCLEC), the four-story jail. A Dec 2004 News9 story mentions the jail's 'annual bond payment', and the county's FY2012-13 audits show $600,000 a year in 'Bond Payment Jail Lease'. All of this fits Vera's 2002 New Jail ($30.5M). Two searches and a check of a June 1998 Chickasha Star issue found no earlier jail vote or tax election. Remaining risks: there is one source, it gives no cost figure, and a commission resolution earlier in 1999 cannot be ruled out.",
+   "verifier_quote": "November 1, 1999, GCIA entered into an agreement with Grady County to construct a jail on Grady County owned property. Grady County then entered into a lease, for the Grady County Jail, with the GCIA for the period of July 1, 2000 to October 31, 2029.",
+   "verifier_sources": [
+    "https://www.sai.ok.gov/Search%20Reports/database/GradyCoCriminalJusticeAuthorityFINAL.pdf",
+    "https://news9.com/story/5e3686e52f69d76f6209cb14/grady-county-jail-employees-laid-off"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "4 searches found no dated record of a Grady County jail sales tax election, bond, or commission approval for the ~2002 new jail. State Auditor (sai.ok.gov) and OSU county sales-tax summary PDFs return 403 to WebFetch, and search snippets did not show a Grady jail tax entry.",
+   "notes_pass2": "Source: the State Auditor's Special Audit Report of the Grady County Criminal Justice Authority, dated March 1, 2010. It lists the trust indentures and contracts for the jail: the GCIA agreement to construct the jail (Nov 1, 1999) with a 2000-2029 lease; the Grady County Criminal Justice Authority, created Aug 12, 2002; and that authority taking over jail operations on Jan 1, 2003. The facility is the Grady County Law Enforcement Center, which matches Vera's 2002 New Jail. Grady County audits for FY2012-2013 show annual 'Bond Payment Jail Lease' payments of $600,000 from the general fund. No jail sales tax election was found (county audits list only the fairgrounds and senior-center taxes). Confidence is medium for two reasons: there is a single (though official) source, and it does not state the cost, so linking the 1999 agreement to Vera's $30.5M project is inferred from timing and lease term. The 2019 202-bed, $4.2M addition is a separate later project.",
+   "auto_flags": [
+    "A defeated proposal in the tooltip ([2004]) is in or after the coded approval year 1999: check ordering / whether the approval is really after the defeat (affects defeat_before_pass)."
+   ]
+  },
+  {
+   "fips": "40065",
+   "id": "1078",
+   "state": "OK",
+   "county": "Jackson County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $11.3M (2002)",
+   "vera_year": 2002,
+   "final_year": 1999,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 1999,
+   "approval_event": "Countywide special election on Nov 9, 1999 approving a 1/2% sales tax, collected from April 1, 2002, to construct and equip a new county jail (via the Jackson County Facilities Authority). Re-approved for unlimited duration on Feb 13, 2007.",
+   "approval_date": "",
+   "evidence_quote": "In a special election on November 9, 1999, the citizens of Jackson County approved a \u00bd% sales tax to be collected beginning April 1, 2002 ... to construct and equip a new county jail facility, including the payment of debt service on indebtedness incurred for such purpose by Jackson County.",
+   "source_urls": [
+    "https://www.sai.ok.gov/Search%20Reports/database/JacksonCoOp15WebFinal.pdf"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 1999,
+   "verifier_reason": "I couldn't open the State Auditor PDFs: every fetch failed with a connection reset. Two separate searches did return the same text from the SAI Jackson County reports (Op15, Fin14, Fin16). It says a special election on Nov 9, 1999 approved a 1/2% sales tax, collected from April 1, 2002, to build and equip a new county jail. A voter-approved referendum is a formal approval. The April 2002 collection start explains Vera's 2002 year, and the scope matches Vera's single New Jail ($11.3M, 2002). I found no earlier approval. The 2007 election only extended the tax.",
+   "verifier_quote": "In a special election on November 9, 1999, the citizens of Jackson County approved a \u00bd% sales tax to be collected beginning April 1, 2002 ... The \u00bd% sales tax is to be used to construct and equip a new county jail facility, including the payment of debt service on indebtedness incurred for such purpose (SAI report text as returned in search excerpts; the PDF itself could not be fetched)",
+   "verifier_sources": [
+    "https://www.sai.ok.gov/Search%20Reports/database/JacksonCoFin14WebFinal.pdf",
+    "https://www.sai.ok.gov/Search%20Reports/database/JacksoncoFin16WebFinal.pdf"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Source is the Oklahoma State Auditor & Inspector report on Jackson County's sales tax (FY2015). The text was seen through search-result excerpts only, because the PDF returns 403 to WebFetch. The report ties the 1/2% tax to the new jail. Collection starting April 2002 matches Vera's 2002 year, which fits approval in 1999 and funding in 2002. The excerpts quote the jail purpose alongside both the 1999 and 2007 elections, so the 1999 ballot wording itself was not seen directly. Verifier should confirm.",
+   "notes_pass2": "",
+   "auto_flags": []
+  },
+  {
+   "fips": "40083",
+   "id": "1048",
+   "state": "OK",
+   "county": "Logan County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $11.0M (2006) | Jail Expansion: $11.1M (2013)",
+   "vera_year": 2006,
+   "final_year": 2005,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2005,
+   "approval_event": "Countywide election on March 1, 2005 approving a 3/4-cent sales tax (effective July 1, 2005, for 10 years or until the debt was retired) to retire debt for a new county jail/detention center, accounted for in the Jail Authority Fund. The jail opened in 2007.",
+   "approval_date": "",
+   "evidence_quote": "voters approved a three-quarter-cent sales tax in March 2005 to pay down debt for a new county jail and related facilities ... The last collections received by the County for this sales tax was in November of 2014.",
+   "source_urls": [
+    "https://www.sai.ok.gov/Search%20Reports/database/LoganCoOp15WebFinal.pdf",
+    "https://www.sai.ok.gov/Search%20Reports/database/LoganCoOp14WebFinal.pdf",
+    "https://news9.com/story/26098449/push-for-new-tax-to-continue-funding-logan-county-jail"
+   ],
+   "confidence": "high",
+   "verdict": "accept",
+   "verifier_final_year": 2005,
+   "verifier_reason": "I couldn't fetch the SAI LoganCoOp14/Op15 PDFs (connection reset), and the News 9 URL returns 404. Search excerpts of both still agree. The SAI report says voters approved a 3/4% sales tax effective July 1, 2005 that ends after ten years or when the new county jail's debt is retired. News 9 (July 2014) says the 2005 10-year proposition funded the new detention center, which opened in 2007. Vera's 'Jail Expansion' ($11.0M, 2006) fits that facility, and the 2013 expansion is a separate later project. A referendum is a formal approval. The exact March 1, 2005 election date was not seen directly, but a July 1, 2005 effective date fits an early-2005 vote. Confidence is moderate.",
+   "verifier_quote": "voters of Logan County approved a 3/4% of 1% sales tax, effective July 1, 2005, and terminating after ten years or at the date of retirement of any debt [for] a new county jail (SAI excerpt via search); News 9 2014: a 10-year sales tax proposition passed in 2005 to fund the county's new detention center, maintained by sales tax since it opened in 2007",
+   "verifier_sources": [
+    "https://www.sai.ok.gov/Search%20Reports/database/LoganCoOp14WebFinal.pdf"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "The State Auditor sales-tax report (seen through search excerpts; the PDF returns 403) gives a March 1, 2005 election date. A July 2014 News 9 story (via search excerpt; the URL now 404s) says the 2005 proposition funded the new detention center that opened in 2007. Vera codes this as a 'Jail Expansion' ($11.0M, 2006), which is most likely this same detention center. The 2013 expansion is a later project.",
+   "notes_pass2": "",
+   "auto_flags": [
+    "Event text mentions ['opened']: confirm the coded year is a formal approval, not an excluded event."
+   ]
+  },
+  {
+   "fips": "40091",
+   "id": "1084",
+   "state": "OK",
+   "county": "McIntosh County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $10.4M (2007)",
+   "vera_year": 2007,
+   "final_year": 2006,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2006,
+   "approval_event": "Countywide sales tax election on May 9, 2006 approving a 20-year 1/2-cent sales/use tax to acquire property for, build, equip, operate and maintain a new county jail (plus courthouse improvements). The McIntosh County Public Facilities Authority was formed April 24, 2006 to carry the debt.",
+   "approval_date": "",
+   "evidence_quote": "On May 9, 2006, the citizens of McIntosh County voted in favor of obtaining property for building, equipping, and the operating and maintaining a new County Jail and courthouse improvements by implementing a 20-year sales tax.",
+   "source_urls": [
+    "https://mcintoshdemocrat.com/2023/08/24/letters"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 2006,
+   "verifier_reason": "The cited letter (mcintoshdemocrat.com/2023/08/24/letters) returns 404 now. Two searches did return its content: voters approved a 20-year sales tax on May 9, 2006 for a new county jail and courthouse improvements, and the McIntosh County Public Facilities Authority was formed in April 2006. A McIntosh County Democrat article I read directly confirms the jail tax was voter-approved and was set to expire in May. That fits 20 years from May 2006, though that article gives no year. A referendum is a formal approval. It precedes Vera's 2007 New Jail ($10.4M), which is the only project in the tooltip. I found no earlier jail approval: the 2002 county sales tax was for roads, county government and the sheriff, not construction.",
+   "verifier_quote": "Voters originally approved this tax to build the County Jail and renovate the County Courthouse. ... the tax was supposed to expire in May. (read directly). From the letter excerpt via search: On May 9, 2006, the citizens of McIntosh County voted in favor of ... a new County Jail and courthouse improvements by implementing a 20-year sales tax.",
+   "verifier_sources": [
+    "https://www.mcintoshdemocrat.com/article/2856,mcintosh-county-volunteer-fire-departments-urge-voters-to-reject-county-sales-tax-extension"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Single source: a 2023 letter in the McIntosh County Democrat, read through search excerpts (the page now 404s). It gives exact dates, including the trust's formation on April 24, 2006, and says the levy runs through Oct 31, 2026, which is consistent with a 20-year tax starting in late 2006. The State Auditor PDF McIntoshCoFin16WebFinal.pdf could corroborate this but is blocked (403). Verifier should seek a second source.",
+   "notes_pass2": "",
+   "auto_flags": []
+  }
+ ]
+}

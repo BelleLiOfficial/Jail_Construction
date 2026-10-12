@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "47157",
+  "id": "1247",
+  "state": "TN",
+  "county": "Shelby County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $30.7M (2019)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://news.yahoo.com/shelby-co-commission-oks-money-150038420.html?fr=sycsrp_catchall",
+   "https://www.pressreader.com/usa/the-commercial-appeal/20180719/281483572164437"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Could not identify a $30.7M 'New Jail' approved ~2019. Search found related items: 2018 proposal for a $54M juvenile detention/assessment center (lease rejected), 2019 ~$10M emergency jail repairs, and later (2020s) funding for a jail mental health facility (~$18-25M); a 2025 new-jail site vote was delayed. None clearly matches the Vera project or dates its approval. 3 searches used.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2019,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2: 5 searches + 1 fetch. Still no $30.7M 'new jail' identified for 2019. Found: Nov 2019 commission approved $18M toward an inmate mental health facility plus a new-jail study; 2018 proposal for a $54M juvenile facility (lease rejected); 2022 commission approved $28M for a juvenile correction facility; 2024 $10M jail repairs; new-jail master plan delayed in 2025. None matches $30.7M/2019. The Shelby County TN Jan 23 2019 committee agenda PDF returned 403. Pitfalls: Shelby County AL jail expansion (2023, $24.8M) and Shelby County KY are different counties. The Vera entry may be mis-sized or may point to the mental health facility, but this is unconfirmed.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "47157",
+  "county": "Shelby County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable",
+   "not_formal_approval"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Tri-State Defender, 01/29/2019, 'Commission moves 'one small step forward' on new youth justice building': 'In the end, $1.3 million was allocated for the design and planning of Mayor Harris' vision.' / 'The measure to allocate $1.3 million for design and planning administrative fees was embraced on an 11-0 vote, with two abstentions.' / Harris said 'consultants estimate that the new facility will cost $25 million'. The article also says the center is 'not a done deal yet.' Daily Memphian (Jan 16, 2020): 'Shelby County officials, who last year approved funding for preliminary work to build a new juvenile detention facility' are now exploring alternatives.",
+  "evidence_urls": [
+   "https://tri-statedefender.com/?p=206854",
+   "https://dailymemphian.com/article/10048/",
+   "https://www.yahoo.com/news/shelby-co-commission-oks-money-150038420.html?fr=sycsrp_catchall",
+   "https://tennesseelookout.com/2022/03/29/shelby-county-commission-votes-on-28-million-for-juvenile-correction-center/"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "Cited sources: the Yahoo article (reached through its redirect) is dated Dec 19, 2023 and covers $2.5M for a jail mental-health facility, a different and later project. The PressReader page returned 403. I used 2 WebSearches. A likely identification of Vera's entry: Vera's tooltip amounts appear to be in 2024 dollars. For example, the Sumner $10.5M jail note (2004$) becomes $17.4M, and $25.7M (2018) becomes $32.1M in r_013. On that basis, $25M in 2019 dollars \u00d7 313.689/255.657 = $30.7M, which matches 'New Jail: $30.7M (2019)'. That $25M is the consultants' estimate for the replacement Shelby County JUVENILE Detention Center. The only 2019 action was the Jan 28, 2019 vote allocating $1.3M for design and planning, and the article says the project was 'not a done deal yet'. Under the rule, design funding without project approval is not a formal approval, so the status cannot be confirmed as 2019. The project was later dropped: by Jan 2020 officials were weighing alternatives, and in March 2022 the county instead bought and renovated the former CoreCivic facility for ~$28M, a different scope. Concern: Vera's 'New Jail' entry looks like a juvenile detention facility that was never built as approved. The study should decide whether Shelby should count as a treated county at all. No change to the year is proposed; status stays unverified."
+ },
+ "judge_votes": {}
+}

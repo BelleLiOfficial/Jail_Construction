@@ -1,0 +1,51 @@
+[
+ {
+  "fips": "17093",
+  "id": "363",
+  "state": "IL",
+  "county": "Kendall County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005)",
+  "pass1_notes": "The Sheriff's Office says the Yorkville jail (1102 Cornell Lane) 'originally opened in 1992 with a capacity of 60 beds' and that 'renovations completed in 2000 and 2005 expanded its capacity.' That text came from the search-result summary because the page returned 403 when fetched. So 2005 looks like the completion year of the expansion. No board approval date was found. Results for Kendall County, TX are unrelated.",
+  "pass1_urls": [
+   "https://www.kendallcountyil.gov/offices/sheriff/corrections"
+  ]
+ },
+ {
+  "fips": "17097",
+  "id": "365",
+  "state": "IL",
+  "county": "Lake County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $21.3M (2003)",
+  "pass1_notes": "No source found on a ~$21.3M jail expansion around 2003 at the Babcox Justice Center in Waukegan. The search results covered only the 1989 opening of the Babcox center and the 2012-2016 courthouse expansion, which added no new jail cells. The sheriff history page returned 403.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "17115",
+  "id": "370",
+  "state": "IL",
+  "county": "Macon County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $4.8M (2006)",
+  "pass1_notes": "No source found on a 2005-2006 Macon County (Decatur) jail expansion or a board vote; only 1989 Law Enforcement Center history and 2017 LEC additions surfaced. Several AI-generated spam pages ignored. 4 searches used.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "17111",
+  "id": "368",
+  "state": "IL",
+  "county": "McHenry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $14.8M (2006)",
+  "pass1_notes": "Sheriff site only says 'In 2006, that space was expanded again' (completion, not approval). Daily Herald / Sun-Times describe a ~$14M expansion partly funded by ~$6-7M from federal immigration authorities under a bed-rental deal from the early 2000s (detainees housed since 2003), suggesting approval ~2003-2004, but no dated county board vote found. 4 searches used.",
+  "pass1_urls": [
+   "https://www.mchenrysheriff.org/corrections/about-the-jail/",
+   "https://www.dailyherald.com/?p=1029782"
+  ]
+ }
+]

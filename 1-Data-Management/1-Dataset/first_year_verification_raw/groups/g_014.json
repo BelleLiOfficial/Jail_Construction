@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "18073",
+  "id": "415",
+  "state": "IN",
+  "county": "Jasper County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $16.8M (2008)"
+ },
+ {
+  "fips": "18081",
+  "id": "418",
+  "state": "IN",
+  "county": "Johnson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $15.0M (2002) | Defeated Jail Expansion: $33.1M (2010) | Jail Expansion: Amount unknown (2012) | Jail Expansion: $28.3M (2019)"
+ },
+ {
+  "fips": "18083",
+  "id": "419",
+  "state": "IN",
+  "county": "Knox County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $17.5M (2003) | Jail Expansion (Pending): $38.6M (2022)"
+ },
+ {
+  "fips": "18091",
+  "id": "422",
+  "state": "IN",
+  "county": "LaPorte County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $36.6M (2002)"
+ },
+ {
+  "fips": "18093",
+  "id": "423",
+  "state": "IN",
+  "county": "Lawrence County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: Amount unknown (2016) | New Jail (Pending): Amount unknown (2021)"
+ }
+]

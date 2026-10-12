@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "48167",
+  "id": "1314",
+  "state": "TX",
+  "county": "Galveston County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $143.2M (2006)"
+ },
+ {
+  "fips": "48181",
+  "id": "1318",
+  "state": "TX",
+  "county": "Grayson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $8.2M (2012) | Jail Expansion (Pending): $36.4M (2022)"
+ },
+ {
+  "fips": "48183",
+  "id": "1319",
+  "state": "TX",
+  "county": "Gregg County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006) | Jail Expansion: Amount unknown (2007)"
+ },
+ {
+  "fips": "48201",
+  "id": "1321",
+  "state": "TX",
+  "county": "Harris County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "Defeated New Jail: $370.7M (2007) | New Jail: $122.7M (2019)"
+ },
+ {
+  "fips": "48209",
+  "id": "1324",
+  "state": "TX",
+  "county": "Hays County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $69.7M (2020)"
+ }
+]

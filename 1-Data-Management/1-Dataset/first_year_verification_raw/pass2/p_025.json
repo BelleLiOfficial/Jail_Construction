@@ -1,0 +1,52 @@
+[
+ {
+  "fips": "18063",
+  "id": "410",
+  "state": "IN",
+  "county": "Hendricks County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "New Jail: $85.7M (2022)",
+  "pass1_notes": "The new Danville jail was completed in October 2022 and began full operations in February 2023 (599 beds, DCCM lists a $58M project cost). Approval was probably around 2019, before construction, but no dated commissioner, council or bond approval source was found in 4 searches. Not inferred from construction dates.",
+  "pass1_urls": [
+   "https://dccm.com/portfolio/hendricks-county-jail/"
+  ]
+ },
+ {
+  "fips": "18067",
+  "id": "412",
+  "state": "IN",
+  "county": "Howard County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Defeated Jail Expansion: $12.1M (2007) | Jail Expansion: $0.0M (2013) | Jail Expansion (Pending): Amount unknown (2022)",
+  "pass1_notes": "The county timeline (updated Apr 1, 2025) lists under 2013: 'Converted indoor recreation area into a dormitory-style housing unit to add 36 beds, bringing the facility total to 364 beds.' That dates the conversion, not a formal approval vote, and no commissioner or council approval was found for it. This $0 conversion may not be a construction project needing formal approval. The 2007 expansion was defeated and does not count. The 2022 pending project relates to the new-jail process of 2024-25 (council approved $2.2M for land Dec 2024; RFPQ for a build-operate-transfer contract approved Jan 2025).",
+  "pass1_urls": [
+   "https://secure.in.gov/counties/howard/files/Timeline_4-1-25.pdf"
+  ]
+ },
+ {
+  "fips": "18071",
+  "id": "414",
+  "state": "IN",
+  "county": "Jackson County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $12.9M (2019)",
+  "pass1_notes": "4 searches returned mostly Jackson County MO, OR and MS results. No dated source found on the Brownstown, Indiana jail approval or its bond. Seymour Tribune (tribtown.com) coverage was not surfaced.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "18073",
+  "id": "415",
+  "state": "IN",
+  "county": "Jasper County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $16.8M (2008)",
+  "pass1_notes": "A 2021 NSA release says the Jasper County (IN) jail was 'built in 2007'. The county code mentions commissioners approving the Articles of Incorporation of the Jasper County Jail Building Corporation, but the code pages returned 403 and no adoption date was available. No dated approval found in 4 searches. The WEIU 2021-22 jail story is Jasper County, Illinois, not Indiana.",
+  "pass1_urls": [
+   "https://www.sheriffs.org/announcement/jasper-county-jail-celebrate-new-solar-array-green-ribbon-cutting-ceremony-monday-april-5/"
+  ]
+ }
+]

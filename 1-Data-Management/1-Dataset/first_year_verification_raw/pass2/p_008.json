@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "12015",
+  "id": "181",
+  "state": "FL",
+  "county": "Charlotte County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $64.1M (2008)",
+  "pass1_notes": "The 528-bed housing expansion was completed in 2009 (Strollo). A 2014 county sheet calls it 'the 2008 jail expansion'. The county's list of past sales tax projects has no jail project under the 1998, 2002 or 2008 referendums (only the 1994 original jail), so the expansion wasn't approved by sales tax referendum. No dated commission approval was found.",
+  "pass1_urls": [
+   "https://www.strolloarchitects.com/?p=92",
+   "https://www.charlottecountyfl.gov/file/323/past-sales-tax-projects-list.pdf",
+   "https://www.CharlotteCountyfl.gov/core/fileparse.php/323/urlt/2014-project-jail-medical-wing.pdf"
+  ]
+ },
+ {
+  "fips": "12021",
+  "id": "184",
+  "state": "FL",
+  "county": "Collier County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $14.6M (2002) | Jail Expansion: $84.2M (2003) | Jail Expansion: Amount unknown (2005)",
+  "pass1_notes": "Used 3 searches. None found a dated commission vote, bond or financing approval for the $14.6M 2002 jail expansion at the Naples Jail Center. The CCSO history page returned 403. Naples Daily News archives from 2000-2002 are not indexed online. The later 2003 ($84.2M) and 2005 projects could not be dated either.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "12053",
+  "id": "191",
+  "state": "FL",
+  "county": "Hernando County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $17.7M (2005) | Defeated Jail Expansion: $15.1M (2007)",
+  "pass1_notes": "CCA's 2005 10-K, as summarized by search, says Hernando County completed a 382-bed, about $18.5M expansion of the 348-bed CCA-managed jail in Brooksville during 2005. That makes Vera's 2005 a completion year, so the approval was probably earlier (around 2003). No dated commission vote was found. Hernando Ordinance 2003-09 is a scanned PDF and could not be read. Used 3 searches.",
+  "pass1_urls": [
+   "https://www.sec.gov/Archives/edgar/data/1070985/000095014406001892/g99938e10vk.htm"
+  ]
+ },
+ {
+  "fips": "12057",
+  "id": "193",
+  "state": "FL",
+  "county": "Hillsborough County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $40.8M (2003) | Jail Expansion: $100.5M (2008) | Jail Expansion: Amount unknown (2012)",
+  "pass1_notes": "A March 2003 Tampa Bay Times article (seen via search excerpt; fetch failed) says a 512-bed Falkenburg Road Jail unit would open May 2003, with another 512 planned. The opening unit was likely approved before 2003, but no dated commission approval was found. The article says the Public Safety Committee approved a plan and the case would go to the County Commission later in spring 2003. That may be the start of the later phases, not the 2003 unit.",
+  "pass1_urls": [
+   "https://www.tampabay.com/archive/2003/03/28/arresting-developments/"
+  ]
+ }
+]

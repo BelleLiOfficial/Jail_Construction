@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "37133",
+  "id": "978",
+  "state": "NC",
+  "county": "Onslow County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $76.7M (2011)"
+ },
+ {
+  "fips": "37135",
+  "id": "979",
+  "state": "NC",
+  "county": "Orange County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $26.5M (2015)"
+ },
+ {
+  "fips": "37139",
+  "id": "981",
+  "state": "NC",
+  "county": "Pasquotank County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $24.9M (2006)"
+ },
+ {
+  "fips": "37147",
+  "id": "983",
+  "state": "NC",
+  "county": "Pitt County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $30.4M (2009)"
+ },
+ {
+  "fips": "37149",
+  "id": "984",
+  "state": "NC",
+  "county": "Pollk County",
+  "first_project": "New Jail",
+  "vera_year": 2016,
+  "tooltip": "New Jail: $17.6M (2016)"
+ }
+]

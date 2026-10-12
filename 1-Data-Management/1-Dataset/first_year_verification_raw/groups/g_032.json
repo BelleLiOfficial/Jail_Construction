@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "28059",
+  "id": "756",
+  "state": "MS",
+  "county": "Jackson County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $35.9M (2015)"
+ },
+ {
+  "fips": "28071",
+  "id": "759",
+  "state": "MS",
+  "county": "Lafayette County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: Amount unknown (2021)"
+ },
+ {
+  "fips": "28083",
+  "id": "763",
+  "state": "MS",
+  "county": "Leflore County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $7.7M (2002)"
+ },
+ {
+  "fips": "28089",
+  "id": "764",
+  "state": "MS",
+  "county": "Madison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Defeated Jail Expansion: $28.4M (2008)"
+ },
+ {
+  "fips": "28091",
+  "id": "765",
+  "state": "MS",
+  "county": "Marion County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $4.4M (2008)"
+ }
+]

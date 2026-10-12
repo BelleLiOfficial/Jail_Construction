@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "48157",
+  "id": "1311",
+  "state": "TX",
+  "county": "Fort Bend County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $96.5M (2009)",
+  "research_status": "corrected",
+  "approved_year": 2006,
+  "approval_event": "Voter approval of an $80M jail remodeling and expansion bond (seven-story, 984-bed tower), reported as approved July 2006",
+  "approval_date": "2006-07",
+  "evidence_quote": "County voters have approved an $80 million remodeling and expansion project ... Community members approved the jail expansion project in July 2006 (Correctional News, Dec. 30, 2006)",
+  "source_urls": [
+   "https://correctionalnews.com/2006/12/30/new-tower-approved-ford-bend-county-jail/",
+   "https://abc13.com/archive/8232957",
+   "https://cglcompanies.com/wp-content/uploads/2024/02/fort_bend_case_study.pdf"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Groundbreaking was Sept. 26, 2006, with completion expected May 2009, so Vera's 2009 is the completion year. ABC13 says the facility 'was constructed with bond funds approved by voters in 2006', but it may refer to the Justice Center rather than the jail. A July voter election is unusual in Texas, so the exact event (bond vote vs. court action) is uncertain. Every source still puts approval in 2006.",
+  "verdict": "accept",
+  "verifier_final_year": 2006,
+  "verifier_reason": "The year 2006 is confirmed, but the event was a May 2006 bond referendum, not 'July 2006' as Correctional News reported. Fort Bend County's 2013 Capital Improvement budget document says voters approved Proposition 1 in May 2006 for the 984-bed second jail tower plus a law academy ($85M). This matches the $80M jail tower, which broke ground in September 2006 and was finished in 2009, Vera's year. The election order before the vote is not itself a project approval, so 2006 stands.",
+  "verifier_quote": "In May 2006 Fort Bend County voters approved a bond referendum including three propositions. Proposition 1 included a Jail expansion Project adding 984 beds in a second tower to the Jail facility and a new Gus George Law Academy for $85,000,000.",
+  "verifier_sources": [
+   "https://www.fortbendcountytx.gov/sites/default/files/document-central/document-central/budget-documents/budgets/2013-budget/2013CapitalImprovement.pdf",
+   "https://correctionalnews.com/2006/12/30/new-tower-approved-ford-bend-county-jail/"
+  ],
+  "final_year": 2006,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "48157",
+  "county": "Fort Bend County",
+  "outcome": "concern",
+  "issue_types": [
+   "date_error"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "In May 2006 Fort Bend County voters approved a bond referendum including three propositions. Proposition 1 included a Jail expansion Project adding 984 beds in a second tower to the Jail facility and a new Gus George Law Academy for $85,000,000. [2013 CIP] ... PROP 1 Jail Expansion Facilities 2006 80,000,000 [CIP table]; 'Community members approved the jail expansion project in July 2006,' ... 'Groundbreaking was on Sept. 26 and completion is expected by May 2009.' [Correctional News, Dec 30, 2006]",
+  "evidence_urls": [
+   "https://www.fortbendcountytx.gov/sites/default/files/document-central/document-central/budget-documents/budgets/2013-budget/2013CapitalImprovement.pdf",
+   "https://correctionalnews.com/2006/12/30/new-tower-approved-ford-bend-county-jail/"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The year 2006 is correct. I extracted the county's 2013 Capital Improvement PDF. It says voters approved Proposition 1 in May 2006, covering the 984-bed second jail tower and the Law Academy for $85M, and its table lists 'PROP 1 Jail Expansion' at $80,000,000. That matches Correctional News' $80M, 984-bed, seven-story tower, which broke ground Sept 26, 2006 with completion expected May 2009 (Vera's year). A passed bond referendum is a formal approval. CONCERN: approval_date (2006-07) and approval_event ('reported as approved July 2006') follow Correctional News. The county's own document dates the referendum to May 2006. approval_date should be 2006-05 and the event recorded as the May 2006 bond referendum, Proposition 1. The month-level error does not change first_year. EARLIER: One search found only CGL's prior planning and programming work (an excluded study) and no 2005 commissioners approval. Calling the election would also have been in 2006. Vera's $96.5M is above the $80M budget, but the project match is clear. No Defeated entries."
+ },
+ "judge_votes": {}
+}

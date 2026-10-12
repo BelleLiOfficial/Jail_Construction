@@ -1,0 +1,76 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "45079",
+  "id": "1160",
+  "state": "SC",
+  "county": "Richland County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20010626.htm"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Could not identify Vera's 2005 'New Jail' project. Search snippets show that on June 26, 2001, the A&F Committee recommended Council authorize a contract (about $652,397) with CGA for 'engineering design and construction for the expansion of the Alvin S. Glenn Detention Center'. The page now returns 404, and I could not tie that expansion to the 2005 project. Results otherwise covered only the 2024-2025 expansion. 4 searches used.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "(From the WebSearch indexed copy of the 4/22/2003 A&F documents; I could not read the PDF directly because it returns 404) 'the Administration and Finance Committee recommended that Council award a contract for the base bid of $11,188,200.00 to LPS Construction Company to construct the 280 bed expansion' [item: 'Detention Center: Phase V Addition']",
+  "verifier_sources": [
+   "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20030422.pdf",
+   "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/recommend/afrec20030422.pdf",
+   "https://www.richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20010626.htm"
+  ],
+  "final_status": "bounded",
+  "final_year": 2005,
+  "pass_": 2,
+  "upper_bound": 2003,
+  "bound_event": "On April 22, 2003, the Richland County Council Administration & Finance Committee recommended that Council award an $11.19M construction contract to LPS Construction for the 280-bed Phase V expansion of the Alvin S. Glenn Detention Center. This is a construction contract award stage, so the project must already have been approved.",
+  "bound_quote": "The Committee recommended that Council award a contract for the base bid of $11,188,200.00 to LPS Construction Company to construct the 280 bed expansion.",
+  "bound_urls": [
+   "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20030422.pdf",
+   "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/recommend/afrec20030422.pdf"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I could not read either cited PDF directly. Both return 404, the www. variants also return 404, and archive.org cannot be fetched. Two related A&F action and minutes PDFs from 2004 are also 404. My own WebSearch returned the indexed content of af20030422.pdf and afrec20030422.pdf, which independently corroborates the quote and its date. It says the April 22, 2003 A&F Committee item 'Detention Center: Phase V Addition' recommended awarding the $11,188,200 base bid to LPS Construction 'to construct the 280 bed expansion'. Two conditions applied: a satisfactory review of the low bidder, and sending a $779,750 add-on bid for a 112-bed worker unit to the Detention Advisory Committee. Reaching construction bid award in April 2003 implies the project had already been authorized and funded. That fits the 2001 steps: the GO bond ordinance of up to $20.6M including detention center projects, and the June 26, 2001 design contract for the 'expansion of the Alvin S. Glenn Detention Center'. So 2003 is a valid upper bound. Caveats: (1) this is a committee recommendation, and I did not see Council's adoption, although the project being at bid stage alone proves earlier approval; (2) the match to Vera's 2005 'New Jail' (amount unknown) is plausible but unconfirmed, since a 280-bed addition bid in 2003 would likely open around 2005, and Richland has no other known jail project from that period; (3) the true approval year is likely 2001, but no readable source proves full-council adoption, so I am keeping 2003 as the bound.",
+  "notes_pass2": "Vera's 2005 'New Jail' is probably the 280-bed Phase V expansion of the Alvin S. Glenn Detention Center, which was likely completed around 2005, but I could not confirm that match. The earlier steps all date to 2001, and each is only an A&F Committee recommendation. (a) On Apr 30, 2001 the committee recommended first reading of a GO bond ordinance of up to $20.6M covering 'projects associated with the Detention Center' and other items; per snippets about $12M was for the detention center. (b) On June 26, 2001 it recommended that Council authorize a contract for 'engineering design and construction for the expansion of the Alvin S. Glenn' Detention Center. I found no record of the full council's adoption, so I did not code 2001 as the exact year, although 2001 is the likely true approval year. All richlandcountysc.gov minute files return 403 or 404 to direct fetch. The quote comes from the search engine's indexed copy of the 4/22/2003 actions document, so it should be spot-checked. 7 searches used.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "45079",
+  "county": "Richland County",
+  "outcome": "concern",
+  "issue_types": [
+   "unsupported_confirmation",
+   "bound_improvable"
+  ],
+  "source_check": "unreadable",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "DOJ Civil Rights Division, Investigation of the Alvin S. Glenn Detention Center, January 15, 2025: \"The current facility was constructed in five phases between 1994 and 2005.\"",
+  "evidence_urls": [
+   "https://www.justice.gov/media/1384476/dl",
+   "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20030422.pdf",
+   "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/recommend/afrec20030422.pdf"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The bound source cannot be read directly. Both cited A&F PDFs, af20030422.pdf and afrec20030422.pdf, returned HTTP 403 to curl, as did af20010626.htm, and WebFetch timed out. Neither I nor the previous verifier has read the April 22, 2003 text that gives the $11,188,200 LPS Construction award for the '280 bed expansion' directly; it exists only as a search-engine indexed copy. My own search on that wording did not resurface it. The bound quote is therefore not verified by direct reading, which falls short of the 'never invent quotes / personally read' standard. On the positive side, I read the DOJ report (Jan 15, 2025), which says the facility 'was constructed in five phases between 1994 and 2005'. That supports identifying Vera's 'New Jail: Amount unknown (2005)' as the final (Phase V) addition completed in 2005, so the 280-bed Phase V project bid in 2003 fits the timeline and the project-identity worry is reduced, though not eliminated, since Vera calls it a 'New Jail'. Substantively, a construction-contract award stage in April 2003 would be a valid bound (approval by 2003), and the likely true approval is the 2001 GO bond ordinance and design authorization, but full-council adoption is unverified. I am not proposing a change. Keep bounded at 2003 provisionally, but have someone get the 2003 A&F actions document, or the Council minutes adopting it, through another route such as a manual browser download or a county records request. If it cannot be read, the bound rests on search-snippet evidence only and arguably should revert to unverified. Both WebSearches for this county are used."
+ },
+ "judge_votes": {}
+}

@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "37125",
+  "id": "975",
+  "state": "NC",
+  "county": "Moore County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $48.3M (2009)",
+  "research_status": "pass2_confirmed",
+  "approved_year": 2009,
+  "approval_event": "Moore County Board of Commissioners approved the schematic design for the Public Safety Complex and Detention Center project (between July 1 and Oct 13, 2009). The construction contract ($27M, D.H. Griffin) followed on a 3-2 vote in Sept 2010, with $38.42M Limited Obligation Bonds issued Oct 7, 2010.",
+  "approval_date": "",
+  "evidence_quote": "Subsequent Events The County had the following subsequent events since June 30, 2009: ... The Board of Commissioners approved the schematics for the Public Safety Complex and Detention Center project.",
+  "source_urls": [
+   "https://moorecountync.gov/ArchiveCenter/ViewFile/Item/56",
+   "https://moorecountync.gov/ArchiveCenter/ViewFile/Item/59",
+   "https://correctionalnews.com/?p=31550"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Only dated evidence: Correctional News (Sept 21, 2010) reports the board 'awarded a $27 million contract to D.H. Griffin Construction' for the Detention Center-Public Safety complex on a 3-2 vote, continuing a 3-2 trend on jail issues. That is a contract award, not the earliest approval. The earlier project approval or financing vote (likely 2008-2009) was not found. 4 searches used.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2009,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Source: Moore County FY2009 CAFR (ArchiveCenter Item 56), a scanned document I read by OCR. The transmittal letter is dated October 13, 2009, so the schematic approval fell between Jul 1 and Oct 13, 2009. Earlier steps do not qualify: a Jul 27, 2007 land purchase (21 acres for a Government Center, Public Safety Complex and Detention Center; FY2007 CAFR, Item 54) and FY2009 architect contracts for design. The FY2009 County Buildings capital project authorization was only $3.84M (land and design), so no construction financing had been approved by June 2009. Later steps: a 3-2 BOCC vote approving about $50M financing for the jail plus utilities (disputed in a Pilot op-ed dated 2010-09-08), the Sept 20, 2010 construction award (Correctional News, Sept 21, 2010), and the Oct 7, 2010 LOB issue (FY2012 CAFR, Item 59). Low confidence because approving the schematics is a design-stage vote, not an explicit build or financing vote. If that is not accepted, the earliest explicit financing/construction approval is 2010.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "37125",
+  "county": "Moore County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Note 20. Subsequent Events The County had the following subsequent events since June 30, 2009: ... The Board of Commissioners approved the schematics for the Public Safety Complex and Detention Center project. [FY2009 CAFR, transmittal letter dated October 13, 2009]; also 'Three of the major capital projects that are in the planning/design stages are the construction of a Governmental Center, Public Safety Complex and Detention Center.' Correctional News Sept 21, 2010: 'awarded a $27 million contract to D.H. Griffin Construction to build the Detention Center-Public Safety complex'.",
+  "evidence_urls": [
+   "https://moorecountync.gov/ArchiveCenter/ViewFile/Item/56",
+   "https://correctionalnews.com/?p=31550"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I OCR'd the scanned FY2009 CAFR myself. The schematic approval appears in the subsequent-events note, and the transmittal letter and audit report are both dated Oct 13, 2009, so the vote fell between Jul 1 and Oct 13, 2009, as coded. The weak point is the rule. Approving schematics is a design-phase decision. The same CAFR describes the project as still in 'planning/design stages' and says 'design and construction' are issues for FY2010, so as of 2009 no construction funding or financing had been authorized. Design contracts are excluded under the rule, and a schematic sign-off sits close to that line. The first explicit build or financing approvals I can find are from 2010: the 3-2 financing vote, the Sept 2010 construction contract (confirmed in Correctional News, Sept 21, 2010) and the Oct 2010 LOBs. I found no earlier formal vote; one search turned up nothing for 2008\u20132009. If schematic approval is accepted as project approval, 2009 stands. Under a strict reading the first formal approval is 2010, which is after Vera's 2009. I'm leaving it as a concern, not a change. The low-confidence auto_flag is justified."
+ },
+ "judge_votes": {}
+}

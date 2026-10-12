@@ -1,0 +1,258 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "23011",
+   "id": "620",
+   "state": "ME",
+   "county": "Kennebec County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $0.0M (2017)",
+   "vera_year": 2017,
+   "final_year": 2017,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2016,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.mainepublic.org/maine/2016-02-07/kennebec-county-jail-closer-to-24-bed-expansion",
+    "https://www.pressherald.com/?p=4640314",
+    "https://lcnme.com/currentnews/kennebec-county-expands-contract-two-bridges/",
+    "https://www.pressherald.com/?p=1193313",
+    "https://www.wabi.tv/content/news/Kennebec-County-Jail-Completes-Expansion-Project-430968683.html"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "\"The money to build the project is coming from the jail's capital improvement fund.\" (Press Herald, Oct 31 2016); \"The county is undergoing renovations to its jail to add up to 30 additional beds\" (Bangor Daily News, Aug 25 2016)",
+   "verifier_sources": [
+    "https://www.bangordailynews.com/2016/08/25/news/two-bridges-regional-jail-to-add-inmates-from-oxford-kennebec-counties/",
+    "https://lcnme.com/currentnews/kennebec-county-expands-contract-two-bridges/"
+   ],
+   "bound_event": "By October 2016 the county had funded the expansion (converting the indoor rec area into a 21-bed pod) from the jail's capital improvement fund and had taken construction bids. In Feb 2016 commissioners had approved spending on engineering plans for it.",
+   "bound_quote": "Officials in Kennebec County are revising plans to expand an Augusta jail after bids on the project came in at amounts that were higher than expected... County Administrator Robert Devlin said county commissioners were expected to consider the bids at their Tuesday meeting... The money to build the project is coming from the jail's capital improvement fund. (Press Herald/AP, posted October 31, 2016)",
+   "bound_urls": [
+    "https://www.pressherald.com/2016/10/31/bids-for-kennebec-county-jail-expansion-higher-than-expected",
+    "https://www.mainepublic.org/maine/2016-02-07/kennebec-county-jail-closer-to-24-bed-expansion",
+    "https://wgme.com/news/local/kennebec-county-jail-to-modify-plans-for-jail-expansion",
+    "https://www.pressherald.com/2017/05/08/kennebec-county-jails-new-unit-readied-for-state-inspection"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read all four cited sources and the dates and quotes check out. Maine Public/AP, Feb 7 2016: commissioners approved spending ($35K) for engineering plans to convert the indoor rec area into a 24-bed addition. Press Herald/AP, Oct 31 2016: bids were taken, 'The money to build the project is coming from the jail's capital improvement fund,' and commissioners were to consider the bids. WGME, Oct 31 2016: low bidders were asked to remove add-ons. Press Herald, May 8 2017: substantially complete less than nine months after going to bid, about $675K. It is the same project Vera lists for 2017: the rec-area pod, opened in 2017. Corroboration: BDN Aug 25 2016 and Lincoln County News Sept 21 2016 both say the county was 'undergoing renovations' to add the pod and contracted with Two Bridges to board the displaced inmates. Taken together, the 2016 sources show the county had committed to the project and funded it from a designated fund by 2016, so the approval cannot be later than 2016. I found no explicit 2016 vote awarding the contract, so this is a bound, not an exact year. One caveat: the strongest single item is a bid solicitation with a named funding source plus 'undergoing renovations' wording, not a dated contract award.",
+   "notes": "The project converted the indoor recreation area into a 21-24 bed pod for about $675-700K. On Feb 7, 2016, Maine Public reported that commissioners approved $35,000 for engineering plans. The coding rule excludes that as design spending without project approval. Bids came in high in Oct 2016, and on Oct 31, 2016 the contract decision was described as likely delayed. Renovations were underway by Sept 21, 2016 per the Lincoln County News. The project was substantially complete in May 2017 and opened in June 2017. Approval was very likely in 2016, possibly via capital improvement funds, but I found no dated commissioners' vote approving construction or financing. If 2016 engineering approval is accepted as project approval, the year would be 2016.",
+   "notes_pass2": "Maine Public/AP, Feb 7 2016: 'An expansion aimed at relieving overcrowding in the Kennebec County jail is moving forward. Kennebec County Commissioners have approved spending for engineering plans to add beds.' That is design spending, so under the coding rule it is not exact project approval. However, the project was funded from the capital improvement fund and bid out in 2016 (Oct 31 2016 Press Herald/AP). Press Herald, May 8 2017: 'Less than nine months after the... expansion project was sent out to bid, it's substantially complete'; final cost about $675K. The approval therefore happened by 2016, one year before Vera's 2017. If the Feb 2016 engineering approval of this specific expansion were treated as project approval, the exact year would be 2016. No commissioners' vote awarding the revised construction contract was found (likely Nov-Dec 2016).",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "26005",
+   "id": "647",
+   "state": "MI",
+   "county": "Allegan County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $26.5M (2015)",
+   "vera_year": 2015,
+   "final_year": 2015,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2012,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/?p=37689",
+    "https://correctionalnews.com/2011/03/31/mich-jail-project-on-track/",
+    "https://fox17online.com/2014/10/04/allegan-county-inmates-moved-to-new-facility-overnight/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The purchase was made in December 2009 and a groundbreaking ceremony for the new facility was held in March 2012. (Correctional News, 'Allegan County Debuts New Jail', 2014) ... 'Discussions about the project started in 2007 when the Allegan County Board of Commissioners decided to build a jail'",
+   "verifier_sources": [
+    "https://correctionalnews.com/?p=37689",
+    "https://correctionalnews.com/2011/03/31/mich-jail-project-on-track/"
+   ],
+   "bound_event": "County issued $13.5M LTGO capital improvement bonds for the new Sheriff's Office and Corrections Center on Feb 15, 2012, so financing was approved by then (groundbreaking was March 2012).",
+   "bound_quote": "On February 15, 2012, Allegan County issued $13,500,000 in limited tax general obligation capital improvement bonds for the purposes of constructing, remediating, renovating, furnishing and equipping a new Sheriff's Office and Corrections Center.",
+   "bound_urls": [
+    "https://allegancounty.org/home/showpublisheddocument/10021/638043840189500000",
+    "https://allegancounty.org/home/showpublisheddocument/12897/638373633414070000",
+    "https://correctionalnews.com/?p=37689"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I could not read the cited Debt Service Reports: allegancounty.org returns 403 to both WebFetch and curl, and web.archive.org is unreachable from here. The 2012 bound still holds independently. Correctional News (Mar 11, 2014) says the groundbreaking for the same $20M Sheriff's Office and Corrections Center was in March 2012. That is a construction start, so approval came no later than 2012. This is the project Vera lists as New Jail $26.5M (2015). Vera's 2015 is likely completion or opening, since the jail debuted in March 2014. The Mar 31, 2011 Correctional News article confirms that financing was still undecided in 2011. The same 2014 article says the board 'decided to build a jail' in 2007 at Dumont Lake, an earlier version of the project, but that wording does not describe a formal vote or financing. It is not proof of approval, so the bound stays at 2012.",
+   "notes": "Vera's 2015 is likely too late. The $20M jail had its groundbreaking in March 2012, debuted in March 2014 and took inmates in October 2014. Voters defeated millages in August 2010 ($20M) and November 2010 ($31M). The board then went ahead in 2011 with a $19M/248-bed design paid without a millage, but no exact vote date was found. Correctional News also mentions a board 2007 decision to build at Dumont Lake, but its wording is ambiguous. The likely true approval is 2011 or earlier, but no explicitly dated approval vote was found.",
+   "notes_pass2": "The quote comes from the county's 2022 and 2023 Debt Service Reports, which I read through web.archive.org because the live site returns 403. Voters defeated millages in Aug 2010 and Nov 2010, so neither counts. A Correctional News article of Mar 31, 2011 says the board was 'moving ahead with plans for a $19 million jail' but funding was undetermined. The bond authorizing resolution was most likely adopted in late 2011 or early 2012, but I found no board journal for it. The exact year is therefore unknown, bounded at 2012 or earlier.",
+   "auto_flags": []
+  },
+  {
+   "fips": "26047",
+   "id": "659",
+   "state": "MI",
+   "county": "Emmet County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $20.7M (2006)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2005,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "In 2005, a new wing was added to provide courtrooms and a jail. (courthouses.co) / To keep up with the rising inmate population, the facility was expanded in 2006, bringing the total housing capacity of the facility to 103 inmates. (Emmet County Corrections Annual Report 2023)",
+   "verifier_sources": [
+    "https://courthouses.co/?p=10494",
+    "https://cms2.revize.com/revize/emmetcountynew/Documents/Government/Sheriff's%20Office/Corrections%20Jail%20Division/ANNUAL%20REPORTS/Corrections-Annual-Report-2023.pdf"
+   ],
+   "bound_event": "A new courthouse wing with courtrooms and a jail was added in 2005, so the project had been approved by 2005.",
+   "bound_quote": "In 2005, a new wing was added to provide courtrooms and a jail.",
+   "bound_urls": [
+    "https://courthouses.co/?p=10494",
+    "https://cms2.revize.com/revize/emmetcountynew/Documents/Government/Sheriff's%20Office/Corrections%20Jail%20Division/ANNUAL%20REPORTS/Corrections-Annual-Report-2023.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I confirmed that courthouses.co contains the quote. The county's 2023 Corrections Annual Report (text I extracted from the PDF) says 'the facility was expanded in 2006, bringing the total housing capacity of the facility to 103 inmates.' That fits a wing under construction in 2005 and finished in 2006, which matches Vera's Jail Expansion (2006). The evidence is thin: the 2005 date rests on a single undated hobbyist courthouse site, and I found no board vote or bond record. A Clark Construction page describes a $7.5M undated Petoskey project that added a District Court wing and renovated the jail. Its scope differs from Vera's $20.7M, so it is neither confirmation nor contradiction. The TowerPinkster 40-bed page is Calhoun County (Marshall), as pass 1 found. I accept with low confidence.",
+   "notes": "I used 4 searches and found no dated source for when Emmet County, MI approved the jail expansion by vote, bond or resolution. Results were about other counties, such as Washtenaw and Livingston, or about Emmet County, Iowa. A TowerPinkster page mentioning a 40-bed jail addition turned out to be the Calhoun County project, not Emmet. The board minutes from 2004-2006 or the Petoskey News-Review archives would be the place to check.",
+   "notes_pass2": "The bound rests on one undated secondary courthouse-history site, hence low confidence. The county's own Corrections Annual Report 2023 says 'the facility was expanded in 2006, bringing the total housing capacity of the facility to 103 inmates' (completion). The expansion was part of a courthouse/jail wing in Petoskey. I found no board vote or bond record; searches for building authority and capital improvement bonds for 2004-2005 returned nothing. A TowerPinkster 40-bed jail-addition page is Calhoun County, not Emmet. Emmet County, Iowa results are the wrong county.",
+   "auto_flags": []
+  },
+  {
+   "fips": "26077",
+   "id": "671",
+   "state": "MI",
+   "county": "Kalamazoo County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Defeated New Jail: $258.1M (2002) | Defeated Jail Expansion: $147.0M (2005) | Jail Expansion: $31.0M (2013)",
+   "vera_year": 2013,
+   "final_year": 2013,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2011,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2014/04/16/kalamazoo-jail-anticipates-june-opening/",
+    "https://correctionalnews.com/2011/03/31/plans-in-works-expand-mich-jail/",
+    "https://www.miller-davis.com/miller-davis-project/kalamazoo-county-jail/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Construction began in the fall of 2011 (Correctional News, Apr 16 2014); \"Miller Davis Company was recently approved to act as construction manager for the project.\" (Correctional News, Mar 31 2011)",
+   "verifier_sources": [
+    "https://correctionalnews.com/2014/04/16/kalamazoo-jail-anticipates-june-opening/",
+    "https://correctionalnews.com/2011/03/31/plans-in-works-expand-mich-jail/",
+    "https://www.miller-davis.com/miller-davis-project/kalamazoo-county-jail/"
+   ],
+   "bound_event": "Construction of the jail addition began in fall 2011. Earlier, by March 2011, Miller Davis had been approved as construction manager, and designs were completed in 2010. The board approval therefore came no later than 2011.",
+   "bound_quote": "Construction began fall 2011. ... Approximately $23.5 million were invested in the project (Miller Davis project page); Correctional News, Apr 16 2014: \"the jail designs, which were completed in 2010\" ... \"Construction began in the fall of 2011\"",
+   "bound_urls": [
+    "https://www.miller-davis.com/miller-davis-project/kalamazoo-county-jail/",
+    "https://correctionalnews.com/2014/04/16/kalamazoo-jail-anticipates-june-opening/",
+    "https://correctionalnews.com/2011/03/31/plans-in-works-expand-mich-jail/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Verified. Correctional News (Apr 16, 2014) says 'Construction began in the fall of 2011' on the county's '$23 million renovation and addition project' after voters rejected a new jail twice. The Miller Davis page says 'Construction began fall 2011' and gives about $23.5M. Correctional News (Mar 31, 2011) says 'Miller Davis Company was recently approved to act as construction manager' for the $20M, 250-bed expansion, which is a dated contract approval in 2011. This is the same project as Vera's 2013 Jail Expansion ($31.0M, opened 2013-14). One search found no earlier dated approval. Designs completed in 2010 do not count as an approval, so 2011 is a valid upper bound.",
+   "notes": "Sources give the context but not a board approval date. After a 2008 feasibility study, voters twice rejected a new jail, and then 'the county dug into its savings to complete a $23 million renovation and addition project.' Designs were completed in 2010, a March 2011 article said construction plans were being prepared for a $20M expansion, and construction began in fall 2011. The board approval was probably 2010-2011 but is not documented. It was self-funded, so there was no referendum.",
+   "notes_pass2": "The project was self-funded from county savings after voters rejected new-jail proposals twice, so there was no referendum or bond vote to date it. kalcounty.gov board minutes return 403. The Wayback CDX shows almost no 2009-2011 minutes archived, and archived pages could not be fetched. A Correctional News article of March 31, 2011 says 'Miller Davis Company was recently approved to act as construction manager' for the $20M expansion. That points to board action in early 2011 or late 2010, but the exact project-approval vote was not found. The approval likely falls in 2010-2011.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  },
+  {
+   "fips": "26121",
+   "id": "681",
+   "state": "MI",
+   "county": "Muskegon County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $59.6M (2015)",
+   "vera_year": 2015,
+   "final_year": 2015,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2013,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.pew.org/-/media/assets/external-sites/health-impact-project/muskegoncountyjail_hiacasestudy.pdf",
+    "https://correctionalnews.com/2014/02/05/muskegon-county-holds-jail-groundbreaking-ceremony/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Muskegon County held a groundbreaking ceremony on Jan. 14 to celebrate the construction of its new $27.6 million jail. ... The county held a similar groundbreaking ceremony on Dec. 3 for the new Juvenile Transition Center, which is scheduled for completion in November 2014. ... Both facilities are being financed by the sale of a $39 million bond.",
+   "verifier_sources": [
+    "https://correctionalnews.com/2014/02/05/muskegon-county-holds-jail-groundbreaking-ceremony/"
+   ],
+   "bound_event": "The $39M bond-financed jail and Juvenile Transition Center project broke ground: the JTC on Dec. 3, 2013 and the jail on Jan. 14, 2014.",
+   "bound_quote": "Correctional News, Feb. 5, 2014: \"Muskegon County held a groundbreaking ceremony on Jan. 14 to celebrate the construction of its new $27.6 million jail... The county held a similar groundbreaking ceremony on Dec. 3 for the new Juvenile Transition Center... Both facilities are being financed by the sale of a $39 million bond.\"",
+   "bound_urls": [
+    "https://correctionalnews.com/2014/02/05/muskegon-county-holds-jail-groundbreaking-ceremony/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I confirmed the Correctional News article (Feb. 5, 2014). It reports the JTC groundbreaking on Dec. 3, which by context is 2013, and the jail groundbreaking on Jan. 14, 2014, with both facilities financed by one $39M bond. That makes it one jail+JTC package, the same project as the HIA's 'New Jail and Juvenile Transition Center' and Vera's New Jail (2015, the opening year). Construction under that joint financing began in Dec. 2013, so the package must have been approved by 2013. Caveat: the Dec. 2013 start was for the JTC building. Using only the jail building gives a 2014 bound. My search found no exact board or bond vote, and the 2008-09 millage was withdrawn and does not count.",
+   "notes": "No dated source for the formal board approval or the $39M bond for the new jail and Juvenile Transition Center was found. Vera's 2015 is the opening year: groundbreaking was Jan 14, 2014 and the jail opened Aug 2015. The HIA case study (2013) says the county approved millage ballot language in 2008 but removed it from the ballot in 2009, so that does not count. Its timeline had Phase 1 ending by July 31, 2012 with a recommendation to the County Board on site and financing, and construction set for Oct 2013. The approval was therefore likely 2012-2013, but no explicit dated evidence was found.",
+   "notes_pass2": "Vera's 2015 is the opening year. The single bond-financed jail+JTC project began construction with the JTC groundbreaking on Dec. 3, 2013. That date comes from an article dated Feb. 5, 2014, so the Dec. 3 is 2013, which makes the approval no later than 2013. If only the jail building itself is used, the bound is 2014 (jail groundbreaking Jan. 14, 2014), still earlier than 2015. The HIA case study timeline (Phase 1 recommendation to the County Board on site and financing by July 31, 2012; construction scheduled for Oct 2013) suggests the approval was in 2012-2013, but I found no dated board or bond vote. The 2008 millage ballot language was withdrawn in 2009 and does not count. Searches for an mlive bond vote, an EMMA/official statement and the CAFR found nothing.",
+   "auto_flags": []
+  },
+  {
+   "fips": "26147",
+   "id": "688",
+   "state": "MI",
+   "county": "St. Clair County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $77.8M (2006)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://stclaircounty.org/Uploads/Administrator Controller/forms/2006BudgetBook.pdf",
+    "https://wgrt.com/page/978/?p=contact"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Date Posted: April 30 2004 ... a $32 million facility that's currently under construction ... The 200,000 square-foot building will provide 384 adult beds and 70 juvenile beds ... Before groundbreaking on the new Detention and Intervention Center last summer ... Steve Ellery of Painters Local 1474 sat on the county commission when the PLA was approved 7-0.",
+   "verifier_sources": [
+    "https://michiganbuildingtrades.org/newspaper/pla-helps-construct-latest-generation-of-jail-in-st-clair-county"
+   ],
+   "bound_event": "The groundbreaking for the $32M St. Clair County Detention and Intervention Center (new jail/juvenile facility) was in summer 2003. The county commission had earlier approved a project labor agreement 7-0.",
+   "bound_quote": "Michigan Building Trades, posted April 30, 2004: \"the new St. Clair County Detention and Intervention Center ... the $32 million facility that's currently under construction... Before groundbreaking on the new Detention and Intervention Center last summer, the St. Clair County Commission had studied the issue for about five years... Steve Ellery of Painters Local 1474 sat on the county commission when the PLA was approved 7-0. He subsequently lost a re-election campaign\"",
+   "bound_urls": [
+    "https://michiganbuildingtrades.org/newspaper/pla-helps-construct-latest-generation-of-jail-in-st-clair-county"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I confirmed the Michigan Building Trades page, posted April 30, 2004. It says the $32M Detention and Intervention Center (384 adult and 70 juvenile beds) was under construction and that groundbreaking was 'last summer', i.e. summer 2003. It also says the commission had already approved the PLA 7-0. This is the same combined jail/juvenile facility the county budget book says opened in 2005-06, which matches Vera's New Jail (2006). Construction started in 2003, so approval came by 2003. Vera's cost ($77.8M) is higher, possibly because it counts total or financing costs. The 2002 date suggested by Ellery's election loss is only an inference. My search found no exact approval.",
+   "notes": "Used all 4 searches and found no dated approval (board vote, bond or millage). The county's 2006 budget book says 'In 2005 the County opened its new Jail/Juvenile facility to house 400 adult inmates and 70 juvenile inmates'. So Vera's 2006 is after the opening, and the real approval was probably several years earlier (around 2001-2003), but no source shows it. Next step: Port Huron Times Herald archives or Board of Commissioners minutes from 2000-2003.",
+   "notes_pass2": "Vera's 2006 is around the opening: the 2006 budget book says the jail opened in 2005, and the county sheriff page says 2006. Construction began in summer 2003 under general contractor PCSI, so the approval came no later than 2003. The PLA approval vote was taken while Commissioner Ellery was in office and before he lost re-election, which suggests the decision was made by 2002 (Michigan commissioner elections are in even years). That is an inference, so it is not recorded as a year. No exact board or bond approval was found. The 2006 and 2013 budget books show no jail debt fund. Searches for building authority bonds and millage found nothing.",
+   "auto_flags": []
+  }
+ ]
+}

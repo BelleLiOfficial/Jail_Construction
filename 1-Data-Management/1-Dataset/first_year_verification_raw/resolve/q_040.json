@@ -1,0 +1,68 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "21049",
+  "id": "556",
+  "state": "KY",
+  "county": "Clark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: Amount unknown (2015)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://winchestersun.com/?p=56996"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "4 searches. No dated fiscal court approval of a 2015 jail expansion found. Clark County Detention Center (Winchester) was built in 1992. A 2017 Winchester Sun article says Jailer Frank Doyle (in office since Jan 2015) added beds to raise capacity. This may be internal reconfiguration rather than an approved construction project. No vote, bond or financing for an expansion was found.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2015,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2: I checked the Kentucky Auditor of Public Accounts audits of the Clark County Fiscal Court for FY2013-FY2018 (e.g. https://www.auditor.ky.gov/Auditreports/Clark/2015ClarkFCaudit.pdf, 2016ClarkFCaudit.pdf, 2017ClarkFC-audit.pdf). The only jail capital item around 2015 is a jail roof replacement: 'The Clark County Fiscal Court entered into an agreement with KACoLT on August 31, 2015 to finance replacing the jail roof. The amount of the agreement was $165,000'. A $152,600 jail-fund 'Capital Projects' line was budgeted in FY2015 but not spent. The audits show no bond, lease or financing for a jail expansion and no expansion construction. Older jail debt is the 1997 refunding of the courthouse/detention center bonds, later refunded in 2009, which concerns the original facility. Vera's 2015 'Jail Expansion' may be the roof project or an internal bed increase. No formal approval of an expansion was found. 1 targeted WebSearch this pass.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "21049",
+  "county": "Clark County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable",
+   "source_mismatch"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Winchester Sun, May 18, 2017 (?p=6478): \"Since its construction in 1992, the Clark County Detention Center has served the community\" ... \"have made several improvements to the facility and its operation, including adding more beds\". The cited source ?p=56996 is \"Jailer candidates offer differing plans for detention center's future\" (Published 9:00 am Saturday, October 8, 2022) and says nothing about adding beds or expansion.",
+  "evidence_urls": [
+   "https://winchestersun.com/?p=6478",
+   "https://winchestersun.com/?p=56996"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "The cited source_url (?p=56996) is a 2022 candidate-forum article, not the 2017 article the notes describe. The bed-adding statement is in ?p=6478 (May 18, 2017), which should replace it in source_urls. That article attributes the added beds to the jailer's operational improvements since 2015, not to a fiscal-court-approved construction project. Pass 2's APA audit review (FY2013-FY2018) found only a $165K jail roof KACoLT financing in August 2015 and no expansion financing. One fresh WebSearch found nothing more. Vera's 2015 'Jail Expansion: Amount unknown' appears to be an internal bed increase or the roof project, not an approved expansion. Keep unverified and flag the entry as questionable."
+ },
+ "judge_votes": {}
+}

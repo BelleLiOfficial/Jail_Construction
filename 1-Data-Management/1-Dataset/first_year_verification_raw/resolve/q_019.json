@@ -1,0 +1,71 @@
+{
+ "why": "consistency: exact year appears to rest on a contract/bid award or bond issuance (an upper bound under the rule) \u2014 decide exact vs bounded",
+ "record": {
+  "fips": "08043",
+  "id": "157",
+  "state": "CO",
+  "county": "Fremont County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $6.6M (2004)",
+  "research_status": "corrected",
+  "approved_year": 2003,
+  "approval_event": "County issued Series 2003 certificates of participation to finance the 96-bed jail expansion (with the Judicial Center)",
+  "approval_date": "2003 (Series 2003 certificates of participation)",
+  "evidence_quote": "The certificates that were refinanced at a lower interest rate were a series of 2003 certificates ... issued to construct an expansion of the Fremont County Jail and construction of the Judicial Center.",
+  "source_urls": [
+   "https://fremontcountyco.gov/node/17802",
+   "https://fremontcountyco.gov/node/17619",
+   "https://fremontcountyco.gov/node/17370"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "An official Fremont County news post (Aug 21, 2012) dates the financing for the jail expansion to the Series 2003 COPs, and a 2010 county post confirms those COPs funded 'the 96 bed expansion of the Fremont County Jail.' The 96-bed jail was finished but unoccupied by June 2006, and inmates were to start moving in July 2007. The commissioners' resolution itself was not found. The year comes from the 2003 series name, so the approval might have come slightly earlier (late 2002) but not later than 2003. Confidence is medium because the source dates the financing, not an explicit vote.",
+  "verdict": "accept",
+  "verifier_final_year": 2003,
+  "verifier_reason": "The 2012 county post does call the financing a 'series of 2003 certificates' issued for the jail expansion and the Judicial Center. The 2010 post confirms those COPs covered 'the 96 bed expansion of the Fremont County Jail'. Approving the COP financing counts as a formal approval under the rule, and this is the same 96-bed expansion that Vera lists at $6.6M for 2004. My one search turned up no earlier formal approval, such as a 2002 resolution. The funding source was a 1981 capital sales tax that was not specific to the jail, so it does not count. Confidence is medium: the year comes from the series designation, not from a dated vote, and an approval in late 2002 cannot be ruled out. Even so, the evidence still places approval earlier than Vera's 2004.",
+  "verifier_quote": "The certificates that were refinanced at a lower interest rate were a series of 2003 certificates ... issued to construct an expansion of the Fremont County Jail and construction of the Judicial Center. | (2010 post) original financing covered a human services building, a judicial center, and \"the 96 bed expansion of the Fremont County Jail\"",
+  "verifier_sources": [
+   "https://fremontcountyco.gov/node/17802",
+   "https://fremontcountyco.gov/node/17619"
+  ],
+  "final_year": 2003,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "08043",
+  "county": "Fremont County",
+  "outcome": "ok",
+  "issue_types": [],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2003,
+  "proposed_bound": null,
+  "evidence_quote": "Aug 21, 2012 county post 'County Seeks to Save $$$ on Certificate Refinancing': \"a series of 2003 certificates issued to construct an expansion of the Fremont County Jail\" ... \"construction of the Judicial Center\" | Mar 29, 2010 post: certificates financed \"the 96 bed expansion of the Fremont County Jail\" | Jun 7, 2006 post: \"the new 96 bed county jail\" ... \"the plan targets July 1, 2007, as the date to begin moving inmates into the new jail\"",
+  "evidence_urls": [
+   "https://fremontcountyco.gov/node/17802",
+   "https://fremontcountyco.gov/node/17619",
+   "https://fremontcountyco.gov/node/17370"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "The quotes are confirmed. The 2003 COP series financed the 96-bed jail expansion, which is the same project as Vera's $6.6M 2004 entry: built by 2006 and occupied from 2007. Approving COP financing counts as a formal approval under the rule. One caveat: the year comes from the series designation, not from a dated resolution, so an authorizing action in late 2002 cannot be ruled out. Two searches found no earlier commission vote or jail-specific tax. Keep corrected 2003 at medium confidence."
+ },
+ "judge_votes": {}
+}

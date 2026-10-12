@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "48183",
+  "id": "1319",
+  "state": "TX",
+  "county": "Gregg County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006) | Jail Expansion: Amount unknown (2007)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2005,
+  "approval_event": "In 2005 the Gregg County Juvenile Board voted to close the 40-bed Marvin A. Smith Regional Juvenile Facility and hand it to the county for use by the Sheriff as a minimum-security jail. The Commissioners Court's FY2006 budget, adopted Aug 30, 2005, included funding for renovations to convert it to jail standards. The facility opened as the Marvin A. Smith (MAS) Corrections Facility in June 2006, adding 40 jail beds, which matches Vera's 2006 'Jail Expansion'.",
+  "approval_date": "",
+  "evidence_quote": "In 2005, the Juvenile Board voted to close the Juvenile Facility due to loss of grant funding and turned the facility over to the County to be used by the Sheriff's department as a minimum security jail facility. Additional funding was included for renovations that will convert the facility from juvenile justice to jail standards.",
+  "source_urls": [
+   "https://greggcounty.texas.gov/assets/main/departments/budgets/fy06budget.pdf",
+   "https://greggcounty.texas.gov/assets/main/departments/budgets/fy07budget.pdf"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Four searches (Longview News-Journal, KLTV, TDLR) found no dated commissioners court approval for the 2006 or 2007 Gregg County jail expansions. The only expansion date found is a 1982 jail expansion mentioned in an SAH Archipedia entry, which is unrelated.",
+  "verdict": "accept",
+  "verifier_final_year": 2005,
+  "verifier_reason": "I extracted both budget PDFs and confirmed the quotes. The FY05-06 Adopted Budget cover reads 'Adopted on August 30, 2005'. Its page 152 says the Juvenile Board voted in 2005 to turn the Marvin A. Smith facility over to the Sheriff as a minimum-security jail, and that the budget included renovation funding. By adopting that budget, the Commissioners Court formally approved funding for converting the facility into jail space. The FY07 budget confirms the result: the MAS Corrections Facility began operations in June 2006 and added 40 jail beds, matching Vera's 2006 'Jail Expansion, amount unknown'. Vera's 2007 entry plausibly matches the end of the MTC lease, after which the county ran the North Jail beds itself. Caveats: linking this conversion to Vera's entry rests on the matching year and bed addition, and the renovation was small ($33,086 in FY06). One search found no other 2006 Gregg jail expansion and no earlier approval.",
+  "verifier_quote": "FY05-06 Adopted Budget ... Adopted on August 30, 2005 ... In 2005, the Juvenile Board voted to close the Juvenile Facility due to loss of grant funding and turned the facility over to the County to be used by the Sheriff's department as a minimum security jail facility. Additional funding was included for renovations that will convert the facility from juvenile justice to jail standards. [FY07:] In 2006 the Marvin A. Smith Regional Juvenile Center was re-established as the Marvin A. Smith Criminal Justice Center and modified to house minimum security inmates. This facility added 40 inmate beds to the jail system.",
+  "verifier_sources": [
+   "https://greggcounty.texas.gov/assets/main/departments/budgets/fy06budget.pdf",
+   "https://greggcounty.texas.gov/assets/main/departments/budgets/fy07budget.pdf"
+  ],
+  "final_status": "corrected",
+  "final_year": 2005,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "The FY06 budget cover reads 'FY05-06 Adopted Budget Adopted on August 30, 2005'. The FY07 Adopted Budget says: 'The Marvin A. Smith (MAS) Corrections Facility began operations in June, 2006 ... The MAS center houses minimum risk offenders which adds 40 additional beds to Gregg County inventory.' It also says the MTC private jail-bed lease ends in Feb 2007 and the county will operate those beds itself, which likely matches Vera's 2007 entry. Confidence is medium because linking Vera's 'amount unknown' 2006 expansion to the MAS conversion is an inference from the matching year and bed addition. No other 2005-06 jail construction appears in the FY03-FY08 Gregg budgets.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "48183",
+  "county": "Gregg County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "FY05-06 Adopted Budget ... Adopted on August 30, 2005 ... In 2005, the Juvenile Board voted to close the Juvenile Facility due to loss of grant funding and turned the facility over to the County to be used by the Sheriff's department as a minimum security jail facility. Additional funding was included for renovations that will convert the facility from juvenile justice to jail standards. [FY07:] The Marvin A. Smith (MAS) Corrections Facility began operations in June, 2006 ... The MAS center houses minimum risk offenders which adds 40 additional beds to Gregg County inventory. ... In FY06, $33,086 was budgeted for renovations that converted the facility from juvenile justice to jail standards.",
+  "evidence_urls": [
+   "https://greggcounty.texas.gov/assets/main/departments/budgets/fy06budget.pdf",
+   "https://greggcounty.texas.gov/assets/main/departments/budgets/fy07budget.pdf"
+  ],
+  "defeat_order_note": "",
+  "rationale": "SOURCE: I extracted both PDFs. The FY06 cover reads 'Adopted on August 30, 2005', page 151 contains the coded quote verbatim, and the FY07 budget confirms the MAS facility opened in June 2006 with 40 added jail beds. AUTO-FLAGS: (1) The coded event is the Commissioners Court's adoption of the FY06 budget on Aug 30, 2005, which funded the conversion. It is a financing approval, not the June 2006 opening, so 'opened' only describes the outcome. (2) Vera's amount is 'unknown', so the project identity is uncertain. CONCERN, no change proposed: (a) linking Vera's 2006 'Jail Expansion' to this conversion rests only on the matching year and the 40-bed addition; (b) the 'project' is a juvenile building repurposed for about $33,086 in FY06, a borderline fit for a construction project, and the decision to repurpose came from the Juvenile Board (not a jail-approving governing body), with the court's role being budget adoption. Even so, 2005 is the earliest formal county action found, and no other 2005-06 jail construction appears in the budgets. One search found no other Gregg jail expansion in 2006 (a TDLR hit was an unrelated 2014 courtroom remodel). The FY07 budget suggests Vera's 2007 entry relates to the MTC lease ending in early 2007 ('upon completion of their facility'), which is later and does not affect first_year. No Defeated entries."
+ },
+ "judge_votes": {}
+}

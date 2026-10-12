@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "22005",
+  "id": "594",
+  "state": "LA",
+  "county": "Ascension Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $13.1M (2008)",
+  "research_status": "corrected",
+  "approved_year": 2007,
+  "approval_event": "Parish government approved and arranged debt financing ($11.5M) for the jail expansion",
+  "approval_date": "2007",
+  "evidence_quote": "Parish government financed its construction in 2007 and will continue to pay off that debt through 2027.",
+  "source_urls": [
+   "https://www.theadvocate.com/baton_rouge/news/communities/ascension/article_23e99d16-2317-11ea-9adf-870c3641fd18.html",
+   "https://www.theadvocate.com/baton_rouge/news/crime_police/maintaining-a-jail-not-in-ascensions-wheelhouse-heres-a-deal-to-do-it-better/article_8b7307d6-f198-11ec-afdd-dfee97f7c546.html"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The Advocate (Dec 20, 2019) says the $11.5M expansion opened in 2008 and that parish government financed it in 2007. A second Advocate piece (2022) says the parish agreed in the late 2000s to finance $11.5M in debt for the 300-bed expansion, but I could not retrieve its exact wording (HTTP 429). Vera's 2008 is the completion year. The parish council resolution itself was not located, so approval could have come before 2007.",
+  "verdict": "accept",
+  "verifier_final_year": 2007,
+  "verifier_reason": "I read the cited Advocate article (Dec 2019). It says the $11.5M expansion opened in 2008, which matches Vera's year as completion, and that parish government financed construction in 2007. Approving financing counts as a formal approval under the coding rule, and it is the same $11.5M expansion. One search turned up no council resolution from before 2007. The exact resolution date is still unconfirmed, but nothing points to an earlier approval.",
+  "verifier_quote": "A $11.5 million expansion in 2008 doubled the jail's capacity to the current level, Webre said. ... Parish government financed its construction in 2007 and will continue to pay off that debt through 2027.",
+  "verifier_sources": [
+   "https://www.theadvocate.com/baton_rouge/news/communities/ascension/article_23e99d16-2317-11ea-9adf-870c3641fd18.html"
+  ],
+  "final_year": 2007,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "22005",
+  "county": "Ascension Parish",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "A $11.5 million expansion in 2008 doubled the jail's capacity to the current level, Webre said, ... Parish government financed its construction in 2007 and will continue to pay off that debt through 2027. [Advocate 2022:] In the late 2000s, the parish agreed to finance $11.5 million in debt for a 300-bed jail expansion.",
+  "evidence_urls": [
+   "https://www.theadvocate.com/baton_rouge/news/communities/ascension/article_23e99d16-2317-11ea-9adf-870c3641fd18.html",
+   "https://www.theadvocate.com/baton_rouge/news/crime_police/maintaining-a-jail-not-in-ascensions-wheelhouse-heres-a-deal-to-do-it-better/article_8b7307d6-f198-11ec-afdd-dfee97f7c546.html",
+   "https://www.incarcerationtransparency.org/wp-content/uploads/2024/06/Ascension-Parish-Jail-Memo.pdf"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "I read the Dec 20, 2019 Advocate article (WebFetch) and the 2022 Advocate article (raw HTML); both quotes are verified. It is the same project: the $11.5M, 300-bed expansion completed in 2008, which matches Vera's 2008 Jail Expansion. The 2022 incarceration-transparency memo gives the cost as $10M, completed 2008. My concern is the strength of the date. The only dated evidence is a retrospective reporter summary that the parish 'financed its construction in 2007', with debt running to 2027, a 20-year term that points to a 2007 bond issue. That marks the financing, or more likely the debt issuance, not a documented council approval. For a 300-bed expansion completed in 2008, the council resolution approving the project and its financing may well have come in 2006 or earlier, so 2007 is closer to an upper bound than a proven first approval. Two searches found no parish council resolution, bond election or earlier date. I propose no change, since financing approval is countable and nothing earlier is documented, but confidence should stay medium-low."
+ },
+ "judge_votes": {}
+}

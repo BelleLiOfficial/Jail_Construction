@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "32033",
+  "id": "874",
+  "state": "NV",
+  "county": "White Pine County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $22.7M (2017)",
+  "pass1_notes": "Vera's 2017 'Jail Expansion' ($22.7M) likely matches the Ely justice center project. By Jan 2017 the county had asked the Legislature for $10M toward a 'courthouse/jail facility' ($25-30M). In Sept 2017 USDA Rural Development approved a $9M loan for a justice center with a 38,000 sq ft courthouse. That is a federal lender approval, not a county vote. No dated county commission vote approving the project or financing was found, and the jail component is unclear in the sources (they describe a courthouse). Groundbreaking was Sept 2019 and opening Oct 2021.",
+  "pass1_urls": [
+   "https://knpr.org/headline/2017-09/usda-approves-9m-loan-new-justice-center-white-pine-co",
+   "https://en.wikipedia.org/wiki/White_Pine_County_Courthouse"
+  ]
+ },
+ {
+  "fips": "36007",
+  "id": "905",
+  "state": "NY",
+  "county": "Broome County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $9.0M (2015)",
+  "pass1_notes": "The $6.8M project (48-bed conversion of the gym/exercise space plus a 16-bed medical unit) started construction in April 2015. Correctional News says 'One of the main challenges in the project involved convincing the county legislature to fund the project' but gives no date for that vote. A 2012 Binghamton capstone evaluated the Gym-Pod option. The legislature's approval resolution was not found and may be from 2014 or early 2015.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2015/04/29/broome-county-jail-kicks-off-68-million-upgrade/",
+   "https://broomecountyny.gov/sheriff/corrections",
+   "https://orb.binghamton.edu/mpa_capstone_archive/14"
+  ]
+ },
+ {
+  "fips": "36045",
+  "id": "915",
+  "state": "NY",
+  "county": "Jefferson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $0.0M (2015)",
+  "pass1_notes": "Three searches found no record of a 2014-2015 jail expansion vote by the Jefferson County (NY) Board of Legislators. The $0.0M project may be minor. The only related item found is the 2014 state law (Ch. 346 of 2014) that restored jail-sharing with Watertown, which is not a construction approval. Watertown Daily Times archives or the 2014-2015 legislature minutes would be the next places to check.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "36069",
+  "id": "920",
+  "state": "NY",
+  "county": "Ontario County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $50.1M (2002)",
+  "pass1_notes": "The groundbreaking was in 2002 (Sheriff Povero's remarks), and the jail opened in October 2003. A Corrections Today abstract (NCJ 236399) reportedly says the county recognized the need for a new 300-bed jail in 1997 and appointed a 5-supervisor Jail Capital Project Committee. That is a planning step, not a formal approval, and I couldn't fetch the abstract (HTTP 520). I found no dated Board of Supervisors approval or bond resolution. It is likely between 1998 and 2001 but unconfirmed.",
+  "pass1_urls": [
+   "https://correctionhistory.org/sheriffs/ontario/html/ontariojails_povero.html",
+   "https://www.ncjrs.gov/App/Publications/abstract.aspx?ID=236399"
+  ]
+ }
+]

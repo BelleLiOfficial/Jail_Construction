@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "34017",
+  "id": "889",
+  "state": "NJ",
+  "county": "Hudson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $72.3M (2005)"
+ },
+ {
+  "fips": "34029",
+  "id": "890",
+  "state": "NJ",
+  "county": "Ocean County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $89.3M (2011)"
+ },
+ {
+  "fips": "34033",
+  "id": "892",
+  "state": "NJ",
+  "county": "Salem County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2014,
+  "tooltip": "Jail Expansion: $38.4M (2014)"
+ },
+ {
+  "fips": "34039",
+  "id": "893",
+  "state": "NJ",
+  "county": "Union County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $39.3M (2008)"
+ },
+ {
+  "fips": "35001",
+  "id": "894",
+  "state": "NM",
+  "county": "Bernalillo County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $150.0M (2002) | Jail Expansion: Amount unknown (2006)"
+ }
+]

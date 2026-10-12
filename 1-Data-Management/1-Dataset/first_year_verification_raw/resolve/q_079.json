@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "39049",
+  "id": "1028",
+  "state": "OH",
+  "county": "Franklin County",
+  "first_project": "New Jail",
+  "vera_year": 2013,
+  "tooltip": "New Jail: $235.6M (2013) | New Jail: $171.5M (2022)",
+  "research_status": "confirmed",
+  "approved_year": 2013,
+  "approval_event": "Board of Commissioners approved a temporary quarter-percent sales tax increase (effective Jan 1, 2014 through 2018) to fund the new jail and morgue, September 24, 2013",
+  "approval_date": "",
+  "evidence_quote": "Franklin County Commissioners today approved a quarter percent increase in the county sales tax... to help pay for big construction projects including a new jail and morgue. (WCBE, Sept 24, 2013)",
+  "source_urls": [
+   "https://www.wcbe.org/news/2013-09-24/county-commissioners-approve-sales-tax-hike",
+   "https://www.wosu.org/news/2017-12-19/blaming-state-and-federal-cuts-franklin-county-makes-sales-tax-permanent",
+   "https://commissioners.franklincountyohio.gov/news/2014/public-safety-campus-to-be-home-of-new-jail,-morgu"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "The quote is a paraphrase built from the WCBE fetch, which gave the fragments 'a quarter percent increase in the county sales tax' and 'a new jail and morgue'; check it against the article before citing it as verbatim. The September 2013 sales-tax vote is the financing approval for the jail. The county announced the replacement-jail effort in 2013, bought the Fisher Road site in early 2014, awarded the construction-management contract in 2016, broke ground in 2017 and opened the jail in 2022. The 2022 tooltip entry is the later phase or opening, so the first project stays the same.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2013,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "39049",
+  "county": "Franklin County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "WCBE 9/24/2013: \"Franklin County Commissioners today approved a quarter percent increase in the county sales tax.\" ... \"The increase to 7.5 percent takes effect on January 1st and will expire at the end of 2018.\" ... \"help fund major building projects like a new jail and morgue\". WOSU 12/19/2017: \"In 2013, the commissioners adopted a quarter-percent sales tax to be collected for a five-year period.\" ... \"The sales tax increase allowed the county to pay cash for the first phase of a new jail\".",
+  "evidence_urls": [
+   "https://www.wcbe.org/news/2013-09-24/county-commissioners-approve-sales-tax-hike",
+   "https://www.wosu.org/news/2017-12-19/blaming-state-and-federal-cuts-franklin-county-makes-sales-tax-permanent"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The substance holds. On Sept 24, 2013 the commissioners adopted a temporary quarter-percent sales tax meant in part to fund a new jail, and WOSU confirms it paid cash for the first phase of the new jail. That is a financing approval in vera_year 2013. The tax was not dedicated only to the jail (it also covered the morgue, the budget and an economic development fund), but its jail purpose is explicit. One search found no earlier formal approval; the later milestones are the 2016 CM contract, 2017 groundbreaking and 2022 opening. The 2022 tooltip entry is a later phase or opening and does not affect first_year. The concern is documentation only: the stored evidence_quote is not verbatim. It splices two passages and replaces 'help fund major building projects like a new jail and morgue' with 'to help pay for big construction projects including a new jail and morgue'. Replace it with the verbatim text above. No year or status change."
+ },
+ "judge_votes": {}
+}

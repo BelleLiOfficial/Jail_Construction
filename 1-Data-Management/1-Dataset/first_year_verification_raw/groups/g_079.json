@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "53009",
+  "id": "1435",
+  "state": "WA",
+  "county": "Clallam County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $5.0M (2007)"
+ },
+ {
+  "fips": "53015",
+  "id": "1438",
+  "state": "WA",
+  "county": "Cowlitz County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $20.2M (2005)"
+ },
+ {
+  "fips": "53021",
+  "id": "1439",
+  "state": "WA",
+  "county": "Franklin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2014,
+  "tooltip": "Jail Expansion: $26.5M (2014)"
+ },
+ {
+  "fips": "53033",
+  "id": "1443",
+  "state": "WA",
+  "county": "King County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $293.3M (2020)"
+ },
+ {
+  "fips": "53035",
+  "id": "1444",
+  "state": "WA",
+  "county": "Kitsap County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $49.4M (2003)"
+ }
+]

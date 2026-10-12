@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "39151",
+  "id": "1058",
+  "state": "OH",
+  "county": "Stark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $26.5M (2006) | Jail Expansion: $57.6M (2021)",
+  "pass1_notes": "No source found for the $26.5M expansion around 2006 or its approval. The sources found cover only the 2011 half-percent sales tax, which reopened closed sections of the jail and is operations rather than construction, and the 2025 addition, which is the later project. Four searches used.",
+  "pass1_urls": [
+   "https://www.corrections1.com/jail-management/articles/ohio-sheriff-opens-50-more-beds-at-jail-w7Ckyy9A2rq7Kvma/"
+  ]
+ },
+ {
+  "fips": "39165",
+  "id": "1059",
+  "state": "OH",
+  "county": "Warren County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $0.0M (2011) | New Jail: $65.4M (2021)",
+  "pass1_notes": "Vera's $0.0M 2011 'expansion' is probably the state allowing double-bunking. Dayton Daily News dates that to 2010 in one report and 2011 in another, and says the county did it 'rather than expand'. Double-bunking was a state permission with no construction, not a county approval to build. A May 29, 2007 article (police1) reports that commissioners and Sheriff Ariss 'reached an agreement in April to spend $6 million to increase the number of jail beds' with 'a 96-bed pod'. No source shows that pod was built or that it is the same project as the 2011 entry, so it is not coded. If it is the same project, approval would be 2007.",
+  "pass1_urls": [
+   "https://www.police1.com//corrections/articles/crowded-ohio-jail-turns-prisoners-away-Ku3CNUYvPraWVVns",
+   "https://www.daytondailynews.com/news/local/new-warren-county-jail-could-cost-million/IpAHxmOSfngdabFoexSKiO"
+  ]
+ },
+ {
+  "fips": "39173",
+  "id": "1062",
+  "state": "OH",
+  "county": "Wood County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: Amount unknown (2015) | Jail Expansion: $35.1M (2020)",
+  "pass1_notes": "The 2015 project is a 60-bed minimum-security dorm plus renovations, bringing capacity to 224. A BG Independent article dated Sept 21, 2016 says the sheriff made his request 'about five years ago' and 'the commissioners approved the part of the expansion allowing more beds at the facility'. That implies approval around 2011, but the article gives no explicit year, so it is not coded. Another source says the sheriff's first push came in 2005, for a $25M plan that was not adopted. The 2020/2021 entry ($35.1M) is a later project, approved in about 2020-2021.",
+  "pass1_urls": [
+   "https://bgindependentmedia.org/?p=6174",
+   "https://bgindependentmedia.org/county-jail-expansion-plan-locked-in-at-17-6-million/"
+  ]
+ },
+ {
+  "fips": "40005",
+  "id": "1064",
+  "state": "OK",
+  "county": "Atoka County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $3.1M (2006)",
+  "pass1_notes": "No source found on approval of the $3.1M new jail or any jail sales tax or bond election from the 2000s. The 2013 half-cent sales tax for sheriff and jail operations comes after the Vera year and is unrelated to construction. The State Auditor (SAI) audit PDFs and the OSU county sales-tax reports returned errors or 403 responses, so they could not be checked.",
+  "pass1_urls": []
+ }
+]

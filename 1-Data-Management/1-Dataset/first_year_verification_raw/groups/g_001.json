@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "12105",
+  "id": "212",
+  "state": "FL",
+  "county": "Polk County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $104.6M (2011)"
+ },
+ {
+  "fips": "12111",
+  "id": "214",
+  "state": "FL",
+  "county": "St. Lucie County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $32.1M (2005)"
+ },
+ {
+  "fips": "12113",
+  "id": "215",
+  "state": "FL",
+  "county": "Santa Rosa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $0.0M (2018)"
+ },
+ {
+  "fips": "12115",
+  "id": "216",
+  "state": "FL",
+  "county": "Sarasota County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $34.9M (2002) | Defeated New Jail: $148.6M (2008)"
+ },
+ {
+  "fips": "12117",
+  "id": "217",
+  "state": "FL",
+  "county": "Seminole County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $47.5M (2010)"
+ }
+]

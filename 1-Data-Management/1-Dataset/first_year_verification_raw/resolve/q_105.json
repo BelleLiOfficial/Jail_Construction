@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "55063",
+  "id": "1477",
+  "state": "WI",
+  "county": "La Crosse County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $43.2M (2010)",
+  "research_status": "corrected",
+  "approved_year": 2008,
+  "approval_event": "La Crosse County Board approved the $29.5M Law Enforcement Center jail expansion (108 more beds), including a $10M state loan for initial construction costs",
+  "approval_date": "2008",
+  "evidence_quote": "When the County Board approved the project last year ... supervisors agreed to a $10 million state loan to cover initial construction costs at the Law Enforcement Center. (Daily Reporter, January 12, 2009)",
+  "source_urls": [
+   "https://dailyreporter.com/?p=7309",
+   "https://dailyreporter.com/?p=9453"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "A Daily Reporter article from Jan 12, 2009 says the board approved the project 'last year' (2008). An Aug 28, 2008 Daily Reporter bid notice shows sub-trade bidding in Sept 2008, and construction ran 2009-2010. The tooltip lists $43.2M, while the press cites a $29.5M budget. The project had been discussed since about 2006, when the first estimate was about $48M. An earlier formal approval in 2007 can't be ruled out because the 2007 board minutes weren't checked.",
+  "verdict": "revise",
+  "verifier_final_year": 2007,
+  "verifier_reason": "The project and its scope check out: the $29.5M LEC/jail expansion adding 108 beds. But a Daily Reporter article dated August 27, 2008 says the board approved the $29.5M project 'in October', which can only be October 2007. The January 12, 2009 article's 'last year' wording most likely refers to the 2008 state-loan financing step. A WEAU item says the county borrowed $10M from the State Trust Fund in November. The 2006 ~$48M estimate was only an estimate. I found no formal approval earlier than October 2007.",
+  "verifier_quote": "The County Board approved the $29.5 million project in October. (Daily Reporter, 'La Crosse project hopes to draw get-out-of-jail-on-budget card', August 27, 2008); Initial estimates for expansion in 2006 came in around $48 million",
+  "verifier_sources": [
+   "https://dailyreporter.com/?p=9444",
+   "https://dailyreporter.com/?p=7309",
+   "https://dailyreporter.com/?p=7365"
+  ],
+  "final_year": 2007,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "55063",
+  "county": "La Crosse County",
+  "outcome": "concern",
+  "issue_types": [
+   "date_error",
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "The County Board approved the $29.5 million project in October. ... Initial estimates for expansion in 2006 came in around $48 million ... reducing the number of additional beds from 500 to 108. (Daily Reporter, August 27, 2008); When the County Board approved the project last year, supervisors agreed to a $10 million state loan to cover initial construction costs at the Law Enforcement Center. (Daily Reporter, January 12, 2009)",
+  "evidence_urls": [
+   "https://dailyreporter.com/?p=9444",
+   "https://dailyreporter.com/?p=7309",
+   "https://dailyreporter.com/?p=7365",
+   "https://dailyreporter.com/?p=9453"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "Auto-flags addressed: the record is internally inconsistent. final_year is 2007, but evidence_quote, approval_event and approval_date all still describe the 2008 approval ('last year' in a Jan 2009 article). The 2007 year rests on the verifier's inference from the Aug 27, 2008 Daily Reporter article, which I confirmed says the board 'approved the $29.5 million project in October'. Written in August 2008, that most naturally means October 2007. The Jan 12 and Jan 19, 2009 articles, also read, say the approval came 'last year' (2008), along with the $10M state loan. The two secondary sources conflict, and the board minutes are not available: the lacrossecounty.org resolution pages return 403. My two searches found no confirmation of an October 2007 vote. Under the earliest-approval rule 2007 is the better reading, and I do not propose changing the year. But the evidence fields should be replaced with the Aug 27, 2008 quote, and the year should be treated as 2007 or 2008 with moderate confidence. The 2006 $48M figure was only an estimate, not an approval. It is the same project as Vera's (the LEC jail expansion, construction 2009-2010, Vera 2010), though Vera says $43.2M against the $29.5M budget."
+ },
+ "judge_votes": {}
+}

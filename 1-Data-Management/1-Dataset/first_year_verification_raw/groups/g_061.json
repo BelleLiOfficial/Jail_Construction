@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "40141",
+  "id": "1098",
+  "state": "OK",
+  "county": "Tillman County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002)"
+ },
+ {
+  "fips": "40143",
+  "id": "1099",
+  "state": "OK",
+  "county": "Tulsa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2014,
+  "tooltip": "Jail Expansion: $12.3M (2014)"
+ },
+ {
+  "fips": "40147",
+  "id": "1100",
+  "state": "OK",
+  "county": "Washington County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $22.9M (2010)"
+ },
+ {
+  "fips": "40153",
+  "id": "1101",
+  "state": "OK",
+  "county": "Woodward County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $12.3M (2011)"
+ },
+ {
+  "fips": "41005",
+  "id": "1103",
+  "state": "OR",
+  "county": "Clackamas County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002)"
+ }
+]

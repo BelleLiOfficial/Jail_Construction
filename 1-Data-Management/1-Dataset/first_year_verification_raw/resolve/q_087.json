@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "45073",
+  "id": "1157",
+  "state": "SC",
+  "county": "Oconee County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $21.2M (2015)",
+  "research_status": "corrected",
+  "approved_year": 2011,
+  "approval_event": "Oconee County Council awarded the design contract and construction-manager-at-risk contract for a new $17M, 192-bed Detention Center in Walhalla. The project was funded by a $17M bond issue. After a 2011 zoning denial the site moved, and in Dec 2013 council approved a re-scoped 200-bed schematic design. Same facility, opened 2015.",
+  "approval_date": "2011 (reported April 5, 2011)",
+  "evidence_quote": "The of Oconee County Council awarded a design contract and construction management-at-risk contract for a new $17 million Detention Center in Walhalla (Correctional News, April 5, 2011)",
+  "source_urls": [
+   "https://correctionalnews.com/2011/04/05/sc-county-awards-project-contracts/",
+   "https://wgog.com/?p=19571",
+   "https://wgog.com/?p=9398"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The 2011 version was re-sited and re-scoped. WGOG (Dec 18, 2013) says 'County Council approved a schematic design for a jail to hold 200 inmates' and that about $15.8M remained 'from a $17 million bond issue', so the funding came from the original approval. RFQs 10-13/10-14 for detention center design and CM services were due Nov 3, 2010, so the council may have authorized the project or bond in 2010. I found no dated source for that. Vera's 2015 is the completion/opening year.",
+  "verdict": "accept",
+  "verifier_final_year": 2011,
+  "verifier_reason": "I confirmed in Correctional News (Apr 5, 2011) that Oconee County Council awarded the design and CM-at-risk contracts for a $17M, 192-bed detention center in Walhalla. That is formal council action committing to this specific project. WGOG (Dec 2013) ties the opened facility to the same $17M bond: it was re-sited and re-scoped to 200 beds, and $15.8M of the $17M bond remained. So it is the same project Vera lists for 2015, which was the completion year. The RFQs due Nov 2010 hint that council authorized the project or bond in 2010, but I found no dated council vote or bond approval earlier than 2011.",
+  "verifier_quote": "The of Oconee County Council awarded a design contract and construction management-at-risk contract for a new $17 million Detention Center in Walhalla. (WGOG Dec 2013: 'about $15.8 million remains from a $17 million bond issue')",
+  "verifier_sources": [
+   "https://correctionalnews.com/2011/04/05/sc-county-awards-project-contracts/",
+   "https://wgog.com/?p=19571"
+  ],
+  "final_year": 2011,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "45073",
+  "county": "Oconee County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Correctional News (Apr 5, 2011): \"WALHALLA, S.C. \u2014 The of Oconee County Council awarded a design contract\" ... \"construction management-at-risk contract for a new $17 million Detention Center in Walhalla.\" ... \"The 64,000-square-foot, 192-bed facility\". WGOG (Dec 18, 2013): County Administrator Scott Moulder said about $15.8 million remains from a $17 million bond issue.",
+  "evidence_urls": [
+   "https://correctionalnews.com/2011/04/05/sc-county-awards-project-contracts/",
+   "https://wgog.com/?p=19571",
+   "https://wgog.com/?p=9398",
+   "https://wgog.com/?p=46545"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The quote and the 2011 date check out: Correctional News, Apr 5, 2011, reports the council awarding design and CM-at-risk contracts for a $17M, 192-bed detention center. The project link also holds. WGOG (Dec 2013) shows the opened jail was re-sited and re-scoped (200 beds) but paid for from the same $17M bond, so it is the facility Vera lists for 2015. The concern is the rule. The coded event is a contract award, not a vote approving the project or its financing, and the rule excludes design contracts. The CM-at-risk award and the fixed $17M budget make it more than an architect hire, and it is at least a valid upper bound (a construction-phase contract award). But the actual approval was probably the $17M bond ordinance or an earlier council authorization, and RFQs 10-13/10-14 were due Nov 3, 2010. That points to 2010 or early 2011, so 2011 may be one year late. Two searches (a 2010 jail bond; a GO bond ordinance with third reading) found no dated bond vote. WGOG ?p=46545 (2016 $16M bond) is unrelated to the jail. I would keep 2011 as the best available year, flagged as possibly late by about 1 year. Moving it to bounded (upper bound 2011) would put first_year back to Vera's 2015, which is clearly further from the truth."
+ },
+ "judge_votes": {}
+}

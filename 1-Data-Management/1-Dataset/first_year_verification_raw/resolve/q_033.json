@@ -1,0 +1,77 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "17197",
+  "id": "383",
+  "state": "IL",
+  "county": "Will County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $102.4M (2009)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.harbour-cm.com/work/will-county-adult-detention-facility/",
+   "https://willcosheriff.org/corrections/adult-detention-facility",
+   "https://willcounty.gov/will-county-refinances-bonds-to-save-taxpayers-20-million"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Target is the roughly $70M expansion of the Adult Detention Facility (160,000 SF addition, capacity raised from about 322 to over 1,000). Harbour Contractors gives 'Start Date: 2005' and 'Completion Date: Spring 2009', and the sheriff says it was completed in May 2009. So Vera's 2009 is the completion year, and the approval was presumably in 2005 or earlier. No dated Will County Board approval or bond authorization was found (4 searches). Construction began by 2005, so a correction to 2005 or earlier is likely, but it could not be documented.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "Start Date: 2005 ... Completion Date: Spring 2009 ... $58.6M | has completed a $70 million dollar expansion of the facility in May of 2009. The original 156,000 square foot building was expanded to 318,000 square feet, adding 10 new housing units ... increasing capacity of the jail from 322 inmates to over 1000 inmates.",
+  "verifier_sources": [
+   "https://www.harbour-cm.com/work/will-county-adult-detention-facility/",
+   "https://willcosheriff.org/corrections/adult-detention-facility"
+  ],
+  "final_status": "bounded",
+  "final_year": 2009,
+  "pass_": 2,
+  "upper_bound": 2005,
+  "bound_event": "Construction of the $58.6M Adult Detention Facility expansion began in 2005 (construction manager Harbour Contractors), so approval came by 2005",
+  "bound_quote": "Start Date: 2005 ... Completion Date: Spring 2009",
+  "bound_urls": [
+   "https://www.harbour-cm.com/work/will-county-adult-detention-facility/",
+   "https://www.hrgreen.com/projects/will-county-adult-detention-facility/",
+   "https://willcosheriff.org/corrections/adult-detention-facility"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "Verified on the Harbour Contractors page: 'Start Date: 2005', 'Completion Date: Spring 2009', $58.6M, and a 160,000 SF addition with new general population pods. The sheriff's page confirms a $70M expansion completed in May 2009, from 156,000 to 318,000 SF and from 322 to over 1,000 inmates. This is the same project as Vera's 'Jail Expansion $102.4M (2009)'; the cost difference is probably a matter of what is counted. The engagement of a construction manager or start of construction in 2005 means the project was approved by 2005. Harbour's 'start date' may mark the CM contract rather than physical groundbreaking, but either one is a valid upper bound. The refinancing press release returns 404, and one search found no dated 2003-2004 board or bond vote.",
+  "notes_pass2": "Target is the 600-bed addition to the Adult Detention Facility in Joliet (Harbour lists $58.6M; Vera lists $102.4M). Vera's 2009 is the completion year. A county press release says the refinanced GO bonds were used to finish the Adult Detention Facility, but the live page (willcounty.gov) did not return the article text, so the bond issue year was not obtained. Pass 2 searches for 2003-2005 county board votes or Series 2004/2005 bonds found nothing dated. The exact approval year is likely 2003-2005 but is not documented.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "17197",
+  "county": "Will County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Start date: 2005 ... Completion date: Spring 2009 ... $58.6M ... Harbour began working with the architects during the design phase to accelerate the schedule ... The work for this municipal construction project took place in several phases over three years ... Upon completing the 160,000 SF addition, the Will County ADF increased capacity from 330 inmates || (Sheriff) has completed a $70 million dollar expansion of the facility in May of 2009 ... increasing capacity of the jail from 322 inmates to over 1000 inmates",
+  "evidence_urls": [
+   "https://www.harbour-cm.com/work/will-county-adult-detention-facility/",
+   "https://willcosheriff.org/corrections/adult-detention-facility",
+   "https://www.hrgreen.com/projects/will-county-adult-detention-facility/"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "I re-read the Harbour CM page ('Start date: 2005', 'Completion date: Spring 2009', $58.6M, 160,000 SF addition) and the sheriff's page ($70M expansion completed May 2009). It is the same project as Vera's 2009 'Jail Expansion'; 2009 is the completion year. Concern: the 2005 bound rests only on a contractor's 'Start date'. The same page says Harbour 'began working with the architects during the design phase' and that construction ran 'in several phases over three years' to Spring 2009, which implies physical work started about 2006. The 2005 date therefore probably marks Harbour's pre-construction engagement, not construction under way or a bond issue. Hiring a CM for a defined 160,000 SF addition strongly implies the board had committed to the project, but under the rule a design-phase engagement alone is not a formal approval. So the 2005 bound is plausible but not firmly proven, and a strictly documented bound might be 2006. No dated source shows the 2006 start, so I propose no change. The HR Green page has no dates. The county bond press releases (willcounty.gov) return 404. Two searches found no dated board vote or bond series."
+ },
+ "judge_votes": {}
+}

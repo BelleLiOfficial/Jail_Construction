@@ -1,0 +1,50 @@
+[
+ {
+  "fips": "18081",
+  "id": "418",
+  "state": "IN",
+  "county": "Johnson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $15.0M (2002) | Defeated Jail Expansion: $33.1M (2010) | Jail Expansion: Amount unknown (2012) | Jail Expansion: $28.3M (2019)",
+  "pass1_notes": "The target is the roughly $10M expansion and renovation that followed the 1997 overcrowding class action, which raised capacity from 104 to 317. A March 24, 2001 Indianapolis Star article (via police1) says 'A new wing is in use, but the renovated area isn't open yet.' That puts approval before 2001, probably around 1998-1999, so Vera's 2002 most likely reflects completion. I found no dated approval vote or bond resolution, and Daily Journal archive pages returned 403. Later projects (2010 defeated, 2012, 2019) are later and do not affect first_project.",
+  "pass1_urls": [
+   "https://www.police1.com/archive/articles/attorneys-for-inmates-push-for-more-jailers-ind-04fWcSS4O9AwnhEy/"
+  ]
+ },
+ {
+  "fips": "18083",
+  "id": "419",
+  "state": "IN",
+  "county": "Knox County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $17.5M (2003) | Jail Expansion (Pending): $38.6M (2022)",
+  "pass1_notes": "WTHI reports say the current Knox County Jail (Vincennes) was built in 2008. I found no dated council or commissioner approval or bond vote for the new jail around 2002-2006. The 2022 expansion (council approved a $36M project, income tax passed in 2019) is a later project.",
+  "pass1_urls": [
+   "https://www.wthitv.com/news/jail-expansion-moves-forward-in-knox-county/article_341e3806-c1c4-11ec-ae73-03065298269c.html"
+  ]
+ },
+ {
+  "fips": "18091",
+  "id": "422",
+  "state": "IN",
+  "county": "LaPorte County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $36.6M (2002)",
+  "pass1_notes": "Three searches found no dated source for approval of the $36.6M LaPorte County jail expansion. Results were only later council minutes and agendas (2011-2026). The Herald-Argus, NWI Times, and pre-2004 county minutes were not reachable through search.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "18093",
+  "id": "423",
+  "state": "IN",
+  "county": "Lawrence County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: Amount unknown (2016) | New Jail (Pending): Amount unknown (2021)",
+  "pass1_notes": "Searches returned only other Lawrence Counties (OH, MO, AR, SD). I found no dated source for the 2016 expansion of the Lawrence County Security Center in Bedford, IN.",
+  "pass1_urls": []
+ }
+]

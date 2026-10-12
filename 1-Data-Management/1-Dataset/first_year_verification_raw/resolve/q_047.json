@@ -1,0 +1,81 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "24015",
+  "id": "631",
+  "state": "MD",
+  "county": "Cecil County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $42.4M (2012)",
+  "research_status": "corrected",
+  "approved_year": 2007,
+  "approval_event": "Jail Renovation listed among Cecil County Approved Capital Improvement Projects for Fiscal 2008 ($2.0M) and financed via public facilities bond authorization (HB 915, Ch. 633 of 2007) requested by the County Commissioners",
+  "approval_date": "2007 (FY2008 approved CIP; state bond authorization Ch. 633 signed May 17, 2007)",
+  "evidence_quote": "Cecil County Approved Capital Improvement Projects Fiscal 2008 ... Jail Renovation 2,000,000",
+  "source_urls": [
+   "https://mgaleg.maryland.gov/2007RS/fnotes/bil_0005/hb0915.pdf",
+   "https://mgaleg.maryland.gov/2007RS/billfile/hb0915.htm",
+   "https://mgaleg.maryland.gov/2008rs/fnotes/bil_0009/sb0539.pdf",
+   "https://mgaleg.maryland.gov/2009rs/fnotes/bil_0004/sb0484.pdf",
+   "https://www.cecilcountymd.gov/484"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Vera 2012 matches completion: county site says 'Renovation and expansion were completed in November 2012.' The 'Jail Renovation' line is in the county's approved CIP and in its state-authorized public facilities bond requests every year: FY2008 $2.0M (HB 915, Ch. 633 of 2007, signed May 17, 2007), FY2008 bond request $3.68M (2008 SB 539), calendar 2009 $5.55M (2009 SB 484) and calendar 2010 $4.7M (2010 HB 307). The 2006 bond list (Ch. 193) has no jail line, only a $350K Sheriff line. I am assuming the 2007 line funded the same renovation/expansion project (132 new beds, 204 renovated) that was completed in 2012. That link is inferred from the continuous funding line, not stated explicitly, so confidence is medium.",
+  "verdict": "accept",
+  "verifier_final_year": 2007,
+  "verifier_reason": "I read the HB 915 (2007 session) fiscal note myself. It says the bill authorizes the Cecil County Commissioners to issue up to $31.4M in GO bonds for projects in 'Cecil County Approved Capital Improvement Projects Fiscal 2008', and that list includes 'Jail Renovation 2,000,000'. That is a formal financing approval: a county-approved CIP line plus a state-enabled bond authorization. The same 'Jail Renovation' line continues in the 2008 SB 539 fiscal note (Fiscal 2008 Bond Request, $3,681,245) and the 2009 SB 484 fiscal note (Calendar 2009, $5,549,000), which fits a multi-year renovation and expansion. The county site says 'Renovation and expansion were completed in November 2012', and that matches Vera's 2012 Jail Expansion ($42.4M), so Vera's year is the completion year. Caveat: no source explicitly ties the 2007 $2M line to the $42.4M expansion. The link is inferred from the continuous funding line. Two searches found no commissioner minutes and no earlier approval. Confidence is medium.",
+  "verifier_quote": "This bill authorizes the Cecil County Commissioners to issue up to $31,405,000 in general obligation bonds ... Cecil County Approved Capital Improvement Projects Fiscal 2008 ... Jail Renovation 2,000,000",
+  "verifier_sources": [
+   "https://mgaleg.maryland.gov/2007RS/fnotes/bil_0005/hb0915.pdf",
+   "https://mgaleg.maryland.gov/2008rs/fnotes/bil_0009/sb0539.pdf",
+   "https://mgaleg.maryland.gov/2009rs/fnotes/bil_0004/sb0484.pdf",
+   "https://www.cecilcountymd.gov/484"
+  ],
+  "final_year": 2007,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "24015",
+  "county": "Cecil County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "This bill authorizes the Cecil County Commissioners to issue up to $31,405,000 in general obligation bonds for the construction or improvement of public facilities projects ... Cecil County Approved Capital Improvement Projects Fiscal 2008 ... Jail Renovation 2,000,000 ... Fiscal Note History: First Reader - February 16, 2007. [County site:] Renovation and expansion were completed in November 2012. The facility was expanded to 168 male and 32 female beds.",
+  "evidence_urls": [
+   "https://mgaleg.maryland.gov/2007RS/fnotes/bil_0005/hb0915.pdf",
+   "https://mgaleg.maryland.gov/2006rs/fnotes/bil_0005/sb0515.pdf",
+   "https://mgaleg.maryland.gov/2008rs/fnotes/bil_0009/sb0539.pdf",
+   "https://mgaleg.maryland.gov/2009rs/fnotes/bil_0004/sb0484.pdf",
+   "https://mgaleg.maryland.gov/2010rs/fnotes/bil_0007/hb0307.pdf",
+   "https://www.cecilcountymd.gov/484",
+   "https://wgtomko.com/?p=160"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "I read the HB 915 (2007) fiscal note text, and the quote is verbatim. 'Jail Renovation' recurs in later bond requests: $3,681,245 in 2008 SB 539, $5,549,000 in 2009 SB 484, and $4,703,000 in 2010 HB 307, all read. The county page confirms completion in November 2012, matching Vera's 2012 completion year. A contractor page (read) describes '132 new beds, 204 renovated beds', so this is the renovation/expansion. The 2006 SB 515 fiscal note (Ch. 193, read) has no jail line, only 'Cecil County Sheriff 350,000', which supports no earlier approval through that channel. Two concerns, no change proposed. (1) The Feb 16, 2007 fiscal note already calls the FY2008 CIP 'Approved', so the commissioners' CIP approval and bond request for the jail line predates the note and could have been in late 2006, not 2007. The enacted delegation bill (Ch. 633, 2007) is clearly 2007. (2) The $2M FY2008 line may have been design-only funding. Its link to the $42.4M expansion is inferred from the continuous funding line, and Vera's $42.4M also exceeds the ~$16M sum of the county bond lines; a search snippet, which I could not read directly (HTTP 429), cites $27.8M. Coding 2007 is defensible at medium confidence, but a 2006 commissioners' approval cannot be ruled out."
+ },
+ "judge_votes": {}
+}

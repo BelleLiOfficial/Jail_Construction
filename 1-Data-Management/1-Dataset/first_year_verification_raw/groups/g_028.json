@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "26093",
+  "id": "675",
+  "state": "MI",
+  "county": "Livingston County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003) | Jail Expansion: $22.1M (2015)"
+ },
+ {
+  "fips": "26099",
+  "id": "677",
+  "state": "MI",
+  "county": "Macomb County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $276.3M (2020)"
+ },
+ {
+  "fips": "26121",
+  "id": "681",
+  "state": "MI",
+  "county": "Muskegon County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $59.6M (2015)"
+ },
+ {
+  "fips": "26139",
+  "id": "686",
+  "state": "MI",
+  "county": "Ottawa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $11.5M (2004)"
+ },
+ {
+  "fips": "26145",
+  "id": "687",
+  "state": "MI",
+  "county": "Saginaw County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $44.7M (2018)"
+ }
+]

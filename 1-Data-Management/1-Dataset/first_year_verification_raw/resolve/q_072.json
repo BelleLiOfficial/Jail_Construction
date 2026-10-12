@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "34039",
+  "id": "893",
+  "state": "NJ",
+  "county": "Union County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $39.3M (2008)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.jingoli.com/?p=1902",
+   "https://ucnj.org/press-releases/public-info/2019/03/01/union-county-officially-closes-juvenile-detention-center-saving-24-6-million-over-next-three-years/"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "I found no Union County NJ adult jail project dated around 2008. The adult jail in Elizabeth was built in the late 1980s and early 1990s. The only matching 2008 facility is the Union County Juvenile Detention Facility in Linden (owner: County of Union / UCIA). Jingoli says it 'was completed in April of 2008', and it opened in March 2008 with 76 beds. Vera's 'New Jail' entry may be this juvenile facility, which would be a possible data issue. I found no dated approval for it. Search results for a 2026 Union County jail bond referendum concern Union County, North Carolina, which is unrelated.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "Owner: Union County Improvement Authority ... Start Date: January 2006 ... Completion Date: April 2008 ... Construction Budget: $26.9 million",
+  "verifier_sources": [
+   "https://correctionalnews.com/2008/04/22/facility-the-month-mayjune-08-sanctuary-new-jersey-countys-model-juvenile-facili/",
+   "https://www.jingoli.com/?p=1902"
+  ],
+  "final_status": "bounded",
+  "final_year": 2008,
+  "pass_": 2,
+  "upper_bound": 2006,
+  "bound_event": "Construction of the new Union County Juvenile Detention Facility in Linden (owner County of Union/UCIA) started January 2006, so the project must have been approved and funded by then.",
+  "bound_quote": "Start Date: January 2006",
+  "bound_urls": [
+   "https://correctionalnews.com/2008/04/22/facility-the-month-mayjune-08-sanctuary-new-jersey-countys-model-juvenile-facili/",
+   "https://ucnj.org/press-releases/public-info/2019/03/01/union-county-officially-closes-juvenile-detention-center-saving-24-6-million-over-next-three-years/"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I confirmed the Correctional News project data: Owner 'Union County Improvement Authority', Start Date 'January 2006', Completion 'April 2008', construction budget $26.9M, about $37M total, 80 beds. A construction start is a valid upper bound, because approval and financing must come before it. The scope roughly matches Vera's 'New Jail: $39.3M (2008)': about $37M total and finished in 2008. However, this is a juvenile detention facility, not an adult jail, so the project match is plausible but uncertain and may be a Vera data issue. Two searches found no earlier dated freeholder or UCIA approval and no 2007-08 adult jail project in Union County NJ. The article mentions no approval or bond action.",
+  "notes_pass2": "Vera's 2008 'New Jail' ($39.3M) almost certainly refers to the 76-bed Union County Juvenile Detention Facility in Linden. Correctional News gives a construction budget of $26.9M, about $37M total with site and furnishings, start January 2006 and completion April 2008. A county press release mentions a '24 month construction period' before the March 2008 opening. No adult jail project in Union County NJ was found for this period, so this may be a Vera data issue (juvenile facility, not an adult jail). I found no exact freeholder or UCIA approval year. The online county ordinance archive starts only in 2009, and 2004-2006 bond ordinances (601-2004, 616-2005, 632-2006) exist but their purposes are not shown.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "34039",
+  "county": "Union County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Correctional News project data: Owner/Operator \"Union County Improvement Authority\"; Start Date: \"January 2006\"; Completion Date: \"April 2008\"; Construction Budget: \"$26.9 million\"; \"Site acquisition, planning and development, and fixtures and furnishings increased costs to approximately $37 million.\"; \"provides 76 beds residential and 4 intake beds\". Jingoli: Owner \"County of Union / U.C.I.A.\"; \"The project was completed in April of 2008.\"",
+  "evidence_urls": [
+   "https://correctionalnews.com/2008/04/22/facility-the-month-mayjune-08-sanctuary-new-jersey-countys-model-juvenile-facili/",
+   "https://www.jingoli.com/?p=1902",
+   "https://ucnj.org/departments/clerk-of-the-board/ordinances/2010-2/"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip.",
+  "rationale": "Both sources confirm the bound data: construction started January 2006 and was completed April 2008, with a total of about $37M. A construction start is a valid upper bound, so 2006 holds. The main concern is project identity. The only 2008 Union County NJ facility of matching cost (about $37M vs. Vera's $39.3M) is the 76+4-bed Juvenile Detention Facility in Linden, not an adult jail, so Vera's 'New Jail' entry may be mis-typed or a juvenile facility. The county ordinance index shows bond ordinances 601-2004 (adopted Aug 19, 2004), 616-2005 (Aug 18, 2005) and 632-2006 (Aug 17, 2006), but their purposes are not shown. If 601-2004 or 616-2005 funded the JDC, the bound could fall to 2004 or 2005, but I could not verify that. One WebSearch on UCIA bonds for the juvenile center found no dated approval. The 2006 bound stands."
+ },
+ "judge_votes": {}
+}

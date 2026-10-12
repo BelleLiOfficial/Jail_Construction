@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "16069",
+  "id": "345",
+  "state": "ID",
+  "county": "Nez Perce County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $30.6M (2008) | New Jail (Pending): $3.5M (2021)"
+ },
+ {
+  "fips": "16083",
+  "id": "348",
+  "state": "ID",
+  "county": "Twin Falls County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $2.5M (2019)"
+ },
+ {
+  "fips": "17001",
+  "id": "349",
+  "state": "IL",
+  "county": "Adams County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $41.7M (2017)"
+ },
+ {
+  "fips": "17007",
+  "id": "350",
+  "state": "IL",
+  "county": "Boone County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003)"
+ },
+ {
+  "fips": "17019",
+  "id": "352",
+  "state": "IL",
+  "county": "Champaign County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Defeated Jail Expansion: $41.8M (2016) | Jail Expansion: $21.4M (2022)"
+ }
+]

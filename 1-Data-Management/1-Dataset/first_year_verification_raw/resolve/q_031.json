@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "17093",
+  "id": "363",
+  "state": "IL",
+  "county": "Kendall County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.kendallcountyil.gov/offices/sheriff/corrections"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "The Sheriff's Office says the Yorkville jail (1102 Cornell Lane) 'originally opened in 1992 with a capacity of 60 beds' and that 'renovations completed in 2000 and 2005 expanded its capacity.' That text came from the search-result summary because the page returned 403 when fetched. So 2005 looks like the completion year of the expansion. No board approval date was found. Results for Kendall County, TX are unrelated.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "He also was instrumental in overseeing the completion of a 121 bed expansion of the Kendall County Jail in 2003-2004.",
+  "verifier_sources": [
+   "https://shawlocal.com/kendall-county-now/2024/08/07/kendall-county-public-safety-center-renamed-in-honor-of-former-sheriff",
+   "https://www.kendallcountyil.gov/offices/sheriff/corrections"
+  ],
+  "final_status": "bounded",
+  "final_year": 2005,
+  "pass_": 2,
+  "upper_bound": 2004,
+  "bound_event": "The 121-bed jail expansion was completed in 2003-2004, so the county must have approved it by 2004 at the latest. Work in 2003 suggests approval by 2003.",
+  "bound_quote": "He also was instrumental in overseeing the completion of a 121 bed expansion of the Kendall County Jail in 2003-2004.",
+  "bound_urls": [
+   "https://shawlocal.com/kendall-county-now/2024/08/07/kendall-county-public-safety-center-renamed-in-honor-of-former-sheriff"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I fetched the Shaw Local article (Aug 7, 2024) and it contains the quote exactly. A 121-bed jail expansion completed in 2003-2004 means formal approval and funding happened no later than 2004, so 2004 is a valid, conservative upper bound. Vera's tooltip ('Jail Expansion: Amount unknown (2005)') gives no scope. The sheriff's page says renovations were 'completed in 2000 and 2005'. The 2005 expansion most plausibly matches this 121-bed addition, about a year off in completion timing, and no other mid-2000s Kendall jail expansion turned up. I couldn't confirm an exact approval year. The Nov 2002 bond ordinances have no stated purpose, and the county PDFs return 403. The CBS Chicago article and two searches turned up nothing earlier or contradictory. I didn't tighten the bound to 2003 because the '2003-2004' range doesn't prove the work was done or approved in 2003.",
+  "notes_pass2": "The 2024 Shaw Local article on renaming the Public Safety Center for Sheriff Richard Randall dates completion of the 121-bed expansion to 2003-2004. The Sheriff's corrections page instead says 'renovations completed in 2000 and 2005', so it is uncertain whether Vera's 2005 project is this 121-bed expansion. No board vote was found. A search snippet showed bond ordinances adopted Nov 19, 2002 (Series 2002A GO Alternate Revenue up to $7M; Series 2002B $4.5M), but the purpose was not stated. The kendallcountyil.gov PDFs (showpublisheddocument/8918, 8982, 12900, 12902) return 403 (Akamai) and are not archived. A good next step is to check whether the 2002A/2002B bonds financed the jail addition, which could make the approval year 2002. Kendall County, TX results are unrelated.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "17093",
+  "county": "Kendall County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Shaw Local, Aug 7, 2024: \"He also was instrumental in overseeing the completion of a 121 bed expansion of the Kendall County Jail in 2003-2004.\" ... \"Randall was involved in the planning, designing and building of the current Kendall County Public Safety Center\" (\"which opened in April 1992.\")",
+  "evidence_urls": [
+   "https://shawlocal.com/kendall-county-now/2024/08/07/kendall-county-public-safety-center-renamed-in-honor-of-former-sheriff"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The quote is verified word for word. The bound of 2004 rests only on this 2024 retrospective tribute, which dates completion of the 121-bed expansion to '2003-2004'. That conflicts with other dating. The Sheriff's corrections page (snippet only; it returned 403 to me) says renovations were 'completed in 2000 and 2005', which matches Vera's 2005. A search-result snippet I could not verify (the recordsfinder page lacked it) says a new wing with 119 beds was constructed 'in late 2005'. If the wing actually opened in late 2005, the article's 2003-2004 'completion' date is wrong. A 2004 approval is still very likely, since a wing of about 120 beds takes more than a year to build, but the source does not strictly prove it. On the auto-flags: the bound is completion-based and weak, and the Vera entry (amount unknown) most plausibly matches this wing, since no other mid-2000s Kendall expansion was found. Two searches found no board vote, construction contract or bond tied to the jail. The Nov 2002 bond ordinances noted in pass 2 are still unlinked (county PDFs return 403, and the ILGA resolution honoring Randall was access-denied). I am keeping the bound of 2004 but flagging it as fragile; a stronger construction-start source is needed."
+ },
+ "judge_votes": {}
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "55117",
+  "id": "1493",
+  "state": "WI",
+  "county": "Sheboygan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Defeated Jail Expansion: $36.6M (2009) | Jail Expansion: $37.5M (2018)"
+ },
+ {
+  "fips": "55127",
+  "id": "1496",
+  "state": "WI",
+  "county": "Walworth County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003)"
+ },
+ {
+  "fips": "55133",
+  "id": "1497",
+  "state": "WI",
+  "county": "Waukesha County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $56.5M (2004)"
+ },
+ {
+  "fips": "55141",
+  "id": "1498",
+  "state": "WI",
+  "county": "Wood County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $67.1M (2021)"
+ },
+ {
+  "fips": "56009",
+  "id": "1499",
+  "state": "WY",
+  "county": "Converse County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $2.8M (2018)"
+ }
+]

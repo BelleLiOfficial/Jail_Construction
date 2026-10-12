@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "18003",
+  "id": "387",
+  "state": "IN",
+  "county": "Allen County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $38.4M (2002) | New Jail (Pending): $246.5M (2022)"
+ },
+ {
+  "fips": "18011",
+  "id": "388",
+  "state": "IN",
+  "county": "Boone County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $63.3M (2022)"
+ },
+ {
+  "fips": "18017",
+  "id": "391",
+  "state": "IN",
+  "county": "Cass County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $28.8M (2019)"
+ },
+ {
+  "fips": "18019",
+  "id": "392",
+  "state": "IN",
+  "county": "Clark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $29.6M (2006)"
+ },
+ {
+  "fips": "18029",
+  "id": "394",
+  "state": "IN",
+  "county": "Dearborn County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: $15.5M (2013)"
+ }
+]

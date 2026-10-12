@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "55009",
+  "id": "1461",
+  "state": "WI",
+  "county": "Brown County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $18.0M (2017)",
+  "research_status": "confirmed",
+  "approved_year": 2017,
+  "approval_event": "Brown County Board approved the 0.5% county sales tax (23-3) on May 17, 2017. The tax earmarked $20M for jail and mental health, i.e. the jail expansion.",
+  "approval_date": "",
+  "evidence_quote": "The jail expansion was projected to cost $20 million when the county board agreed last year to restart the half percent sales tax (Fox 11, June 6, 2018); WBAY May 17, 2017: board approved the tax 'by a wide margin, 23-3' with '$20 million -- jail and mental health'",
+  "source_urls": [
+   "https://www.wbay.com/content/news/Brown-County-Board-expected-to-take-up-half-percent-sales-tax-Wednesday-422732284.html",
+   "https://int.fox11online.com/news/local/brown-county-prepares-to-gather-jail-expansion-proposals",
+   "https://www.nbc26.com/news/brown-county-board-approves-half-percent-sales-tax"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The earliest formal action is the financing approval: the May 2017 sales tax, which includes the jail expansion allocation. Later votes followed, including an RFP in 2018 and a capital improvement plan approval for a re-scoped $14M, 128-bed expansion around 2019. I found no earlier approval. Confidence is medium because the 2017 vote approved the tax package, not a stand-alone construction resolution.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2017,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "55009",
+  "county": "Brown County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "WBAY (May 17, 2017): the board \"passed by a wide margin, 23-3, a half-percent county sales tax\" ... \"$20 million -- jail and mental health\". FOX 11 (June 6, 2018): \"The jail expansion was projected to cost $20 million when the county board agreed last year to restart the half percent sales tax\" ... \"additional votes are needed to keep the expansion moving forward\". WHBY (Oct 2, 2019): \"$14 million project\" ... \"add 128 beds\" ... \"the county board will approve the funding in November\". Brown County jail page: \"A future expansion would include an additional 129 beds\".",
+  "evidence_urls": [
+   "https://www.wbay.com/content/news/Brown-County-Board-expected-to-take-up-half-percent-sales-tax-Wednesday-422732284.html",
+   "https://www.nbc26.com/news/brown-county-board-approves-half-percent-sales-tax",
+   "https://int.fox11online.com/news/local/brown-county-prepares-to-gather-jail-expansion-proposals",
+   "https://www.whby.com/?p=87974",
+   "https://www.browncountywi.gov/government/sheriffs-office-jail-division/general-information/about/"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip.",
+  "rationale": "I verified the May 17, 2017 board vote (23-3) on the half-percent sales tax, with $20M earmarked for 'Jail and Mental Health'. The year matches Vera's 2017 entry and the amount ($18.0M) is of the same order. The concern is whether this counts as formal approval of the project. It was a general multi-purpose sales tax with a combined jail/mental-health allocation, not a jail resolution or dedicated jail tax. FOX 11 (2018) says further votes were needed to move the expansion forward. In Oct 2019 the scope was still a proposed $14M, 128-bed project awaiting a November budget vote. The county's current jail page still calls the 129-bed expansion a 'future expansion', which suggests it may never have been built. Treated as a financing earmark, 2017 is the only plausible approval year at or before Vera's year, so I do not propose a change. Still, 'confirmed' rests on a borderline financing event, and the project may have been shelved. My 2 searches found no earlier approval and no record of the Nov 2019 vote outcome."
+ },
+ "judge_votes": {}
+}

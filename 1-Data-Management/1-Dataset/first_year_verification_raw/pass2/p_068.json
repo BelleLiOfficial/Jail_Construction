@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "41005",
+  "id": "1103",
+  "state": "OR",
+  "county": "Clackamas County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002)",
+  "pass1_notes": "According to the county jail history page (via search extracts), the 2002 'expansion' was the county jail taking over space vacated when the Oregon Corrections Intake Center moved out in 2002, bringing the jail to 434 beds. A 2000 legislative record mentions a state commitment to turn the facility over to Clackamas County around March 2000. No dated county board vote or bond approving this expansion was found.",
+  "pass1_urls": [
+   "https://www.clackamas.us/sheriff/jailhistory.html"
+  ]
+ },
+ {
+  "fips": "41035",
+  "id": "1109",
+  "state": "OR",
+  "county": "Klamath County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011)",
+  "pass1_notes": "No dated approval of a 2011 jail construction/expansion found. Sources show that jail beds were cut from 154 to 56/64 in mid-2010 and that 44 beds reopened in 2011 using road-fund money. KOBI reported on Jan 31, 2014 that 44 bunks were being added. Vera's 2011 'expansion' may be a bed reopening rather than construction. No commission vote was found.",
+  "pass1_urls": [
+   "https://kobi5.com/?p=12833",
+   "https://kobi5.com/?p=17082"
+  ]
+ },
+ {
+  "fips": "42027",
+  "id": "1121",
+  "state": "PA",
+  "county": "Centre County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $41.8M (2005)",
+  "pass1_notes": "Multiple sources say the Centre County Correctional Facility in Benner Township opened in 2005, so Vera's 2005 is likely the completion year and the approval was probably earlier, about 2001-2003. No dated commission vote or bond approval was found. An undated Daily Collegian article covers a defeated 2-1 vote on a separate 24-bed CDBG-funded facility, which does not count.",
+  "pass1_urls": [
+   "https://www.statecollege.com/articles/local-news/commissioners-concerned-county-could-outgrow-correctional-facility/",
+   "https://www.psucollegian.com/archives/county-decides-against-financing-new-prison/article_19e10397-acde-5417-89e1-5517a27d9747.html"
+  ]
+ },
+ {
+  "fips": "42029",
+  "id": "1122",
+  "state": "PA",
+  "county": "Chester County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $91.8M (2006)",
+  "pass1_notes": "512-bed Chester County Prison addition ($38M per Correctional News Oct 2006; Tutor Perini lists a $59M contract for the prison expansion plus the juvenile detention center, completed 2006). No dated commissioners' approval or bond vote found. Approval was probably before 2006, but that is unconfirmed.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2006/10/24/addition-chesco-ease-overcrowded-conditions/",
+   "https://www.tutorperini.com/projects/justice/chester-county-prison-and-juvenile-detention-center/"
+  ]
+ }
+]

@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "12061",
+  "id": "195",
+  "state": "FL",
+  "county": "Indian River County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $34.8M (2007)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2003,
+  "approval_event": "March 11, 2003: after a public hearing, the Board of County Commissioners unanimously approved the Optional One-Cent Sales Tax project list for FY2004/05-2008/09, which funds the jail expansion. On Dec 9, 2003 the Board unanimously approved the Hillsborough/Falkenburg jail-expansion model and authorized an RFQ for design.",
+  "approval_date": "",
+  "evidence_quote": "ON MOTION by Commissioner Adams, SECONDED BY Vice Chairman Ginn, the Board unanimously approved the proposed projects for the period of October 1, 2004 through September 30, 2009, as discussed and recommended by staff. [Same hearing: 'Chairman Macht explained that in the expansion plan, there is a plan to provide 200 beds for Federal prisoners... The County is late in doing this jail expansion'] || Nov 18, 2003 workshop: 'The capital costs for the jail have been budgeted in the optional sales tax beginning October 2004.' || Dec 9, 2003: 'the Board unanimously approved the Hillsborough/Falkenburg model and authorized staff to prepare a Request for Qualifications for design services associated with designing the desired facilities'",
+  "source_urls": [
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=7358&dbid=0&repo=CBCC",
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=15688&dbid=0&repo=CBCC",
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=15795&dbid=0&repo=CBCC"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Only jail-directory sites were found. They say the jail was expanded in 2007 (40,000 sq ft, $23M, four 64-bed dorms), so Vera's 2007 is likely the completion or opening year. No commission vote, bond or financing date was found. Used 3 searches.",
+  "verdict": "revise",
+  "verifier_final_year": 2002,
+  "verifier_reason": "I read the cited 03/11/2003 BCC minutes (doc 7358) through the Laserfiche page-text API, and the quote is accurate. The Board unanimously approved the sales-tax project list for FY04/05-08/09, and the jail expansion was discussed and endorsed at that hearing. That vote is not the earliest approval, though. On July 2, 2002 (doc 7409), the Board unanimously adopted Ordinance 2002-021. It extended the 1-cent local option sales tax subject to referendum, and Section 5 commits the County's share to '(ii) construction of expanded facilities for Indian River County jail facilities'. The Nov 5, 2002 ballot question itself names 'JAIL EXPANSION'. So this was not a merely general-purpose tax as pass 1 assumed: the ordinance and the ballot specifically commit the tax to this jail expansion. Passage is implied by later records: the 2003 project-list hearing for Oct 2004-Sept 2009, the Nov 18, 2003 statement 'capital costs for the jail have been budgeted in the optional sales tax beginning October 2004', and Veronews noting the last vote was 2002. Both the July 2002 ordinance and the Nov 2002 referendum fall in 2002. It is the same project: in May 2002 it was a proposed 240-bed expansion of the existing jail ($11.3M); it became the four 64-bed dorm expansion completed in 2007. The May 21, 2002 memo still called it 'proposed', so nothing earlier counts.",
+  "verifier_quote": "July 2, 2002 BCC minutes: 'ON MOTION by Commissioner Adams, SECONDED by Commissioner Ginn, the Board unanimously adopted Ordinance 2002-021 providing for the extension of the existing one-cent local government infrastructure sales surtax...' Ordinance 2002-021 Sec. 5(1): 'The County hereby commits to use the County's share of the proceeds of the extension of the 1989 Surtax, if the extension of such 1989 Surtax is approved by a majority of the voters voting in the referendum, as follows: ... (ii) construction of expanded facilities for Indian River County jail facilities'. Ballot: 'SHALL THE DURATION OF THE ONE-CENT SALES SURTAX ... BE EXTENDED ... TO DECEMBER 31, 2019 TO FINANCE, PLAN, AND CONSTRUCT INFRASTRUCTURE INCLUDING ROADS, BRIDGES, JAIL EXPANSION, ...'",
+  "verifier_sources": [
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=7409&dbid=0&repo=CBCC",
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=7388&dbid=0&repo=CBCC",
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=15688&dbid=0&repo=CBCC"
+  ],
+  "final_status": "corrected",
+  "final_year": 2002,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Source is the official BCC minutes in the county's Laserfiche repository (ircdocs.indian-river.org, repo CBCC). Each doc id was read through the WebLink page-text API. Timeline: Aug 6, 2002, staff authorized to appraise land for the jail expansion. May 21, 2002, a staff memo on the sales-tax extension referendum (Nov 2002 ballot) listed 'A proposed expansion of the Indian River County jail to include a 240 person medium security unit (cost estimate: $11,317,000)', but explicitly as a 'tentative list... merely for discussion purposes'. I did not count it, nor the Nov 2002 general-purpose sales-tax extension vote. Aug 20, 2002, needs-assessment RFQ (a study, so not counted). Oct and Nov 2002, land purchase from Hammond (site purchase only). Mar 11, 2003, Board approved the sales-tax project list that includes the jail expansion (coded as the approval). Nov 18, 2003, workshop. Dec 9, 2003, Board approved the Falkenburg model. May 4, 2004, design RFQ approved. Nov 2, 2004, A/E contract with Clemons, Rutherford & Associates for $524,378.44. 2007 is the completion year (four 64-bed dorms). If coders treat the Nov 2002 voter extension of the 1-cent sales tax, with the jail on its tentative list, as approval, the year would be 2002. Either way the approval predates Vera's 2007.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "12061",
+  "county": "Indian River County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2002,
+  "proposed_bound": null,
+  "evidence_quote": "July 2, 2002 BCC minutes (doc 7409): \"ON MOTION by Commissioner Adams, SECONDED by Commissioner Ginn, the Board unanimously adopted Ordinance 2002-021 providing for the extension of the existing one -cent local government infrastructure sales surtax\" ... ballot: \"TO DECEMBER 31, 2019 TO FINANCE, PLAN, AND CONSTRUCT INFRASTRUCTURE INCLUDING ROADS, BRIDGES, JAIL EXPANSION,\" ... Ordinance Sec. 5(1): \"The County hereby commits to use the County's share of the proceeds of the extension of the 1989 Surtax, if the extension of such 1989 Surtax is approved by a majority of the voters voting in the referendum, as follows: ... (ii) construction of expanded facilities for Indian River County jail facilities;\" | Nov 18, 2003 workshop (doc 15688): \"The capital costs for the jail have been budgeted in the optional sales tax beginning October 2004.\" | Mar 11, 2003 (doc 7358): \"the Board unanimously approved the proposed projects for the period of October 1, 2004 through September 30, 2009\"",
+  "evidence_urls": [
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=7409&dbid=0&repo=CBCC",
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=7358&dbid=0&repo=CBCC",
+   "https://ircdocs.indian-river.org/WebLink/DocView.aspx?id=15688&dbid=0&repo=CBCC",
+   "https://veronews.info/?p=83804"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "I re-read the official minutes through the Laserfiche page-text API. On July 2, 2002 the Board unanimously adopted Ordinance 2002-021, which commits the county's share of the surtax extension to 'construction of expanded facilities for Indian River County jail facilities', and the Nov 5, 2002 ballot names JAIL EXPANSION. That is a formal governing-body action plus a tax referendum earmarked for this project, so final_year 2002 is supported. That the referendum passed is inferred from later records, not read directly: without the extension the tax would have expired May 31, 2004, yet the Board adopted 2004-2009 project lists and stated in Nov 2003 that jail capital costs were 'budgeted in the optional sales tax beginning October 2004'. Vero News confirms only that voters last took up the tax in 2002, not the result. Even without the referendum, the July 2002 ordinance vote is itself in 2002. It is the same project, completed in 2007 (four 64-bed dorms), and nothing earlier qualifies: the May 2002 list was tentative, and the chairman said the county was 'late in doing this jail expansion'. The concern is internal consistency. The record has final_year=2002 but approved_year=2003, and approval_event and evidence_quote describe the Mar 2003 project-list vote. Those fields should be updated to the July 2, 2002 ordinance and Nov 2002 referendum so the evidence log matches the coded year."
+ },
+ "judge_votes": {}
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "26065",
+  "id": "667",
+  "state": "MI",
+  "county": "Ingham County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $87.4M (2018)"
+ },
+ {
+  "fips": "26073",
+  "id": "669",
+  "state": "MI",
+  "county": "Isabella County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $46.3M (2021)"
+ },
+ {
+  "fips": "26075",
+  "id": "670",
+  "state": "MI",
+  "county": "Jackson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $22.2M (2002) | New Jail (Pending): $42.9M (2022)"
+ },
+ {
+  "fips": "26077",
+  "id": "671",
+  "state": "MI",
+  "county": "Kalamazoo County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Defeated New Jail: $258.1M (2002) | Defeated Jail Expansion: $147.0M (2005) | Jail Expansion: $31.0M (2013)"
+ },
+ {
+  "fips": "26081",
+  "id": "672",
+  "state": "MI",
+  "county": "Kent County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $36.9M (2012)"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "17179",
+  "id": "381",
+  "state": "IL",
+  "county": "Tazewell County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $28.1M (2003)"
+ },
+ {
+  "fips": "17183",
+  "id": "382",
+  "state": "IL",
+  "county": "Vermilion County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: Amount unknown (2022)"
+ },
+ {
+  "fips": "17197",
+  "id": "383",
+  "state": "IL",
+  "county": "Will County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $102.4M (2009)"
+ },
+ {
+  "fips": "17201",
+  "id": "385",
+  "state": "IL",
+  "county": "Winnebago County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $214.8M (2007)"
+ },
+ {
+  "fips": "18001",
+  "id": "386",
+  "state": "IN",
+  "county": "Adams County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $25.4M (2015)"
+ }
+]

@@ -1,0 +1,78 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "17183",
+  "id": "382",
+  "state": "IL",
+  "county": "Vermilion County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: Amount unknown (2022)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.vercounty.org/wp-content/uploads/2021/01/County-Board-02-13-18-Minutes.pdf",
+   "https://vermilioncountyfirst.com/2025/01/14/vermilion-county-board-hears-financial-update/",
+   "https://idoc.illinois.gov/content/dam/soi/en/web/idoc/aboutus/jds2017/2023-jail-inspections/Vermilion%20County.pdf"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Found no source on a 2022 Vermilion County (IL) jail expansion or a board vote for one. County minutes from 2018 and 2025 refer to an EARLIER 'jail expansion and juvenile detention' project, whose debt is paid with the quarter-percent public safety sales tax. Its approval year was not found, and it is unclear whether that is the same project Vera lists for 2022. The 2023 IDOC inspection lists 'Date of construction: 01/01/76' with the last-renovation date blank. Search results for 'Vermillion County' jail expansion are about Vermillion County, Indiana, not this county.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "to expend said sales tax revenues anticipated to be received in lieu of levying a tax of slightly more than four cents per hundred for the purpose of constructing and equipping an addition to the Public Safety Building and a Juvenile Detention Center, and providing for payment of said bonds, which agreement was entered into pursuant to Section 18 of the Public Building Commission Act ... PRESENTED, APPROVED AND RESOLVED by the County Board of Vermilion County, Illinois at the February 10, 2015 A.D. Session. | Ordinance 22-0103 RE-Abating Annual Tax Levy-Jail Expansion and Juvenile Detention Center Projects-$543,443.00",
+  "verifier_sources": [
+   "https://vercounty.org/wp-content/uploads/2020/09/Resolution-15-0204-Abating-Annual-Tax-Levy-Jail-Expansion-02-02-2015.pdf",
+   "https://www.vercounty.org/county-clerk/ordinances-resolutions/county-ordinances-2022/",
+   "https://www.vercounty.org/county-clerk/ordinances-resolutions/county-resolutions-2016/"
+  ],
+  "final_status": "bounded",
+  "final_year": 2022,
+  "pass_": 2,
+  "upper_bound": 2015,
+  "bound_event": "Feb 10, 2015 county board resolution shows the jail expansion (addition to the Public Safety Building) had already been bonded through the Public Building Commission and was being repaid from the quarter-cent public safety sales tax",
+  "bound_quote": "for the purpose of constructing and equipping an addition to the Public Safety Building and a Juvenile Detention Center, and providing for payment of said bonds, which agreement was entered into pursuant to Section 18 of the Public Building Commission Act ... the 2014-2015 Annual Tax Levy Ordinance is hereby abated by the reduction of the $346,534 from the levy for the jail expansion and Juvenile Detention Center projects. PRESENTED, APPROVED AND RESOLVED by the County Board of Vermilion County, Illinois at the February 10, 2015 A.D. Session.",
+  "bound_urls": [
+   "https://vercounty.org/wp-content/uploads/2020/09/Resolution-15-0204-Abating-Annual-Tax-Levy-Jail-Expansion-02-02-2015.pdf",
+   "https://www.vercounty.org/county-clerk/ordinances-resolutions/county-ordinances-2022/"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "Downloaded the PDF and confirmed the quote (it has ellipses) and the date: the board passed the resolution on Feb 10, 2015 (21-0). It shows that bonds for 'constructing and equipping an addition to the Public Safety Building and a Juvenile Detention Center' under PBC Act s.18 were already being repaid, so the jail expansion was approved and financed by 2015. Confirmed that the only jail item in the county's 2022 ordinance list is Ordinance 22-0103, the levy abatement for the same 'Jail Expansion and Juvenile Detention Center Projects'. This supports the researcher's view that Vera's 'Amount unknown (2022)' entry comes from that abatement and therefore refers to this earlier project. The 2016 resolution list also contains no new jail project, only PBC accounts. Caveat: if Vera's 2022 entry were a genuinely new expansion, this bound would not apply, but no evidence of one was found.",
+  "notes_pass2": "Vera's 2022 'Jail Expansion: Amount unknown' very likely comes from the county's 2022 ordinance list. The only jail item there is 'Ordinance 22-0103 RE-Abating Annual Tax Levy-Jail Expansion and Juvenile Detention Center Projects-$543,443.00', a routine yearly levy abatement for debt on an EARLIER, already-built jail expansion. Identical abatements exist for 2015, 2016 and 2026. No new 2022 expansion was found. That earlier project was bonded and in repayment by Feb 2015 (the earliest record online), so it was approved by 2015 at the latest; the real approval probably dates to around 2000. The original sales-tax referendum or bond date was not found. Results for 'Vermillion County' with two Ls are about Indiana (wrong county).",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "17183",
+  "county": "Vermilion County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "for the purpose of constructing and equipping an addition to the Public Safety Building and a Juvenile Detention Center, and providing for payment of said bonds, which agreement was entered into pursuant to Section 18 of the Public Building Commission Act, 50 ILCS 20/18 ... PRESENTED, APPROVED AND RESOLVED by the County Board of Vermilion County, Illinois at the February 10, 2015 A.D. Session. || (Ordinance 22-0103, OCR of scan) to pay for the bond payment associated with the improvements at the Public Safety Building and Juvenile Detention Center ... abated by the amount of $543,443.00 from the levy for the Public Safety Jail Expansion and Juvenile Detention Center Project and the refinancing of the outstanding bonds ... at the January 11, 2022 A.D. Session.",
+  "evidence_urls": [
+   "https://vercounty.org/wp-content/uploads/2020/09/Resolution-15-0204-Abating-Annual-Tax-Levy-Jail-Expansion-02-02-2015.pdf",
+   "https://www.vercounty.org/wp-content/uploads/2022/01/Ordinance-22-0103-RE-Abating-Annual-Tax-Levy-Jail-Expansion-and-Juvenile-Detention-Center-Projects-543443.00.pdf",
+   "https://www.vercounty.org/county-clerk/ordinances-resolutions/county-ordinances-2022/",
+   "https://www.vercounty.org/wp-content/uploads/2021/01/County-Board-02-13-18-Minutes.pdf"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "I downloaded Resolution 15-0204 and confirmed the quote and its date: Feb 10, 2015, passed 21-0. It shows that PBC bonds for the Public Safety Building (jail) addition were already being repaid from the quarter-cent public safety tax, so the 2015 upper bound is valid. Ordinance 22-0103 (Jan 11, 2022) is a scan; I OCR'd it. It is the same routine levy abatement for bond payments on that earlier project, and it also mentions 'refinancing of the outstanding bonds'. It is the only jail item in the county's 2022 ordinance and resolution lists. The 2018 minutes and the 2025 article ('the earlier jail expansion and Juvenile Detention Center projects') show the same recurring abatement. The county's online resolution archive starts in 2015, and two searches found no referendum or bond date, so the bound cannot be improved. Concern: Vera's 'Jail Expansion: Amount unknown (2022)' appears to come from this abatement or refinancing, not from a new 2022 project. If so, first_year=2022 is far later than the real approval, which was probably years before 2015. The researcher may want to flag or drop this record rather than treat 2022 as the project year. The bound itself holds."
+ },
+ "judge_votes": {}
+}

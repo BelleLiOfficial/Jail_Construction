@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "41035",
+  "id": "1109",
+  "state": "OR",
+  "county": "Klamath County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011)"
+ },
+ {
+  "fips": "41051",
+  "id": "1111",
+  "state": "OR",
+  "county": "Multnomah County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $96.3M (2004)"
+ },
+ {
+  "fips": "42017",
+  "id": "1119",
+  "state": "PA",
+  "county": "Bucks County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $38.0M (2019)"
+ },
+ {
+  "fips": "42019",
+  "id": "1120",
+  "state": "PA",
+  "county": "Butler County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $58.5M (2009)"
+ },
+ {
+  "fips": "42027",
+  "id": "1121",
+  "state": "PA",
+  "county": "Centre County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $41.8M (2005)"
+ }
+]

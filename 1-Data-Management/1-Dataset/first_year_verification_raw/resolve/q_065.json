@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "37077",
+  "id": "957",
+  "state": "NC",
+  "county": "Granville County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $37.1M (2018)",
+  "research_status": "corrected",
+  "approved_year": 2017,
+  "approval_event": "Board of Commissioners approved the Capital Project Ordinance for 2018 Law Enforcement Center Construction (sheriff's office and detention center) on the consent agenda, July 10, 2017",
+  "approval_date": "",
+  "evidence_quote": "Approved the Capital Project Ordinance \u2013 2018 Law Enforcement Center Construction (Granville County Board of Commissioners minutes, July 10, 2017)",
+  "source_urls": [
+   "https://granvillecounty.org/wp-content/uploads/2016/10/July-10-2017-1.pdf",
+   "https://www.granvillecounty.org/2017/07/10/possible-quorum-july-13th/",
+   "https://www.granvillecounty.org/2020/07/29/granville-county-law-enforcement-center-readies-to-open/"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The minutes PDF returned 403 when fetched, so the quote comes from a search snippet of the official July 10, 2017 minutes. The ordinance appropriated about $19.3M for construction and $1.8M for design, funded by the general fund and debt. A second county source is a public notice of an official kick-off of the Law Enforcement Center Project on July 13, 2017. The county closed on the 35-acre site in August 2017. A financing hearing for up to about $29M followed in September 2018, which likely explains Vera's 2018. Groundbreaking was in March 2019.",
+  "verdict": "accept",
+  "verifier_final_year": 2017,
+  "verifier_reason": "The official minutes PDF and county site returned 403 to me as well. However, my own search surfaced the July 10, 2017 Granville County Board of Commissioners minutes in the index. They show the board approving, on the consent agenda, a Capital Project Ordinance titled '2018 Law Enforcement Center Construction'. It appropriated $19,321,800 for construction, $1,772,882 for design and $750,000 for land, funded by the general fund and debt. The facility may include a Sheriff's Office and Detention Center. This is a formal appropriation and approval by the governing body for the same 179-bed detention center that opened in 2020, so it is the same project Vera lists. Vera's 2018 likely reflects the financing hearing or debt. My extra search found no earlier (2016) formal approval. Caveat: the quote comes from a search index of the official minutes, not a full read of the PDF.",
+  "verifier_quote": "The minutes of the county's July 10, 2017 meeting show the board approved a capital project ordinance titled \"2018 Law Enforcement Center Construction\" as part of its consent agenda ... The center may include a Sheriff's Office, a Detention Center, an animal shelter, and/or other related public safety facilities. (search-index rendering of the official minutes; the PDF itself returned 403)",
+  "verifier_sources": [
+   "https://granvillecounty.org/wp-content/uploads/2016/10/July-10-2017-1.pdf"
+  ],
+  "final_year": 2017,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "37077",
+  "county": "Granville County",
+  "outcome": "concern",
+  "issue_types": [
+   "source_mismatch",
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "WebSearch result summary (not page text): \"The search turned up a July 10, 2017 consent-agenda item in which the Granville County Board approved a capital project ordinance for the 2018 Law Enforcement Center Construction. The ordinance covers the construction of a Law Enforcement, financed by funds from the General Operating fund and the issuance of debt instruments. It says the center may include; Sheriff Office, Detention Center, Animal Shelter, and/or other related public safety facilities.\" Second search summary: \"At a May 9, 2016 budget workshop, the commissioners questioned Sheriff Wilkins about a $1.1 million Law Enforcement Center request.\"",
+  "evidence_urls": [
+   "https://granvillecounty.org/wp-content/uploads/2016/10/July-10-2017-1.pdf",
+   "https://granvillecounty.org/wp-content/uploads/2016/10/May_9_2016_Budget_Workshop.pdf"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip.",
+  "rationale": "SOURCE: Every granvillecounty.org URL returns 403 or a Cloudflare block, both through WebFetch and through a direct request: the July 10, 2017 minutes PDF, the July 13 notice, the 2020 opening article and the May 2016 workshop PDF. So I could not read the primary text, and the record's evidence_quote is a paraphrase from a search index, not verbatim minutes. My own search index result independently shows the same July 10, 2017 consent-agenda approval of the '2018 Law Enforcement Center Construction' capital project ordinance, funded by the general fund and debt. RULE: A capital project ordinance that appropriates construction funds is a formal approval. PROJECT: It is the same 176/179-bed detention center that opened in 2020, matching Vera's 2018 entry; the 2018 date is likely the financing hearing. EARLIER: A May 9, 2016 budget workshop discussed a '$1.1 million Law Enforcement Center request'. If the FY2016-17 budget funded it, that was probably design or land money, which is excluded, but it was not checked. No earlier construction approval was found. I do not propose a change, but the coded year rests only on search-index renderings of an unreadable official document."
+ },
+ "judge_votes": {}
+}

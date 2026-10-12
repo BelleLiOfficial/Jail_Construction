@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "40109",
+  "id": "1088",
+  "state": "OK",
+  "county": "Oklahoma County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "Defeated New Jail: $540.5M (2002) | New Jail: $321.6M (2022)"
+ },
+ {
+  "fips": "40119",
+  "id": "1091",
+  "state": "OK",
+  "county": "Payne County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $24.9M (2009)"
+ },
+ {
+  "fips": "40125",
+  "id": "1094",
+  "state": "OK",
+  "county": "Pottawatomie County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $11.6M (2005)"
+ },
+ {
+  "fips": "40131",
+  "id": "1095",
+  "state": "OK",
+  "county": "Rogers County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $4.3M (2022)"
+ },
+ {
+  "fips": "40141",
+  "id": "1098",
+  "state": "OK",
+  "county": "Tillman County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002)"
+ }
+]

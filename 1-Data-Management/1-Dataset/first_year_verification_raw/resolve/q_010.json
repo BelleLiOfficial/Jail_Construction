@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "06029",
+  "id": "105",
+  "state": "CA",
+  "county": "Kern County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "Defeated Jail Expansion: Amount unknown (2012) | New Jail: $159.9M (2018)",
+  "research_status": "corrected",
+  "approved_year": 2012,
+  "approval_event": "Kern County Board of Supervisors voted to accept a $100M state (AB 900) grant for a new ~800-bed jail at the Lerdo pre-trial facility and committed over $22M in matching funds",
+  "approval_date": "2012-08-28",
+  "evidence_quote": "The Kern County Board of Supervisors voted yesterday to accept a $100 million state grant ... As a condition of the grant, the county also committed over $22 million in matching funds (article published August 29, 2012)",
+  "source_urls": [
+   "https://www.kvpr.org/government-politics/2012-08-29/kern-county-to-pursue-new-jail-with-100-million-grant",
+   "https://www.bakersfield.com/news/state-awards-county-100-million-for-jail-expansion/article_fcf1232e-3c33-5452-b3b9-5d7ede15e10b.html",
+   "https://www.theloopnewspaper.com/story/2014/09/13/local-news/2014-to-15-county-budget/943.html"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "Vera's 2018 likely reflects financing or the start of construction; the facility opened later, with a ribbon-cutting reported in 2025. KVPR also says 'The county had previously been awarded a similar grant in 2008, but had to reject the funding', and another report says Kern gave up a $100M award in June 2011 over the match and operating costs. No source found showing a formal board approval in 2008, so 2012 is used. The 2008 AB 900 application may have had a board resolution, which would make the year earlier. The tooltip's 'Defeated Jail Expansion (2012)' probably refers to that 2011 rejection; it is defeated, so first_project does not change.",
+  "verdict": "accept",
+  "verifier_final_year": 2012,
+  "verifier_reason": "The KVPR article (Aug 29, 2012) confirms a formal Board of Supervisors vote to accept the $100M AB 900 grant for a new Lerdo jail and commit more than $22M in matching funds. That is a formal financing approval for the project Vera lists in 2018. Caveat: KVPR also says Kern was 'previously awarded a similar grant in 2008' that it later rejected (Bakersfield Californian: a new medium-max wing at Lerdo, given up in June 2011). AB 900 applications normally needed a board resolution, so there may be an earlier approval in 2007-2009 of an earlier version of the same Lerdo facility. Two searches did not find one; the Bakersfield.com article returned 429 and the BSCC page failed on a certificate error. With the evidence available, 2012 stands, but it may be too late.",
+  "verifier_quote": "The Kern County Board of Supervisors voted yesterday to accept a $100 million state grant ... the county also committed over $22 million in matching funds ... The county had previously been awarded a similar grant in 2008, but had to reject the funding (Published August 29, 2012)",
+  "verifier_sources": [
+   "https://www.kvpr.org/government-politics/2012-08-29/kern-county-to-pursue-new-jail-with-100-million-grant"
+  ],
+  "final_year": 2012,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06029",
+  "county": "Kern County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists",
+   "defeat_ordering"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "KVPR, 'Published August 29, 2012': Kern County supervisors \"voted yesterday to accept a $100 million state grant\"; the county \"committed over $22 million in matching funds\"; the jail at the existing Lerdo pre-trial site \"will house around 800 mostly medium security inmates\"; the county had \"previously been awarded a similar grant in 2008\" but \"had to reject the funding\". AB 94 (2011) Senate analysis: Phase I conditional awards went to counties including \"Kern\"; the bill \"Allows participating counties that received phase I conditional awards to relinquish the awards\" \"and reapply, provided that no state moneys have been encumbered.\"",
+  "evidence_urls": [
+   "https://www.kvpr.org/government-politics/2012-08-29/kern-county-to-pursue-new-jail-with-100-million-grant",
+   "https://www.leginfo.ca.gov/pub/11-12/bill/asm/ab_0051-0100/ab_94_cfa_20110408_161946_sen_comm.html"
+  ],
+  "defeat_order_note": "The tooltip's 'Defeated Jail Expansion: Amount unknown (2012)' most plausibly refers to Kern giving up its AB 900 Phase I Lerdo award. KVPR (Aug 29, 2012) says the county 'had to reject the funding' before the Aug 28, 2012 vote; a Bakersfield Californian snippet dates the relinquishment to June 2011, but the article returned 429 and I could not read it. Either way, the rejection came before the Aug 28, 2012 approval, so defeat_before_pass = 1 matches the actual order. I found no other 2012 defeat.",
+  "rationale": "Source confirmed: the Aug 28, 2012 Board vote accepting the $100M AB 900 grant and committing more than $22M in match is a formal financing approval of the new Lerdo jail (Vera's $159.9M, 2018). The 'Amount unknown' auto_flag refers to the Defeated entry, not the passed one; the passed project is identifiable. Two concerns about whether 2012 is really the earliest approval. (1) The Aug 2012 vote accepted an award the state had already made. AB 900 Phase II proposals required a Board resolution authorizing the application and the match, adopted before the award, so the true first approval may be a late-2011 or early-2012 application resolution. Its date is unverified, and the Bakersfield Californian award article was unreadable (429). (2) Kern's 2007/08 Phase I application (a medium-max wing at Lerdo, awarded 2008) required a Board resolution. AB 94 explicitly framed Phase II as relinquish-and-reapply, so the 2008 approval could be read as an earlier version of the same Lerdo facility. However, Vera appears to code that abandoned award as the Defeated entry, so I would not count it. Two searches found no dated earlier resolution, so 2012 stands for now. Recommend checking Kern Board minutes from late 2011 to early 2012 for the Phase II application resolution."
+ },
+ "judge_votes": {}
+}

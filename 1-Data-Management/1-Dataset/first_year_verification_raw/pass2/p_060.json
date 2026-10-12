@@ -1,0 +1,51 @@
+[
+ {
+  "fips": "32001",
+  "id": "875",
+  "state": "NV",
+  "county": "Churchill County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $22.1M (2017)",
+  "pass1_notes": "KUNR (June 29, 2016) reports construction 'getting started' on the new law enforcement center/jail, financed by a $3M down payment plus a loan. The jail opened in 2017. A secondary aggregator page (not fetched) says that at its July 2, 2015 meeting the commission chose a Construction Manager at Risk (Sletten) for the 'Churchill County Adult Detention Facility' project. That implies the project was authorized by 2015 or earlier, but I found no primary source dating the approval or the financing vote. Likely 2015 or earlier, unconfirmed. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.kunr.org/local-stories/2016-06-29/new-churchill-county-jail-to-replace-cramped-quarters-in-fallon",
+   "https://www.2news.com/churchill-county-gets-new-law-enforcement-detention-center/article_8c310c20-8027-51ab-8e27-67b085d04f29.html"
+  ]
+ },
+ {
+  "fips": "32015",
+  "id": "869",
+  "state": "NV",
+  "county": "Lander County",
+  "first_project": "New Jail",
+  "vera_year": 2016,
+  "tooltip": "New Jail: $13.1M (2016)",
+  "pass1_notes": "Four searches (general, Elko Daily/county domains) found no dated news, minutes or bond records for a Lander County (Battle Mountain) new jail approval. Only directory listings of the existing detention center turned up.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "32027",
+  "id": "872",
+  "state": "NV",
+  "county": "Pershing County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $6.6M (2015)",
+  "pass1_notes": "Four searches found no dated source on a Pershing County (Lovelock) new jail approval. Results were dominated by the state-run Lovelock Correctional Center, which is unrelated.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "32031",
+  "id": "873",
+  "state": "NV",
+  "county": "Washoe County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $34.9M (2004) | Jail Expansion: $29.1M (2008)",
+  "pass1_notes": "Joint county/Reno/Sparks meeting minutes from April 30, 2004 record only a sheriff's presentation: 'the County is currently planning the next jail expansion... the proposed expansion will start in 2005 and be completed in 2007; it will be 52,000 square feet... estimated total project is $18.24-million.' That is planning, not approval. No 2004 approval of a $34.9M project was found. It is unclear whether Vera's 2004 'New Jail' and its 2008 'Jail Expansion' are the same project. Debt Management Commission agendas/minutes from 2004-05 had no jail bond items.",
+  "pass1_urls": [
+   "https://www.washoecounty.gov/bcc/board_committees/2004/clerk_minutes/BCC - 2004-04-30 J Minutes.pdf"
+  ]
+ }
+]

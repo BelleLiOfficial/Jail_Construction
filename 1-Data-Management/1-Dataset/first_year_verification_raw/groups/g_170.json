@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "53053",
+  "id": "1449",
+  "state": "WA",
+  "county": "Pierce County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $88.7M (2003)"
+ },
+ {
+  "fips": "53057",
+  "id": "1450",
+  "state": "WA",
+  "county": "Skagit County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $79.3M (2017)"
+ },
+ {
+  "fips": "53061",
+  "id": "1451",
+  "state": "WA",
+  "county": "Snohomish County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $134.6M (2006)"
+ },
+ {
+  "fips": "53073",
+  "id": "1454",
+  "state": "WA",
+  "county": "Whatcom County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $77.4M (2004) | Defeated New Jail: $162.1M (2015) | Defeated New Jail: $140.8M (2017) | New Jail (Pending): $146.8M (2022)"
+ },
+ {
+  "fips": "53077",
+  "id": "1456",
+  "state": "WA",
+  "county": "Yakima County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $35.8M (2006)"
+ }
+]

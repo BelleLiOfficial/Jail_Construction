@@ -1,0 +1,255 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "49049",
+   "id": "1408",
+   "state": "UT",
+   "county": "Utah County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $32.1M (2008)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.deseret.com/2008/6/3/20255982/utah-county-jail-expansion-finished/",
+    "https://www.ksl.com/article/1199449"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "So $20 million taxpayer dollars will pay for a new addition. ... Construction at the jail is a year away from being finished. (KSL, 'Utah County Jail is Expanding', posted May 9, 2007); Deseret News June 3, 2008: 'Contractors recently finished work on the expansion section, which cost the county about $22 million ... adds 400 beds and about 80,000 square feet to the existing jail.' 'Originally scheduled to be completed in September 2007'",
+   "verifier_sources": [
+    "https://www.ksl.com/article/1199449",
+    "https://www.ksl.com/article/2380655",
+    "https://www.deseret.com/2008/6/3/20255982/utah-county-jail-expansion-finished/"
+   ],
+   "bound_event": "KSL, May 9, 2007: the 400-bed jail expansion was already under construction ('a hard hat zone right now') and funded with $20M of taxpayer money.",
+   "bound_quote": "So $20 million taxpayer dollars will pay for a new addition. ... a hard hat zone right now ... a year away from being finished. (KSL, 'Utah County Jail is Expanding', posted May 9, 2007)",
+   "bound_urls": [
+    "https://www.ksl.com/article/1199449",
+    "https://www.ksl.com/article/2380655"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "KSL 'Utah County Jail is Expanding', posted May 9, 2007, confirms the expansion was under construction and funded with $20M of taxpayer money, about a year from completion. The fetcher did not echo the exact phrase 'hard hat zone', but it did confirm the funding and construction wording. It is the same project as Vera's: the Deseret News (June 3, 2008) reports the roughly $22M, 400-bed expansion finished in June 2008 after a planned Sept 2007 completion, and Vera's 2008 is that completion year. Vera's $32.1M likely adds the remodel of the old section. Approval must have come before construction was under way in May 2007, so 2007 is a valid upper bound. I found no dated commission vote or bond sale from 2005-2006 to tighten it.",
+   "notes": "Vera's 2008 matches completion: Deseret News, June 3, 2008, says the expansion was finished, cost about $22M, added 400 beds, and was originally scheduled for completion in Sept 2007. It was under construction by May 2007 (KSL), so approval was probably around 2005-2006, but I found no dated commission approval or bond vote.",
+   "notes_pass2": "Vera's 2008 is the completion year: the expansion was finished in June 2008 at about $22M with 400 beds, after originally being scheduled for Sept 2007 (Deseret News). Construction and funding were in place by May 2007, so approval came in 2007 or earlier, probably 2005-2006. I found no dated commission vote. The 1993 voter-approved $22M GO bond paid for the original Spanish Fork jail (opened 1996), not this expansion. Searches used: 4.",
+   "auto_flags": []
+  },
+  {
+   "fips": "53009",
+   "id": "1435",
+   "state": "WA",
+   "county": "Clallam County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $5.0M (2007)",
+   "vera_year": 2007,
+   "final_year": 2007,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2006,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.peninsuladailynews.com/?p=127182",
+    "https://www.peninsuladailynews.com/?p=126857",
+    "https://peninsuladailynews.com/news/clallam-jail-expansion-project-set-for-spring",
+    "https://www.peninsuladailynews.com/?p=124209"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The county's 2006 budget includes $500,000 for remodeling the SDU, but it funds only one new corrections officer. (PDN, Tuesday, January 10, 2006); 'the $500,000 Phase 1 \u2014 already funded' (PDN, Tuesday, March 7, 2006)",
+   "verifier_sources": [
+    "https://www.peninsuladailynews.com/?p=127182",
+    "https://www.peninsuladailynews.com/?p=126857",
+    "https://peninsuladailynews.com/news/clallam-jail-expansion-project-set-for-spring"
+   ],
+   "bound_event": "The adopted 2006 county budget, reported Jan 10, 2006, already appropriated $500,000 to remodel the jail's Special Detention Unit. This was the first phase of the jail expansion/remodel bid in 2007.",
+   "bound_quote": "The county's 2006 budget includes $500,000 for remodeling the SDU, but it funds only one new corrections officer. (Peninsula Daily News, Tuesday, January 10, 2006, 'Clallam commissioners set to OK contract to study jail expansion')",
+   "bound_urls": [
+    "https://www.peninsuladailynews.com/?p=127182"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the PDN article of Jan 10, 2006. It confirms that the adopted 2006 county budget already contained $500,000 for remodeling the SDU. The PDN of Mar 7, 2006 calls this 'the $500,000 Phase 1 \u2014 already funded': remodeling the closed special detention unit into 10-bed and 20-bed dorms. The PDN of Feb 27, 2007 describes the resulting $3.33M remodel adding 24 beds and going to bid in 2007. This is the same project as Vera's 2007 Jail Expansion ($5.0M). The budget appropriation proves the project was funded by 2006. The budget was probably adopted in Dec 2005, but no dated source confirms that, so the bound stays at 2006.",
+   "notes": "Peninsula Daily News, Jan 10, 2006: 'The county's 2006 budget includes $500,000 for remodeling the SDU', with a $70,000 study contract to be approved that day. Mar 7, 2006: a $500K Phase 1 (already funded) and a $1.7M Phase 2 were likely to go to commissioners in 2006. Feb 2007: a $3.33M remodel was going to bid. May 2007: bids came in over the $2.5M estimate. The 24-30 bed remodel was completed around 2008. The 2006 budget appropriation (likely adopted Dec 2005) may count as the first financing approval of an earlier version of the project, but its adoption date was not confirmed. No dated commissioner vote approving the expansion was found. Candidate years are 2005 or 2006.",
+   "notes_pass2": "The 2006 budget was presented at hearings on Nov 29, 2005 (PDN Nov 28, 2005, ?p=127684), but the proposed-budget article does not mention the jail. The adoption date (likely Dec 2005) was not confirmed. No dated commissioner vote specifically approving the expansion was found. Later milestones: Mar 2006 phased plan by architect Bob Glass; Feb 2007 $3.33M remodel going to bid; bids over estimate in May 2007; rebid under estimate Oct 2007; half done Feb 2008. The exact approval year could be 2005 (budget adoption) or 2006.",
+   "auto_flags": []
+  },
+  {
+   "fips": "55017",
+   "id": "1464",
+   "state": "WI",
+   "county": "Chippewa County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $18.9M (2002)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.chippewacountywi.gov/466/County-Jail",
+    "https://dailyreporter.com/?p=45000"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Project: Expand and remodel Chippewa County Law Enforcement Center, 44 E. Spruce St., Chippewa Falls; The project consists of a 54,000-square-foot, two and 1/2-story, 100-bed jail addition. ... In 2002, a large addition was completed that raised the capacity of the jail to 199 inmates.",
+   "verifier_sources": [
+    "https://dailyreporter.com/2001/03/20/top-job-1178/",
+    "https://dailyreporter.com/?p=45000",
+    "https://www.chippewacountywi.gov/466/County-Jail"
+   ],
+   "bound_event": "Construction bids (a rebid) were solicited on March 20, 2001 for the 100-bed, 54,000 sq ft jail addition to the Law Enforcement Center. A project being bid and rebid by then implies the county board had already approved it.",
+   "bound_quote": "Daily Reporter, March 20, 2001: sub-trade bids (Rebid) for expansion and remodeling of the Chippewa County Law Enforcement Center, E. Spruce St., Chippewa Falls - 54,000-square-foot, 100-bed jail addition plus remodeling of the existing jail and Sheriff's Department; Architect: Venture Architects, Milwaukee; Construction Manager: A.P. Wisconsin Inc., Wausau.",
+   "bound_urls": [
+    "https://dailyreporter.com/2001/03/20/top-job-1178/",
+    "https://dailyreporter.com/?p=45000",
+    "https://www.chippewacountywi.gov/466/County-Jail"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Direct fetches of dailyreporter.com fail (Cloudflare 403/502/timeout), but WebSearch result text independently confirms the March 20, 2001 Daily Reporter rebid notice for the 100-bed, 54,000 sq ft Chippewa County Law Enforcement Center jail addition (Venture Architects; A.P. Wisconsin). This is the addition the county page says was completed in 2002, which matches Vera's 2002 'Jail Expansion: $18.9M'. A rebid in March 2001 means an earlier bid round had already happened, so the county had committed to the project by 2001 or earlier. This is a valid upper bound; the exact board/bonding year is still unknown.",
+   "notes": "Vera's 2002 is the completion year. The county jail page says 'In 2002, a large addition was completed that raised the capacity of the jail to 199 inmates.' A Daily Reporter bid notice dated March 20, 2001 shows the 100-bed, 54,000 sq ft Law Enforcement Center addition being rebid (Venture Architects; A.P. Wisconsin). The board approval was therefore likely 2000 or earlier, but I found no dated source for the board vote or bonding.",
+   "notes_pass2": "Vera's 2002 is the completion year: the county jail page says 'In 2002, a large addition was completed that raised the capacity of the jail to 199 inmates.' The quote is taken from search-result text of the Daily Reporter bid notice. Direct fetches of the page timed out, and pass 1 independently saw the same notice. No board resolution or bonding date was found (2 WebSearches used in pass 2). The board approval is likely 2000 or earlier but is unproven.",
+   "auto_flags": []
+  },
+  {
+   "fips": "55039",
+   "id": "1470",
+   "state": "WI",
+   "county": "Fond du Lac County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $17.1M (2006) | Jail Expansion (Pending): Amount unknown (2022)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://dailyreporter.com/?p=13822"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "A September 2004 construction listing covers the Fond du Lac County Jail and Sheriff's Department addition, with an overall estimate of $9.2 million and bids due November 9. The architect was PTD Inc. of Fond du Lac, and C.D. Smith Construction Co. of Fond du Lac was the construction manager. (search-result text; page fetch blocked)",
+   "verifier_sources": [
+    "https://dailyreporter.com/?p=23261",
+    "https://dailyreporter.com/?p=13822"
+   ],
+   "bound_event": "A Daily Reporter bid notice dated Sept 23, 2004 solicited construction bids for the Fond du Lac County Jail and Sheriff's Department Addition (est. $9.2M; architect PTD Inc.; CM C.D. Smith Construction). Going to bid implies the county board had already approved the project.",
+   "bound_quote": "Daily Reporter, September 23, 2004: Fond du Lac County Jail and Sheriff's Department Addition ... Overall cost estimate: $9.2 million ... Bids due Nov. 9 at 2 p.m. (multiple bid packages); Architect: PTD Inc., Fond du Lac; Construction manager: C.D. Smith Construction Co.",
+   "bound_urls": [
+    "https://dailyreporter.com/?p=23261"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Direct fetch of dailyreporter.com/?p=23261 is blocked (Cloudflare 403/timeout). WebSearch result text for that URL corroborates a September 2004 bid notice for the Fond du Lac County Jail and Sheriff's Department addition: $9.2M estimate, bids due Nov. 9, PTD Inc. architect, C.D. Smith CM. The completion article (?p=13822) puts the finished expansion at $10.6M in 2006, which matches Vera's 2006 year. Vera's $17.1M differs from these figures, but it is plausibly the same 2006 jail expansion; no other jail project from that period exists. Soliciting construction bids in Sept 2004 implies the county board had already approved the project. This is a valid upper bound; the exact approval year (likely 2003-2004) is unproven.",
+   "notes": "A Daily Reporter article dated Aug 23, 2006 describes the completed '$10.6 million Fond du Lac County jail expansion project' but does not date the board approval. I found no source on the 2003-2005 county board vote or borrowing. The pending 2022+ project (schematic design approved in 2026) is unrelated and later, so it does not affect the first project.",
+   "notes_pass2": "The quote is taken from search-result text of the Daily Reporter page. Direct fetches failed (timeout and 502). A Daily Reporter article from Aug 2006 (?p=13822) describes the completed '$10.6 million Fond du Lac County jail expansion project', so 2006 is the completion year. The exact board vote or borrowing year (probably 2003-2004) was not found. The pending 2022+ new jail is unrelated. 3 WebSearches used in pass 2.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "55111",
+   "id": "1491",
+   "state": "WI",
+   "county": "Sauk County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $41.8M (2003)",
+   "vera_year": 2003,
+   "final_year": 2003,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://dailyreporter.com/?p=45162",
+    "https://www.co.sauk.wi.us/sites/default/files/archives/meeting_archives/2003/jail/a_021003.htm"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Certificate of Substantial completion issued 1/31/2003.",
+   "verifier_sources": [
+    "https://www.co.sauk.wi.us/sites/default/files/archives/meeting_archives/2003/jail/a_021003.htm",
+    "https://dailyreporter.com/?p=45162",
+    "https://dailyreporter.com/?p=45454"
+   ],
+   "bound_event": "By April 2001 the first construction contract for the Sauk County Law Enforcement Center jail (Bid Package No. 1, precast cell modules) had already been let, and general contractors were being prequalified for Bid Package No. 2. The overall cost estimate was $19M, for a 145,000 sq ft jail and administration addition at 1300 Lange Court, Baraboo, designed by DLR Group.",
+   "bound_quote": "Bid Package No. 2 is scheduled to be bid mid-June (Bid Package No. 1, Precast Cell Modules, was previously let)",
+   "bound_urls": [
+    "https://dailyreporter.com/?p=45162",
+    "https://dailyreporter.com/?p=45454"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Both Daily Reporter URLs return a Cloudflare 'Attention Required' block, and Wayback has no snapshot of either, so I couldn't read the pages directly. A WebSearch of the exact quoted phrase returns both URLs. Its extract matches the claim: the Sauk County Law Enforcement Center in Baraboo, a $19M estimate, Bid Package No. 2 to be bid mid-June, and Bid Package No. 1 (Precast Cell Modules) already let. It dates the listings to 2001 (one June 2001 listing gives general bids due Aug 8). The extract was summarized, so I couldn't read the exact sentence myself, and I couldn't tell which URL has it. I independently read the county's own 2003 Jail Building Committee agenda: it records a certificate of substantial completion issued 1/31/2003. That fits a 145,000 sq ft facility let and bid in 2001, and Vera's 2003 is the completion/opening year. A construction contract let by mid-2001 is a valid upper bound, since approval and funding must come first. Same project: it is the county's only new jail of that era, opening in 2003. Vera's $41.8M is higher than the $19M bid estimate, probably because it includes financing and soft costs, but it is the same facility. I found no dated source proving approval in 2000 or earlier, so the bound stays at 2001.",
+   "notes": "The approval almost certainly came before 2003, but no dated approval source was found. In 2001 the Daily Reporter listed the Sauk County Law Enforcement Center (DLR Group, about $19M, 145,000 sq ft jail and admin addition): contractor prequalification in April 2001 and general bids due Aug 8, 2001. Jail Building Committee agendas from 2003 cite a substantial completion certificate dated 1/31/2003. These dates imply a board approval in about 1999-2001 that couldn't be confirmed, because the county's online minutes archive doesn't seem to cover 1999-2000. The board minutes and bond resolution would need checking.",
+   "notes_pass2": "The quote comes from search-engine extracts of a Daily Reporter April 2001 bid notice. The page itself returned a Cloudflare block or timeout, so it couldn't be re-read directly, and it's unclear which of the two URLs holds the exact sentence. The same notices give a $19M overall estimate and general bids due Aug 2001. 2003 Jail Building Committee records show a certificate of substantial completion issued 1/31/2003, and Feb 2003 committee minutes discuss staffing to open the new facility. So Vera's 2003 is the completion/opening year, and the board approval came by 2001 at the latest, probably 1999-2000. The county's online meeting archive starts around 2003, and the 1999-2001 directories return 404. No original bond resolution was found. The April 2004 board agenda lists GO refunding bonds (Res. 57-04, 58-04) without naming their purpose.",
+   "auto_flags": []
+  },
+  {
+   "fips": "56035",
+   "id": "1505",
+   "state": "WY",
+   "county": "Sublette County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $13.9M (2004)",
+   "vera_year": 2004,
+   "final_year": 2004,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2002,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://pinedaleonline.com/news/2004/03/NewSubletteCountyJai.htm",
+    "https://courthouses.co/?p=191"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Construction for the project began in January, 2002.",
+   "verifier_sources": [
+    "https://pinedaleonline.com/news/2004/03/NewSubletteCountyJai.htm"
+   ],
+   "bound_event": "Construction began in January 2002 on the Sublette County Government Facilities Project (detention/justice center and county offices, $8.4M; Hogan & Associates contractor). Construction start is an upper bound on approval.",
+   "bound_quote": "Construction for the project began in January, 2002.",
+   "bound_urls": [
+    "https://pinedaleonline.com/news/2004/03/NewSubletteCountyJai.htm"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I fetched the cited Pinedale Online article (dated March 26, 2004). It contains the quote saying construction began in January 2002. The article is about the new Sublette County jail, which opened in April 2004 (Vera's year) as part of the Government Facilities Project (detention/justice center plus county offices). That makes it the same facility as Vera's 'New Jail'. The costs differ ($8.4M in the article vs Vera's $13.9M), probably because they cover different parts of the project or count costs differently. A construction start is a valid upper bound, because the county must have approved the project before building began. One search found no earlier dated approval, bond or contract. The courthouses.co summary gives 2003-2009 construction dates, but that covers the wider courthouse complex, so it does not undercut the contemporaneous 2004 article.",
+   "notes": "Vera 2004 is the opening year. Pinedale Online (Mar 26, 2004) says the jail was part of the $8.4M Sublette County Government Facilities Project: 'The Space Needs Analysis was done in 1998 by Brad Waters of Providence Architecture, Inc.'; 'Construction for the project began in January, 2002.'; guided by 'a five-year Master Plan with four phases.' So the county approved it no later than 2001, likely around 1999-2001, but no source found gives the date of the commission vote. No bond or tax election was found; the project was probably cash-funded from mineral revenues. Used 4 searches.",
+   "notes_pass2": "Pinedale Online (Mar 2004): 'The Space Needs Analysis was done in 1998 by Brad Waters of Providence Architecture, Inc.' and 'The project has been guided by a five-year Master Plan with four phases.' The jail opened in April 2004 (Vera's year). The commission vote approving the project, probably 1999-2001, was not found in pass 2 (2 searches). No bond or tax election was found; the project was probably cash-funded from county mineral revenues. The commission minutes or Pinedale Roundup archives from 1999-2001 would be needed to get the exact year.",
+   "auto_flags": []
+  }
+ ]
+}

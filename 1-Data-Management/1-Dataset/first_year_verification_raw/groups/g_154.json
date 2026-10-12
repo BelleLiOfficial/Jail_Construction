@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "42071",
+  "id": "1132",
+  "state": "PA",
+  "county": "Lancaster County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $121.2M (2020)"
+ },
+ {
+  "fips": "42085",
+  "id": "1135",
+  "state": "PA",
+  "county": "Mercer County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $34.2M (2006)"
+ },
+ {
+  "fips": "42091",
+  "id": "1136",
+  "state": "PA",
+  "county": "Montgomery County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $37.8M (2007)"
+ },
+ {
+  "fips": "42095",
+  "id": "1137",
+  "state": "PA",
+  "county": "Northampton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $35.8M (2006) | Defeated Jail Expansion: $57.5M (2007)"
+ },
+ {
+  "fips": "45003",
+  "id": "1142",
+  "state": "SC",
+  "county": "Aiken County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: Amount unknown (2002) | Jail Expansion: $16.1M (2022)"
+ }
+]

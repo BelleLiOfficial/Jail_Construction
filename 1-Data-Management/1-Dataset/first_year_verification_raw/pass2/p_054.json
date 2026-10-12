@@ -1,0 +1,52 @@
+[
+ {
+  "fips": "37157",
+  "id": "986",
+  "state": "NC",
+  "county": "Rockingham County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: Amount unknown (2010)",
+  "pass1_notes": "Four searches found no dated evidence of the commissioners' approval. The target appears to be the Rockingham County Justice Center (Moseley Architects, Branch & Associates), which includes a 300-bed detention facility. It opened in 2011 and was LEED Gold certified in January 2012. Approval and financing dates were not found. Many search results concerned Rockingham County VA or NH instead.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "37161",
+  "id": "988",
+  "state": "NC",
+  "county": "Rutherford County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: Amount unknown (2016)",
+  "pass1_notes": "Four searches found no record of a 2016-era jail expansion or its approval in Rutherford County, NC. Results were dominated by Rutherford County, TN, and by recent NC coverage: a 2023 renovation of the women's section, a $7.9M state-funded renovation and expansion in 2026, and a Moseley study recommending a new 356-bed jail.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "37171",
+  "id": "992",
+  "state": "NC",
+  "county": "Surry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $47.5M (2021)",
+  "pass1_notes": "Sources say the current jail has a 1970s section plus an addition completed in 2002, so 2002 looks like the completion year. I found no commissioner vote or financing approval for the addition. Session Law 2000-79 (ratified July 2000) exempted Surry County from bidding statutes to renovate/expand a building for a 'multipurpose facility'. It does not name a jail, so I did not use it. The later $41M new jail (2021) is not earlier. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.surryedp.com/?p=15678",
+   "https://library.ncleg.net/EnactedLegislation/SessionLaws/HTML/1999-2000/SL2000-79.html"
+  ]
+ },
+ {
+  "fips": "37183",
+  "id": "996",
+  "state": "NC",
+  "county": "Wake County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $229.5M (2012)",
+  "pass1_notes": "The target is the Wake County Detention Center Phase 2 expansion on Hammond Road, which was unveiled April 18, 2012 (WRAL), so 2012 is the completion year. A search snippet citing a Skanska release dated Sept 16, 2008 says Skanska was selected as construction manager, with a 2008 start, so approval was likely in 2008 or earlier. The release could not be fetched (HTTP 503), and no dated commissioners' vote or financing approval was found. An earlier 2000 Wake County bond referendum ($20M to expand the Hammond Road complex) relates to the earlier 248-bed expansion, not this project.",
+  "pass1_urls": [
+   "https://www.wral.com/story/10996414",
+   "https://cglcompanies.com/projects/wake-county-detention-center"
+  ]
+ }
+]

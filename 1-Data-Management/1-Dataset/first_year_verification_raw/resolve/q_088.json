@@ -1,0 +1,78 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "45077",
+  "id": "1159",
+  "state": "SC",
+  "county": "Pickens County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $30.7M (2019)",
+  "research_status": "corrected",
+  "approved_year": 2017,
+  "approval_event": "The new Pickens County Council voted 5-1 to finance the new $23M jail fully through a bond issue, replacing the previous council's plan to pay cash. The architect (Moseley) contract was signed in 2016. Groundbreaking was announced for Feb 24, 2017.",
+  "approval_date": "2017 (Bond Buyer article May 2, 2017)",
+  "evidence_quote": "council 'voted 5-1 to undo the previous council's plan to pay cash for much of the construction' ... new $23 million Pickens County Jail will be fully paid for with a bond issue (Bond Buyer, May 2, 2017)",
+  "source_urls": [
+   "https://www.bondbuyer.com/articles/pickens-council-oks-jail-bond-tri-county-tech-money",
+   "https://www.yourpickenscounty.com/?p=16450",
+   "https://wgog.com/?p=50590"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "2016 is an arguable alternative. On June 24, 2016, council 'voted unanimously to amend the fiscal year 2016-2017 budget to earmark $23 million for a new jail', but members said 'they had not approved building a new jail with the vote' ('We are earmarking the money. We are not spending the money.'). The interim administrator signed a Moseley Architects contract in July 2016. If an earmark counts as approving financing, use 2016; otherwise 2017. WGOG (Feb 8, 2017) reported the design contract and the groundbreaking. Vera's 2019 is the opening year.",
+  "verdict": "revise",
+  "verifier_final_year": 2016,
+  "verifier_reason": "The May 2017 5-1 vote is real (Bond Buyer, May 2, 2017), but it only switched the financing source from cash/reserves to a bond. It came after the project was already under way. In June 2016 council unanimously amended the FY2016-17 budget to earmark $23M for the new jail, which approved financing for it. In July 2016 the administrator signed a contract with Moseley Architects for a 67,000 sq ft jail, and Councilman Smith said 'We're just happy we were able to set aside the money for the jail.' Property was bought and groundbreaking was set for Feb 24, 2017, before the 2017 bond vote. Caveat: members said in June 2016 that the earmark was not approval to build. If a budget earmark is not counted as financing approval, 2017 would stand.",
+  "verifier_quote": "Council members voted unanimously to amend the fiscal year 2016-2017 budget to earmark $23 million for a new jail. (yourpickenscounty.com, June 24, 2016); July 20, 2016: Hendricks said 'he has signed a contract with Moseley Architects for a 67,000-square-foot jail.'",
+  "verifier_sources": [
+   "https://www.yourpickenscounty.com/?p=16450",
+   "https://www.yourpickenscounty.com/?p=16762",
+   "https://wgog.com/?p=50590"
+  ],
+  "final_year": 2016,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "45077",
+  "county": "Pickens County",
+  "outcome": "concern",
+  "issue_types": [
+   "missed_evidence",
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2016,
+  "proposed_bound": null,
+  "evidence_quote": "WSPA (posted Dec 6, 2016): \"The $7.8 million bond unanimously approved Monday will only go towards the new jail.\" \"The rest of the roughly 20 million dollars will come from the county's reserves.\" | yourpickenscounty.com (June 24, 2016): \"Council members voted unanimously to amend the fiscal year 2016-2017 budget to earmark $23 million for a new jail.\" ... \"They were quick to assert, however, that they had not approved building a new jail with the vote.\"",
+  "evidence_urls": [
+   "https://digital-release.wspa.com/?p=127345",
+   "https://www.yourpickenscounty.com/?p=16450",
+   "https://www.yourpickenscounty.com/?p=16762",
+   "https://www.bondbuyer.com/articles/pickens-council-oks-jail-bond-tri-county-tech-money",
+   "https://wgog.com/?p=50590",
+   "https://digital-release.wspa.com/?p=116474"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The year (2016) is right, but the record gives the wrong reason for it. The verifier used the June 24, 2016 budget earmark, and the article itself says council members \"had not approved building a new jail with the vote\" (\"We are earmarking the money. We are not spending the money.\"). The rule does not count that as approval. The July 2016 Moseley contract was signed by the interim administrator and is an architect contract, which the rule excludes. The Feb 24, 2017 groundbreaking is excluded too. Searching, I found a stronger 2016 event: on Monday Dec 5, 2016 the previous council unanimously approved a $7.8M bond \"only\" for the new jail, with the rest from reserves (WSPA, Dec 6, 2016). That is a formal financing approval in 2016. The May 2017 5-1 vote (Bond Buyer, May 2, 2017) only replaced that cash-plus-bond plan with full bond financing, which settles the auto-flag: 2017 is a later re-financing, not the first approval. Groundbreaking (Feb 2017) also came before the 2017 vote. Keep 2016, but cite the Dec 2016 bond approval and fix the approved_year/approval_event fields, which still say 2017. Nothing earlier than 2016 turned up; in May 2016 council was still deferring a decision on the jail."
+ },
+ "judge_votes": {}
+}

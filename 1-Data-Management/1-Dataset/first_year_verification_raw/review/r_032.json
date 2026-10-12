@@ -1,0 +1,253 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "01103",
+   "id": "24",
+   "state": "AL",
+   "county": "Morgan County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $17.7M (2005) | Jail Expansion: $14.1M (2017)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2017/02/23/morgan-county-jail-opens-addition-houses-decatur-inmates/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Hosch said the county did not extend its 2003 obligation to repay the $9.9 million bond issues. ... The county has a 2004 bond series that helped finance the jail, but the commission is not refinancing those at this time. [Sheriff page:] Our current facility was opened in 2006 to replace the aging and county jail",
+   "verifier_sources": [
+    "https://www.decaturdaily.com/news/local/morgan-saves-766-100/article_62ec87ad-b9a8-575e-8880-6a502ec4906f.html",
+    "https://morgancountysheriffal.gov/corrections"
+   ],
+   "bound_event": "County bond issues ($9.9M) obtained in 2003 to finance the county jail, plus a 2004 bond series that also helped finance the jail",
+   "bound_quote": "Morgan County commissioners expect to save more than $700,000 of taxpayer money by refinancing bond issues obtained in 2003 to finance the county jail. ... Hosch said the county did not extend its 2003 obligation to repay the $9.9 million bond issues. ... The county has a 2004 bond series that helped finance the jail",
+   "bound_urls": [
+    "https://www.decaturdaily.com/news/local/morgan-saves-766-100/article_62ec87ad-b9a8-575e-8880-6a502ec4906f.html",
+    "https://morgancountysheriffal.gov/corrections"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I confirmed the quote in the Decatur Daily article dated June 27, 2012. It says Morgan County obtained the $9.9M bond issues in 2003 to finance the county jail, and that a 2004 bond series also helped finance it. Issuing bonds in 2003 means the commission had already approved the jail and its financing by 2003. The sheriff's page says the facility opened in 2006, so this is the same new-jail project Vera lists at $17.7M for 2005; the 2003 and 2004 bond series together fit that cost. One extra search turned up no exact approval year and no earlier approval. The 2014-2017 annex is a separate project.",
+   "notes": "3 searches used. No dated source was found for the approval of the 2005 new jail ($17.7M). Results cover only the 2017 $11M, 450-bed addition, which came from a 2013 city-county agreement. That is consistent with Vera's second project (2017) and is later than 2005, so there is no first-project change. Next step: Decatur Daily archives from 2001-2005.",
+   "notes_pass2": "The Decatur Daily article is dated 2012-06-27. The jail bonds were issued in 2003, so the commission approved the project and its financing by 2003 at the latest, which is before Vera's 2005. The exact year of the commission vote was not found. The sheriff's page says the jail opened in 2006. The 2017 addition is a separate, later project.",
+   "auto_flags": []
+  },
+  {
+   "fips": "04015",
+   "id": "40",
+   "state": "AZ",
+   "county": "Mohave County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $103.6M (2010)",
+   "vera_year": 2010,
+   "final_year": 2010,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2008,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "http://azcapitoltimes.com/news/2007/06/08/public-hearing-for-proposed-kingman-jail-july-23/",
+    "https://enr.com/articles/23548-9-mohave-county-correctional-facility"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The County had major contractual commitments related to various capital projects at June 30, 2008, for the construction of a correctional facility ... At June 30, 2008, the County had spent $5,981,350 on these projects and had remaining contractual commitments with contractors of $72,978,000 for the correctional facility. The project will be financed with Beneficial Interest Certificates. ... Series 2008 46,000,000 4/2009-4/2020 3.0%-4.25% 46,000,000",
+   "verifier_sources": [
+    "https://www.azauditor.gov/sites/default/files/2023-11/Mohave_Cty_6_30_08_Financial_Report.pdf",
+    "https://www.azauditor.gov/sites/default/files/2023-11/Mohave_Cty_6-30-11_AFR.pdf",
+    "https://azcapitoltimes.com/news/2007/06/08/public-hearing-for-proposed-kingman-jail-july-23"
+   ],
+   "bound_event": "Mohave County, through the Mohave Jail Finance Corporation, issued $46,000,000 in Series 2008 Beneficial Interest Certificates during FY2008 (year ended June 30, 2008) to finance the new jail, which is the Correctional Facility completed in 2010. FaulknerUSA was also under contract by June 30, 2008, with $72,978,000 in remaining commitments.",
+   "bound_quote": "The majority of the increase, $46 million, comes from the proceeds of an issuance of Beneficial Interest Certificates to fund the building of the new jail facility. ... Series 2008 46,000,000 4/2009-4/2020 3.0%-4.25% 46,000,000 ... At June 30, 2008, the County had spent $5,981,350 on these projects and had remaining contractual commitments with contractors of $72,978,000 for the correctional facility. The project will be financed with Beneficial Interest Certificates.",
+   "bound_urls": [
+    "https://www.azauditor.gov/sites/default/files/2023-11/Mohave_Cty_6_30_08_Financial_Report.pdf",
+    "https://www.azauditor.gov/sites/default/files/2023-11/Mohave_Cty_6-30-11_AFR.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The FY2008 AFR (year ended June 30, 2008) is a scanned PDF, so I ran OCR on it myself. It confirms that $46M in Series 2008 BICs were issued to build the new jail. It also shows $72,978,000 in remaining contractor commitments for the correctional facility at June 30, 2008, and that FaulknerUSA began work during the year. Bond issuance plus a construction contract proves the project was approved by 2008. The FY2011 AFR confirms the Correctional Facility was completed at $74.4M, so this is the same facility as Vera's 2010 New Jail. The likely Aug 20, 2007 BOS resolution is still unconfirmed: one search found only the June 2007 preview of the planned vote. The issuance may itself have happened in the second half of 2007, but the source cannot pin that down, so 2008 stands as the proven upper bound.",
+   "notes": "Arizona Capitol Times (June 8, 2007): the BOS would hold a public hearing July 23, 2007 on the proposed 266,000 sq ft jail (design-build-finance, $48-65M), with a vote on a resolution set for August 20, 2007. No source confirms that the resolution was adopted. ENR: construction started August 2008, target completion October 2010, $72M. So approval was likely 2007, but this is unconfirmed, and Vera's 2010 appears to be the completion year.",
+   "notes_pass2": "The FY2008 Annual Financial Report is a scanned PDF; I read it with OCR. It confirms the $46M Series 2008 BICs were issued in FY2008 'to fund the building of the new jail facility' and that FaulknerUSA was under contract by 6/30/2008. The FY2011 AFR confirms the Correctional Facility was completed in FY2011 at a total cost of $74.4M, so Vera's 2010 is the completion year. The Arizona Capitol Times (June 8, 2007) said the BOS would vote on a jail resolution on Aug 20, 2007. So approval was very likely in 2007, but I found no record that the resolution was adopted, and no exact year is coded. Next step: Mohave BOS minutes for Aug 20, 2007.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  },
+  {
+   "fips": "04021",
+   "id": "42",
+   "state": "AZ",
+   "county": "Pinal County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $96.6M (2006)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.pinal.gov/1872/About-Us"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Pinal County, Arizona, plans to issue $74 million of certificates of participation in December 2004. The county will use the net proceeds to pay for the expansion of the Sheriff's Adult Detention Facility and the construction of a new Juvenile Detention Facility. The County has awarded a contract contingent on the issuance of the certificates of participation, in the amount of $43,858,000, for the Sheriff's Adult Detention Facility expansion. [FY2005 CAFR:] On December 1, 2004, the Pinal County Municipal Property Corporation issued certificates of participation totaling $71,615. ... used by the County to serve as the primary source of funding for construction and equipping an adult detention facility expansion",
+   "verifier_sources": [
+    "https://www.azauditor.gov/sites/default/files/2023-11/Pinal_County_June_30_2004_Financial_Report.pdf",
+    "https://www.azauditor.gov/sites/default/files/2023-11/Pinal_County_June_30_2005_Financial_Report.pdf"
+   ],
+   "bound_event": "By December 2004 the county had awarded a $43,858,000 construction contract for the Sheriff's Adult Detention Facility expansion, contingent on issuing $74M in certificates of participation. Pinal County Municipal Property Corp. issued $71.6M of COPs in December 2004.",
+   "bound_quote": "Pinal County, Arizona, plans to issue $74 million of certificates of participation in December 2004. The county will use the net proceeds to pay for the expansion of the Sheriff's Adult Detention Facility and the construction of a new Juvenile Detention Facility. The County has awarded a contract contingent on the issuance of the certificates of participation, in the amount of $43,858,000, for the Sheriff's Adult Detention Facility expansion.",
+   "bound_urls": [
+    "https://www.azauditor.gov/sites/default/files/2023-11/Pinal_County_June_30_2004_Financial_Report.pdf",
+    "https://www.azauditor.gov/sites/default/files/2023-11/Pinal_County_June_30_2005_Financial_Report.pdf",
+    "https://bondbuyer.com/news/arizona-county-may-settle-with-irs-over-cops-used-for-detention-facilities"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I checked the FY2004 Pinal CAFR (transmittal dated December 14, 2004). Note 12 contains the claimed quote word for word: a $43,858,000 contract for the Sheriff's Adult Detention Facility expansion had been awarded, contingent on the COPs. The FY2005 CAFR confirms the Pinal County Municipal Property Corporation issued $71,615,000 of COPs on December 1, 2004 for the adult detention facility expansion. A contract award and a COP issuance in 2004 are valid upper bounds. Scope matches Vera's 'Jail Expansion' ($96.6M, 2006); the 1,031-bed expansion opened in 2006. One search found no earlier dated Board vote, so 2004 stands as the bound.",
+   "notes": "Used 4 searches. The only dated source found is the county's history page, which a search summary quotes as saying a 1,031-bed expansion opened in July 2006. The page itself returned 403 when fetched. No Board of Supervisors vote, bond or COP approval date was found. Approval was probably in 2003-2005, but there is no evidence for it.",
+   "notes_pass2": "The bound comes from the FY2004 CAFR (Note 12, Subsequent Events), whose transmittal letter is dated December 14, 2004. Its Major Initiatives section says the county was 'in the process of obtaining financing' for the adult detention expansion. The FY2005 report confirms $71,615,000 of COPs were issued in December 2004. The FY2003 CAFR does not mention a jail expansion, only the Sheriff's Administration building and courts, so approval probably came in FY2004 (mid-2003 to 2004). I found no exact Board of Supervisors vote date. A Feb 2015 InMaricopa article says supervisors backed Sheriff Vanderpool's plan to offset expansion costs by housing ICE detainees, but it gives no date for that.",
+   "auto_flags": []
+  },
+  {
+   "fips": "04027",
+   "id": "45",
+   "state": "AZ",
+   "county": "Yuma County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $17.5M (2007)",
+   "vera_year": 2007,
+   "final_year": 2007,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2006,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://yumacountysheriff.org/PDF/articles/jail_tax_5172011.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "[FY2006 CAFR, Note 6] Yuma County is engaged in various construction projects as of June 30, 2006. ... At year end the County's commitments with contractors are as follows: ... Sheriff Detention Additions $ 633,415 $ 13,000,000 $ 12,366,585. [FY2007 CAFR] A new sheriff annex also started construction during the fiscal year. ... During the year ending June 30, 2007, the county issued $10,000,000 additional Revenue Bonds with an interest rate of 3.75 \u2013 4.75 percent to fund the building of the Jail Annex.",
+   "verifier_sources": [
+    "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_06_CAFR.pdf",
+    "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_07_CAFR.pdf"
+   ],
+   "bound_event": "By June 30, 2005 the Jail District had reserved $4.17M for 'the expansion of the detention facility', and additions to the sheriff detention facility (underground tunnels and an expansion) were under contract and under construction. By June 30, 2006 there was a $13,000,000 contractor commitment for 'Sheriff Detention Additions'. The Jail District issued $10M Series 2007 revenue bonds in FY2007, which is Vera's year.",
+   "bound_quote": "Also, the additions to the sheriff detention facility consisting of two underground tunnels and an expansion to the facility are under construction. ... An additional $4,165,097 (19%) is reserved for the expansion of the detention facility and is reported in the Jail District Capital Projects fund. (Yuma County CAFR FY ended June 30, 2005). FY2006 CAFR: 'Sheriff Detention Additions $633,415 [to date] $13,000,000 [total project cost] $12,366,585 [remaining commitments]'.",
+   "bound_urls": [
+    "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_County_June_30_2005_CAFR.pdf",
+    "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_06_CAFR.pdf",
+    "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_07_CAFR.pdf"
+   ],
+   "bound_verdict": "revise",
+   "bound_reason": "The FY2005 evidence does not prove the target project was approved by 2005. The CAFR describes Jail District transfers and reserves as 'in preparation for the expansion of the detention facility', which is saving money, not a project approval. The contracts under construction at June 30, 2005 were a $900,788 'Sheriff detention addition' and $3.5M 'underground tunnels'. Those are small, separate line items, and nothing ties them to the later Jail Annex: the tunnels may serve the voter-approved Justice Center. The FY2007 CAFR says the 'new sheriff annex' (the $10M Series 2007 bonds 'to fund the building of the Jail Annex') 'started construction during the fiscal year' 2007. The earliest solid proof is the $13,000,000 contractor commitment for 'Sheriff Detention Additions' at June 30, 2006 (FY2006 CAFR). The same $13M line appears in FY2007 as the annex, so the bound is 2006.",
+   "notes": "I found no dated approval for the $17.5M project dated 2007. A 2011 Yuma Sun article says 'The Jail District and tax was first voted into creation in 1995' to fund jail construction and operations, but that is a general funding mechanism and not tied to this project. The Detention Annex built by Layton Construction may be the target project, but I found no approval date for it. 3 searches were used.",
+   "notes_pass2": "Vera's 2007 matches the Jail District's $10M Series 2007 revenue bond issue. The FY2007 CAFR says: 'The Jail District issued bonds to pay for needed additional jail space in an amount of $10,000,000 in fiscal year 2007.' The target project appears to be the Detention Center Annex (81 cells, built with a tunnel complex under 3rd Ave linking it to the main jail). The 2005 bound assumes the FY2005 'tunnels and expansion' work belongs to the same annex project. If not, the solid bound is 2006, from the $13M Sheriff Detention Additions commitment at June 30, 2006. The 1995 jail district tax funded the 1996 revenue-bond expansion of the main jail, which is a separate earlier project. I found no exact Board/Jail District vote date.",
+   "auto_flags": []
+  },
+  {
+   "fips": "06025",
+   "id": "104",
+   "state": "CA",
+   "county": "Imperial County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $41.2M (2018)",
+   "vera_year": 2018,
+   "final_year": 2018,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2012,
+   "approved_year": null,
+   "approval_event": "Not found. Imperial received an AB 900 Phase II state award on Mar 8, 2012 (Corrections Standards Authority). A CEQA MND for the ~274-bed medium security detention facility was filed 7/3/2013 and revised 10/13/2014. The board awarded the $28M Balfour Beatty design-build contract Dec 8, 2015 (Oren R. Fox Detention Facility, 228 beds).",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2012/03/14/602881000-approved-under-ab900-phase-ii/",
+    "https://correctionalnews.com/?p=40152",
+    "https://ceqanet.lci.ca.gov/Project/2013071009"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "\"On March 8, the Corrections Standards Authority approved $602,881,000 in funds for jail construction projects in 11 counties\" ... \"Smaller grants will go to Santa Barbara, Tulare, Stanislaus, Kings, Shasta, Sutter, Madera, and Imperial counties.\" (Dec 2015 article: \"The Imperial County Board of Supervisors approved the conditional design-build contract award on Dec. 8.\" ... \"It will increase the county's correctional capacity by 228 beds.\")",
+   "verifier_sources": [
+    "https://correctionalnews.com/2012/03/14/602881000-approved-under-ab900-phase-ii/",
+    "https://correctionalnews.com/2011/11/07/california-report-jail-construction-funding-update/",
+    "https://correctionalnews.com/?p=40152"
+   ],
+   "bound_event": "The state Corrections Standards Authority awarded AB 900 Phase II jail construction funding to Imperial County on March 8, 2012. Phase II applications, which carried the county match commitment, were due January 11, 2012. The county must therefore have approved the application by early 2012 at the latest.",
+   "bound_quote": "On March 8, the Corrections Standards Authority approved $602,881,000 in funds for jail construction projects in 11 counties ... Smaller grants will go to Santa Barbara, Tulare, Stanislaus, Kings, Shasta, Sutter, Madera, and Imperial counties.",
+   "bound_urls": [
+    "https://correctionalnews.com/2012/03/14/602881000-approved-under-ab900-phase-ii/",
+    "https://correctionalnews.com/2011/11/07/california-report-jail-construction-funding-update/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Confirmed: Correctional News (Mar 14, 2012) says the CSA approved AB 900 Phase II jail-construction funds on March 8, 2012 and lists Imperial among the 11 recipient counties. Applications were due Jan 11, 2012 (Correctional News, Nov 2011), so by 2012 the county had applied and the project was state-funded. That makes 2012 a valid upper bound. It is the same project: Correctional News (Dec 30, 2015) ties the 228-bed Oren R. Fox Detention Facility to AB 900 funding, and the Board awarded its design-build contract on Dec 8, 2015. That fits Vera's 2018 completion of the 'Jail Expansion: $41.2M'. The cited article does not state that applications required a board resolution, and I found no dated Imperial BOS resolution, so the exact year (2011 vs 2012) cannot be pinned down. The bound holds either way.",
+   "notes": "Approval likely came well before 2018, probably a board resolution in ~2011 for the AB 900 Phase II application (round opened Oct 2011, award Mar 2012). No dated board approval source was found. The Dec 8, 2015 contract award is a confirmed board action, but under the coding rule it isn't the approval date because an earlier approval almost certainly exists. If a construction-contract fallback is acceptable, the year would be 2015. Vera's 2018 likely reflects completion or opening.",
+   "notes_pass2": "Project: 228-bed Oren R. Fox Detention Facility expansion, funded by AB 900 Phase II. Timeline: RFA released Oct 7, 2011; county applications due Jan 11, 2012 (Correctional News, Nov 2011); CSA award Mar 8, 2012; Board of Supervisors awarded the construction contract to Balfour Beatty on Dec 8, 2015; completion planned for fall 2017. Phase II applications normally carried a Board of Supervisors resolution: Placer and LA counties adopted theirs around Dec 2011/Jan 2012. Imperial's own resolution date (likely late 2011 or early January 2012) was not found, so the exact year cannot be pinned between 2011 and 2012. Vera's 2018 is the completion year. If a state award is not accepted as a bound, the Dec 2015 contract award is a firm alternative upper bound (2015). 4 searches used.",
+   "auto_flags": []
+  },
+  {
+   "fips": "08037",
+   "id": "155",
+   "state": "CO",
+   "county": "Eagle County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $34.5M (2010)",
+   "vera_year": 2010,
+   "final_year": 2010,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2009,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "You can tour the new wing of the Eagle County Detention Facility on Dec. 28 from 4:30 p.m. to 7:30 p.m. ... The expansion increased the jail's capacity from 72 inmates to 126 inmates. (Vail Daily, Dec. 18, 2009); 'almost since the Eagle County Commissioners approved the project 10 years ago' (Vail Daily, Apr. 28, 2017)",
+   "verifier_sources": [
+    "https://www.vaildaily.com/news/you-can-tour-eagle-county-jail/",
+    "https://www.vaildaily.com/news/eagle-county-jail-wrestling-with-capacity-as-budget-woes-continue"
+   ],
+   "bound_event": "Jail addition (new wing / 40-bed direct-supervision pod at the Justice Center in Eagle) was completed and opened for public tours in December 2009, so it must have been approved earlier",
+   "bound_quote": "You can tour the new wing of the Eagle County Detention Facility on Dec. 28 from 4:30 p.m. to 7:30 p.m. ... The expansion increased the jail's capacity from 72 inmates to 126 inmates. (Vail Daily, Dec. 18, 2009)",
+   "bound_urls": [
+    "https://www.vaildaily.com/news/you-can-tour-eagle-county-jail/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I fetched the cited Vail Daily article. It is dated December 18, 2009 and says the new wing of the Eagle County Detention Facility (a 40-bed dorm unit plus a 16-bed work-release unit) was finished and open for tours on Dec. 28, raising capacity from 72 to 126. A finished, opening facility must already have been approved, so 2009 is a valid upper bound. A Vail Daily article of April 28, 2017 backs this up: it says commissioners approved the project about 10 years earlier (roughly 2007, too vague to use as an exact year) and that the wing opened in 2009. The only Eagle County project Vera lists is 'Jail Expansion: $34.5M (2010)', which fits this expansion that opened in late 2009. One caveat: Vera's $34.5M is much higher than the roughly $5M addition named in pass-1 notes, so Vera's figure may cover more of the Justice Center. One extra search found no earlier dated approval, construction start or bond source.",
+   "notes": "Three WebSearch queries found no Eagle County, CO jail expansion coverage. The search engine does not index Vail Daily, Eagle Valley Enterprise or county minutes well. No dated approval evidence found.",
+   "notes_pass2": "A Vail Daily article of April 28, 2017 says the direct-supervision wing 'has been idle almost since the Eagle County Commissioners approved the project 10 years ago', which points to approval around 2007. That is approximate, so no exact year is coded. Source: https://www.vaildaily.com/news/eagle-county-jail-wrestling-with-capacity-as-budget-woes-continue. Vail Daily/Enterprise (March 24, 2010) calls it the '$5 million jail addition', but Vera lists $34.5M. Vera's figure may include other Justice Center work. Next step: Eagle County BOCC minutes for 2006-2008.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  }
+ ]
+}

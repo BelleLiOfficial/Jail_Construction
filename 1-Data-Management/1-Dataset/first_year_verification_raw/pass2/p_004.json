@@ -1,0 +1,60 @@
+[
+ {
+  "fips": "06025",
+  "id": "104",
+  "state": "CA",
+  "county": "Imperial County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $41.2M (2018)",
+  "pass1_notes": "Approval likely came well before 2018, probably a board resolution in ~2011 for the AB 900 Phase II application (round opened Oct 2011, award Mar 2012). No dated board approval source was found. The Dec 8, 2015 contract award is a confirmed board action, but under the coding rule it isn't the approval date because an earlier approval almost certainly exists. If a construction-contract fallback is acceptable, the year would be 2015. Vera's 2018 likely reflects completion or opening.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2012/03/14/602881000-approved-under-ab900-phase-ii/",
+   "https://correctionalnews.com/?p=40152",
+   "https://ceqanet.lci.ca.gov/Project/2013071009"
+  ]
+ },
+ {
+  "fips": "06077",
+  "id": "126",
+  "state": "CA",
+  "county": "San Joaquin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $133.5M (2004) | Defeated New Jail: $236.5M (2013) | Defeated Jail Expansion: $121.5M (2015)",
+  "pass1_notes": "I found no dated source for a 2004-era $133.5M San Joaquin jail expansion or its approval. The county's 2015 SB 863 proposal gives the jail history: John J. Zunino facility opened in 1992, with 'Two additional 66-bed housing units were later constructed and opened in 2003 in the Jail Core.' That small project is unlikely to be Vera's $133.5M project. A PPIC report lists a later AB 900 conditional award for 1,280 beds, but no approval date surfaced. Used 3 searches. Board of Supervisors minutes or Stockton Record archives from 2002-2005 would be needed.",
+  "pass1_urls": [
+   "https://www.aclunorcal.org/docs/bscc/san_joaquin_county.pdf"
+  ]
+ },
+ {
+  "fips": "06095",
+  "id": "134",
+  "state": "CA",
+  "county": "Solano County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2014,
+  "tooltip": "Jail Expansion: $117.9M (2014)",
+  "pass1_notes": "The project is most likely the 362-bed Stanton Correctional Facility in Fairfield, funded by AB 900 Phase I. Its ribbon-cutting was June 2014 and it opened about October 2014, so Vera's 2014 is probably the completion year. Cost: about $89M ($61.5\u201365M state grant plus about $24M from a county jail fund). That is not Vera's $117.9M, so Vera's figure may include other costs. Search snippets also mention a 2008 plan for a 512-bed jail on the same site that was dropped for financial reasons, but I could not open that source to quote it. If that plan was formally approved in 2008, it would count as an earlier version and move approved_year to 2008. State legislative analyses say the AB 900 Phase I conditional awards, Solano included, were made around 2009 (one gives November 2009), but that was a state decision, not a county one. I found no dated Board of Supervisors resolution approving the ",
+  "pass1_urls": [
+   "https://correctionalnews.com/2012/04/11/new-solano-county-jail-help-balance-inmate-population/",
+   "https://www.dailyrepublic.com/news/solano-county/new-solano-county-jail-a-high-tech-marvel/article_78058605-18c2-5e26-ac90-0f57c8dcf5eb.html",
+   "https://www.leginfo.ca.gov/pub/09-10/bill/asm/ab_1751-1800/ab_1768_cfa_20100413_161118_asm_comm.html"
+  ]
+ },
+ {
+  "fips": "06099",
+  "id": "136",
+  "state": "CA",
+  "county": "Stanislaus County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003) | Jail Expansion: $144.6M (2017)",
+  "pass1_notes": "I could not identify the 2003 'Jail Expansion' (amount unknown) or find any approval for it. The 2003-2004 Civil Grand Jury detention report (Case 04-46) describes the Public Safety Center (built 1992, 542 beds) and the Men's Jail (1955). Its only expansion wording is a recommendation to 'Expand the facility to meet the needs of the County', with no approved or ongoing jail construction mentioned. All other search results cover the later AB 900 Phase II Public Safety Center expansion (552 beds, about $113M; contracts awarded June 2014, groundbreaking August 2014, dedicated March 2017). That is the tooltip's 2017 project, and its approval (AB 900 Phase II application/award around 2011\u20132012) is still after 2003. With the 2003 target's approval unknown, I can't compare the two, so the flag stays false. Next step: Modesto Bee archives and Stanislaus BOS minutes from 2000\u20132003.",
+  "pass1_urls": [
+   "https://www.stanislaus.courts.ca.gov/system/files/general/04-46.pdf",
+   "https://www.cerescourier.com/news/government/county-oks-staffing-plan-for-expanded-jail",
+   "https://correctionalnews.com/?p=38386"
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "12113",
+  "id": "215",
+  "state": "FL",
+  "county": "Santa Rosa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $0.0M (2018)",
+  "pass1_notes": "Only an undated headline turned up ('Santa Rosa County Jail annex expansion heads to vote', on a scraper site that could not be fetched). The sheriff page only says the jail was built in 1997. The Vera cost is $0.0M. No dated approval evidence found.",
+  "pass1_urls": [
+   "https://santarosasheriff.org/?p=1395"
+  ]
+ },
+ {
+  "fips": "12115",
+  "id": "216",
+  "state": "FL",
+  "county": "Sarasota County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $34.9M (2002) | Defeated New Jail: $148.6M (2008)",
+  "pass1_notes": "Sheriff's jail history: 'In November of 2002, at a cost of $15.5 million, a direct supervision wing was opened. This \"North Wing\" provides bed space for 288 inmates.' So Vera's 2002 is likely the opening year, and the approval was probably before 2002 (roughly 1999-2000). No dated commission approval source was found. The 2008 defeated new jail does not count.",
+  "pass1_urls": [
+   "https://www.sarasotasheriff.org/corrections/history_of_the_jail/"
+  ]
+ },
+ {
+  "fips": "12117",
+  "id": "217",
+  "state": "FL",
+  "county": "Seminole County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $47.5M (2010)",
+  "pass1_notes": "Seminole County 2005 Annual Report: 'Administrative Services has begun the design phase for the John E. Polk Correctional Facility Expansion Project. With an estimated budget of $30 million, this project will include the design and construction of a new multi-story jail.' This suggests the county took up the project by 2005, well before Vera's 2010, but no explicit dated BOCC vote or financing approval was found. Approved_year is left null; it is likely 2005 or earlier. Check BOCC minutes from 2004-2006.",
+  "pass1_urls": [
+   "https://www.seminolecountyfl.gov/core/fileparse.php/3364/urlt/seminolecountyannualreport2005.pdf"
+  ]
+ },
+ {
+  "fips": "12111",
+  "id": "214",
+  "state": "FL",
+  "county": "St. Lucie County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $32.1M (2005)",
+  "pass1_notes": "Correctional News (March 2006): 576-bed, two-housing-unit design-build expansion (SchenkelShultz/Centex, $19M); 'Construction began in September 2004 and finished in November 2005.' So Vera's 2005 is likely the completion year, and the BOCC approval was probably 2003-2004. No dated approval source was found, so approved_year is left null. Check St. Lucie BOCC minutes from 2003-2004.",
+  "pass1_urls": [
+   "https://correctionalnews.com/?p=2253"
+  ]
+ }
+]

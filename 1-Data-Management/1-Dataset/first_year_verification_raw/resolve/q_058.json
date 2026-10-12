@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "29037",
+  "id": "789",
+  "state": "MO",
+  "county": "Cass County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003) | Jail Expansion: Amount unknown (2019)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://ecode360.com/29287456"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Search snippets of the Cass County MO code (ecode360 returned 403 to direct fetch, so I could not get a verbatim quote) describe a countywide quarter-cent law enforcement sales tax for 'construction, furnishing and equipping of a criminal justice and detention center', ending March 31, 2025. The snippets reportedly cite voter approval at an August 2, 2005 election and also an earlier 1996 county sales-tax approval, with the text amended by Ord. 06-12 (6-1-2006). The two dates conflict with each other and with Vera's 2003, and I could not confirm which vote approved the jail. A follow-up should read the ordinance text directly.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "County Justice Center, Harrisonville ... Built: \"2001 \u2013 2003\" ... Architect: \"ACI/ Boland Inc.\" ... Contractor: \"J E Dunn Construction of Kansas City\" ... Address: \"2501 West Mechanic Street / East 255th Street\"",
+  "verifier_sources": [
+   "https://courthouses.co/?p=8434"
+  ],
+  "final_status": "bounded",
+  "final_year": 2003,
+  "pass_": 2,
+  "upper_bound": 2001,
+  "bound_event": "Construction of the Cass County Justice Center (jail and sheriff's office) at 2501 W. Mechanic St., Harrisonville, began in 2001 (built 2001-2003 by J.E. Dunn), so the project was approved and funded by 2001",
+  "bound_quote": "County Justice Center \u2013 Harrisonville ... 2501 West Mechanic Street / East 255th Street ... Built: 2001 \u2013 2003 ... Architect: ACI/ Boland Inc. ... Contractor: J E Dunn Construction of Kansas City",
+  "bound_urls": [
+   "https://courthouses.co/?p=8434"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "The courthouses.co listing does give 'Built: 2001 \u2013 2003' for the Cass County Justice Center in Harrisonville, with ACI/Boland as architect and J.E. Dunn as contractor. That matches Vera's 'New Jail (2003)' completion year. Construction starting in 2001 means the project had been approved and funded by then, so 2001 works as an upper bound. A possible earlier approval, the 1996 quarter-cent law-enforcement sales tax tied to a 'criminal justice and detention center', still could not be confirmed: ecode360 blocks fetching, and a search returned only Cass County, ND material. So 1996 cannot be coded as exact. The source is a secondary enthusiast site, but its dates are consistent with Vera's year.",
+  "notes_pass2": "The likely true approval is an August 6, 1996 voter-approved quarter-cent county law enforcement sales tax. Search-tool excerpts of the Cass County code (ecode360 29287456) say the County Commission may impose it for law enforcement services 'including the construction, furnishing and equipping of a criminal justice and detention center', and that 'the duly qualified voters of Cass County, Missouri, on August 6, 1996, voted favorably on a sales tax question submitted by the County Commission.' The tax ends 3/31/2025 or when the justice center financing is paid off. The same page's intro also cites an August 2, 2005 election (with Ord. 06-12 amending it in 2006), possibly an extension or re-dedication. ecode360 is behind Cloudflare (403), so I could not fetch the text verbatim or confirm that the detention-center purpose dates to 1996 rather than the 2005 amendment. For that reason I did not code 1996 as exact. Upper bound: the courthouses.co listing dates construction of the Justice Center to 2001-2003, matching Vera's 2003 'New Jail' (the old jail was vacated around 2001-2003). Next step: read the ecode360 chapter text or the 1996 ballot language from the Cass County Clerk.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "29037",
+  "county": "Cass County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable",
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "courthouses.co: \"Built: 2001 \u2013 2003\" ... \"The County Justice Center was constructed in 2001 to 2003.\" ... \"On the east side is the Sheriff's Office and on the south side is the County Juvenile Center.\" WebSearch extract of ecode360.com/29287456 (page itself returns 403 to WebFetch and curl): \"The duly qualified voters of Cass County, Missouri, on August 6, 1996, voted favorably on a sales tax question submitted by the County Commission.\" ... \"providing law enforcement services throughout the County including: 1. The construction, furnishing and equipping of a criminal justice and detention center.\"",
+  "evidence_urls": [
+   "https://courthouses.co/?p=8434",
+   "https://ecode360.com/29287456"
+  ],
+  "defeat_order_note": "",
+  "rationale": "Source: WebFetch of courthouses.co confirms 'Built: 2001 \u2013 2003' for the Cass County Justice Center at 2501 W. Mechanic St., Harrisonville (architect ACI/Boland, contractor J E Dunn), so the bound quote is accurate. Validity: construction under way in 2001 is an allowed upper-bound event. The site is a secondary enthusiast listing, and the page never mentions a jail; it only says the Sheriff's Office is on the east side. The match to Vera's 'New Jail: Amount unknown (2003)' is plausible (completion in 2003) but not airtight, which the auto-flag about the unknown amount also points to. The 2001 bound is acceptable as weak evidence. Concern: the ecode360 ordinance still could not be read (Cloudflare 403). A fresh WebSearch returned extracts saying voters approved a county sales tax question on Aug 6, 1996, and that the law-enforcement sales tax covers 'construction, furnishing and equipping of a criminal justice and detention center'. If the 1996 ballot or ordinance tied the tax to the detention center, this is a voter-approved dedicated jail tax, and the exact year would be 1996 (corrected). However, the ordinance was amended after an Aug 2, 2005 election and by Ord. 06-12, so the detention-center wording may date from the amendment, and Missouri law-enforcement sales-tax ballots are often generic. Since I could not read the text verbatim, I do not propose a change. Recommend a manual check of the 1996 ballot language (Cass County Clerk) or the original 1996 ordinance. If confirmed, recode to corrected 1996. A second WebSearch (state auditor / leasehold bonds) found nothing usable; the Dec 2023 appropriation order (ecode360 LF1957398.pdf) shows only Justice Center debt service and construction funds, without dates."
+ },
+ "judge_votes": {}
+}

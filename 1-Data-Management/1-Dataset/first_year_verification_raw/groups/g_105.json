@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "18157",
+  "id": "441",
+  "state": "IN",
+  "county": "Tippecanoe County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $17.0M (2003) | Jail Expansion: Amount unknown (2017)"
+ },
+ {
+  "fips": "18163",
+  "id": "444",
+  "state": "IN",
+  "county": "Vanderburgh County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $56.2M (2005) | Jail Expansion: $17.4M (2021)"
+ },
+ {
+  "fips": "18167",
+  "id": "446",
+  "state": "IN",
+  "county": "Vigo County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $76.1M (2019)"
+ },
+ {
+  "fips": "18169",
+  "id": "447",
+  "state": "IN",
+  "county": "Wabash County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $46.3M (2021)"
+ },
+ {
+  "fips": "19021",
+  "id": "460",
+  "state": "IA",
+  "county": "Buena Vista County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $8.2M (2006)"
+ }
+]

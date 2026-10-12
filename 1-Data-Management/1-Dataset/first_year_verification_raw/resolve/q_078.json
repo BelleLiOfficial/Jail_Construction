@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "36045",
+  "id": "915",
+  "state": "NY",
+  "county": "Jefferson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $0.0M (2015)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Three searches found no record of a 2014-2015 jail expansion vote by the Jefferson County (NY) Board of Legislators. The $0.0M project may be minor. The only related item found is the 2014 state law (Ch. 346 of 2014) that restored jail-sharing with Watertown, which is not a construction approval. Watertown Daily Times archives or the 2014-2015 legislature minutes would be the next places to check.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "Buildings and Grounds employees are turning the jail's indoor gym into a dormitory, adding 36 beds. Decker described the work as \"converting an open room into a dormitory for our guests.\" ... County employees are keeping costs below $100,000 ... The project is scheduled to finish in January. (WRVO, published October 10, 2014; the fetch tool returned this as a paraphrase, not the full verbatim article)",
+  "verifier_sources": [
+   "https://www.wrvo.org/regional-coverage/2014-10-10/jefferson-county-jail-renovation-helps-with-overcrowding-but-problem-persists"
+  ],
+  "final_status": "bounded",
+  "final_year": 2015,
+  "pass_": 2,
+  "upper_bound": 2014,
+  "bound_event": "By October 2014, county Buildings and Grounds staff were already converting the Jefferson County (NY) jail's indoor gym into a 36-bed inmate dorm. The State Commission of Correction had asked for it in summer 2014. It cost under $100,000 using county employees and was due for completion in January 2015.",
+  "bound_quote": "Buildings and Grounds employees in Jefferson County are transforming the county jail's indoor gym into a dorm for inmates. ... The extra 36 beds help with the jail's constant overcrowding, but more beds are still needed. (WRVO, Oct 10, 2014; Decker says using county employees keeps costs 'below $100,000'; project due for completion in January)",
+  "bound_urls": [
+   "https://www.wrvo.org/regional-coverage/2014-10-10/jefferson-county-jail-renovation-helps-with-overcrowding-but-problem-persists"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "The WRVO article dated Oct 10, 2014 confirms county Buildings and Grounds staff were already converting the jail's indoor gym into a 36-bed dorm. The State Commission of Correction asked for it in summer 2014, the cost was under $100K, and completion was due in January 2015. Construction under way in 2014 is a valid upper bound: the county had authorized and funded the work by 2014. The match to Vera's 'Jail Expansion: $0.0M (2015)' fits well, since a sub-$100K cost rounds to $0.0M and 2015 completion lines up, but it is not certain. No Board of Legislators resolution was found in one search, so no exact year is possible. No earlier approval was found. The 2014 jail-sharing law (S.7138) is not a construction approval.",
+  "notes_pass2": "I am assuming Vera's '$0.0M (2015)' Jail Expansion is the 36-bed gym-to-dorm conversion. It was in-house work under $100K, so it rounds to $0.0M, and it was due to finish in January 2015, which fits a 2015 Vera year. That match is likely but not certain. The project was under construction by October 2014, so it was approved and funded by 2014. No Board of Legislators resolution was found, and the conversion may have been authorized administratively after the state Commission of Correction's summer 2014 request. Wrong-county pitfalls: Jefferson County WI (Watertown Daily Times, wdtimes.com) and Jefferson County IN, MO, CO and KY are different counties. The 2014 jail-sharing law (Ch. 346) is not a construction approval.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "36045",
+  "county": "Jefferson County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": "bounded",
+  "proposed_year": null,
+  "proposed_bound": 2014,
+  "evidence_quote": "WRVO, published October 10, 2014: \"Buildings and Grounds employees in Jefferson County are transforming the county jail's indoor gym into a dorm for inmates.\" ... \"The extra 36 beds help with the jail's constant overcrowding, but more beds are still needed.\" ... \"Decker says having county employees on the job keeps costs below $100,000.\" ... \"And the recent construction is forcing more to be moved until the project is completed in January.\" | Corrections1, Feb 19, 2013 (Jefferson County, NY): a proposed jail addition, which a 2008 study estimated at \"$12,268,000\", for \"potentially 64 additional inmates\".",
+  "evidence_urls": [
+   "https://www.wrvo.org/regional-coverage/2014-10-10/jefferson-county-jail-renovation-helps-with-overcrowding-but-problem-persists",
+   "https://www.corrections1.com/overcrowding/articles/ny-county-saves-on-inmate-boarding-KlrVRnvdO0NSpgRo/"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "SOURCE: I re-read the WRVO article. It is dated Oct 10, 2014 and says in-house staff were converting the gym into a 36-bed dorm, at under $100K, with completion due in January (2015). VALIDITY: Construction under way in Oct 2014 is a valid upper bound of 2014 under the rule, as long as this is the project Vera lists. That identity is the weak point. Vera's 'Jail Expansion: $0.0M (2015)' gives no amount. The gym conversion fits, since it was minor and was due to finish in January 2015, but the match is inferred. I found no source tying Vera's entry to it. Jefferson County NY had a separate, larger proposal: a 64-bed addition costed at $12.3M in a 2008 study and still pending in Feb 2013. If Vera's 2015 entry is a 2015 action on that addition, or something else, the 2014 bound attaches to the wrong project. The conversion also seems to have been authorized administratively after a state Commission of Correction request, and no legislature vote was found. IMPROVE: My two searches found no 2014-2015 Board of Legislators resolution. They only turned up other Jefferson Counties (WI, IN, MO, KY, AL). I am not proposing a change, but the bound depends on an unverified identification of the project."
+ },
+ "judge_votes": {}
+}

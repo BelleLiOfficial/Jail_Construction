@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "55063",
+  "id": "1477",
+  "state": "WI",
+  "county": "La Crosse County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $43.2M (2010)"
+ },
+ {
+  "fips": "55087",
+  "id": "1484",
+  "state": "WI",
+  "county": "Outagamie County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: $15.6M (2016)"
+ },
+ {
+  "fips": "55101",
+  "id": "1488",
+  "state": "WI",
+  "county": "Racine County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $28.7M (2007)"
+ },
+ {
+  "fips": "55105",
+  "id": "1489",
+  "state": "WI",
+  "county": "Rock County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003) | Jail Expansion: $83.6M (2022)"
+ },
+ {
+  "fips": "55111",
+  "id": "1491",
+  "state": "WI",
+  "county": "Sauk County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $41.8M (2003)"
+ }
+]

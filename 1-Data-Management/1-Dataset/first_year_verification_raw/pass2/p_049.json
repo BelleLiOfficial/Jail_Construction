@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "37023",
+  "id": "940",
+  "state": "NC",
+  "county": "Burke County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $27.0M (2019)",
+  "pass1_notes": "Used 4 searches. The only dated source is WBTV, July 2019. It describes the 264-bed jail as already under construction, so approval came before 2019, but no source dating the commissioners' approval or financing was found. Many results were about Burke County, GA. A 1991 NC session law (SL 1991-137) let Burke contract for an earlier detention facility, which is an unrelated earlier project. Next step: Burke County BOC minutes and News Herald coverage from about 2015-2017.",
+  "pass1_urls": [
+   "https://www.wbtv.com/2019/07/25/burke-county-offering-new-employment-openings/"
+  ]
+ },
+ {
+  "fips": "37025",
+  "id": "941",
+  "state": "NC",
+  "county": "Cabarrus County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $152.3M (2010)",
+  "pass1_notes": "Approval clearly came before Vera's 2010, but the earliest formal approval year could not be pinned down with a verbatim, fetchable source. County WebLink pages could not be fetched (cookie wall), so everything here comes from search snippets only. The snippets say: a 2008 agenda item states the board 'approved the issuance of Certificates of Participation (COPS) for the funding of Law Enforcement Facilities in October 2007'. An earlier record says the Board 'established the use of certificates of participation as the financing method for the Sheriff's Office and Detention Center project in the capital improvement programs (CIP) in the 2005 and 2006 budgets'. Ware-Bonsall was selected as jail/justice center architect around 2003, and the board 'adopted the following Project Ordinance and budget amendments' at a meeting whose year is unclear. A Turner Construction contract vote was set fo",
+  "pass1_urls": [
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617362/Page181.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1620810/Page1.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617431/Page41.aspx"
+  ]
+ },
+ {
+  "fips": "37027",
+  "id": "942",
+  "state": "NC",
+  "county": "Caldwell County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $8.5M (2002)",
+  "pass1_notes": "Used 4 searches. Every jail-expansion result was for Caldwell County, TX (Post-Register, around 2006: 48-bed annex plus a 108-bed addition, about $5.7M in certificates of obligation). There was nothing on the Caldwell County, NC $8.5M expansion. One possibility, unconfirmed, is that the Vera record is mixed up with the TX county. Next step: Caldwell NC BOC minutes and Lenoir News-Topic archives from about 1999-2002.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "37035",
+  "id": "945",
+  "state": "NC",
+  "county": "Catawba County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $20.9M (2007) | Jail Expansion: $38.2M (2021)",
+  "pass1_notes": "Used 4 searches. The county website says 'A major expansion was completed in 2007 which added 176 beds, a booking area, medical area, and an industrial kitchen.' So Vera's 2007 is the completion year, and approval was probably several years earlier, but no dated approval source was found. The 2007 half-cent sales tax referendum (WSOC) funded the Justice Center expansion, not this jail. The second project (2021, $33.1M expansion) began planning in 2016, which is later, so it does not affect the first project.",
+  "pass1_urls": [
+   "https://www.catawbacountync.gov/county-services/sheriffs-office/detention-facilities/general-information/",
+   "https://catawbacountync.gov/news/construction-completed-at-catawba-county-detention-facility/"
+  ]
+ }
+]

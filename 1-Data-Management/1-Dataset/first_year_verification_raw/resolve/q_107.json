@@ -1,0 +1,67 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "55127",
+  "id": "1496",
+  "state": "WI",
+  "county": "Walworth County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://dailyreporter.com/?p=46132"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Likely target: a Daily Reporter bid notice dated Nov. 27, 2001 reads 'Project: Expansion of the Huber Jail Facility, Highway NN, Elkhorn, Walworth County Overall cost estimate: $3.9 million ... Bids due: Dec. 20', for a '140-bed addition to the existing Walworth County Law Enforcement Center'. Going to bid in late 2001 suggests the county board approved it in 2001 or earlier, but no dated board vote or financing approval was found. It is also not certain that this is Vera's 2003 project, whose amount is unknown. Left unverified rather than inferring a year.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2003,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2 ran 3 searches and re-fetched the Daily Reporter bid notice (Nov. 27, 2001; architect The Stubenrauch Architects; owner Walworth County). No county board vote, budget line or bond resolution was found, and no contract award was found either. The upper bound rests on the county soliciting construction bids, which is weaker evidence than a contract award, hence low confidence. Two caveats: it is not certain that this $3.9M Huber addition is Vera's 2003 'Jail Expansion (amount unknown)', though completion around 2002-03 fits; and the search results are polluted by Walworth County, South Dakota (a 48-bed Selby jail), which should be ignored.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "55127",
+  "county": "Walworth County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Daily Reporter, Nov. 27, 2001 (?p=46132): \"Project: Expansion of the Huber Jail Facility, Highway NN, Elkhorn, Walworth County\" \"Overall cost estimate: $3.9 million\" \"Bids due: Dec. 20 at 2 p.m.\" \"In general, the work includes the construction of a 26,241-square-foot, one-story, 140-bed addition\"",
+  "evidence_urls": [
+   "https://dailyreporter.com/?p=46132"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I re-fetched the bid notice and confirmed it as quoted: owner Walworth County, architect Stubenrauch, bids due Dec 20, 2001. It is a request for construction bids. It is not a contract award, a bond issue, or a record of construction under way, so under the strict rule it does not prove formal approval by 2001. Leaving the record unverified is defensible. Two new searches (a 2001 board or bond approval; 2002-03 construction or opening of the Huber addition) and three other Daily Reporter pages turned up only Lakeland nursing-home items, with no contract award, construction or opening. Two points to flag. (1) If the analyst accepts a county's own construction bid solicitation as proof of prior approval, a bound of 2001 (< 2003) would be available. A Dec 2001 bid date followed by a 2003 Vera year fits approval in 2001 or earlier. (2) notes_pass2 refers to 'the upper bound' and its confidence, yet final_status is unverified and upper_bound is null. The notes should be made consistent. Matching this addition to Vera's 2003 'Amount unknown' entry is still not confirmed."
+ },
+ "judge_votes": {}
+}

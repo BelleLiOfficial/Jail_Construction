@@ -1,0 +1,74 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "13153",
+  "id": "274",
+  "state": "GA",
+  "county": "Houston County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $83.7M (2002) | Jail Expansion: $10.1M (2020)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://dca.georgia.gov/document/plans/houston-county-stwp-2001/download",
+   "https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/houston-county/houston-courthouse-bowman_001/",
+   "https://splost.houstoncountyga.gov/project/jail-roof-replacement-in-houston-county/"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Approval was almost certainly before 2002, but no source dates it. The 2001 DCA Short Term Work Program lists 'Determine new method of financing (SPLOST) and identify architects to design construction plans for Courthouse and Jail facility' as Completed. It also lists 'Construction of Jail and Courthouse facilities in Perry using SPLOST funds' and 'Complete construction of new courthouse and jail' (2002, about $44M SPLOST). The Georgia Encyclopedia says voters approved a SPLOST for the new Perry courthouse, with construction beginning in 2000. A March 1997 newspaper (Ga. Historic Newspapers; page inaccessible) indicates the jail was still in planning in 1997. That suggests a SPLOST approval around 1997-1999, but the year is not dated. The detention center opened in 2002.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "\"Determine new method of financing (SPLOST) and identify architects to design coristrution plans for Courthouse_and_Jail_facility. Completed\"; \"Construction of Jail and Courthouse facilities in 'rry using SPLOST funds. Underwa y\"; \"Coniplete construction of new courthouse and jail 2002 County $44 million SPLOST\" (footer: 10/29/01)",
+  "verifier_sources": [
+   "https://dca.georgia.gov/document/plans/houston-county-stwp-2001/download"
+  ],
+  "final_status": "bounded",
+  "final_year": 2002,
+  "pass_": 2,
+  "upper_bound": 2001,
+  "bound_event": "Houston County's Report of Accomplishments, printed 10/29/01, shows construction of the jail and courthouse in Perry with SPLOST funds already 'Underway'. It also shows the step 'Determine new method of financing (SPLOST) ... Courthouse and Jail facility' as Completed. So SPLOST financing had been approved by 2001.",
+  "bound_quote": "\"Construction of Jail and Courthouse facilities in Perry using SPLOST funds. Underway\"; \"Determine new method of financing (SPLOST) and identify architects to design construction plans for Courthouse and Jail facility. Completed\" (page footer dated 10/29/01)",
+  "bound_urls": [
+   "https://dca.georgia.gov/document/plans/houston-county-stwp-2001/download"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I extracted the text of the DCA 2001 STWP PDF myself. Its pages carry the footer date 10/29/01 and show that SPLOST financing for the courthouse and jail was completed and construction with SPLOST funds was underway. The STWP also lists 'Complete construction of new courthouse and jail' for 2002 ($44M SPLOST), matching Vera's 2002 new jail. 2001 is a valid upper bound. The exact referendum year (likely late 1990s) is not documented.",
+  "notes_pass2": "The jail was not funded by the June 2001 SPLOST. The FY2010 CAFR lists that SPLOST's projects (roads, 800 MHz radio, city shares) and the March 2006 SPLOST's projects (including a $4M jail pod), and neither includes the courthouse/jail. So an earlier SPLOST paid for it. The Georgia Encyclopedia says voters approved a SPLOST for the new Perry courthouse, with construction beginning in 2000. That suggests a referendum in roughly 1997-1999, but it gives no year. A March 1997 local paper (behind a browser check) reports a sales tax referendum just passed, while the jail was still being discussed as a possible regional jail with Dooly and Pulaski counties. So I could not tie that vote to the jail. The 2000 construction start would be a tighter bound, but the source names only the courthouse and is undated, so I used 2001.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "13153",
+  "county": "Houston County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "DCA 2001 STWP / Report of Accomplishments (page footers '10/29/01'): \"Determine new method of financing (SPLOST) and identify architects to design coristrution plans for Courthouse_and_Jail_facility. Completed\"; \"Construction of Jail and Courthouse facilities in 'rry using SPLOST funds. Underwa y\" (Report of Accomplishments page 3 of 6, footer 10/29/01); \"Coniplete construction of new courthouse and jail 2002 County $44 million SPLOST\". Georgia Encyclopedia: \"Houston County voters approved a special purpose local-option sales tax\" \"to fund construction of a new courthouse in Perry.\" \"Construction of the new courthouse began in 2000 and was completed in 2002.\"",
+  "evidence_urls": [
+   "https://dca.georgia.gov/document/plans/houston-county-stwp-2001/download",
+   "https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/houston-county/houston-courthouse-bowman_001/"
+  ],
+  "defeat_order_note": "Tooltip has no Defeated entries. The 2020 Jail Expansion ($10.1M) is a later, separate project.",
+  "rationale": "I downloaded the DCA 2001 STWP PDF and extracted the text; the quotes and the 10/29/01 footers are confirmed. The auto-flag is a misfire. The bound does not rest on completion or opening: it rests on a dated (Oct 29, 2001) county report showing SPLOST financing for the 'Courthouse and Jail facility' as 'Completed' and jail and courthouse construction with SPLOST funds 'Underway'. Construction under way is a valid bound, so 2001 is solid, and it matches Vera's 2002 New Jail ($83.7M; the detention center opened 2002). Noteworthy: a tighter bound of 2000 is arguable. The STWP treats the courthouse and jail as one SPLOST-financed facility, and the Georgia Encyclopedia says the voter-approved SPLOST courthouse began construction in 2000, which puts the SPLOST vote at 2000 or earlier. That step is an inference, because the Encyclopedia names only the courthouse and does not date the vote, so I do not formally propose it. The coding has no change in effect either way, since first_year stays at Vera for bounded records. My two searches found no referendum date: the only lead was a March 1997 paper showing the jail still in regional-jail planning, and the 2006 SPLOST notes say the 506-bed jail opened in 2002. Keep bounded at 2001; 2000 is a defensible alternative."
+ },
+ "judge_votes": {}
+}

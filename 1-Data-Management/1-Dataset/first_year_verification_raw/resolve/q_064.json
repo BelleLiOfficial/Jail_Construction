@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "37069",
+  "id": "955",
+  "state": "NC",
+  "county": "Franklin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: $48.5M (2013)",
+  "research_status": "confirmed",
+  "approved_year": 2013,
+  "approval_event": "Board of Commissioners adopted resolutions approving the financing agreement and the LGC application to pay for renovating and improving the county's jail facilities (Nov 4, 2013)",
+  "approval_date": "",
+  "evidence_quote": "financing agreement to provide funds, together with other available funds, to pay the cost of renovating and improving the County's jail facilities ... Commissioner Dunston made a motion to approve both resolutions, seconded by Commissioner Foy. The motion duly carried approval with all present voting \"AYE.\" (minutes, November 4, 2013)",
+  "source_urls": [
+   "https://www.franklincountync.gov/Archive.aspx?ADID=1240",
+   "https://www.franklincountync.gov/Archive.aspx?ADID=1147",
+   "https://www.franklincountync.gov/Archive.aspx?ADID=1167"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The county minutes pages returned 403 when fetched, so the quotes come from search snippets of the franklincountync.gov minutes archive. The exact ADID page for the Nov 4, 2013 minutes is not certain. In May 2009 a 168-to-551-bed expansion ($36M borrowing) was presented, and the board later voted to send a revised architect's plan to the LGC. The LGC rejected the original design and suggested scaling back to a 224-bed expansion. No source found shows the board formally approved the 2009 version, so 2013 stands. A reviewer could check the 2009 minutes for a formal resolution approving the earlier version.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2013,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "37069",
+  "county": "Franklin County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists",
+   "unsupported_confirmation"
+  ],
+  "source_check": "unreadable",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "WebSearch summary of franklincountync.gov minutes (not verbatim page text): 'After rejection from the Local Government Commission (LGC) regarding jail expansion, County Manager Angela Harris said the LGC recommended a \"scaled back\" model with a 224 bed expansion'; 'The board voted to present Mr. Sujjavanich's plan to the LGC' (Aug 2009); Dec 2, 2013 agenda: 'resolution with preliminary findings and authorizing the filing of an application with the Local Government Commission and approve the bank installment agreement'.",
+  "evidence_urls": [
+   "https://www.franklincountync.gov/Archive.aspx?ADID=1240",
+   "https://www.franklincountync.gov/Archive.aspx?ADID=1147",
+   "https://www.franklincountync.gov/Archive.aspx?ADID=1157",
+   "https://www.franklincountync.gov/Archive.aspx?ADID=1167"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I could not read any of the cited minutes pages. WebFetch timed out on ADID 1240, 1147 and 1157, and curl got HTTP 403. The Nov 4, 2013 resolution quote therefore still rests only on search snippets, though two searches gave consistent summaries of 2013 resolutions approving financing and an LGC application for jail renovation and improvement. The main concern is the 2009 version of the same expansion: a 168-to-551-bed plan with $36M of borrowing that depended on LGC approval. Search summaries say the LGC 'rejected' this expansion and that in Aug 2009 the board 'voted to present' the architect's revised plan to the LGC. An LGC rejection implies the county submitted something. A board resolution authorizing an LGC application, or the Aug 2009 vote to submit a revised plan, could count as an approved earlier version of the same facility, which would make the year 2009. I could not read the 2009 minutes to tell whether a formal financing or application resolution was adopted, so I am not proposing a change. Someone should read the May\u2013Aug 2009 minutes, e.g. ADID 1155/1157/1158, with a browser that is not blocked. The tooltip has no Defeated entries."
+ },
+ "judge_votes": {}
+}

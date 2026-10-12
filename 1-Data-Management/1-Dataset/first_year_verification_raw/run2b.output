@@ -1,0 +1,1478 @@
+{
+  "summary": "Research formal approval year for one chunk of counties (search-budget aware) and adversarially verify corrections",
+  "agentCount": 16,
+  "logs": [
+    "group 1: 1 confirmed, 2 corrected, 2 unverified",
+    "group 7: 0 confirmed, 0 corrected, 2 unverified",
+    "group 2: 0 confirmed, 2 corrected, 3 unverified",
+    "group 0: 0 confirmed, 2 corrected, 3 unverified",
+    "group 3: 1 confirmed, 2 corrected, 2 unverified",
+    "group 4: 0 confirmed, 5 corrected, 0 unverified",
+    "group 5: 0 confirmed, 5 corrected, 0 unverified",
+    "group 6: 0 confirmed, 4 corrected, 1 unverified"
+  ],
+  "result": {
+    "results": [
+      {
+        "rows": [
+          {
+            "fips": "04009",
+            "id": "38",
+            "county": "Graham County",
+            "state": "AZ",
+            "vera_year": 2017,
+            "approved_year": 2014,
+            "approval_date": "2014-11",
+            "approval_event": "Voters approved a half-cent sales tax in November 2014 to pay for the new $22.5M jail (detention center)",
+            "evidence_quote": "voters barely passed a half-cent sales tax by only 63 votes (out of 6,919) in November 2014",
+            "source_urls": [
+              "https://correctionalnews.com/?p=40862"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Correctional News article dated July 6, 2016 (from its URL/breadcrumb) on the groundbreaking (June 22, with construction starting July 6). It says the tax took effect July 1, 2015. The earlier 2010 articles 'Graham County could get new jail' contain no approval. Vera's 2017 likely reflects construction/funding, not the decision."
+          },
+          {
+            "fips": "04013",
+            "id": "39",
+            "county": "Maricopa County",
+            "state": "AZ",
+            "vera_year": 2018,
+            "approved_year": 2015,
+            "approval_date": "2015",
+            "approval_event": "Board of Supervisors approved the plan for the new Intake, Transfer and Release (ITR) jail facility, which replaces the Durango Jail",
+            "evidence_quote": "In 2015, the Board of Supervisors in Maricopa County approved a plan for a new Intake Transfer and Release (ITR) facility.",
+            "source_urls": [
+              "https://www.mcso.org/Home/ITR"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Official MCSO page. It also says 'Approved by Board of Supervisors in 2015' and that construction began in 2017. The MCSO cost is about $185M, against Vera's $231.1M, but it is the same 1,280-bed ITR new jail. Search results also cite a 2015 BOS approval."
+          },
+          {
+            "fips": "04015",
+            "id": "40",
+            "county": "Mohave County",
+            "state": "AZ",
+            "vera_year": 2010,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "http://azcapitoltimes.com/news/2007/06/08/public-hearing-for-proposed-kingman-jail-july-23/",
+              "https://enr.com/articles/23548-9-mohave-county-correctional-facility"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Arizona Capitol Times (June 8, 2007): the BOS would hold a public hearing July 23, 2007 on the proposed 266,000 sq ft jail (design-build-finance, $48-65M), with a vote on a resolution set for August 20, 2007. No source confirms that the resolution was adopted. ENR: construction started August 2008, target completion October 2010, $72M. So approval was likely 2007, but this is unconfirmed, and Vera's 2010 appears to be the completion year."
+          },
+          {
+            "fips": "04019",
+            "id": "41",
+            "county": "Pima County",
+            "state": "AZ",
+            "vera_year": 2005,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://okland.com/markets/justice/pima-county-jail-expansion",
+              "https://aecom.com/projects/pima-county-justice-facility-expansion/"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Okland lists the Pima County jail expansion (about 510 beds) as completed May 2005, built in two phases over three years. Vera's 2005 is likely the completion year. A search snippet of the Pima County bond-status page said that in May 1997 voters approved $257M in GO bonds, with 'A new adult detention facility' among the completed projects. This expansion was probably funded by the 1997 bond, but the page now returns 404 and no source explicitly ties that bond to this expansion. The May 2004 bond package showed no jail item."
+          },
+          {
+            "fips": "04021",
+            "id": "42",
+            "county": "Pinal County",
+            "state": "AZ",
+            "vera_year": 2006,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://explore.pinal.gov/1872/About-Us"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Pinal County Sheriff page (per search summary): the original jail opened April 1, 1996 with 472 beds, and 'In July 2006 a 1,031-bed expansion was opened.' Vera's 2006 is the opening year, so approval was earlier (probably 2003-2004), but no dated BOS approval or financing record was found. The 3-search budget is exhausted."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "04009",
+            "verdict": "accept",
+            "final_year": 2014,
+            "reason": "The cited Correctional News article (dated July 6, 2016 by its URL) confirms that voters passed a half-cent sales tax in November 2014 to pay for the new jail. A passed referendum that funds the project is a formal approval. The cost differs: the article says $22.5M and Vera says $32.0M. It is still the same single new-jail project, since the facility broke ground in 2016 and Vera's 2017 reflects construction or funding. I found no earlier formal approval. The 2010 articles describe only discussion, and the 'Graham County' tax search result was about Graham County, NC, which is unrelated.",
+            "extra_sources": [
+              "https://correctionalnews.com/?p=40862"
+            ],
+            "extra_quote": "voters barely passed a half-cent sales tax by only 63 votes (out of 6,919) in November 2014. ... To pay for the $22.5 million facility"
+          },
+          {
+            "fips": "04013",
+            "verdict": "accept",
+            "final_year": 2015,
+            "reason": "The official MCSO ITR page states that the Board of Supervisors approved the ITR facility plan in 2015 and that construction began in 2017, so Vera's 2018 reflects construction or funding. A search snippet backs this up: a former supervisor wrote that the board voted to fund the facility's design and construction in 2015. The new jail is the same one, with 512 short-term and 1,280 long-term beds. MCSO puts the cost at about $185M against Vera's $231.1M. I found no earlier formal approval.",
+            "extra_sources": [
+              "https://www.mcso.org/Home/ITR",
+              "https://yourvalley.net/stories/new-county-jail-will-improve-safety-save-money,142669"
+            ],
+            "extra_quote": "In 2015, the Board of Supervisors in Maricopa County approved a plan for a new Intake Transfer and Release (ITR) facility. ... Approved by Board of Supervisors in 2015. ... Construction on the new project commenced in 2017"
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "04023",
+            "id": "43",
+            "county": "Santa Cruz County",
+            "state": "AZ",
+            "vera_year": 2011,
+            "approved_year": 2005,
+            "approval_date": "2005-11",
+            "approval_event": "Voters approved a half-cent dedicated sales tax (jail district) to finance construction of the new jail, the Tony Estrada Law Enforcement Center",
+            "evidence_quote": "a half percentage point dedicated sales tax approved by local voters in November 2005",
+            "source_urls": [
+              "https://www.bondbuyer.com/news/irs-audits-jail-bonds-for-nogales-ariz-detention-center",
+              "https://recordsfinder.com/inmate-search/az/santa-cruz/nogales/santa-cruz-county-jail/"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's 2011 is the opening year (the facility began housing prisoners in March 2011). Bond Buyer says the facility was financed by the half-cent sales tax that voters approved in November 2005. A records-lookup site (a weaker source) agrees: in November 2005, county residents approved a half-cent sales tax increase to form a jail district and build a new facility. Only one project is listed for this county."
+          },
+          {
+            "fips": "04025",
+            "id": "44",
+            "county": "Yavapai County",
+            "state": "AZ",
+            "vera_year": 2003,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.knau.org/knau-and-arizona-news/2019-08-07/yavapai-county-approves-new-justice-center-in-prescott"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "I found no dated source for the early-2000s Camp Verde jail expansion or for when voters first approved the quarter-cent Jail District sales tax; 3 searches were used. The other project, the New Jail (Prescott justice center), was approved through a property-tax increase in 2019, after voters rejected jail sales-tax increases in 2014 and later. That is later than 2003, so the first project should not change."
+          },
+          {
+            "fips": "04027",
+            "id": "45",
+            "county": "Yuma County",
+            "state": "AZ",
+            "vera_year": 2007,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://yumacountysheriff.org/PDF/articles/jail_tax_5172011.pdf"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "I found no dated approval for the $17.5M project dated 2007. A 2011 Yuma Sun article says 'The Jail District and tax was first voted into creation in 1995' to fund jail construction and operations, but that is a general funding mechanism and not tied to this project. The Detention Annex built by Layton Construction may be the target project, but I found no approval date for it. 3 searches were used."
+          },
+          {
+            "fips": "05031",
+            "id": "53",
+            "county": "Craighead County",
+            "state": "AR",
+            "vera_year": 2007,
+            "approved_year": 2007,
+            "approval_date": "2007",
+            "approval_event": "Quorum Court approved an expansion of the jail's Booking Department that raised capacity to 360 inmates",
+            "evidence_quote": "In 2007, the Quorum Court approved a $1.8 million expansion to the Booking Department",
+            "source_urls": [
+              "https://www.craigheadso.org/jail"
+            ],
+            "confidence": "medium",
+            "status": "confirmed",
+            "first_project_should_change": false,
+            "notes": "The sheriff's office jail page dates the Quorum Court approval to 2007. JonesboroRightNow also says the jail was 'last remodeled in 2007'. The dollar amounts differ: the county says $1.8M and Vera says $2.7M, possibly because of total cost or an inflation adjustment. The 2021 project is still pending, and the 2024 sales-tax measure failed, so the first project should not change."
+          },
+          {
+            "fips": "05051",
+            "id": "59",
+            "county": "Garland County",
+            "state": "AR",
+            "vera_year": 2015,
+            "approved_year": 2011,
+            "approval_date": "2011-10-11",
+            "approval_event": "Special-election voters approved a 0.625% sales tax for jail bonds and a 0.375% sales tax for jail operations; $42M in sales-tax bonds followed",
+            "evidence_quote": "were approved by 64% of those voting at the Oct. 11 special election",
+            "source_urls": [
+              "https://www.bondbuyer.com/news/after-vote-arkansas-county-set-to-break-out-jail-bonds",
+              "https://katv.com/archive/tuesday-garland-county-one-cent-election-to-build-jail"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "A Bond Buyer article published November 8, 2011 reports that voters approved the jail sales taxes at the October 11, 2011 special election, funding the new jail with '$42 million of sales tax bonds'. The jail opened in 2015, which is Vera's year. The 2020 expansion is still pending, so the first project should not change."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "04023",
+            "verdict": "accept",
+            "final_year": 2005,
+            "reason": "Bond Buyer confirms the jail was financed by a half-cent sales tax that voters approved in November 2005; that referendum is a formal approval. The jail opened in March 2011, which matches Vera's 2011. Search results also confirm the 2005 jail-district sales tax: a county report lists the tax as approved in 2005 at 0.50%. There is only one project and I found no earlier formal approval. The Capitol Times puts the cost at $48M versus Vera's $83.4M. That probably reflects different cost definitions, such as including financing, and it is still the same facility, the Tony Estrada Law Enforcement Center.",
+            "extra_sources": [
+              "https://www.bondbuyer.com/news/irs-audits-jail-bonds-for-nogales-ariz-detention-center",
+              "https://content.civicplus.com/api/assets/c2b30bf0-5ffb-47ed-b5d8-af7d095d0191"
+            ],
+            "extra_quote": "a half percentage point dedicated sales tax approved by local voters in November 2005 ... began housing prisoners in March 2011"
+          },
+          {
+            "fips": "05051",
+            "verdict": "accept",
+            "final_year": 2011,
+            "reason": "Bond Buyer (published Nov 8, 2011) confirms voters approved the jail sales taxes, 0.625% for jail bonds and 0.375% for operations, at the Oct 11, 2011 special election, followed by $42M in sales-tax bonds for a new jail in Hot Springs. That is a formal referendum approval for the same new jail, which opened in 2015. An earlier 2008 jail sales-tax vote was defeated, so it does not count. The 2020 expansion is still pending, so the first project does not change.",
+            "extra_sources": [
+              "https://www.bondbuyer.com/news/after-vote-arkansas-county-set-to-break-out-jail-bonds"
+            ],
+            "extra_quote": "raise the sales tax by 0.625% to support the jail bonds and by 0.375% for operations of the facility ... approved by 64% of those voting at the Oct. 11 special election ... Garland County voters in 2008 rejected a 0.5% sales tax increase dedicated to a new jail"
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "05063",
+            "id": "62",
+            "county": "Independence County",
+            "state": "AR",
+            "vera_year": 2022,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "No dated evidence found of a formal Quorum Court or voter approval for the $5.8M jail expansion. The only county-level item found was a 2019 KARK story (digital-release.kark.com/?p=5511) about County Judge Griffin's plan to add 14 beds for about $30,000. It names no vote and appears to be a different, smaller project. A 1991 Batesville city resolution backed a one-cent county sales tax for an earlier new jail, which is unrelated. The 2023 ADC Batesville facility is a state project. Budget of 3 searches used."
+          },
+          {
+            "fips": "05069",
+            "id": "64",
+            "county": "Jefferson County",
+            "state": "AR",
+            "vera_year": 2007,
+            "approved_year": 2003,
+            "approval_event": "Countywide voters approved two quarter-cent sales tax increases in August 2003 to pay for building and running the new jail (W.C. 'Dub' Brassell Adult Detention Center, Pine Bluff)",
+            "evidence_quote": "In August 2003, county voters approved two quarter-cent sales tax increases to pay for construction of the new jail",
+            "source_urls": [
+              "https://www.pbcommercial.com/jail-making-a-profit-officials-tell-civic-club/"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Pine Bluff Commercial says the tax was collected starting October 2003 and the construction bonds were retired July 1, 2009. Vera's 2007 likely reflects construction or completion. The correction rests on one source, but that source explicitly dates the approval; a second search found no other source to confirm it."
+          },
+          {
+            "fips": "05081",
+            "id": "68",
+            "county": "Little River County",
+            "state": "AR",
+            "vera_year": 2022,
+            "approved_year": 2019,
+            "approval_event": "Special election on Sept 10, 2019: voters approved a 0.25% permanent and 0.375% temporary sales tax plus up to $8.75M in bonds for a new jail and law enforcement facilities",
+            "evidence_quote": "The funding was made possible by a tax increase voters approved in 2019.",
+            "source_urls": [
+              "https://www.ksla.com/2020/12/14/county-leaders-break-ground-new-detention-center/",
+              "https://www.uaex.uada.edu/business-communities/voter-education/docs/LittleRiverCountyBallotIssueFactSheet_2019.pdf"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "UACES fact sheet: 'ELECTION DATE: Tuesday, September 10, 2019' for the 'Little River County Jail and Law Enforcement Sales Taxes and Bond Special Election'. KSLA (Dec 2020 groundbreaking story) confirms voters approved it in 2019, at a construction cost of about $8.5M. Voters defeated earlier 2010 proposals, which do not count. The jail opened in March 2023."
+          },
+          {
+            "fips": "05125",
+            "id": "85",
+            "county": "Saline County",
+            "state": "AR",
+            "vera_year": 2007,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "No dated source found for approval of the roughly 2007 new jail. Searches mostly returned Saline County, Kansas. The Benton Courier (Oct 2024) covers only the later expansion: 'In 2022, the Saline County Quorum Court decided to proceed with the project' (ARPA-funded, $8.5M). That later expansion was approved after the target, so first_project stays as is. Budget of 3 searches used."
+          },
+          {
+            "fips": "05143",
+            "id": "92",
+            "county": "Washington County",
+            "state": "AR",
+            "vera_year": 2004,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Sources confirm the detention center opened in March 2005, but none found dates the original approval or financing for the jail. A county commissioner's reference says a quarter-cent tax was established June 9, 2009 and tied to the expiration of the detention facility's debt; that is later and not the approval. The 2018 and 2022 expansion proposals were defeated or pending (Nov 2022 sales tax: 59% against). Budget of 3 searches used."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "05069",
+            "verdict": "accept",
+            "final_year": 2003,
+            "reason": "The Pine Bluff Commercial article says voters approved two quarter-cent sales taxes in August 2003 to build the new jail. That referendum is a formal approval. Search results citing jeffcoso.org say the W.C. 'Dub' Brassell Adult Detention Center opened in 2007, so Vera's 2007 is the opening year and this is the same project. No earlier formal approval was found in 2 searches. Caveat: no source gives the construction cost, so the $16.6M could not be matched.",
+            "extra_sources": [
+              "https://www.pbcommercial.com/jail-making-a-profit-officials-tell-civic-club/",
+              "https://www.jeffcoso.org/jail"
+            ],
+            "extra_quote": "In August 2003, county voters approved two quarter-cent sales tax increases to pay for construction of the new jail"
+          },
+          {
+            "fips": "05081",
+            "verdict": "accept",
+            "final_year": 2019,
+            "reason": "I read the UACES fact sheet PDF. It confirms a special election on Sept 10, 2019 on a 0.25% permanent tax, a 0.375% temporary tax and up to $8.75M in bonds for a new jail and law enforcement facilities. KSLA confirms the voters passed it in 2019 and puts construction at about $8.5M, which is consistent with Vera's $9.1M (2022) completion entry. The fact sheet points to no earlier approved proposal: the state flagged the jail in 2015/2017, and the county then formed a work group.",
+            "extra_sources": [
+              "https://www.uaex.uada.edu/business-communities/voter-education/docs/LittleRiverCountyBallotIssueFactSheet_2019.pdf",
+              "https://www.ksla.com/2020/12/14/county-leaders-break-ground-new-detention-center/"
+            ],
+            "extra_quote": "The funding was made possible by a tax increase voters approved in 2019. / ELECTION DATE: Tuesday, September 10, 2019 ... Permission for Little River County to issue up to $8.75 million in bonds"
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "06007",
+            "id": "97",
+            "county": "Butte County",
+            "state": "CA",
+            "vera_year": 2019,
+            "approved_year": 2015,
+            "approval_date": "2015-08-11 (Tuesday before Aug 12, 2015 article)",
+            "approval_event": "Board of Supervisors unanimously approved documents/application seeking up to $40M in SB 863 state jail construction financing to restructure and expand Butte County Jail; BSCC conditionally awarded $40M Nov 12, 2015",
+            "evidence_quote": "Butte County supervisors approve seeking $40 million for jail expansion ... the board unanimously approved documents that should help secure state funding (NSPR, Aug 12, 2015)",
+            "source_urls": [
+              "https://www.mynspr.org/news/2015-08-12/butte-county-supervisors-approve-seeking-40-million-for-jail-expansion",
+              "https://www.mynspr.org/news/2015-11-13/state-approves-500m-for-new-jails-butte-county-awarded-40m",
+              "https://krcrtv.com/archive/overcrowded-outdated-jail-spurs-butte-co-to-find-funds-for-new-one"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's $40.5M (2019) matches the $40M SB 863 award (Nov 2015) for the same jail expansion; 2019 likely reflects construction contract/start (board later approved $33M Slater & Son construction contract). Board approved the funding application in Aug 2015. A 2013 SB 1022 attempt was reportedly unsuccessful; no evidence found of a board vote then, so it isn't counted. The 2007 project was defeated and doesn't count."
+          },
+          {
+            "fips": "06013",
+            "id": "100",
+            "county": "Contra Costa County",
+            "state": "CA",
+            "vera_year": 2022,
+            "approved_year": 2015,
+            "approval_date": "2015-08-18",
+            "approval_event": "Board of Supervisors voted 3-1 to approve the sheriff's West County Detention Facility (Richmond) expansion proposal and SB 863 state grant application. It did not approve county matching funds then. The project was re-approved 4-1 in Feb 2017 for SB 844 ($70M award June 2017) and local funds approved June 2017.",
+            "evidence_quote": "Supes approve jail expansion in Richmond, but not funding ... allows the sheriff's office to apply for a competitive state grant offering up to $80 million (KTVU, Aug 21, 2015)",
+            "source_urls": [
+              "https://www.ktvu.com/news/supes-approve-jail-expansion-in-richmond-but-not-funding.amp",
+              "https://dvcinquirer.com/?p=2865875",
+              "https://www.nbcbayarea.com/news/local/tensions-flair-over-proposed-95-million-expansion-of-west-county-jail/40030/?amp=1"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Two independent sources date the first approval: KTVU (Aug 21, 2015) and DVC Inquirer (Sept 24, 2015: 'Last month the proposal passed through the CCCBS with a 3-1 vote'). The 2015 vote approved the same WCDF expansion, later re-scoped, so it counts as an earlier approved version. Caveat: the 2015 vote did not approve financing, and the 2015 SB 863 application was not funded. If approval must include financing, use Feb 2017 (4-1 project vote; NBC Bay Area, Feb 7, 2017). Vera's 2022 likely reflects construction or financing."
+          },
+          {
+            "fips": "06017",
+            "id": "101",
+            "county": "El Dorado County",
+            "state": "CA",
+            "vera_year": 2017,
+            "approved_year": 2017,
+            "approval_date": "Early 2017 (NOD received 2017-02-08)",
+            "approval_event": "Board of Supervisors approved the Placerville Jail Expansion project (adopted the MND) to be financed through SB 844. Notice of Determination filed with the State Clearinghouse Feb 8, 2017. BSCC conditionally awarded $25M under SB 844 in June 2017.",
+            "evidence_quote": "Notice of Determination ... Approving Agency: Board of Supervisors of El Dorado County ... Date Received: 2/8/2017",
+            "source_urls": [
+              "https://ceqanet.lci.ca.gov/2016122024/2",
+              "https://ceqanet.lci.ca.gov/2016122024",
+              "https://www.bscc.ca.gov/news/9-counties-to-receive-270m-for-jail-construction-improvements/"
+            ],
+            "confidence": "medium",
+            "status": "confirmed",
+            "first_project_should_change": false,
+            "notes": "CEQA MND (received 12/13/2016) says 'The county seeks to finance the proposed project through SB 844.' The NOD shows the Board of Supervisors approved the project; the NOD was received 2/8/2017. The exact board meeting date wasn't found. No evidence was found of an earlier (e.g., 2015 SB 863) approval for this facility."
+          },
+          {
+            "fips": "06023",
+            "id": "103",
+            "county": "Humboldt County",
+            "state": "CA",
+            "vera_year": 2018,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "Not found. BSCC conditionally awarded Humboldt ~$20M under SB 863 on Nov 12, 2015 (38-bed transitional reentry facility + 6-bed mental health unit), with a $1.5M county match. The board presumably authorized the application in 2015, but no dated board action was found.",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.northcoastjournal.com/news-2/county-nabs-20-million-for-new-transitional-jail-facility-3402092/",
+              "https://int.krcrtv.com/north-coast-news/eureka-local-news/supervisors-approve-jail-expansion-project-that-focuses-on-helping-inmates-reenter-society",
+              "https://humboldtgov.org/AgendaCenter/ViewFile/Minutes/_11162022-2200"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Likely approval year is 2015 (SB 863 application/award), but not verified. North Coast Journal (Nov 13, 2015) says the CAO 'expects the board of supervisors to officially accept the state funding award in the coming weeks' (late 2015/early 2016), which is future tense, not a dated approval. KRCR (Mar 1, 2023) reports the board approved the ~$30M expansion (likely a construction-stage approval). A 2013 SB 1022 application (Oct 2013, 80 beds, adjacent parking lot) was not funded; no board vote was found for it. Board minutes from Aug-Dec 2015 should settle this."
+          },
+          {
+            "fips": "06025",
+            "id": "104",
+            "county": "Imperial County",
+            "state": "CA",
+            "vera_year": 2018,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "Not found. Imperial received an AB 900 Phase II state award on Mar 8, 2012 (Corrections Standards Authority). A CEQA MND for the ~274-bed medium security detention facility was filed 7/3/2013 and revised 10/13/2014. The board awarded the $28M Balfour Beatty design-build contract Dec 8, 2015 (Oren R. Fox Detention Facility, 228 beds).",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://correctionalnews.com/2012/03/14/602881000-approved-under-ab900-phase-ii/",
+              "https://correctionalnews.com/?p=40152",
+              "https://ceqanet.lci.ca.gov/Project/2013071009"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Approval likely came well before 2018, probably a board resolution in ~2011 for the AB 900 Phase II application (round opened Oct 2011, award Mar 2012). No dated board approval source was found. The Dec 8, 2015 contract award is a confirmed board action, but under the coding rule it isn't the approval date because an earlier approval almost certainly exists. If a construction-contract fallback is acceptable, the year would be 2015. Vera's 2018 likely reflects completion or opening."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "06007",
+            "verdict": "accept",
+            "final_year": 2015,
+            "reason": "I read the NSPR article of Aug 12, 2015. It confirms the Board of Supervisors unanimously approved the documents for the up-to-$40M SB 863 state financing application to restructure and expand the jail. That is a formal approval of financing for the project. The NSPR article of Nov 13, 2015 confirms the conditional $40M award, which matches Vera's $40.5M (2019) entry, so this is the same project. An earlier formal action also falls in 2015: NSPR (June 24, 2015) reports the board unanimously approved a revised jail-expansion proposal (614 to 666 beds), so the year is unchanged. One unresolved risk: Chico News & Review search snippets say the sheriff tried unsuccessfully in 2013 to get SB 1022 funding. SB 1022 applications normally required a board resolution, but I found no source confirming a 2013 board vote or that Butte formally submitted an application. The ACLU NorCal BSCC PDF that might settle it was too large to read. The 2007 project was defeated and does not count.",
+            "extra_sources": [
+              "https://www.mynspr.org/news/2015-08-12/butte-county-supervisors-approve-seeking-40-million-for-jail-expansion",
+              "https://www.mynspr.org/news/2015-11-13/state-approves-500m-for-new-jails-butte-county-awarded-40m",
+              "https://www.mynspr.org/post/new-butte-county-jail-closer-reality"
+            ],
+            "extra_quote": "Plans to restructure and expand the Butte County Jail took moved forward Tuesday with the County Board of Supervisors unanimously approving documents that should help secure state funding ... Tuesday's action should make the county eligible for as much as $40 million in state funds (NSPR, published August 12, 2015)"
+          },
+          {
+            "fips": "06013",
+            "verdict": "revise",
+            "final_year": 2013,
+            "reason": "The 2015 vote is real. KTVU (Aug 21, 2015) says the board 'voted Tuesday to approve a proposal to expand a jail in Richmond', with Gioia the sole dissenter, which allowed an $80M state grant application. DVC Inquirer (Sept 24, 2015) confirms the 3-1 vote. However, an earlier approval of the same kind exists for the same facility. Richmond Confidential (Oct 18, 2013) and KQED (Oct 22, 2013) report that at the previous Tuesday's board meeting the sheriff 'got the green light to submit a proposal to the state' for an $80M SB 1022 grant. That proposal would have added a new wing with 240 cells and re-entry services at the West County Detention Facility, the same project later re-scoped under SB 863 (2015) and SB 844 (2017). Under the rule, an approved earlier version of the same facility counts, and the claim itself treats approval of a grant application without county funds as approval, so the earliest year is 2013. Caveat: the 2013 articles do not give a vote tally or resolution number, though SB 1022 applications ordinarily required a board resolution. If the 2013 'green light' is judged too informal, fall back to 2015. If approval must include county financing, use 2017.",
+            "extra_sources": [
+              "https://richmondconfidential.org/2013/10/18/sheriff-pursues-state-funding-to-expand-cells-and-services-at-west-county-jail/",
+              "https://www.kqed.org/news/115687/contra-costa-sheriff-pursues-state-funding-to-expand-west-county-jail",
+              "https://www.ktvu.com/news/supes-approve-jail-expansion-in-richmond-but-not-funding.amp",
+              "https://dvcinquirer.com/?p=2865875"
+            ],
+            "extra_quote": "While Livingston got the green light to submit a proposal to the state, some supervisors are proceeding with caution. ... The main point of contention is whether to add 240 more jail cells, which the Sheriff's Department is pushing for. (Richmond Confidential, October 18, 2013)"
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "06029",
+            "id": "105",
+            "county": "Kern County",
+            "state": "CA",
+            "vera_year": 2018,
+            "approved_year": 2012,
+            "approval_date": "2012-08-28",
+            "approval_event": "Kern County Board of Supervisors voted to accept a $100M state (AB 900) grant for a new ~800-bed jail at the Lerdo pre-trial facility and committed over $22M in matching funds",
+            "evidence_quote": "The Kern County Board of Supervisors voted yesterday to accept a $100 million state grant ... As a condition of the grant, the county also committed over $22 million in matching funds (article published August 29, 2012)",
+            "source_urls": [
+              "https://www.kvpr.org/government-politics/2012-08-29/kern-county-to-pursue-new-jail-with-100-million-grant",
+              "https://www.bakersfield.com/news/state-awards-county-100-million-for-jail-expansion/article_fcf1232e-3c33-5452-b3b9-5d7ede15e10b.html",
+              "https://www.theloopnewspaper.com/story/2014/09/13/local-news/2014-to-15-county-budget/943.html"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's 2018 likely reflects financing or the start of construction; the facility opened later, with a ribbon-cutting reported in 2025. KVPR also says 'The county had previously been awarded a similar grant in 2008, but had to reject the funding', and another report says Kern gave up a $100M award in June 2011 over the match and operating costs. No source found showing a formal board approval in 2008, so 2012 is used. The 2008 AB 900 application may have had a board resolution, which would make the year earlier. The tooltip's 'Defeated Jail Expansion (2012)' probably refers to that 2011 rejection; it is defeated, so first_project does not change."
+          },
+          {
+            "fips": "06031",
+            "id": "106",
+            "county": "Kings County",
+            "state": "CA",
+            "vera_year": 2006,
+            "approved_year": 2005,
+            "approval_date": "2005",
+            "approval_event": "County approved lease revenue bond financing ($11.4M) to finish building the new jail. Earlier financing came from a tobacco settlement securitization that the Board of Supervisors approved without a ballot (undated).",
+            "evidence_quote": "took lease revenue bonds in 2005 for the $11.4 million needed to finish building the new jail",
+            "source_urls": [
+              "https://vera.org/in-our-backyards-stories/funding-jail-expansion-in-californias-central-valley"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "2005 is an upper bound. Vera's own story says that after sales-tax measures failed (2000 and two more tries), the board traded more than 20 years of future tobacco settlement payments for $18M in cash to build the new jail. That securitization approval came before the 2005 lease revenue bonds, but no source gives its year (it could be about 2002-2004). Only one source (Vera), so treat this as tentative. The later 2013 and 2016 expansions came after, so first_project does not change."
+          },
+          {
+            "fips": "06039",
+            "id": "109",
+            "county": "Madera County",
+            "state": "CA",
+            "vera_year": 2013,
+            "approved_year": 2008,
+            "approval_date": "2008",
+            "approval_event": "Board of Supervisors voted to back the AB 900 Phase I jail expansion plan by supporting the siting of a state Secure Re-entry Facility near the County Jail, which made the county eligible for and conditionally awarded a $30M grant for a 144-bed expansion",
+            "evidence_quote": "In 2008, the Board of Supervisors supported the site of an SRF near the existing County Jail, and in return, Madera County was conditionally awarded $30 Million from the State.",
+            "source_urls": [
+              "https://maderacounty.com/home/showpublisheddocument/4737/636542903127670000",
+              "https://abc30.com/archive/6380797/",
+              "https://sierranewsonline.com/new-jail-addition-helps-curb-early-release-of-inmates/"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "The quote comes from a search excerpt of a Madera County document; the PDF returned 403 so it could not be read directly. ABC30 (undated archive) says 'Supervisors voted Tuesday to move forward with the plan' and 'The county is now eligible to receive 30 million dollars from the state to expand its jail by 144 beds.' The expansion was dedicated on Feb 8, 2013, which is Vera's year (completion). The approval is tied to the grant and re-entry siting, not a separate project resolution."
+          },
+          {
+            "fips": "06047",
+            "id": "112",
+            "county": "Merced County",
+            "state": "CA",
+            "vera_year": 2016,
+            "approved_year": 2015,
+            "approval_date": "2015",
+            "approval_event": "Board of Supervisors gave official project approval and the board chairman signed the SB 863 application for the John Latorraca Correctional Center expansion. BSCC awarded $40M in 2015.",
+            "evidence_quote": "On their second try for state money in 2015, Merced County officials included the proper paperwork. ... A month after Merced County's board chairman signed the application in 2015",
+            "source_urls": [
+              "https://www.propublica.org/article/deadly-delays-in-jail-construction-cost-lives-and-dollars-across-california",
+              "https://cvjc.substack.com/p/construction-begins-on-merced-county",
+              "https://cglcompanies.com/projects/john-latorraca-correctional-center"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "ProPublica says the 2013 SB 1022 application was rejected, partly because officials 'did not get the board of supervisors' official project approval', so 2013 does not count. The second source (CVJC) says 'In 2015, much of project cost was expected to be covered by an allocation of $40 million' from BSCC. Vera's 2016 is probably the award or financing year. Groundbreaking was Sept 19, 2023."
+          },
+          {
+            "fips": "06053",
+            "id": "115",
+            "county": "Monterey County",
+            "state": "CA",
+            "vera_year": 2012,
+            "approved_year": 2008,
+            "approval_date": "2008-03-18",
+            "approval_event": "The Board of Supervisors authorized the Sheriff's AB 900 Phase I application ($80M for a 448-bed jail expansion) and passed resolutions supporting it. This earlier version of the same Salinas jail expansion was later re-scoped and funded through AB 900 Phase II.",
+            "evidence_quote": "With authorization from the Board of Supervisors, the Monterey County Sheriff's Office (Sheriff's Office) submitted a response to the AB 900 Request for Proposals on March 18, 2008. The County's proposal requested $80 million for construction of new Jail facilities",
+            "source_urls": [
+              "https://www.monterey.courts.ca.gov/system/files/2008-2009_civil-grand-jury-final-report.pdf",
+              "https://correctionalnews.com/?p=43723"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "The 2008 Phase I grant was denied on Sept 18, 2008 because no re-entry site was found. That was a state funding denial, not a defeated local vote. Funding was then pursued again: Correctional News credits the sheriff with 'advocating Assembly Bill 900 for the project in 2009', and Alejo secured another $40M in 2012, which is Vera's year. The finished project was 576 beds, completed in Feb 2022. The 2008 action is a board authorization of the grant application plus a supporting resolution, not a separate construction approval, so confidence is medium. If only the re-scoped project counts, the year would be about 2009-2012, but no board vote for that was found."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "06029",
+            "verdict": "accept",
+            "final_year": 2012,
+            "reason": "The KVPR article (Aug 29, 2012) confirms a formal Board of Supervisors vote to accept the $100M AB 900 grant for a new Lerdo jail and commit more than $22M in matching funds. That is a formal financing approval for the project Vera lists in 2018. Caveat: KVPR also says Kern was 'previously awarded a similar grant in 2008' that it later rejected (Bakersfield Californian: a new medium-max wing at Lerdo, given up in June 2011). AB 900 applications normally needed a board resolution, so there may be an earlier approval in 2007-2009 of an earlier version of the same Lerdo facility. Two searches did not find one; the Bakersfield.com article returned 429 and the BSCC page failed on a certificate error. With the evidence available, 2012 stands, but it may be too late.",
+            "extra_sources": [
+              "https://www.kvpr.org/government-politics/2012-08-29/kern-county-to-pursue-new-jail-with-100-million-grant"
+            ],
+            "extra_quote": "The Kern County Board of Supervisors voted yesterday to accept a $100 million state grant ... the county also committed over $22 million in matching funds ... The county had previously been awarded a similar grant in 2008, but had to reject the funding (Published August 29, 2012)"
+          },
+          {
+            "fips": "06031",
+            "verdict": "accept",
+            "final_year": 2005,
+            "reason": "Vera's own story confirms that Kings County issued lease revenue bonds in 2005 to finish building the new jail. That is a formal financing approval for the same new jail Vera lists in 2006, so the approval came before 2006. Caveat: the same article says the board earlier traded tobacco settlement payments for $18M 'to build a new jail', and describes the lease revenue bonds as coming 'later'. The true earliest approval is therefore before 2005 (probably about 2002-2004), but no readable source dates it; the Kings County PDF returned 403. Treat 2005 as an upper bound. The 2000 sales-tax measure was defeated, so it does not count.",
+            "extra_sources": [
+              "https://vera.org/in-our-backyards-stories/funding-jail-expansion-in-californias-central-valley"
+            ],
+            "extra_quote": "…when Kings County issued lease revenue bonds in 2005 for the $11.4 million needed to finish building the new jail."
+          },
+          {
+            "fips": "06039",
+            "verdict": "accept",
+            "final_year": 2008,
+            "reason": "ABC30 confirms that supervisors voted to move forward with the plan that made the county eligible for $30M to expand its jail by 144 beds, tied to siting a state re-entry facility. That is a formal approval tied to financing for the same 144-bed expansion that was dedicated in Feb 2013 (Vera's year). The ABC30 page is undated and the Madera County PDF with the explicit '2008' returned 403. The 2008 year fits the AB 900 Phase I timeline: applications were due March 2008 and conditional awards came May 2008. The article also mentions the parallel Kings County siting protests, which were in 2008. A 2007 CEQA Notice of Determination covers a 668-bed master plan approved by the Planning Dept, which is not a governing-body approval of this project, so it does not count. Confidence is moderate because the year is not stated in a source I could read directly.",
+            "extra_sources": [
+              "https://abc30.com/archive/6380797/",
+              "https://sierranewsonline.com/new-jail-addition-helps-curb-early-release-of-inmates/",
+              "https://ceqanet.lci.ca.gov/2007071133/2"
+            ],
+            "extra_quote": "Supervisors voted Tuesday to move forward with the plan ... The county is now eligible to receive 30 million dollars from the state to expand its jail by 144 beds (ABC30, undated); Sierra News (Feb 10, 2013): Madera County was first in line to apply for the funding, and was awarded $30 million"
+          },
+          {
+            "fips": "06047",
+            "verdict": "accept",
+            "final_year": 2015,
+            "reason": "ProPublica confirms that the 2013 application lacked official board project approval, so 2013 does not count. It also confirms that the 2015 application had the proper paperwork and was signed by the board chairman, and it was then awarded $40M under SB 863 for the John Latorraca expansion. That is the same project Vera lists in 2016. No source gives the text of the 2015 board resolution, so this is a formal state-financing approval plus a board-signed application rather than a documented vote. Note that the project was later re-scoped into a 256-bed, $138.5M county-funded project.",
+            "extra_sources": [
+              "https://www.propublica.org/article/deadly-delays-in-jail-construction-cost-lives-and-dollars-across-california",
+              "https://cvjc.substack.com/p/construction-begins-on-merced-county"
+            ],
+            "extra_quote": "On their second try for state money in 2015, Merced County officials included the proper paperwork. ... They also did not get the board of supervisors' official project approval — a critical formality. ... A month after Merced County's board chairman signed the application in 2015"
+          },
+          {
+            "fips": "06053",
+            "verdict": "accept",
+            "final_year": 2008,
+            "reason": "I read the 2008-09 Monterey Civil Grand Jury report directly. It confirms that the Board authorized the Sheriff's AB 900 application, submitted March 18, 2008, for an $80M, 448-bed expansion of the County Jail, and that a Board resolution documented support. In Sept 2008 the Board adopted further resolutions and authorized the Sheriff and Board Chair to negotiate. The state denied the grant on Sept 18, 2008; that is a state decision, not a local defeat. This is an approved earlier version of the same Salinas jail expansion that was later re-scoped (576 beds, $123M, Vera 2012), so 2008 counts under the coding rule. Confidence is medium because the action was a board authorization of a grant application and its financing commitment, not a standalone construction vote.",
+            "extra_sources": [
+              "https://www.monterey.courts.ca.gov/system/files/2008-2009_civil-grand-jury-final-report.pdf"
+            ],
+            "extra_quote": "With authorization from the Board of Supervisors, the Monterey County Sheriffʼs Office (Sheriffʼs Office) submitted a response to the AB 900 Request for Proposals on March 18, 2008. The Countyʼs proposal requested $80 million for construction of new Jail facilities ... A net gain of 448 maximum- and medium-security beds ... A resolution by the Board of Supervisors documents that support."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "06055",
+            "id": "116",
+            "county": "Napa County",
+            "state": "CA",
+            "vera_year": 2020,
+            "approved_year": 2014,
+            "approval_date": "2014-04-08 (CEQA NOD 'Approved On'); FEIR certified/findings resolution Jan 2014",
+            "approval_event": "Napa County (lead agency / Board of Supervisors) certified the County Jail Project FEIR and approved the Napa County Jail Project at 2300 Napa-Vallejo Hwy (Hwy 221, Syar site): a new jail plus a staff-secure facility",
+            "evidence_quote": "CEQAnet NOD SCH 2013012072, Napa County Jail Project: 'Approved On 4/8/2014'. LAFCO 6/29/2015 resolution: 'environmental impact report (EIR) prepared and certified for this project by County of Napa acting as lead agency (County Jail Project, Final Environmental Impact Report, January 2014), as well as the findings adopted by the County as set forth in its resolution in January 2014'",
+            "source_urls": [
+              "https://ceqanet.lci.ca.gov/2013012072/3",
+              "https://napalafco.specialdistrict.org/files/f3ec6e04b/6-29-15_6b_CountyJail_NSD-SOI.pdf",
+              "https://www.napa.courts.ca.gov/system/files/gj-17-18-new-napa-county-jail-whos-paying-all-i.pdf"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "It is unclear which project Vera's 'New Jail $28.4M (2020)' is. The 2014 approval is the main new jail at the Hwy 221 site, which Vera also lists as 'New Jail (Pending) $142.9M (2022)', so it is probably the same facility. The approved 2014 project also included the staff-secure re-entry facility. If Vera's 2020 entry is actually the re-entry facility, note that the BOS passed Resolution 2013-124 in Oct 2013 authorizing the SB 1022 application for it. Later steps: Resolution 2015-105 (Aug 2015) authorized the SB 863 application. Measure Y sales tax was defeated in June 2016 and does not count. The BOS approved the $128M financing plan on May 22, 2018. The jail was first discussed by the BOS in 2007 (master plan only)."
+          },
+          {
+            "fips": "06059",
+            "id": "117",
+            "county": "Orange County",
+            "state": "CA",
+            "vera_year": 2020,
+            "approved_year": 1996,
+            "approval_date": "1996 (Musick expansion EIR 564 / project approval)",
+            "approval_event": "County of Orange approved the expansion of the James A. Musick Facility (up to 7,584 inmates). The 2012 SEIR re-scoped it as revisions to this already-approved expansion, which became the 512-bed and 384-bed phases built under a May 2020 $261M contract.",
+            "evidence_quote": "CEQAnet SCH 1996061024 SIR (8/9/2012), James A. Musick Jail Expansion: 'The proposed project consists of revisions to the already approved expansion and operation of the James A Musick Jail.' ... 'The previously approved project (approved in 1996) includes an increase to a maximum of 7,584 inmates'",
+            "source_urls": [
+              "https://ceqanet.lci.ca.gov/1996061024/4",
+              "https://ceqanet.lci.ca.gov/Project/1996061024",
+              "https://voiceofoc.org/2011/12/assurances-placate-most-musick-jail-critics-but-not-all/",
+              "https://newuniversity.org/2020/05/31/orange-county-approves-261-million-contract-for-musick-jail-expansion/"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's 2020 matches the May 5, 2020 BOS award of the ~$261M construction contract. The project is officially framed as a revision of the Musick expansion approved in 1996 (EIR 564; Irvine's challenge failed on appeal), so the rule on earlier versions of the same facility points to 1996. Search results also mention a March 2008 BOS approval of an AB 900 application (later withdrawn), but I did not read a dated article confirming the year. Other dated milestones: Dec 2011, BOS approved seeking $100M AB 900 Phase II for 512 beds; 2012, SEIR and NOD (12/11/2012); Oct 2013, SB 1022 application for $80M. If the coder rejects the 1996 approval because of the large re-scope, the next-earliest documented approval is Dec 2011 (Voice of OC)."
+          },
+          {
+            "fips": "06061",
+            "id": "118",
+            "county": "Placer County",
+            "state": "CA",
+            "vera_year": 2013,
+            "approved_year": 2008,
+            "approval_date": "2008-03-11",
+            "approval_event": "The Placer County Board of Supervisors passed a resolution authorizing an application for $9,389,606 in AB 900 (Public Safety and Offender Rehabilitation Services Act of 2007) funding for a 220-bed unit in Phase I of the South Placer Adult Correctional Facility, Project 4764 (Phase I estimated at $77.3M). On Nov 4, 2008 the Board acted on the design-build RFP stipends, and on June 23, 2009 it awarded the $78.99M design-build contract.",
+            "evidence_quote": "'RESOLUTION AUTHORIZING APPLICATION TO THE CALIFORNIA DEPARTMENT OF CORRECTIONS AND REHABILITATION/CORRECTIONS STANDARDS AUTHORITY ... TO ASSIST IN THE CONSTRUCTION OF 220-BEDS OF PHASE I OF THE SOUTH PLACER ADULT CORRECTIONAL FACILITY, PROJECT NO. 4764 ... was duly passed by the Board of Supervisors of the County of Placer at a regular meeting held March 11, 2008'",
+            "source_urls": [
+              "https://placerair.org/DocumentCenter/View/23054/bosd_080311_05a_p39_p42-PDF",
+              "https://placerair.org/DocumentCenter/View/17848/boss_090623-HTML",
+              "https://www.enr.com/articles/19058-placer-county-breaks-ground-on-new-jail"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's 2013 is roughly the facility's completion (Roseville's CUP required Phase 1 done by 2013; groundbreaking Dec 2009). The June 23, 2009 BOS minutes refer to a 'November 4, 2008 Board action' on the design-build procurement. A possibly earlier milestone: the City of Roseville Planning Commission approved permits and a CUP for the South Placer Justice Center on Dec 11, 2003, and the MND NOD was recorded Feb 27, 2004. That was city planning entitlement for a wider justice center, not a county governing-body approval of the jail, so I did not use it. The project also appeared in the county's 10-Year Capital Project Financing Plan (adoption date not verified)."
+          },
+          {
+            "fips": "06065",
+            "id": "120",
+            "county": "Riverside County",
+            "state": "CA",
+            "vera_year": 2020,
+            "approved_year": 2011,
+            "approval_date": "October 2011",
+            "approval_event": "The Riverside County Board of Supervisors authorized Sheriff Sniff to seek $100M in AB 900 Phase II state lease-revenue funding for jail expansion. The application went in Jan 2012, the $100M award came in March 2012, and the money went to the Indio jail expansion (East County Detention Center, later the John J. Benoit Detention Center).",
+            "evidence_quote": "Corrections1/Press-Enterprise, March 9, 2012: 'County supervisors authorized Sniff to seek the jail expansion funding last October.' ... 'The application was formally submitted in January.'",
+            "source_urls": [
+              "https://www.corrections1.com/jail-management/articles/calif-county-jails-to-get-100-m-3y4Cvhg8b6ABkAZA/",
+              "https://correctionalnews.com/2014/01/02/riverside-county-approves-east-county-detention-center-budget/",
+              "https://ceqanet.lci.ca.gov/2013021047/2"
+            ],
+            "confidence": "low",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Caveats: (1) The Oct 2011 authorization was to seek funding for jail expansion. In March 2012 the sheriff said the Indio site was likely but not final. (2) It is not certain that Vera's 'Jail Expansion $455.7M (2020)' is the Indio ECDC/Benoit project (opened ~2019, ~$330M). I found no other Riverside expansion project. A firmer site-specific approval is Dec 17, 2013, when the BOS voted 4-0 for a $274M ECDC construction budget (Correctional News). The draft EIR was filed 5/3/2013. In June 2015 the BOS approved the construction agreements for the $330M facility. If a site-specific approval is required, use 2013."
+          },
+          {
+            "fips": "06071",
+            "id": "123",
+            "county": "San Bernardino County",
+            "state": "CA",
+            "vera_year": 2012,
+            "approved_year": 2008,
+            "approval_date": "March 2008",
+            "approval_event": "The San Bernardino County Board of Supervisors approved applying for $100M in AB 900 funding for a 1,368-bed expansion of the Adelanto Detention Center. The state recommended the county for funding in 2008. The BOS accepted the AB 900 terms and project delivery agreement on July 13, 2010, and ground broke in Dec 2010.",
+            "evidence_quote": "SBC Sentinel (Sept 2013): 'In March 2008 the San Bernardino County Board of Supervisors approved making an application' for AB 900 funding ... 'On July 13, 2010, the county board of supervisors accepted the terms dictated under AB 900'",
+            "source_urls": [
+              "https://sbcsentinel.com/?p=2165",
+              "https://www.corrections1.com/facility-design-and-operation/articles/100-million-calif-jail-expansion-project-planned-DHsIW1Cyo6Jo8EmR/",
+              "https://correctionalnews.com/2010/12/15/adelanto-groundbreaking-marks-move-forward/"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's 2012 likely reflects construction or completion (the expanded Adelanto Detention Center opened around 2013). Press-Enterprise (July 23, 2010) independently confirms that 'San Bernardino County was recommended for the funding in 2008' and that county officials approved the state agreements in July 2010. The county had earlier acquired the Adelanto facility, but a site purchase alone does not count."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "06055",
+            "verdict": "accept",
+            "final_year": 2014,
+            "reason": "The CEQAnet NOD confirms that Napa County, as lead agency, approved the Napa County Jail Project at 2300 Napa-Vallejo Hwy on 4/8/2014. The approval covers a new jail plus a staff-secure facility and is a formal project approval. Vera's 2022 'New Jail (Pending) $142.9M' entry is clearly this jail, which was later financed by the BOS on May 22, 2018. The '$28.4M (2020)' entry likely matches the roughly $28M loan/debt tranche in the jail financing plan; Napa Valley Register search results mention a '$28-million loan'. No earlier formal jail approval exists. The 2007 Master Plan was a plan only, and Measure Y in 2016 was defeated. Caveat: if Vera's 2020 entry is actually the ~$17M staff-secure re-entry facility, BOS Resolution 2013-124 (Oct 2013, authorizing the SB 1022 application) would be the earlier approval. The cost ($17M vs $28.4M) does not match that facility, so 2014 stands.",
+            "extra_sources": [
+              "https://ceqanet.lci.ca.gov/2013012072/3",
+              "https://www.napa.courts.ca.gov/system/files/gj-17-18-new-napa-county-jail-whos-paying-all-i.pdf"
+            ],
+            "extra_quote": "NOD - Notice of Determination ... Napa County Jail Project ... construction of a new jail including ancillary facilities ... It also includes construction of a staff faculty that would house 50-100 additional inmates. ... Approved On 4/8/2014"
+          },
+          {
+            "fips": "06059",
+            "verdict": "accept",
+            "final_year": 1996,
+            "reason": "The 2012 CEQAnet SIR says verbatim that the project revises the 'already approved expansion' of Musick and that the previously approved project was 'approved in 1996'. The CEQAnet project record shows the NOP (6/10/1996) and EIR (8/22/1996) for the 'Expansion of James A. Musick Facility'. This is the same facility, re-scoped, so the earlier-version rule gives 1996. The fallback, if the re-scope is treated as a new project, is the Dec 2011 BOS authorization to seek AB 900 Phase II funding.",
+            "extra_sources": [
+              "https://ceqanet.lci.ca.gov/1996061024/4",
+              "https://ceqanet.lci.ca.gov/Project/1996061024"
+            ],
+            "extra_quote": "The proposed project consists of revisions to the already approved expansion and operation of the James A Musick Jail. The previously approved project (approved in 1996) includes an increase to a maximum of 7,584 inmates"
+          },
+          {
+            "fips": "06061",
+            "verdict": "accept",
+            "final_year": 2008,
+            "reason": "I read the BOS memo and resolution PDF (text extracted). The resolution authorizing the AB 900 application for Phase I of the South Placer Adult Correctional Facility (Project 4764, Phase I est. $77.3M) passed on March 11, 2008. This is a formal financing approval for the same facility that was completed around 2013. A search snippet citing a 2013 Sheriff's memo says the Board authorized SPACF construction on Jan 22, 2008; I could not read that text, but it is the same year either way. The earlier items do not qualify: the 2003 Roseville Planning Commission permits are a city land-use entitlement, the Oct 2007 BOS action was a needs-assessment contract, and the June 2007 BOS action only named the Justice Center campus.",
+            "extra_sources": [
+              "https://placerair.org/DocumentCenter/View/23054/bosd_080311_05a_p39_p42-PDF",
+              "https://placerair.org/DocumentCenter/View/25565/boss_070626-HTML"
+            ],
+            "extra_quote": "TO ASSIST IN THE CONSTRUCTION OF 220-BEDS OF PHASE I OF THE SOUTH PLACER ADULT CORRECTIONAL FACILITY, PROJECT NO. 4764. ... was duly passed by the Board of Supervisors of the County of Placer at a regular meeting held March 11,2008"
+          },
+          {
+            "fips": "06065",
+            "verdict": "accept",
+            "final_year": 2011,
+            "reason": "Corrections1/Press-Enterprise (Mar 9, 2012) confirms that supervisors authorized the sheriff to seek AB 900 jail expansion funding in October 2011. The $100M award went to the Indio jail expansion (East County Detention Center/Benoit), which Correctional News says was expected to open in early 2020 at a cost of at least $376M. That matches Vera's 2020 entry. This was a formal BOS authorization of financing, coded the same way as the Placer and San Bernardino AB 900 application approvals. My search found no earlier (2008-2010) BOS approval of an Indio expansion. Caveat: the site was not final in Oct 2011. If a site-specific approval is required, use Dec 2013, when the BOS approved the $274M ECDC budget.",
+            "extra_sources": [
+              "https://www.corrections1.com/jail-management/articles/calif-county-jails-to-get-100-m-3y4Cvhg8b6ABkAZA/",
+              "https://correctionalnews.com/?p=47541"
+            ],
+            "extra_quote": "County supervisors authorized Sniff to seek the jail expansion funding last October. ... Sniff said he thinks it makes the most sense to expand the Indio jail."
+          },
+          {
+            "fips": "06071",
+            "verdict": "accept",
+            "final_year": 2008,
+            "reason": "SBC Sentinel confirms that the BOS approved the AB 900 application in March 2008 for $100M and 1,368 additional beds at Adelanto. Press-Enterprise (July 23, 2010) independently confirms that the county was recommended for the funding in 2008 and approved the state agreements in July 2010. This is a formal financing approval for the Adelanto expansion that Vera dates to 2012. The Press-Enterprise article mentions no earlier board approval of the expansion.",
+            "extra_sources": [
+              "https://sbcsentinel.com/?p=2165",
+              "https://www.corrections1.com/facility-design-and-operation/articles/100-million-calif-jail-expansion-project-planned-DHsIW1Cyo6Jo8EmR/"
+            ],
+            "extra_quote": "In March 2008 the San Bernardino County Board of Supervisors approved making an application ... On July 13, 2010, the county board of supervisors accepted the terms dictated under AB 900"
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "06073",
+            "id": "124",
+            "county": "San Diego County",
+            "state": "CA",
+            "vera_year": 2009,
+            "approved_year": 2008,
+            "approval_date": "2008-03-11",
+            "approval_event": "Board of Supervisors approved the application for AB 900 state grant funding to pay for part of the Las Colinas women's detention facility replacement (the new jail). The board then approved the project and certified the EIR on 6/24/2009 (CEQA NOD), which matches Vera's 2009.",
+            "evidence_quote": "In March 2008, the Board of Supervisors approved an application to the State of California for grant funding under Assembly Bill 900, the Public Safety and Offender Rehabilitation Services Act of 2007, to pay for a portion of the new jail.",
+            "source_urls": [
+              "https://www.countynewscenter.com/?p=6976",
+              "https://www.sandiegocounty.gov/content/dam/sdc/bos/agenda/sop/020414sop.pdf",
+              "https://ceqanet.lci.ca.gov/2006091036/4",
+              "https://ceqanet.lci.ca.gov/Project/2006091036"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "I matched Vera's 2009 'New Jail' to the Las Colinas Women's Detention Facility replacement (1,216 beds, Santee). Its CEQA NOD shows 'Approving Agency: County of San Diego ... Approved On: 6/24/2009', which would confirm 2009. But a county news release and a 2014 board document, which I saw only through search-result summaries because the PDF timed out, both say the board approved the AB 900 funding application on March 11, 2008. I treated that as the earliest formal financing approval. If a grant application should not count as approval, use 2009 (confirmed). The design-build contract was awarded in 2011. Vera's $323.9M figure does not match the $221.5M contract exactly."
+          },
+          {
+            "fips": "06077",
+            "id": "126",
+            "county": "San Joaquin County",
+            "state": "CA",
+            "vera_year": 2004,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.aclunorcal.org/docs/bscc/san_joaquin_county.pdf"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "I found no dated source for a 2004-era $133.5M San Joaquin jail expansion or its approval. The county's 2015 SB 863 proposal gives the jail history: John J. Zunino facility opened in 1992, with 'Two additional 66-bed housing units were later constructed and opened in 2003 in the Jail Core.' That small project is unlikely to be Vera's $133.5M project. A PPIC report lists a later AB 900 conditional award for 1,280 beds, but no approval date surfaced. Used 3 searches. Board of Supervisors minutes or Stockton Record archives from 2002-2005 would be needed."
+          },
+          {
+            "fips": "06079",
+            "id": "127",
+            "county": "San Luis Obispo County",
+            "state": "CA",
+            "vera_year": 2016,
+            "approved_year": 2008,
+            "approval_date": "2008-01-29",
+            "approval_event": "Board of Supervisors approved the Women's Jail Expansion Project and adopted its Negative Declaration (ED 07-088). The state's AB 900 grant of about $25M was awarded in 2008.",
+            "evidence_quote": "Approving Agency: Board of Supervisors ... Approved On: 1/29/2008 (CEQA NOD, 'County of San Luis Obispo, Women's Jail Expansion Project ... expanded capacity of 192 inmates')",
+            "source_urls": [
+              "https://ceqanet.lci.ca.gov/2007121039/2",
+              "https://ceqanet.lci.ca.gov/Project/2007121039",
+              "https://calcoastnews.com/2011/02/san-luis-obispo-supervisors-in-favor-of-a-new-women%E2%80%99s-jail",
+              "https://correctionalnews.com/2014/01/02/san-luis-obispo-jail-gets-construction-approval/"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "I matched Vera's 2016 'Jail Expansion' ($57.5M) to the women's jail expansion. It was built 2014-2017 and cost about $40.7-44M, plus a medical facility. The project's CEQA record shows a Negative Declaration received 12/10/2007, and an NOD filed 11/28/2011 lists Board of Supervisors approval on 1/29/2008. Later actions: a February 2011 unanimous vote to proceed and procure the $25M state grant 'already awarded', and $31.3M in construction contracts approved in December 2013. The 2008 approval rests on one state-database source, though its timing fits the 2008 AB 900 award. If Vera's figure actually refers to a different SLO project, this coding would not apply."
+          },
+          {
+            "fips": "06081",
+            "id": "128",
+            "county": "San Mateo County",
+            "state": "CA",
+            "vera_year": 2016,
+            "approved_year": 2011,
+            "approval_date": "2011-10-04",
+            "approval_event": "Board of Supervisors voted 4-1 to authorize Sheriff Munks to build the new jail, which became Maple Street Correctional Center. In May 2012 it approved about $155M / $16.5M for groundwork contracts.",
+            "evidence_quote": "On a 4-1 vote, the San Mateo County Board of Supervisors on Tuesday authorized Sheriff Greg Munks to build [the large jail] (PublicCEO, Oct. 6, 2011); Patch, May 8, 2012: last year 'supervisors approved a proposal by Sheriff Greg Munks to build the new jail.'",
+            "source_urls": [
+              "https://www.publicceo.com/2011/10/san-mateo-supervisors-give-sheriff-approval-to-build-big-jail/",
+              "https://patch.com/california/redwoodcity-woodside/supes-spend-millions-on-new-jail",
+              "https://acjusticeproject.org/2012/05/10/san-mateo-county-board-of-supervisors-vote-to-build-new-jail/",
+              "https://www.cbsnews.com/sanfrancisco/news/supervisors-reach-agreement-with-redwood-city-over-new-jail-site"
+            ],
+            "confidence": "high",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's 2016 is the year the jail opened (ribbon-cutting March 2016). Two independent sources date the formal approval to 2011. The exact date of Tuesday, October 4, 2011 is inferred from the article's October 6, 2011 publication date. On Nov 30, 2010 the board approved a non-binding agreement with Redwood City over site parcels. That is site acquisition only, so it does not count. The Jail Planning Unit was formed in 2007, which is planning, not approval."
+          },
+          {
+            "fips": "06083",
+            "id": "129",
+            "county": "Santa Barbara County",
+            "state": "CA",
+            "vera_year": 2022,
+            "approved_year": 2015,
+            "approval_date": "2015-11-17",
+            "approval_event": "Board of Supervisors voted 3-2 to move ahead with the new Northern Branch (North County) Jail and awarded construction contracts. Final approval at an increased budget came in May 2016.",
+            "evidence_quote": "Noozhawk, posted Nov. 17, 2015: supervisors voted to 'move ahead with plans for the new jail' ... 'The vote was 3-2, with Supervisors Steve Lavagnino and Doreen Farr dissenting.' Correctional News (Oct. 2016): 'the Board of Supervisors finally approved the project in May 2016 at about $14.75 million over budget.'",
+            "source_urls": [
+              "https://www.noozhawk.com/?p=65822",
+              "https://correctionalnews.com/?p=41723"
+            ],
+            "confidence": "low",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's 2022 reflects when the jail opened (2021-22), not when it was approved. 2015 is the earliest board approval I could date, but an earlier one very likely exists. The site was secured in April 2008, and 'In 2012, the Sheriff's Office received $80 million in grant funding from the state' (AB 900 Phase II), which would have required a board resolution committing the county match, probably around 2011-2012. I found no dated source for that resolution within the 3-search budget, so the true approved_year may be 2011 or 2012. The 2025-2026 votes (April 1, 2025 and July 2026) are for a separate later expansion and are not the target. Measure S (2012 sales tax) failed and does not count."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "06073",
+            "verdict": "accept",
+            "final_year": 2008,
+            "reason": "County News Center (Sept 2011) confirms the board approved the AB 900 grant application for 'a portion of the new jail' in March 2008. That application is the state financing that actually paid for the Las Colinas replacement: a $100M conditional award under a $221.5M design-build contract. Counting it as the earliest financing approval is defensible, since AB 900 applications required a board resolution committing the county match. The CEQA NOD confirms a separate project approval on 6/24/2009 for 'a new 1,216 bed women's detention facility', which is the fallback if grant applications do not count. I found no approval earlier than 2008.",
+            "extra_sources": [
+              "https://www.countynewscenter.com/?p=6976",
+              "https://ceqanet.lci.ca.gov/2006091036/4"
+            ],
+            "extra_quote": "In March 2008, the Board of Supervisors approved an application to the State of California for grant funding under Assembly Bill 900, the Public Safety and Offender Rehabilitation Services Act of 2007, to pay for a portion of the new jail."
+          },
+          {
+            "fips": "06079",
+            "verdict": "accept",
+            "final_year": 2008,
+            "reason": "The CEQA record for 'County of San Luis Obispo, Women's Jail Expansion Project' (192-inmate capacity, plus medical facility and program center, matching the Vera expansion) lists Board of Supervisors approval on 1/29/2008. That timing fits the AB 900 award: CalCoastNews (Feb 2011) calls the $25M grant one 'the state has already awarded the project'. The 2011 and 2013 votes are later. I found nothing earlier than 2008.",
+            "extra_sources": [
+              "https://ceqanet.lci.ca.gov/2007121039/2",
+              "https://calcoastnews.com/2011/02/san-luis-obispo-supervisors-in-favor-of-a-new-women%E2%80%99s-jail"
+            ],
+            "extra_quote": "Project title: County of San Luis Obispo, Women's Jail Expansion Project ... to accommodate an expanded capacity of 192 inmates ... Approving Agency: Board of Supervisors ... Approved On: 1/29/2008"
+          },
+          {
+            "fips": "06081",
+            "verdict": "revise",
+            "final_year": 2009,
+            "reason": "The October 2011 4-1 vote authorizing the sheriff to build the jail is confirmed. But in June 2009 the board unanimously directed Sheriff Munks to apply for up to $100M in AB 900 state construction funds for a 648-bed jail at the Maple Street site. That is the same site and facility that became Maple Street Correctional Center, and the application carried an estimated $40M county match. I treated it as approval of financing, consistent with counting San Diego's 2008 AB 900 application. Caveat: the article says the board had not yet committed to building, and San Mateo apparently never used AB 900 money. If grant applications are not counted as formal approval, keep 2011.",
+            "extra_sources": [
+              "https://www.corrections1.com/archive/articles/calif-county-seeks-up-to-100m-for-new-jail-jWhgs1FnHBJvusXV/",
+              "https://www.publicceo.com/2011/10/san-mateo-supervisors-give-sheriff-approval-to-build-big-jail/"
+            ],
+            "extra_quote": "June 11, 2009: Supervisors unanimously directed Sheriff Greg Munks to apply for the state funds ... a 648-bed jail at the Maple Street site of the women's jail in Redwood City ... about $40 million in matching funds"
+          },
+          {
+            "fips": "06083",
+            "verdict": "accept",
+            "final_year": 2015,
+            "reason": "Noozhawk, posted November 17, 2015, confirms a 3-2 board vote 'to move ahead with plans for the new jail planned for northern Santa Barbara County'. That is a formal vote on the same Northern Branch Jail that Vera dates to 2022, the opening year. A later May 2016 4-1 vote 'reaffirm[ed] their earlier commitment'. An earlier approval very likely exists but I could not document one. The state had committed $56.3M in AB 900 Phase I funds by June 2010, and the county submitted a Phase II application after a December 6, 2011 board hearing, which won an award in March 2012. Both would normally require a board resolution. In two searches plus fetches I found no dated vote or resolution, so I cannot revise. The true approved_year may be 2008-2011; flag for manual check of 2008 and Dec 2011 board minutes.",
+            "extra_sources": [
+              "https://www.noozhawk.com/?p=65822",
+              "https://www.independent.com/?p=115475",
+              "https://www.independent.com/?p=106851",
+              "https://www.independent.com/2011/11/03/risk-vs-reward/"
+            ],
+            "extra_quote": "voted Tuesday to move ahead with plans for the new jail planned for northern Santa Barbara County ... The vote was 3-2, with Supervisors Steve Lavagnino and Doreen Farr dissenting. (Noozhawk, November 17, 2015)"
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "06095",
+            "id": "134",
+            "county": "Solano County",
+            "state": "CA",
+            "vera_year": 2014,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://correctionalnews.com/2012/04/11/new-solano-county-jail-help-balance-inmate-population/",
+              "https://www.dailyrepublic.com/news/solano-county/new-solano-county-jail-a-high-tech-marvel/article_78058605-18c2-5e26-ac90-0f57c8dcf5eb.html",
+              "https://www.leginfo.ca.gov/pub/09-10/bill/asm/ab_1751-1800/ab_1768_cfa_20100413_161118_asm_comm.html"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "The project is most likely the 362-bed Stanton Correctional Facility in Fairfield, funded by AB 900 Phase I. Its ribbon-cutting was June 2014 and it opened about October 2014, so Vera's 2014 is probably the completion year. Cost: about $89M ($61.5–65M state grant plus about $24M from a county jail fund). That is not Vera's $117.9M, so Vera's figure may include other costs. Search snippets also mention a 2008 plan for a 512-bed jail on the same site that was dropped for financial reasons, but I could not open that source to quote it. If that plan was formally approved in 2008, it would count as an earlier version and move approved_year to 2008. State legislative analyses say the AB 900 Phase I conditional awards, Solano included, were made around 2009 (one gives November 2009), but that was a state decision, not a county one. I found no dated Board of Supervisors resolution approving the project. Next step: Solano BOS minutes for 2007–2009 (AB 900 application resolution, 512-bed plan)."
+          },
+          {
+            "fips": "06099",
+            "id": "136",
+            "county": "Stanislaus County",
+            "state": "CA",
+            "vera_year": 2003,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.stanislaus.courts.ca.gov/system/files/general/04-46.pdf",
+              "https://www.cerescourier.com/news/government/county-oks-staffing-plan-for-expanded-jail",
+              "https://correctionalnews.com/?p=38386"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "I could not identify the 2003 'Jail Expansion' (amount unknown) or find any approval for it. The 2003-2004 Civil Grand Jury detention report (Case 04-46) describes the Public Safety Center (built 1992, 542 beds) and the Men's Jail (1955). Its only expansion wording is a recommendation to 'Expand the facility to meet the needs of the County', with no approved or ongoing jail construction mentioned. All other search results cover the later AB 900 Phase II Public Safety Center expansion (552 beds, about $113M; contracts awarded June 2014, groundbreaking August 2014, dedicated March 2017). That is the tooltip's 2017 project, and its approval (AB 900 Phase II application/award around 2011–2012) is still after 2003. With the 2003 target's approval unknown, I can't compare the two, so the flag stays false. Next step: Modesto Bee archives and Stanislaus BOS minutes from 2000–2003."
+          }
+        ],
+        "verdicts": []
+      }
+    ],
+    "prior_verdicts": [
+      {
+        "fips": "27041",
+        "verdict": "accept",
+        "final_year": 2009,
+        "reason": "I read the DL-Online article (Mar 20, 2009). It reports a 4-1 board vote to sell $12.9M in bonds and award bids, which is a formal financing approval. $12.9M nominal is consistent with Vera's $18.6M (2010) in inflation-adjusted dollars, and the county jail page says the jail was built in 2010 for $12.9M. One search found no earlier formal board approval (2007-08). The article mentions only prior expenditures of $235,757 and a parking lot purchase. An earlier approval is possible but unverified.",
+        "extra_sources": [
+          "https://www.dl-online.com/news/douglas-county-locks-down-jail-bids-of-12-9-million",
+          "https://www.douglascountymn.gov/jail"
+        ],
+        "extra_quote": "Douglas County commissioners voted 4-1 to sell bonds in the amount of $12.9 million (plus the cost to issue the bonds)"
+      },
+      {
+        "fips": "27061",
+        "verdict": "accept",
+        "final_year": 2020,
+        "reason": "I read the Duluth News Tribune article (June 28, 2020). It says the board voted that month to advance the plan for a new jail next to the existing facility. Fox21's headline, 'Itasca County Board Approves Plan for new Jail', reports the vote as 3-2. The site could not be fetched; the headline and vote count come from search results. The earlier Nov 2019 vote declined to buy land, so it is not an approval. This is the same project as the 185-bed, ~$75M justice center later financed by the 2022 sales-tax referendum, which matches Vera's 2022 $80.4M. Caveat: the 2020 vote approved a plan/site rather than financing, but it is the earliest formal board approval of the project.",
+        "extra_sources": [
+          "https://www.duluthnewstribune.com/news/forced-to-build-new-jail-itasca-county-navigates-economic-woes",
+          "https://lptv.org/itasca-county-commissioners-vote-to-not-purchase-land-for-county-jail/"
+        ],
+        "extra_quote": "the board voted earlier this month to advance a plan to construct a new jail adjacent to the existing facility in downtown Grand Rapids"
+      },
+      {
+        "fips": "12033",
+        "verdict": "accept",
+        "final_year": 2015,
+        "reason": "I read WUWF (Nov 13, 2015) and LocalPulse (Nov 17, 2015). Both confirm a 4-1 BOCC vote to rebuild the jail on the L Street site, which is a formal decision to build the replacement jail Vera lists in 2021. LocalPulse says the only earlier 2015 actions were narrowing sites and rejecting the old site, which are not approvals. Neither source mentions a 2014 approval vote.",
+        "extra_sources": [
+          "https://www.wuwf.org/local-news/2015-11-13/commission-votes-to-rebuild-jail-on-current-site",
+          "https://localpulse.com/2015/11/nearly-two-years-after-explosion-escambia-county-moves-forward-to-rebuild-jail/"
+        ],
+        "extra_quote": "The Commission voted 4-1 on a motion to build on the L Street site of the damaged facility"
+      },
+      {
+        "fips": "12071",
+        "verdict": "accept",
+        "final_year": 2004,
+        "reason": "Vera's 2009 $81.3M matches the $53M 768-bed Ortiz Ave Core Facility expansion in inflation-adjusted dollars. That expansion broke ground Nov 2006 (bonds issued Oct 2006) and opened Oct 2008. The Oct 26, 2004 BOCC consent item would establish the Ortiz Jail Expansion as a $27M project in the CIP and hire designers, which is a formal budget approval of an earlier version of the same project. The agenda PDF returned 401, so I saw its text only in search results. Adoption is presumed (consent agenda) but not confirmed by minutes. The 2000 three-phase expansion (sprung units, women's jail) is a separate, earlier project and does not count. Low-moderate confidence.",
+        "extra_sources": [
+          "https://leegov.com/files/bocc/Old%20Agendas/2004/10-26-04/Consent/C2A.pdf",
+          "https://www.leegov.com/NSP%20Pages/NewsReleasesArchive/publicresources/news/Newsdetail_T4_R578.html",
+          "https://www.leegov.com/NSP%20Pages/NewsReleasesArchive/News2000/03-29-00%20Jail%20Expansion.htm"
+        ],
+        "extra_quote": "approve the establishment of the Ortiz Jail Expansion project for $27,000,000.00 (search-result excerpt of 10/26/04 consent item C2A); groundbreaking release: '$53-million jail expansion' ... 'The county issued bonds in October to pay for the expansion'"
+      },
+      {
+        "fips": "01055",
+        "verdict": "accept",
+        "final_year": 2001,
+        "reason": "I read NBC News, which confirms the expansion was completed in 2003 at $13.5M with about $8M from the federal government. That matches Vera's 2003 $23.0M in inflation-adjusted dollars. The 2001 commission bond approval comes only from the Bhamwiki entry (seen in search results, fetch returned 403), which cites the Gadsden Times. No earlier approval was found. Weakly sourced but consistent.",
+        "extra_sources": [
+          "https://www.nbcnews.com/news/investigations/when-feds-sought-shutter-immigration-jail-politics-intervened-flna957936",
+          "https://www.bhamwiki.com/w/Etowah_County_Jail"
+        ],
+        "extra_quote": "The federal government helped pay for an expansion of the jail in 2003 ... kicking in about $8 million to help finance the $13.5 million project (NBC). Bhamwiki snippet: the county commission approved a bond issue in 2001 to pay for a $12.3 million expansion"
+      },
+      {
+        "fips": "06085",
+        "verdict": "accept",
+        "final_year": 2015,
+        "reason": "I read NBC Bay Area (Feb 10, 2015). The board unanimously approved the plan to replace Main Jail South, approving $950K for design and starting the application for state construction funds. Correctional News (Mar 11, 2015) confirms the board voted to take steps toward building a new jail. The 2022 500-bed approval re-scoped the same Main Jail South replacement, so under the re-scoping rule the earlier year counts. Caveat: if the Oct 2020 halt is treated as abandonment, 2022 would stand.",
+        "extra_sources": [
+          "https://nbcbayarea.com/news/local/santa-clara-county-supervisors-ok-plan-to-seek-state-funds-for-new-jail-tower/1992370",
+          "https://correctionalnews.com/2015/03/11/santa-clara-county-moves-forward-jail-plan/"
+        ],
+        "extra_quote": "voted unanimously to spend $950,000 toward designing the proposed new Main Jail South tower"
+      },
+      {
+        "fips": "06087",
+        "verdict": "accept",
+        "final_year": 1999,
+        "reason": "I extracted the text of the Mar 9, 1999 agenda PDF. It recommends the board approve the VOIG grant application and adopt a resolution committing a 25% match from the Criminal Justice Facilities Construction Fund. The project raises Main Jail rated capacity by 62, from 249 to 311, with completion by Sept 30, 2002. The 2004 Grand Jury report confirms the grant-funded internal expansion brought capacity to 311 by 2002, which matches Vera's 2002 expansion. The resolution copy is unsigned, so adoption is inferred. An earlier May 1998 VOIG award ($995,550) funded reconfiguration and security electronics without adding beds, so it does not count.",
+        "extra_sources": [
+          "https://www2.santacruzcountyca.gov/bds/board/19990309/012.pdf",
+          "https://www.santacruzcountyca.gov/Portals/0/County/grandjury/GJ2004/3%20-%201%20JailOvercrowding%20final.htm"
+        ],
+        "extra_quote": "the current total Main Jail BOC rated capacity of 249 could be increased by 62 after BOC review ... It is therefore RECOMMENDED that your Board: Approve the grant application by the Sheriff-Coroner to the Board of Corrections for the Adult Local Detention Facility Construction Grant Program; and adopt the attached resolution"
+      },
+      {
+        "fips": "06089",
+        "verdict": "accept",
+        "final_year": 2018,
+        "reason": "I read KRCR (May 22, 2018). The Board of Supervisors approved the sheriff's 64-bed expansion, which raises rated capacity from 381 to 445. The cost is not stated but is plausibly consistent with Vera's $2.0M (2019). The earlier approval the article mentions was by the State, not the county, and I found no earlier county approval.",
+        "extra_sources": [
+          "https://int.krcrtv.com/news/deprecated-shasta-county/shasta-county-approves-jail-expansion-project"
+        ],
+        "extra_quote": "The Shasta County Board of Supervisors approved the sheriff's jail expansion project Tuesday."
+      },
+      {
+        "fips": "24037",
+        "verdict": "accept",
+        "final_year": 2012,
+        "reason": "I read Conduit Street (Mar 11, 2012). Commissioners voted 4-1 to approve funding for the jail expansion and renovation. The Dec 2018 $25.7M design-build contract (matching Vera's $32.1M in inflation-adjusted dollars) is a later, re-scoped version of the same long-running project, and contract award does not count when an earlier approval exists. The 2021 remark '17 years, three approved project designs' implies earlier design approvals going back to ~2004, but two searches found no dated earlier formal approval. Accept 2012, noting a possible earlier year.",
+        "extra_sources": [
+          "https://conduitstreet.mdcounties.org/2012/03/11/st-marys-approves-jail-expansion/",
+          "https://smnewsnet.com/?p=445896",
+          "https://smnewsnet.com/?p=492388"
+        ],
+        "extra_quote": "The expansion and renovation of the county jail can move forward, four of the five St. Mary's County commissioners agreed Tuesday."
+      }
+    ]
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Research"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Verify"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "verify:prior",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a9ad979f176c0fccb",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657628,
+      "queuedAt": 1791763657615,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763815224,
+      "tokens": 64623,
+      "toolCalls": 32,
+      "durationMs": 157596,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"27041\",\"verdict\":\"accept\",\"final_year\":2009,\"reason\":\"I read the DL-Online article (Mar 20, 2009). It reports a 4-1 board vote to sell $12.9M in bonds and award bids, which is a formal financing approval. $12.9M nominal is consistent with Vera's $18.6M (2010) in inflation-adjusted dollars, and the county jail page says the jail was built in 2010 for $12.9M. One search found n…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "research:Graham County AZ…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "a7c2047a212d3d088",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657647,
+      "queuedAt": 1791763657635,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"04009\",\n  \"id\": \"38\",\n  \"state\": \"AZ\",\n  \"county\": \"Graham County\",\n  \"first_project\": \"New Jail\",\n  \"vera_year\": 2017,\n  \"tooltip\": \"New Jail: $32.0M (2017)\"\n },\n {\n  \"fips\": \"04013\",\n  \"id\": \"39\",\n  \"state\": \"AZ\",\n  \"county\": \"Maricopa County\",\n  \"first_project\": \"New Jai…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763790158,
+      "tokens": 52908,
+      "toolCalls": 25,
+      "durationMs": 132511,
+      "resultPreview": "{\"rows\":[{\"fips\":\"04009\",\"id\":\"38\",\"county\":\"Graham County\",\"state\":\"AZ\",\"vera_year\":2017,\"approved_year\":2014,\"approval_date\":\"2014-11\",\"approval_event\":\"Voters approved a half-cent sales tax in November 2014 to pay for the new $22.5M jail (detention center)\",\"evidence_quote\":\"voters barely passed a half-cent sales tax by only 63 votes (out of 6,919) in November 2014\",\"source_urls\":[\"https://corr…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "research:Santa Cruz County AZ…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "af702785f5c3a2095",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657647,
+      "queuedAt": 1791763657635,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"04023\",\n  \"id\": \"43\",\n  \"state\": \"AZ\",\n  \"county\": \"Santa Cruz County\",\n  \"first_project\": \"New Jail\",\n  \"vera_year\": 2011,\n  \"tooltip\": \"New Jail: $83.4M (2011)\"\n },\n {\n  \"fips\": \"04025\",\n  \"id\": \"44\",\n  \"state\": \"AZ\",\n  \"county\": \"Yavapai County\",\n  \"first_project\": \"Jail…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763752016,
+      "tokens": 53631,
+      "toolCalls": 19,
+      "durationMs": 94369,
+      "resultPreview": "{\"rows\":[{\"fips\":\"04023\",\"id\":\"43\",\"county\":\"Santa Cruz County\",\"state\":\"AZ\",\"vera_year\":2011,\"approved_year\":2005,\"approval_date\":\"2005-11\",\"approval_event\":\"Voters approved a half-cent dedicated sales tax (jail district) to finance construction of the new jail, the Tony Estrada Law Enforcement Center\",\"evidence_quote\":\"a half percentage point dedicated sales tax approved by local voters in Novem…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "research:Independence County AR…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "adb4f8a903e502412",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657647,
+      "queuedAt": 1791763657636,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"05063\",\n  \"id\": \"62\",\n  \"state\": \"AR\",\n  \"county\": \"Independence County\",\n  \"first_project\": \"Jail Expansion\",\n  \"vera_year\": 2022,\n  \"tooltip\": \"Jail Expansion: $5.8M (2022)\"\n },\n {\n  \"fips\": \"05069\",\n  \"id\": \"64\",\n  \"state\": \"AR\",\n  \"county\": \"Jefferson County\",\n  \"first_…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763776117,
+      "tokens": 61841,
+      "toolCalls": 27,
+      "durationMs": 118470,
+      "resultPreview": "{\"rows\":[{\"fips\":\"05063\",\"id\":\"62\",\"county\":\"Independence County\",\"state\":\"AR\",\"vera_year\":2022,\"approved_year\":null,\"approval_event\":\"\",\"evidence_quote\":\"\",\"source_urls\":[],\"confidence\":\"low\",\"status\":\"unverified\",\"first_project_should_change\":false,\"notes\":\"No dated evidence found of a formal Quorum Court or voter approval for the $5.8M jail expansion. The only county-level item found was a 2019…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "research:Butte County CA…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "a41e9aed328cf05f6",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657647,
+      "queuedAt": 1791763657636,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"06007\",\n  \"id\": \"97\",\n  \"state\": \"CA\",\n  \"county\": \"Butte County\",\n  \"first_project\": \"Jail Expansion\",\n  \"vera_year\": 2019,\n  \"tooltip\": \"Defeated Jail Expansion: $60.5M (2007) | Jail Expansion: $40.5M (2019)\"\n },\n {\n  \"fips\": \"06013\",\n  \"id\": \"100\",\n  \"state\": \"CA\",\n  \"co…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763844465,
+      "tokens": 63883,
+      "toolCalls": 37,
+      "durationMs": 186817,
+      "resultPreview": "{\"rows\":[{\"fips\":\"06007\",\"id\":\"97\",\"county\":\"Butte County\",\"state\":\"CA\",\"vera_year\":2019,\"approved_year\":2015,\"approval_date\":\"2015-08-11 (Tuesday before Aug 12, 2015 article)\",\"approval_event\":\"Board of Supervisors unanimously approved documents/application seeking up to $40M in SB 863 state jail construction financing to restructure and expand Butte County Jail; BSCC conditionally awarded $40M N…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "research:Kern County CA…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "aaf97e58efcd181a9",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657647,
+      "queuedAt": 1791763657636,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"06029\",\n  \"id\": \"105\",\n  \"state\": \"CA\",\n  \"county\": \"Kern County\",\n  \"first_project\": \"New Jail\",\n  \"vera_year\": 2018,\n  \"tooltip\": \"Defeated Jail Expansion: Amount unknown (2012) | New Jail: $159.9M (2018)\"\n },\n {\n  \"fips\": \"06031\",\n  \"id\": \"106\",\n  \"state\": \"CA\",\n  \"count…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763882535,
+      "tokens": 66072,
+      "toolCalls": 30,
+      "durationMs": 224887,
+      "resultPreview": "{\"rows\":[{\"fips\":\"06029\",\"id\":\"105\",\"county\":\"Kern County\",\"state\":\"CA\",\"vera_year\":2018,\"approved_year\":2012,\"approval_date\":\"2012-08-28\",\"approval_event\":\"Kern County Board of Supervisors voted to accept a $100M state (AB 900) grant for a new ~800-bed jail at the Lerdo pre-trial facility and committed over $22M in matching funds\",\"evidence_quote\":\"The Kern County Board of Supervisors voted yeste…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "research:Napa County CA…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "a878d82f50b7b7a75",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657647,
+      "queuedAt": 1791763657636,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"06055\",\n  \"id\": \"116\",\n  \"state\": \"CA\",\n  \"county\": \"Napa County\",\n  \"first_project\": \"New Jail\",\n  \"vera_year\": 2020,\n  \"tooltip\": \"New Jail: $28.4M (2020) | New Jail (Pending): $142.9M (2022)\"\n },\n {\n  \"fips\": \"06059\",\n  \"id\": \"117\",\n  \"state\": \"CA\",\n  \"county\": \"Orange C…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763986246,
+      "tokens": 82206,
+      "toolCalls": 44,
+      "durationMs": 328598,
+      "resultPreview": "{\"rows\":[{\"fips\":\"06055\",\"id\":\"116\",\"county\":\"Napa County\",\"state\":\"CA\",\"vera_year\":2020,\"approved_year\":2014,\"approval_date\":\"2014-04-08 (CEQA NOD 'Approved On'); FEIR certified/findings resolution Jan 2014\",\"approval_event\":\"Napa County (lead agency / Board of Supervisors) certified the County Jail Project FEIR and approved the Napa County Jail Project at 2300 Napa-Vallejo Hwy (Hwy 221, Syar sit…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "research:San Diego County CA…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "af6437f1b9cd79ee8",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657647,
+      "queuedAt": 1791763657637,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"06073\",\n  \"id\": \"124\",\n  \"state\": \"CA\",\n  \"county\": \"San Diego County\",\n  \"first_project\": \"New Jail\",\n  \"vera_year\": 2009,\n  \"tooltip\": \"New Jail: $323.9M (2009)\"\n },\n {\n  \"fips\": \"06077\",\n  \"id\": \"126\",\n  \"state\": \"CA\",\n  \"county\": \"San Joaquin County\",\n  \"first_project\":…",
+      "promptFramed": true,
+      "lastProgressAt": 1791764061957,
+      "tokens": 72524,
+      "toolCalls": 45,
+      "durationMs": 404309,
+      "resultPreview": "{\"rows\":[{\"fips\":\"06073\",\"id\":\"124\",\"county\":\"San Diego County\",\"state\":\"CA\",\"vera_year\":2009,\"approved_year\":2008,\"approval_date\":\"2008-03-11\",\"approval_event\":\"Board of Supervisors approved the application for AB 900 state grant funding to pay for part of the Las Colinas women's detention facility replacement (the new jail). The board then approved the project and certified the EIR on 6/24/2009 …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 9,
+      "label": "research:Solano County CA…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "aaea94c39328aa273",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763657647,
+      "queuedAt": 1791763657637,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"06095\",\n  \"id\": \"134\",\n  \"state\": \"CA\",\n  \"county\": \"Solano County\",\n  \"first_project\": \"Jail Expansion\",\n  \"vera_year\": 2014,\n  \"tooltip\": \"Jail Expansion: $117.9M (2014)\"\n },\n {\n  \"fips\": \"06099\",\n  \"id\": \"136\",\n  \"state\": \"CA\",\n  \"county\": \"Stanislaus County\",\n  \"first_p…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763761744,
+      "tokens": 48701,
+      "toolCalls": 16,
+      "durationMs": 104096,
+      "resultPreview": "{\"rows\":[{\"fips\":\"06095\",\"id\":\"134\",\"county\":\"Solano County\",\"state\":\"CA\",\"vera_year\":2014,\"approved_year\":null,\"approval_event\":\"\",\"approval_date\":\"\",\"evidence_quote\":\"\",\"source_urls\":[\"https://correctionalnews.com/2012/04/11/new-solano-county-jail-help-balance-inmate-population/\",\"https://www.dailyrepublic.com/news/solano-county/new-solano-county-jail-a-high-tech-marvel/article_78058605-18c2-5e2…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 10,
+      "label": "verify:group 1",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "ae377a2cc0f4ae6bd",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763753969,
+      "queuedAt": 1791763753967,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763783893,
+      "tokens": 38859,
+      "toolCalls": 5,
+      "durationMs": 29924,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"04023\",\"verdict\":\"accept\",\"final_year\":2005,\"reason\":\"Bond Buyer confirms the jail was financed by a half-cent sales tax that voters approved in November 2005; that referendum is a formal approval. The jail opened in March 2011, which matches Vera's 2011. Search results also confirm the 2005 jail-district sales tax: a county report lists the tax as approved in 2005 at 0.50%. …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 11,
+      "label": "verify:group 2",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "aae3541caadbf2b6d",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763778064,
+      "queuedAt": 1791763778062,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763814922,
+      "tokens": 43238,
+      "toolCalls": 8,
+      "durationMs": 36858,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"05069\",\"verdict\":\"accept\",\"final_year\":2003,\"reason\":\"The Pine Bluff Commercial article says voters approved two quarter-cent sales taxes in August 2003 to build the new jail. That referendum is a formal approval. Search results citing jeffcoso.org say the W.C. 'Dub' Brassell Adult Detention Center opened in 2007, so Vera's 2007 is the opening year and this is the same projec…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 12,
+      "label": "verify:group 0",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "aaaa55f98c0f39e64",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763792830,
+      "queuedAt": 1791763792829,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763819670,
+      "tokens": 39693,
+      "toolCalls": 6,
+      "durationMs": 26840,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"04009\",\"verdict\":\"accept\",\"final_year\":2014,\"reason\":\"The cited Correctional News article (dated July 6, 2016 by its URL) confirms that voters passed a half-cent sales tax in November 2014 to pay for the new jail. A passed referendum that funds the project is a formal approval. The cost differs: the article says $22.5M and Vera says $32.0M. It is still the same single new-jai…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 13,
+      "label": "verify:group 3",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a00610c9e39cd6bd4",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763847402,
+      "queuedAt": 1791763847400,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763984036,
+      "tokens": 52276,
+      "toolCalls": 25,
+      "durationMs": 136633,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"06007\",\"verdict\":\"accept\",\"final_year\":2015,\"reason\":\"I read the NSPR article of Aug 12, 2015. It confirms the Board of Supervisors unanimously approved the documents for the up-to-$40M SB 863 state financing application to restructure and expand the jail. That is a formal approval of financing for the project. The NSPR article of Nov 13, 2015 confirms the conditional $40M aw…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 14,
+      "label": "verify:group 4",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "ae0f9a349e0a6fa55",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763884661,
+      "queuedAt": 1791763884660,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791764085480,
+      "tokens": 62629,
+      "toolCalls": 27,
+      "durationMs": 200818,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"06029\",\"verdict\":\"accept\",\"final_year\":2012,\"reason\":\"The KVPR article (Aug 29, 2012) confirms a formal Board of Supervisors vote to accept the $100M AB 900 grant for a new Lerdo jail and commit more than $22M in matching funds. That is a formal financing approval for the project Vera lists in 2018. Caveat: KVPR also says Kern was 'previously awarded a similar grant in 2008' …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 15,
+      "label": "verify:group 5",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a220044d2c0b8dfed",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763989026,
+      "queuedAt": 1791763989023,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791764146160,
+      "tokens": 68021,
+      "toolCalls": 27,
+      "durationMs": 157132,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"06055\",\"verdict\":\"accept\",\"final_year\":2014,\"reason\":\"The CEQAnet NOD confirms that Napa County, as lead agency, approved the Napa County Jail Project at 2300 Napa-Vallejo Hwy on 4/8/2014. The approval covers a new jail plus a staff-secure facility and is a formal project approval. Vera's 2022 'New Jail (Pending) $142.9M' entry is clearly this jail, which was later financed b…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 16,
+      "label": "verify:group 6",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a338399143a464ece",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791764064157,
+      "queuedAt": 1791764064136,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791764248465,
+      "tokens": 58031,
+      "toolCalls": 21,
+      "durationMs": 184304,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"06073\",\"verdict\":\"accept\",\"final_year\":2008,\"reason\":\"County News Center (Sept 2011) confirms the board approved the AB 900 grant application for 'a portion of the new jail' in March 2008. That application is the state financing that actually paid for the Las Colinas replacement: a $100M conditional award under a $221.5M design-build contract. Counting it as the earliest fina…"
+    }
+  ],
+  "totalTokens": 929136,
+  "totalToolCalls": 394
+}

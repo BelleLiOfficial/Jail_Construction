@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "46011",
+  "id": "1165",
+  "state": "SD",
+  "county": "Brookings County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: $19.7M (2021)"
+ },
+ {
+  "fips": "46049",
+  "id": "1169",
+  "state": "SD",
+  "county": "Faulk County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $7.4M (2015)"
+ },
+ {
+  "fips": "46065",
+  "id": "1170",
+  "state": "SD",
+  "county": "Hughes County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $12.8M (2010)"
+ },
+ {
+  "fips": "46099",
+  "id": "1174",
+  "state": "SD",
+  "county": "Minnehaha County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003) | Jail Expansion: $53.2M (2016)"
+ },
+ {
+  "fips": "46109",
+  "id": "1175",
+  "state": "SD",
+  "county": "Roberts County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $10.2M (2008)"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "18031",
+  "id": "395",
+  "state": "IN",
+  "county": "Decatur County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $25.2M (2017)"
+ },
+ {
+  "fips": "18035",
+  "id": "397",
+  "state": "IN",
+  "county": "Delaware County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $56.2M (2018)"
+ },
+ {
+  "fips": "18039",
+  "id": "399",
+  "state": "IN",
+  "county": "Elkhart County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $140.7M (2007)"
+ },
+ {
+  "fips": "18055",
+  "id": "406",
+  "state": "IN",
+  "county": "Greene County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $18.5M (2018)"
+ },
+ {
+  "fips": "18057",
+  "id": "407",
+  "state": "IN",
+  "county": "Hamilton County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $43.1M (2007) | Jail Expansion: $16.9M (2018)"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "26159",
+  "id": "693",
+  "state": "MI",
+  "county": "Van Buren County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $6.6M (2018)"
+ },
+ {
+  "fips": "26161",
+  "id": "694",
+  "state": "MI",
+  "county": "Washtenaw County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $31.7M (2009)"
+ },
+ {
+  "fips": "26163",
+  "id": "695",
+  "state": "MI",
+  "county": "Wayne County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "Defeated New Jail: $418.4M (2011) | New Jail: $654.0M (2019)"
+ },
+ {
+  "fips": "27007",
+  "id": "700",
+  "state": "MN",
+  "county": "Beltrami County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $0.0M (2004) | Jail Expansion (Pending): $31.6M (2022)"
+ },
+ {
+  "fips": "27035",
+  "id": "705",
+  "state": "MN",
+  "county": "Crow Wing County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $27.4M (2007)"
+ }
+]

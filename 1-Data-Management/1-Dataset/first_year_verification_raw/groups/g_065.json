@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "45003",
+  "id": "1142",
+  "state": "SC",
+  "county": "Aiken County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: Amount unknown (2002) | Jail Expansion: $16.1M (2022)"
+ },
+ {
+  "fips": "45019",
+  "id": "1147",
+  "state": "SC",
+  "county": "Charleston County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $143.9M (2010)"
+ },
+ {
+  "fips": "45023",
+  "id": "1148",
+  "state": "SC",
+  "county": "Chester County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $2.9M (2009) | Jail Expansion (Pending): $4.0M (2022)"
+ },
+ {
+  "fips": "45035",
+  "id": "1150",
+  "state": "SC",
+  "county": "Dorchester County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $25.3M (2015)"
+ },
+ {
+  "fips": "45045",
+  "id": "1153",
+  "state": "SC",
+  "county": "Greenville County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: Amount unknown (2007)"
+ }
+]

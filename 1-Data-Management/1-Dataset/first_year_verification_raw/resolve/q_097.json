@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "48167",
+  "id": "1314",
+  "state": "TX",
+  "county": "Galveston County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $143.2M (2006)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://rehabcenter.utmb.edu/newsroom/article1239.aspx"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "A Galveston County Daily News item from Nov 30, 2006 (reprinted by UTMB) shows the new jail was already open by late 2006. So Vera's 2006 is likely the opening/completion year, and the approval probably came earlier. Four searches found no dated commissioners court vote or financing approval, so it stays unverified.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "The County Justice Center was constructed in 2005 to 2006 at a cost of $92,000,000.",
+  "verifier_sources": [
+   "https://courthouses.co/?p=13794",
+   "https://en.wikipedia.org/wiki/Galveston_County_Courthouse"
+  ],
+  "final_status": "bounded",
+  "final_year": 2006,
+  "pass_": 2,
+  "upper_bound": 2001,
+  "bound_event": "Galveston County issued General Obligation 'Justice Center and Public Safety Building Bonds' (Series 2001, dated 03/01/01). The new jail is part of the Justice Center criminal-justice complex; county agendas call it the 'Justice Center Jail'. Texas GO bonds require prior voter authorization, so the project was approved by 2001 at the latest.",
+  "bound_quote": "Series 2001 dated 03/01/01 ... General Obligation Justice Center and Public Safety Building Bonds",
+  "bound_urls": [
+   "https://galvestoncountytx.gov/home/showpublisheddocument/23140/638555324212530000",
+   "https://courthouses.co/?p=13794",
+   "https://rehabcenter.utmb.edu/newsroom/article1239.aspx"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "Accepted with moderate confidence. The cited debt-profile PDF returns 403 to both WebFetch and curl, and the Wayback copy could not be retrieved, so I could not read the quoted line myself. An independent search-engine extract of the same county document shows a 2001 general obligation 'Justice Center and Public Safety Building' series (original par about $34.8M, final maturity 2/1/2026), which supports the claim that the series exists. courthouses.co confirms the Justice Center was built 2005-06, and Wikipedia says it was dedicated in 2006. That fits Vera's 2006 date being the completion year. A Texas county GO bond needs prior voter authorization, so a 2001 issue is a valid upper bound. The remaining risk is that the 2001 bonds funded only the courts/office building and the jail was financed separately. Vera's $143.2M is much larger than the $34.8M series. I could not confirm the 'Justice Center Jail' link because the UTMB article now returns 404. No earlier approval year was found.",
+  "notes_pass2": "The quote comes from the county debt-profile PDF as shown in search-engine extracts. Direct fetch of the PDF returned 403 (Akamai), so the wording could not be checked against the document and should be verified by hand. courthouses.co: 'The County Justice Center was constructed in 2005 to 2006 at a cost of $92,000,000' (Bay Architects; Kelso/Gilbane). UTMB/GCDN 2006 says the new jail was built as part of a ~$99M criminal justice complex. The bond election that authorized the 2001 GO bonds (probably 1999 or 2000) was not found. The Aug 2008 Bond Buyer article is about a later roads/facilities package. The 2017 and later bond elections are unrelated.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "48167",
+  "county": "Galveston County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "unreadable",
+  "proposed_status": "bounded",
+  "proposed_year": null,
+  "proposed_bound": 2001,
+  "evidence_quote": "courthouses.co: \"constructed in 2005 to 2006 at a cost of $92,000,000.\"; Wikipedia: \"The current courthouse building is known as the Galveston County Justice Center and was dedicated in 2006.\"",
+  "evidence_urls": [
+   "https://galvestoncountytx.gov/home/showpublisheddocument/23140/638555324212530000",
+   "https://courthouses.co/?p=13794",
+   "https://en.wikipedia.org/wiki/Galveston_County_Courthouse"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip.",
+  "rationale": "I could not read the bound source. The county debt-profile PDF returns 403 to WebFetch and to a direct curl, other county documents return 403, and the UTMB/GCDN article returns 404. Only search-engine summaries, not the document text, mention a 2001 GO 'Justice Center and Public Safety Building' series (par about $34.8M, final maturity 2/1/26), so the bound quote has not been personally verified by anyone. Readable sources confirm only that the Justice Center was built 2005-06 for $92M and dedicated in 2006. None of them ties the 2001 bonds to the jail: the courthouses.co page lists courts in the Justice Center and does not mention the jail. If the 2001 voter-authorized bonds covered the criminal-justice complex that includes the jail, a 2001 bound (or earlier) is valid. If the jail ($143.2M per Vera) was financed separately, for example by certificates of obligation that need no vote, the bound is invalid. Two searches found no bond election or commissioners court vote from 1999-2002. I am not proposing a change. Before relying on the 2001 bound, someone should open the debt profile or the 2001 official statement (EMMA) in a regular browser and confirm the bond's purpose includes the jail."
+ },
+ "judge_votes": {}
+}

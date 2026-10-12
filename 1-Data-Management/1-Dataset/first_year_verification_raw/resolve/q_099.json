@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "48215",
+  "id": "1326",
+  "state": "TX",
+  "county": "Hidalgo County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003) | Jail Expansion (Pending): $130.2M (2021)",
+  "research_status": "corrected",
+  "approved_year": 1999,
+  "approval_event": "Hidalgo County Commissioners' Court voted at a May 7, 1999 special meeting to build the new adult detention facility (2,000 beds) by design-build and told Purchasing to advertise RFPs. On May 30, 2000 the court followed up by approving a minute order that set funding and procurement under the Certificate of Obligation Act.",
+  "approval_date": "1999-05-07",
+  "evidence_quote": "ITEM 4. DISCUSSION AND ACTION REGARDING NEW JAIL FACILITY INCLUDING DESIGN BUILD METHODOLOGY ... a motion was made by Commissioner Handy and seconded by Commissioner Palacios to use the designbuild construction method to include a two thousand bed facility ... and to authorize the Purchasing Department to advertise for RFPs for such projects. MOTION CARRIED. (CCC/May 7, 1999)",
+  "source_urls": [
+   "https://public.destinyhosted.com/hidaldocs/1999/CC/19990507_4604/4593_Min-1999-05-07-Special.pdf",
+   "https://public.destinyhosted.com/hidaldocs/2000/CC/20000530_4670/4659_Min-2000-05-30-Regular.pdf"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "Source is the official Commissioners Court minutes. The 1999 vote approved the project's scope and procurement. The May 30, 2000 minutes record a second approval: 'Consider and approve an order making certain funding and approving procurement of contractual obligation for detention facility under the safety exemption ... and the Certificate of Obligation Act ... MOTION CARRIED.' By then a 'New Jail and Law Enforcement Center Capital Project Fund No. 698' already existed. The new Adult Detention Center / Law Enforcement Center was built design-build and finished around 2003. The only other tooltip project is the pending 2021 expansion, which came later.",
+  "verdict": "accept",
+  "verifier_final_year": 1999,
+  "verifier_reason": "I extracted the text of the official May 7, 1999 special-meeting minutes PDF, and the quoted item is there: the Commissioners' Court passed a motion to build a 2,000-bed facility by design-build, with RFPs authorized. That is a formal approval of the project. It matches the new Adult Detention Center finished around 2003 (Vera year 2003). I found no earlier formal approval. I did not read the May 30, 2000 funding minutes, but they are not needed because the 1999 vote is earlier.",
+  "verifier_quote": "ITEM 4. DISCUSSION AND ACTION REGARDING NEW JAIL FACILITY INCLUDING DESIGN BUILD METHODOLOGY ... Commissioner Handy and seconded by Commissioner Palacios to use the designbuild construction method to include a two thousand bed facility with infrastructure for two thousand with alternate one being the renovation of the existing four hundred facility and alternate two being the additional construction of sixteen hundred beds with the renovation of the existing jail; and to authorize the Purchasing Department to advertise for RFPs for such projects. MOTION CARRIED.",
+  "verifier_sources": [
+   "https://public.destinyhosted.com/hidaldocs/1999/CC/19990507_4604/4593_Min-1999-05-07-Special.pdf"
+  ],
+  "final_year": 1999,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 1
+ },
+ "review": {
+  "fips": "48215",
+  "county": "Hidalgo County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "(CCC/May 7, 1999) \"a motion was made by Commissioner Handy and seconded by Commissioner Palacios to use the design-build construction method to include a two thousand bed facility with infrastructure for two thousand ... and to authorize the Purchasing Department to advertise for RFPs for such projects. MOTION CARRIED.\" Same minutes: \"Mrs. Salazar reported that that the initial plan was to build twelve hundred new beds, renovate the existing four hundred beds and allow space for an additional four hundred beds in the future. She felt that because of the change in site that this Court should still go for the two thousand beds.\" (CCC/November 18, 1998) \"Mr. Santopetro came before the Court and presented his schematic design for the proposed adult detention facility. As part of his presentation, he handed out a copy of the design for a 1,200-bed facility ... a motion was made by Commissioner Rosel and seconded by Commissioner Garces to accept the schematic design as presented by Mr. Joe Santopetro ... MOTION CARRIED.\" and \"to give authorization to DiStefano/Santopetro to proceed with the design development phase of the adult detention facility. MOTION CARRIED.\"",
+  "evidence_urls": [
+   "https://public.destinyhosted.com/hidaldocs/1999/CC/19990507_4604/4593_Min-1999-05-07-Special.pdf",
+   "https://public.destinyhosted.com/hidaldocs/1998/CC/19981118_4545/4534_Min-1998-11-18-Special.pdf",
+   "https://public.destinyhosted.com/hidaldocs/2000/CC/20000530_4670/4659_Min-2000-05-30-Regular.pdf"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip. The only other entry is the 2021 pending expansion, which is later.",
+  "rationale": "I extracted the text of the May 7, 1999 minutes PDF and the quoted motion is there word for word. It is a reasonable formal project decision: a 2,000-bed facility, built design-build, with RFPs authorized. The May 30, 2000 minutes also confirm the Certificate of Obligation funding order and the existing 'New Jail and Law Enforcement Center Capital Project Fund No. 698'. The project is the only new jail (the Adult Detention Center, about 2003), so the 'amount unknown' auto-flag does not create an identity problem. The concern: the 1999 minutes show this was a re-scope of an earlier version of the same facility (1,200 beds, a different site, with architectural work already done). The Nov 18, 1998 special-meeting minutes, which I read, record the court formally accepting Santopetro's schematic design for the 1,200-bed 'proposed adult detention facility', authorizing design development and paying $312,000 'as per contract'. Under the rule, design acceptance and an architect contract are excluded events, so I do not propose changing to 1998. But the project was clearly committed to by 1998, and an earlier formal decision to build may sit in 1997-98 minutes. My site-limited search did not surface any. If design-stage acceptance of an earlier version counts as approval, the year would be 1998 or earlier. Keep 1999 for now and flag it as a judgment call."
+ },
+ "judge_votes": {}
+}

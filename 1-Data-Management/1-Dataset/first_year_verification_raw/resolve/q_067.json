@@ -1,0 +1,68 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "37139",
+  "id": "981",
+  "state": "NC",
+  "county": "Pasquotank County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $24.9M (2006)",
+  "research_status": "confirmed",
+  "approved_year": 2006,
+  "approval_event": "Albemarle District Jail Board/Commission (regional jail authority for Pasquotank, Camden and Perquimans) undertook the project to build a new 248-bed facility",
+  "approval_date": "2006",
+  "evidence_quote": "Due to severe overcrowding the Jail Board undertook a project in 2006 to construct a 248 bed facility with infrastructure to expand to 500 beds when needed.",
+  "source_urls": [
+   "https://www.pasquotankcountync.org/albemarle-district-jail",
+   "https://correctionalnews.com/2008/04/22/work-resumes-on-problem-plagued-20-million-north-carolina-jail/"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "This is the regional Albemarle District Jail, a $19.6M project with a $12M USDA Rural Development loan. Construction stopped in Sept 2007, completion had been planned for March 2008, and the jail moved to the new site in 2010. The county's own page dates the jail board's decision to 2006. I found no exact vote date or loan-approval date, so a 2005 decision can't be fully ruled out.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2006,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "37139",
+  "county": "Pasquotank County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Due to severe overcrowding the Jail Board undertook a project in 2006 to construct a 248 bed facility with infrastructure to expand to 500 beds when needed. (pasquotankcountync.org); Correctional News 4/22/2008: 'Pasquotank County officials stopped work at the $19.6 million jail in September' ... 'Initially scheduled for completion in March 2008'",
+  "evidence_urls": [
+   "https://www.pasquotankcountync.org/albemarle-district-jail",
+   "https://correctionalnews.com/2008/04/22/work-resumes-on-problem-plagued-20-million-north-carolina-jail/"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The quote is on the county page, and the project matches Vera's: a 248-bed Albemarle District Jail, about $19.6M, versus Vera's $24.9M. But 'undertook a project in 2006' is a loose description, not a dated vote, bond resolution or loan approval. The project needed a $12M USDA Rural Development loan and was scheduled to finish in March 2008, so construction of the roughly 67,000 sq ft building probably began in 2006. That means the district jail commission's decision and the loan application could have come in 2005. I ran two searches looking for the commission vote, the USDA loan approval or the contract award date and found nothing. 2006 is the best year available and fits the timeline, so I'm not proposing a change, but the confirmation is weak and an earlier approval in 2005 can't be ruled out."
+ },
+ "judge_votes": {}
+}

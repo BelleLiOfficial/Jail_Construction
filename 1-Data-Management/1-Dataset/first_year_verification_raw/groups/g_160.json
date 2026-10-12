@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "47119",
+  "id": "1231",
+  "state": "TN",
+  "county": "Maury County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: Amount unknown (2009)"
+ },
+ {
+  "fips": "47125",
+  "id": "1234",
+  "state": "TN",
+  "county": "Montgomery County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002)"
+ },
+ {
+  "fips": "47141",
+  "id": "1239",
+  "state": "TN",
+  "county": "Putnam County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: Amount unknown (2006) | Jail Expansion: $61.0M (2021)"
+ },
+ {
+  "fips": "47149",
+  "id": "1243",
+  "state": "TN",
+  "county": "Rutherford County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: Amount unknown (2006)"
+ },
+ {
+  "fips": "47155",
+  "id": "1246",
+  "state": "TN",
+  "county": "Sevier County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: Amount unknown (2008) | Jail Expansion: Amount unknown (2010)"
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "39113",
+  "id": "1046",
+  "state": "OH",
+  "county": "Montgomery County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $19.4M (2008) | Jail Expansion (Pending): $216.5M (2022)",
+  "pass1_notes": "No source found for a ~$19.4M Montgomery County (Dayton) jail expansion approved around 2008. Search results only showed additions from 1993 and 2004 (per DDN snippets) and later projects: a new jail shelved in 2021, and renovation and behavioral health unit work in 2025. Dayton Daily News pages returned 429, and the mcohio.org CivicAlert returned 403. The 2022 pending expansion was not examined, because it is later than the target.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "39119",
+  "id": "1047",
+  "state": "OH",
+  "county": "Muskingum County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $54.4M (2021) | Defeated New Jail: $44.8M (2017)",
+  "pass1_notes": "A Correctional News article of March 5, 2019 says a jail tax ballot measure failed and commissioners were 'weighing bonds and/or borrowing'. It reports no formal approval. Later sources describe the project at about $78M and $87.5M, with 357 beds and a $7M state award in 2024/2025. No dated commissioners' vote or bond approval for the ~$54.4M (2021) project was found. The defeated 2017 measure does not count.",
+  "pass1_urls": [
+   "https://correctionalnews.com/?p=46509",
+   "https://www.bricker.com/experience/muskingum-county-new-jail-project"
+  ]
+ },
+ {
+  "fips": "39139",
+  "id": "1053",
+  "state": "OH",
+  "county": "Richland County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: Amount unknown (2008) | Jail Expansion: Amount unknown (2019)",
+  "pass1_notes": "The county site says the 266-bed jail opened in 2008. A search snippet cites a Mansfield News Journal article dated 9/16/06 on the groundbreaking of the $21.4M jail. That means the approval came before the vera_year, probably 2005-2006, but I found no dated commissioner resolution or bond approval, and the Richland County jail was financed with GO bonds. Possibly correct to about 2006 or earlier once the 2005-2006 commissioner minutes are checked. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.richlandcountyoh.gov/maps/location/RichlandCountyJail",
+   "https://correctionalnews.com/2019/11/26/renovations-considered-for-ohio-sheriffs-office-and-911-operations/"
+  ]
+ },
+ {
+  "fips": "39147",
+  "id": "1057",
+  "state": "OH",
+  "county": "Seneca County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: Amount unknown (2007)",
+  "pass1_notes": "A third-party inmate-lookup site (not reliable) says the jail was expanded in February 2007 with a 60-bed direct-supervision unit and a 40-bed dorm. That suggests the 2007 Vera year is a completion year and approval came earlier, probably around 2005. Searches found no dated record of the commissioners' approval or financing. The Advertiser-Tribune archives and the commissioners' 2004-2006 minutes were not reachable.",
+  "pass1_urls": [
+   "https://recordsfinder.com/inmate-search/oh/seneca/tiffin/seneca-county-oh-jail/"
+  ]
+ }
+]

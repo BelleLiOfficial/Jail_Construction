@@ -1,0 +1,73 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "01125",
+  "id": "33",
+  "state": "AL",
+  "county": "Tuscaloosa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $13.9M (2022)",
+  "research_status": "corrected",
+  "approved_year": 2021,
+  "approval_event": "Tuscaloosa County Commission unanimously voted to proceed with a $13.1M expansion of the jail's medical and mental-health facilities, funded with American Rescue Plan Act funds (planning and design phase). In Feb 2022 the commission voted to move forward on bids for the '$13 million expansion of the county jail'.",
+  "approval_date": "2021-11 (Tuscaloosa Thread article dated November 11, 2021)",
+  "evidence_quote": "The Tuscaloosa County Commission unanimously approved to proceed on preliminary planning of a $13.1 million expansion of the medical and mental health facilities at the Tuscaloosa County Jail.",
+  "source_urls": [
+   "https://tuscaloosathread.com/commission-proceeding-13-million-county-jail-expansion/",
+   "https://patch.com/alabama/tuscaloosa/county-oks-bids-jail-expansion-architect-35th-st-project",
+   "https://www.wbrc.com/2022/09/07/tuscaloosa-county-makes-plans-new-partial-jail"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Evidence for the correction: (1) Tuscaloosa Thread, Nov 11, 2021: a unanimous commission vote to proceed with the $13.1M expansion using American Rescue Act funds. The commissioner also said 'The Commission unanimously felt it was time to proceed.' (2) Patch, Feb 16, 2022: the commission 'voted to move forward on bids' for 'a $13 million expansion of the county jail', a 34,000 sq ft medical/psychiatric and minimum-security dormitory. The two sources describe the same project, which matches Vera's $13.9M (2022). Caveat: the commissioner described the 2021 vote as approving 'to start the process of planning and designing architectural work' and called the $13.1M figure 'very preliminary'. If the coding treats a planning/design go-ahead as short of formal project approval, keep 2022 (the Feb 2022 bids vote). Hence medium confidence. The Sept 2022 WBRC report puts the cost near $16M and mentions no new vote.",
+  "verdict": "accept",
+  "verifier_final_year": 2021,
+  "verifier_reason": "I read both cited sources and they hold up. The Tuscaloosa Thread article, dated Nov 11, 2021, reports a unanimous Tuscaloosa County Commission vote at a specially called meeting to proceed with the $13.1M expansion of the jail's medical and mental-health facilities, using American Rescue Plan funds. The Patch article, posted Feb 16, 2022, reports the commission voting to move forward on bids for a '$13 million expansion of the county jail' (a 34,000 sq ft medical/psychiatric and minimum-security dormitory). Scope and cost match Vera's 'Jail Expansion: $13.9M (2022)', so the two articles cover the same project. The 2021 vote was a formal commission vote approving one specific project and committing a funding source to it, not a study, a statement or an architect hire on its own. That makes 2021 the earliest formal approval; the Feb 2022 bids vote is a later step. Caveat: the article says the vote was 'to start the process of planning and designing architectural work' and calls the cost 'very preliminary'. Someone coding strictly could argue for 2022. I found no earlier approval. The funding source, the American Rescue Plan, became law in March 2021, so an approval funded by it is unlikely before 2021.",
+  "verifier_quote": "The Tuscaloosa County Commission unanimously approved to proceed on preliminary planning of a $13.1 million expansion ... The Commission unanimously felt it was time to proceed.",
+  "verifier_sources": [
+   "https://tuscaloosathread.com/commission-proceeding-13-million-county-jail-expansion/",
+   "https://patch.com/alabama/tuscaloosa/county-oks-bids-jail-expansion-architect-35th-st-project"
+  ],
+  "final_year": 2021,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "01125",
+  "county": "Tuscaloosa County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Tuscaloosa Thread (Nov 11, 2021): \"The Tuscaloosa County Commission unanimously approved to proceed on preliminary planning of a $13.1 million expansion\" ... \"would make use of funds provided by the American Rescue Act.\" ... \"What the Commission approved was to start the process of planning and designing architectural work.\" ... \"Robertson said that the $13.1 million price tag is still very preliminary.\" Patch (Feb 16, 2022): \"voted to move forward on bids for two different projects\" ... \"a $13 million expansion of the county jail\"",
+  "evidence_urls": [
+   "https://tuscaloosathread.com/commission-proceeding-13-million-county-jail-expansion/",
+   "https://patch.com/alabama/tuscaloosa/county-oks-bids-jail-expansion-architect-35th-st-project",
+   "https://www.wbrc.com/2022/09/07/tuscaloosa-county-makes-plans-new-partial-jail"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip.",
+  "rationale": "I confirmed both sources and their dates: the Nov 11, 2021 commission vote and the Feb 16, 2022 bids vote. The project is the same: a roughly $13M medical/psychiatric and minimum-security addition, matching Vera's $13.9M (2022). The weak point is the rule. In the source's own words, the 2021 vote approved starting 'planning and designing architectural work' on a 'very preliminary' estimate. That is close to the excluded design-only category. It did, however, commit a specific funding stream (ARPA) to a named, costed project, which goes beyond hiring an architect. The Feb 2022 vote, Vera's likely anchor, was itself largely an architect selection (JMR+H) and authorization to go to bids. WBRC (Sept 2022) said construction 'will likely begin early next year' at about $16M. Neither vote is a construction-contract or financing approval, so 2021 is at least as much an 'approval' as Vera's 2022 event, and coding 2021 is defensible. A strict coder could keep 2022. ARPA was enacted in March 2021, so no earlier approval with this funding is possible, and one search found none. I propose no change. This is a borderline case to flag in the report."
+ },
+ "judge_votes": {}
+}

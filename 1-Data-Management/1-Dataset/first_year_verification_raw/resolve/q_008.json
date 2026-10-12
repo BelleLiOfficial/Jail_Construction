@@ -1,0 +1,117 @@
+{
+ "why": "proposed change manual by judges (see judge_votes; dissent may name another year)",
+ "record": {
+  "fips": "06013",
+  "id": "100",
+  "state": "CA",
+  "county": "Contra Costa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $102.4M (2022)",
+  "research_status": "corrected",
+  "approved_year": 2015,
+  "approval_event": "Board of Supervisors voted 3-1 to approve the sheriff's West County Detention Facility (Richmond) expansion proposal and SB 863 state grant application. It did not approve county matching funds then. The project was re-approved 4-1 in Feb 2017 for SB 844 ($70M award June 2017) and local funds approved June 2017.",
+  "approval_date": "2015-08-18",
+  "evidence_quote": "Supes approve jail expansion in Richmond, but not funding ... allows the sheriff's office to apply for a competitive state grant offering up to $80 million (KTVU, Aug 21, 2015)",
+  "source_urls": [
+   "https://www.ktvu.com/news/supes-approve-jail-expansion-in-richmond-but-not-funding.amp",
+   "https://dvcinquirer.com/?p=2865875",
+   "https://www.nbcbayarea.com/news/local/tensions-flair-over-proposed-95-million-expansion-of-west-county-jail/40030/?amp=1"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Two independent sources date the first approval: KTVU (Aug 21, 2015) and DVC Inquirer (Sept 24, 2015: 'Last month the proposal passed through the CCCBS with a 3-1 vote'). The 2015 vote approved the same WCDF expansion, later re-scoped, so it counts as an earlier approved version. Caveat: the 2015 vote did not approve financing, and the 2015 SB 863 application was not funded. If approval must include financing, use Feb 2017 (4-1 project vote; NBC Bay Area, Feb 7, 2017). Vera's 2022 likely reflects construction or financing.",
+  "verdict": "revise",
+  "verifier_final_year": 2013,
+  "verifier_reason": "The 2015 vote is real. KTVU (Aug 21, 2015) says the board 'voted Tuesday to approve a proposal to expand a jail in Richmond', with Gioia the sole dissenter, which allowed an $80M state grant application. DVC Inquirer (Sept 24, 2015) confirms the 3-1 vote. However, an earlier approval of the same kind exists for the same facility. Richmond Confidential (Oct 18, 2013) and KQED (Oct 22, 2013) report that at the previous Tuesday's board meeting the sheriff 'got the green light to submit a proposal to the state' for an $80M SB 1022 grant. That proposal would have added a new wing with 240 cells and re-entry services at the West County Detention Facility, the same project later re-scoped under SB 863 (2015) and SB 844 (2017). Under the rule, an approved earlier version of the same facility counts, and the claim itself treats approval of a grant application without county funds as approval, so the earliest year is 2013. Caveat: the 2013 articles do not give a vote tally or resolution number, though SB 1022 applications ordinarily required a board resolution. If the 2013 'green light' is judged too informal, fall back to 2015. If approval must include county financing, use 2017.",
+  "verifier_quote": "While Livingston got the green light to submit a proposal to the state, some supervisors are proceeding with caution. ... The main point of contention is whether to add 240 more jail cells, which the Sheriff's Department is pushing for. (Richmond Confidential, October 18, 2013)",
+  "verifier_sources": [
+   "https://richmondconfidential.org/2013/10/18/sheriff-pursues-state-funding-to-expand-cells-and-services-at-west-county-jail/",
+   "https://www.kqed.org/news/115687/contra-costa-sheriff-pursues-state-funding-to-expand-west-county-jail",
+   "https://www.ktvu.com/news/supes-approve-jail-expansion-in-richmond-but-not-funding.amp",
+   "https://dvcinquirer.com/?p=2865875"
+  ],
+  "final_year": 2013,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06013",
+  "county": "Contra Costa County",
+  "outcome": "change",
+  "issue_types": [
+   "not_formal_approval",
+   "date_error"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2015,
+  "proposed_bound": null,
+  "evidence_quote": "KTVU, 'Published August 21, 2015': the board voted Tuesday \"to approve a proposal to expand a jail in Richmond\"; \"Supervisor John Gioia cast the sole dissenting vote against the proposal\"; the vote lets the sheriff's office apply for \"a competitive state grant offering up to $80 million\". By contrast, Richmond Confidential (Oct 18, 2013) and KQED (Oct 22, 2013) say only that Sheriff Livingston \"got the green light to submit a proposal to the state\" at a meeting \"last Tuesday\", with \"some supervisors ... proceeding with caution\"; neither reports a vote, tally or resolution.",
+  "evidence_urls": [
+   "https://www.ktvu.com/news/supes-approve-jail-expansion-in-richmond-but-not-funding.amp",
+   "https://richmondconfidential.org/2013/10/18/sheriff-pursues-state-funding-to-expand-cells-and-services-at-west-county-jail/",
+   "https://www.kqed.org/news/115687/contra-costa-sheriff-pursues-state-funding-to-expand-west-county-jail",
+   "https://richmondconfidential.org/tag/sb-1022"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The record is internally inconsistent: approved_year and approval_date say 2015 (2015-08-18), but final_year is 2013, which the auto_flag catches. I read both 2013 sources. They report that the sheriff 'got the green light' from the board to submit an $80M SB 1022 proposal for a 240-cell wing at West County Detention Facility. Neither reports a vote, tally, resolution or matching-fund commitment, and neither confirms the application was actually submitted. That is not proof of a formal vote or resolution under the coding rule; it reads closer to informal direction. Two further searches and direct queries of the county's Legistar API (no 2013 data) found no Oct 2013 resolution. The KTVU article (Aug 21, 2015) documents a formal recorded vote (3-1, Gioia dissenting) approving the proposal to expand the jail and the grant application. That is the earliest dated formal approval of the WCDF expansion chain (2015 SB 863 to 2017 SB 844 to Vera's $102.4M, 2022). Recommend first_year = 2015, coded corrected. The 2013 SB 1022 proposal is plausibly an earlier version of the same facility, and SB 1022 normally required a board resolution. If the Oct 2013 Board agenda or minutes show an adopted resolution authorizing the proposal, revert to 2013. Note also that the 2015 vote did not approve the county match (the four-fifths vote failed); if financing approval were required, the year would be 2017.",
+  "judge_votes": {
+   "source": {
+    "support": false,
+    "alternative_year": 2013,
+    "reason": "The auditor quoted the sources accurately. KTVU (Aug 21, 2015) does report a 3-1 Board vote, with Gioia dissenting, approving the WCDF expansion proposal and the application for an $80M state grant. The 2013 articles do say \"got the green light to submit a proposal\" and report no vote tally or resolution number. Even so, the case for moving the year later to 2015 is not solid. (1) Both 2013 sources say the sheriff got the green light, at the Board of Supervisors meeting of the previous Tuesday (Oct 15, 2013), to submit an $80M SB 1022 proposal for a 240-cell wing at the same West County Detent",
+    "quote_read": "KTVU (dated \"August 21, 2015 12:06 PM PDT\"): \"the Contra Costa County Board of Supervisors voted Tuesday to approve a proposal to expand a jail in Richmond\" ... \"Supervisor John Gioia cast the sole dissenting vote against the proposal\" ... \"The vote allows the sheriff's office to apply for a competitive state grant offering up to $80 million\" ... \"It only needed three votes to approve the grant ap"
+   },
+   "rule": {
+    "support": true,
+    "alternative_year": null,
+    "reason": "I support the change to corrected, 2015.\n\nThe 2015 event is a formal approval under the rule. KTVU (Aug 21, 2015) reports a recorded board vote, 3-1 with Gioia dissenting, \"to approve a proposal to expand a jail in Richmond\". That vote also authorized the up-to-$80M state grant application for the West County Detention Facility (WCDF). Under the rule, that is a vote approving the project. The county match failed for lack of a four-fifths vote, but approving the project does not depend on the match. The record's existing approved_year (2015) and approval_date (2015-08-18) already reflect this e",
+    "quote_read": "KTVU (Published August 21, 2015): \"voted Tuesday to approve a proposal to expand a jail in Richmond\" ... \"cast the sole dissenting vote against the proposal\" ... \"needed a four-fifths vote to appropriate the funds\" ... \"apply for a competitive state grant offering up to $80 million\". Richmond Confidential (October 18, 2013): \"While Livingston got the green light to submit a proposal to the state, "
+   },
+   "project": {
+    "support": false,
+    "alternative_year": 2013,
+    "reason": "The 2015 approval is real, and better documented than the auditor showed. The certified Board Resolution (No. 2015/301; OCR is unclear between 2015/301 and 2015/3041), adopted Aug 18, 2015 by a 3-1 vote, explicitly \"Approves the ... WRTH facility project\" and authorizes the SB 863 application. It is the same WCDF expansion chain that led to Vera's $102.4M (2022) entry.\n\nWhat is not solid is the auditor's claim that 2015 was the first approval. The rationale rests on two points: the 2013 articles show no vote, and nothing confirms the SB 1022 application was actually submitted. The County's own",
+    "quote_read": "Contra Costa SB 863 proposal (Oct 2015; ACLU NorCal copy at aclunorcal.org/docs/bscc/contra_costa_county.pdf), p.33, footnote 26, checked against the page image: \"Both sources were previously earmarked for this purpose for the County's SB 1022 funding application.\" The two sources are the Sheriff's Plant Acquisition Fund and AB 109 revenue. Same proposal, p.7: \"1.e. Previous Financing Through AB 9"
+   }
+  },
+  "judges_alternative_year": 2013
+ },
+ "judge_votes": {
+  "source": {
+   "support": false,
+   "alternative_year": 2013,
+   "reason": "The auditor quoted the sources accurately. KTVU (Aug 21, 2015) does report a 3-1 Board vote, with Gioia dissenting, approving the WCDF expansion proposal and the application for an $80M state grant. The 2013 articles do say \"got the green light to submit a proposal\" and report no vote tally or resolution number. Even so, the case for moving the year later to 2015 is not solid. (1) Both 2013 sources say the sheriff got the green light, at the Board of Supervisors meeting of the previous Tuesday (Oct 15, 2013), to submit an $80M SB 1022 proposal for a 240-cell wing at the same West County Detent",
+   "quote_read": "KTVU (dated \"August 21, 2015 12:06 PM PDT\"): \"the Contra Costa County Board of Supervisors voted Tuesday to approve a proposal to expand a jail in Richmond\" ... \"Supervisor John Gioia cast the sole dissenting vote against the proposal\" ... \"The vote allows the sheriff's office to apply for a competitive state grant offering up to $80 million\" ... \"It only needed three votes to approve the grant ap"
+  },
+  "rule": {
+   "support": true,
+   "alternative_year": null,
+   "reason": "I support the change to corrected, 2015.\n\nThe 2015 event is a formal approval under the rule. KTVU (Aug 21, 2015) reports a recorded board vote, 3-1 with Gioia dissenting, \"to approve a proposal to expand a jail in Richmond\". That vote also authorized the up-to-$80M state grant application for the West County Detention Facility (WCDF). Under the rule, that is a vote approving the project. The county match failed for lack of a four-fifths vote, but approving the project does not depend on the match. The record's existing approved_year (2015) and approval_date (2015-08-18) already reflect this e",
+   "quote_read": "KTVU (Published August 21, 2015): \"voted Tuesday to approve a proposal to expand a jail in Richmond\" ... \"cast the sole dissenting vote against the proposal\" ... \"needed a four-fifths vote to appropriate the funds\" ... \"apply for a competitive state grant offering up to $80 million\". Richmond Confidential (October 18, 2013): \"While Livingston got the green light to submit a proposal to the state, "
+  },
+  "project": {
+   "support": false,
+   "alternative_year": 2013,
+   "reason": "The 2015 approval is real, and better documented than the auditor showed. The certified Board Resolution (No. 2015/301; OCR is unclear between 2015/301 and 2015/3041), adopted Aug 18, 2015 by a 3-1 vote, explicitly \"Approves the ... WRTH facility project\" and authorizes the SB 863 application. It is the same WCDF expansion chain that led to Vera's $102.4M (2022) entry.\n\nWhat is not solid is the auditor's claim that 2015 was the first approval. The rationale rests on two points: the 2013 articles show no vote, and nothing confirms the SB 1022 application was actually submitted. The County's own",
+   "quote_read": "Contra Costa SB 863 proposal (Oct 2015; ACLU NorCal copy at aclunorcal.org/docs/bscc/contra_costa_county.pdf), p.33, footnote 26, checked against the page image: \"Both sources were previously earmarked for this purpose for the County's SB 1022 funding application.\" The two sources are the Sheriff's Plant Acquisition Fund and AB 109 revenue. Same proposal, p.7: \"1.e. Previous Financing Through AB 9"
+  }
+ }
+}

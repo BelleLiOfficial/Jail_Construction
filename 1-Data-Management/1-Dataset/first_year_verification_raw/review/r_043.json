@@ -1,0 +1,252 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "33005",
+   "id": "878",
+   "state": "NH",
+   "county": "Cheshire County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2010)",
+   "vera_year": 2010,
+   "final_year": 2010,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2010/04/09/jailhouse-ready-rock/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "obtained a $37 million bond for the jail in September 2007",
+   "verifier_sources": [
+    "https://www.keenesentinel.com/news/local/cheshire-county-property-owners-are-facing-substantial-tax-increases-this-year/article_98899cc7-7c3b-5a78-b5bc-0153bdbd0cbc.html",
+    "https://correctionalnews.com/2010/04/09/jailhouse-ready-rock-0/"
+   ],
+   "bound_event": "The county obtained a $37 million bond for the new jail in September 2007, so the Delegation must have authorized it by then",
+   "bound_quote": "The county obtained a $37 million bond for the jail in September 2007, and is looking to take out another $1.8 million bond for a ... (Keene Sentinel, Oct. 30, 2008)",
+   "bound_urls": [
+    "https://www.keenesentinel.com/news/local/cheshire-county-property-owners-are-facing-substantial-tax-increases-this-year/article_98899cc7-7c3b-5a78-b5bc-0153bdbd0cbc.html"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the Keene Sentinel article of Oct 30, 2008. It states the county obtained a $37 million bond for the jail in September 2007, and issuing that bond proves financing was authorized by 2007. Correctional News (Apr 2010) shows the Keene facility opened around 2010 after two years of construction, which matches Vera's 2010 New Jail. I found no exact delegation vote date with 1 search.",
+   "notes": "Correctional News (April 9, 2010) says 'after more than 10 years of debate and two years of construction' the Keene facility was almost ready. So 2010 is about when it opened, and construction began around 2008, meaning the Delegation's bond approval was probably around 2007. No dated source confirms the approval vote. Next step: Keene Sentinel archives or Cheshire County Delegation minutes from 2006-2008.",
+   "notes_pass2": "The target is the 200-bed Cheshire County House of Corrections on Route 101 in Keene, which replaced the Westmoreland jail and opened in April 2010; a Keene Sentinel editorial of 4/18/2010 mentions 'supplications to the county's legislative delegation for the money'. Bonds were issued in September 2007, so the Delegation's bond authorization came in 2007 or earlier, probably 2006-2007. No source dating the authorization vote itself was found. The Correctional News page now requires a password. Next steps: Cheshire County Delegation minutes or the 2006/2007 county annual reports.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "34013",
+   "id": "888",
+   "state": "NJ",
+   "county": "Essex County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $765.5M (2004)",
+   "vera_year": 2004,
+   "final_year": 2004,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 1999,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://en.wikipedia.org/wiki/Essex_County_Government_Complex"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "the Essex County defendants have commenced planning and construction of a new County Correctional Facility that is anticipated to be completed in September 2000, and fully occupied and operational within six months thereafter; ... counsel for the plaintiff class shall be kept regularly informed of the status of construction of the County's new correctional facility ... monthly status report issued by the project construction manager to the Essex County Improvement Authority",
+   "verifier_sources": [
+    "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/26536.pdf"
+   ],
+   "bound_event": "Federal court Supplemental Order on Population and Housing (D.N.J., filed May 11, 1999) in Essex County Jail Annex Inmates v. Treffinger. It states the county had commenced construction of the new County Correctional Facility (Doremus Ave), anticipated to be completed in September 2000, with the construction manager reporting monthly to the Essex County Improvement Authority.",
+   "bound_quote": "the Essex County defendants have' commenced planning and construction of a new County Correctional Facility that is anticipated to be completed in September 2000, and fully occupied and operational within six months thereafter",
+   "bound_urls": [
+    "https://clearinghouse.net/doc/26536",
+    "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/26536.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the scanned PDF of the Supplemental Order on Population and Housing in Essex County Jail Annex Inmates v. Treffinger (D.N.J. Civ. 87-871). It is stamped FILED MAY 11 1999. It states the county defendants had commenced construction of a new County Correctional Facility, expected to be finished in September 2000, and it refers to the 'status of construction of the County's new correctional facility' and to monthly reports by the 'project construction manager to the Essex County Improvement Authority'. Construction under way in 1999 is a valid upper bound. This is the same facility as Vera's 2004 new jail (Doremus Ave, opened 2004). One extra search found no dated freeholder or ECIA bond approval from earlier. The 1998 opinion's 'committed itself to building' language is not explicit formal approval, so 1999 stands as the bound.",
+   "notes": "The new Essex County Correctional Facility on Doremus Ave, Newark, opened in 2004 (inmates moved 2004), so Vera's 2004 is likely the opening year. A 2001 Star-Ledger quote references the new jail, which suggests it was planned or under way well before 2004 (likely late-1990s approval). No dated freeholder or bond approval was found.",
+   "notes_pass2": "Vera's 2004 is the opening year (inmates moved March 31, 2004 per the Clearinghouse case summary, clearinghouse.net/case/189). An earlier opinion, 18 F. Supp. 2d 445 (D.N.J. Aug 17, 1998), says the county 'has committed itself to building a new $200 million jail' and 'has designated a site on Doremus Avenue in Newark and it has also retained an architectural and engineering firm and a construction management firm', with a target to open in 2000. That suggests county approval by 1998 or earlier, but it is not explicit proof of a formal freeholder or ECIA financing vote, so 1999 (construction commenced) is used as the proven upper bound. The Essex County Improvement Authority oversaw construction. No dated freeholder resolution or ECIA bond authorization was found (EMMA and newspaper archives were not reachable).",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  },
+  {
+   "fips": "34039",
+   "id": "893",
+   "state": "NJ",
+   "county": "Union County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $39.3M (2008)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2006,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.jingoli.com/?p=1902",
+    "https://ucnj.org/press-releases/public-info/2019/03/01/union-county-officially-closes-juvenile-detention-center-saving-24-6-million-over-next-three-years/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Owner: Union County Improvement Authority ... Start Date: January 2006 ... Completion Date: April 2008 ... Construction Budget: $26.9 million",
+   "verifier_sources": [
+    "https://correctionalnews.com/2008/04/22/facility-the-month-mayjune-08-sanctuary-new-jersey-countys-model-juvenile-facili/",
+    "https://www.jingoli.com/?p=1902"
+   ],
+   "bound_event": "Construction of the new Union County Juvenile Detention Facility in Linden (owner County of Union/UCIA) started January 2006, so the project must have been approved and funded by then.",
+   "bound_quote": "Start Date: January 2006",
+   "bound_urls": [
+    "https://correctionalnews.com/2008/04/22/facility-the-month-mayjune-08-sanctuary-new-jersey-countys-model-juvenile-facili/",
+    "https://ucnj.org/press-releases/public-info/2019/03/01/union-county-officially-closes-juvenile-detention-center-saving-24-6-million-over-next-three-years/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I confirmed the Correctional News project data: Owner 'Union County Improvement Authority', Start Date 'January 2006', Completion 'April 2008', construction budget $26.9M, about $37M total, 80 beds. A construction start is a valid upper bound, because approval and financing must come before it. The scope roughly matches Vera's 'New Jail: $39.3M (2008)': about $37M total and finished in 2008. However, this is a juvenile detention facility, not an adult jail, so the project match is plausible but uncertain and may be a Vera data issue. Two searches found no earlier dated freeholder or UCIA approval and no 2007-08 adult jail project in Union County NJ. The article mentions no approval or bond action.",
+   "notes": "I found no Union County NJ adult jail project dated around 2008. The adult jail in Elizabeth was built in the late 1980s and early 1990s. The only matching 2008 facility is the Union County Juvenile Detention Facility in Linden (owner: County of Union / UCIA). Jingoli says it 'was completed in April of 2008', and it opened in March 2008 with 76 beds. Vera's 'New Jail' entry may be this juvenile facility, which would be a possible data issue. I found no dated approval for it. Search results for a 2026 Union County jail bond referendum concern Union County, North Carolina, which is unrelated.",
+   "notes_pass2": "Vera's 2008 'New Jail' ($39.3M) almost certainly refers to the 76-bed Union County Juvenile Detention Facility in Linden. Correctional News gives a construction budget of $26.9M, about $37M total with site and furnishings, start January 2006 and completion April 2008. A county press release mentions a '24 month construction period' before the March 2008 opening. No adult jail project in Union County NJ was found for this period, so this may be a Vera data issue (juvenile facility, not an adult jail). I found no exact freeholder or UCIA approval year. The online county ordinance archive starts only in 2009, and 2004-2006 bond ordinances (601-2004, 616-2005, 632-2006) exist but their purposes are not shown.",
+   "auto_flags": []
+  },
+  {
+   "fips": "35001",
+   "id": "894",
+   "state": "NM",
+   "county": "Bernalillo County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $150.0M (2002) | Jail Expansion: Amount unknown (2006)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2000,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2005/12/09/desert-storm/",
+    "https://nmlegis.gov/Sessions/98%20Regular/capitaloutlays/senate/SCO0441.html"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Finally, in 2000, the city and county released bonds to initiate designs for an all-new jail. ... While both governments fund jail operations, the county alone was responsible for building the new facility ... The new $86 million Bernalillo County Metropolitan Detention Center began taking inmates in December 2002",
+   "verifier_sources": [
+    "https://correctionalnews.com/2005/12/09/desert-storm/"
+   ],
+   "bound_event": "Bonds released in 2000 by the city/county to begin designing the new Metropolitan Detention Center (county solely responsible for construction; opened Dec 2002).",
+   "bound_quote": "Finally, in 2000, the city and county released bonds to initiate designs for an all-new jail.",
+   "bound_urls": [
+    "https://correctionalnews.com/2005/12/09/desert-storm/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Correctional News article (Dec 2005) contains the quoted sentence. It says the county alone paid for building the facility, the $86M MDC opened in December 2002, and the 2000 bond release was for designing this same new jail, which matches Vera's 2002 'New Jail' entry. Releasing or issuing bonds for the project in 2000 shows it had been funded and approved by then, so 2000 is a valid upper bound. The wording is somewhat ambiguous and rests on a single trade-press source. Two searches and the NM legislative bills I checked (SB443 of 2000 and HB609 of 1996, both about water and sewer) produced no earlier dated commission vote or bond election, so I could not lower the bound.",
+   "notes": "Vera's 2002 is the opening year of the Metropolitan Detention Center: 'The new $86 million Bernalillo County Metropolitan Detention Center began taking inmates in December 2002.' Correctional News also says: 'Finally, in 2000, the city and county released bonds to initiate designs for an all-new jail.' That is one ambiguous source. A 1998 state capital outlay request already refers to 'the county jail site' on the Southwest Mesa, so a formal approval probably came in 2000 or earlier. I found no dated commission vote or bond election. A likely candidate is 2000 or earlier, but this is not established. The 2006 expansion is a later project, so first_project does not change.",
+   "notes_pass2": "Vera's 2002 is the year the MDC opened (Dec 2002, $86M). Correctional News (2005) says bonds were released in 2000 to start design, which sets the upper bound of 2000. That rests on a single trade-press source with ambiguous wording ('released bonds'). A 1998 state capital outlay request (SCO 441, Sen. Aragon) already refers to 'the Bernalillo county jail site' on the Southwest Mesa, so planning was under way by 1998. However, it is not proof of formal approval. I found no dated commission vote, GRT bond resolution or bond election. The 2005 LFC FIR (SB 882) says only that the county pays all MDC debt service (about $8M a year). An attempt to read the county CAFRs on saonm.org failed with a connection error. The 2006 expansion is a later project.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year.",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "35025",
+   "id": "899",
+   "state": "NM",
+   "county": "Lea County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2005)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.tradelineinc.com/news/2003-2/new-mexico-detention-center-planned-lea-county",
+    "https://www.nmlegis.gov/Sessions/01%20Regular/capitaloutlays/house/HCO0318.HTML"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The Austin office of White Construction Co. has been awarded the $20-million contract to build a new detention center in Lea County, New Mexico. ... Construction of the 432-bed center is expected to begin in June 2003 with completion in June 2004.",
+   "verifier_sources": [
+    "https://www.tradelineinc.com/news/2003-2/new-mexico-detention-center-planned-lea-county",
+    "https://nmlegis.gov/sessions/02%20Regular/capitaloutlays/house/hco0360.html",
+    "https://nmlegis.gov/Sessions/04%20Regular/capitaloutlays/senate/SCO0214.html"
+   ],
+   "bound_event": "Construction contract (~$20M) for new 432-bed Lea County detention center awarded to White Construction Co. (Tradeline, Feb 2003); construction to begin June 2003",
+   "bound_quote": "has been awarded the $20-million contract to build a new detention center in Lea County",
+   "bound_urls": [
+    "https://www.tradelineinc.com/news/2003-2/new-mexico-detention-center-planned-lea-county"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Tradeline page still returns 403 and no archive copy could be fetched. The quote is confirmed by a fresh search-result snippet of that page, which reads 'has been awarded the $20-million contract to build a new detention center in Lea County' and says the 432-bed center was 'expected to begin in June 2003 with completion in June 2004'. The /news/2003-2/ URL path and the snippet both date it to February 2003. A construction contract award is a valid upper bound, since the project had to be approved and funded before it. Scope is consistent with Vera's 'New Jail: Amount unknown (2005)': a new 432-bed center whose completion slipping into 2005 would explain Vera's year. No exact commission, GRT or bond approval date was found. The 2002 HCO0360 request (renovations and additions to the existing facility) and the 2004 SCO0214 request (improvements at the existing Lea County detention facility) are not formal approvals of the new jail. Caveat: the quote rests on the search snippet, not a full-page read.",
+   "notes": "A 2003 Tradeline report (page returned 403; known only from search snippets) says White Construction 'has been awarded the $20-million contract to build a new detention center in Lea County'. The 432-bed facility was to start construction in June 2003 and finish in June 2004. So the project was approved by 2003 at the latest, earlier than vera_year 2005, but I found no dated commission or voter approval. 2001 state capital outlay requests sought $500K for a new Lea County jail. Likely candidate for a correction to 2003 or earlier if a primary source turns up.",
+   "notes_pass2": "Pass 2: the Tradeline page (Feb 2003, under the /news/2003-2/ path) still returns 403, so the quote comes from search-result snippets, consistent across pass 1 and pass 2. The snippets say White Construction's Austin office won the $20M contract, with the 432-bed center to start construction in June 2003 and finish in June 2004. A sharenm listing shows Lea County Detention Center in Lovington with 400 adult and 32 juvenile beds (432 total), matching this project. A 2004 capital outlay request (HCO0399) refers to the existing 'Lea county detention facility in Lovington'. The contract award proves the project was approved by 2003, earlier than vera_year 2005. No exact commission, GRT or bond approval date found. 2001 capital outlay requests (HCO0158/HCO0318, SCO0013) sought $500K for a new Lea County jail, which shows the project was being pursued in 2001. The 1998 SB318 concerns the state-prison Lea County Correctional Facility in Hobbs, not this jail.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "32001",
+   "id": "875",
+   "state": "NV",
+   "county": "Churchill County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $22.1M (2017)",
+   "vera_year": 2017,
+   "final_year": 2017,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2016,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.kunr.org/local-stories/2016-06-29/new-churchill-county-jail-to-replace-cramped-quarters-in-fallon",
+    "https://www.2news.com/churchill-county-gets-new-law-enforcement-detention-center/article_8c310c20-8027-51ab-8e27-67b085d04f29.html"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Construction is getting started on a new law enforcement center in Churchill County. ... The county is spending three-million dollars on a down payment and the rest is financed through a loan.",
+   "verifier_sources": [
+    "https://www.kunr.org/local-stories/2016-06-29/new-churchill-county-jail-to-replace-cramped-quarters-in-fallon"
+   ],
+   "bound_event": "By June 2016 construction of the new law enforcement center/jail had begun, financed by a $3M county down payment plus a loan. Financing and project approval therefore came no later than 2016.",
+   "bound_quote": "Construction is getting started on a new law enforcement center in Churchill County. ... The county is spending three-million dollars on a down payment and the rest is financed through a loan.",
+   "bound_urls": [
+    "https://www.kunr.org/local-stories/2016-06-29/new-churchill-county-jail-to-replace-cramped-quarters-in-fallon"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "KUNR's June 29, 2016 article was read, and it contains the claimed quote. Construction had begun and was financed by a $3M down payment plus a loan, so the project was approved and funded by 2016. It is the same facility Vera lists: Vera's 'Jail Expansion $22.1M (2017)' is the new law enforcement center/jail, which KUNR says would replace the old jail 'late next year' (2017). One search turned up no primary source for an earlier approval, including the claimed 2015 Sletten CMAR selection. The 2015 date is therefore unconfirmed, and 2016 stands as an upper bound only.",
+   "notes": "KUNR (June 29, 2016) reports construction 'getting started' on the new law enforcement center/jail, financed by a $3M down payment plus a loan. The jail opened in 2017. A secondary aggregator page (not fetched) says that at its July 2, 2015 meeting the commission chose a Construction Manager at Risk (Sletten) for the 'Churchill County Adult Detention Facility' project. That implies the project was authorized by 2015 or earlier, but I found no primary source dating the approval or the financing vote. Likely 2015 or earlier, unconfirmed. Used 4 searches.",
+   "notes_pass2": "KUNR's June 29, 2016 report proves construction and loan financing were under way in 2016. The FY2015 county budget (adopted 2014) still describes the project only as a plan: 'The County is making an effort to set resources aside to build a new adult criminal justice facility' (budget.nv.gov FY_15_Counties/Churchill 2015 budget.pdf), so it was not yet approved in 2014. The Nevada 2016-17 Local Government Indebtedness Report shows $8,848,118 of new Churchill County GO/revenue-supported debt in FY2016-17, which is consistent with the jail loan. An aggregator summary says the commission selected Sletten as CMAR for the 'Churchill County Adult Detention Facility' on July 2, 2015, which suggests approval in 2015 or earlier, but I could not verify it from a primary source. County minutes for 2014-2016 are not online (the CivicPlus agenda center holds only recent items). The exact approval year is likely 2015 but remains unconfirmed.",
+   "auto_flags": []
+  }
+ ]
+}

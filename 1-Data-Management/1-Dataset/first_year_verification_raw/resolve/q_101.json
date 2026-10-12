@@ -1,0 +1,68 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "49001",
+  "id": "1394",
+  "state": "UT",
+  "county": "Beaver County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $11.7M (2006)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://le.utah.gov/~2005S1/bills/hbillenr/HJR101.pdf",
+   "https://le.utah.gov/~2001/bills/hbillint/HJR014.pdf"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Only state-level evidence was found. Utah H.J.R. 101 (2005 First Special Session) supported jail expansion in Beaver, Millard and Sanpete counties under DOC contracts (Beaver add-on about $7.5M, 20-year bonds). A search summary also mentioned a Dec 2005 brief saying Sahara Construction won the design-build contract, but it could not be retrieved. Both point to a likely 2005 county approval, but no county commission vote or bond resolution was found, and the legislative PDF could not be fetched (certificate error). H.J.R. 14 (2001) concerned an earlier Beaver expansion contract.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2006,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "The Dec 5, 2005 contract-award quote comes from the indexed EBSCO record (via a library catalog behind bot protection). Two separate search results gave the same text and date, but the page itself could not be opened. The H.J.R. 101 text was verified by direct download. It is a state legislative resolution, so it shows the plan but is not the county's approval. A 2005 design-build award proves the county had approved the project by 2005, before Vera's 2006. No commission vote or bond resolution was found. The earlier 32-bed expansion (2001 H.J.R. 14, VOI/TIS-funded) is a separate, earlier project. Used 4 searches.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "49001",
+  "county": "Beaver County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "H.J.R. 101 (2005 First Special Session, enrolled): \"WHEREAS, Beaver County, which is planning an add-on to an existing correctional facility, estimates the approximate construction costs at $7.5 million and plans to finance the full amount with 20-year bonds\"; \"WHEREAS, this planning cannot begin until authorization to build is received\". KSL (Sept 21, 2005): \"200 more beds will be available at the Beaver County jail next May\"",
+  "evidence_urls": [
+   "https://le.utah.gov/~2005S1/bills/hbillenr/HJR101.pdf",
+   "https://www.ksl.com/article/110742"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I downloaded and read H.J.R. 101 (WebFetch failed on a certificate error, so I used a direct download). It is a state legislative resolution supporting a 200-bed add-on (about $7.5M, 20-year bonds). It is not a county approval, so it does not count. I also found a KSL article dated Sept 21, 2005 saying the 200 beds would be available 'next May' (2006). That shows the project was committed and expected to open in 2006, but a forward-looking news statement is not proof of formal approval or construction. The strongest lead is still the Dec 2005 brief saying Sahara Construction won the design-build contract. A contract award would be a valid upper bound of 2005, below vera_year 2006, but the indexed record (katalog.lib.cas.cz) is behind Anubis bot protection and I could not read it. Search summaries alone are not personally read evidence, so I propose no change. If the Dec 2005 award text can be retrieved, this record should become bounded with upper_bound 2005. Two searches used. No Defeated entries. The 2001 H.J.R. 14 expansion is a separate, earlier 32-bed project."
+ },
+ "judge_votes": {}
+}

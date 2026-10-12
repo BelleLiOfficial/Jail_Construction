@@ -1,0 +1,97 @@
+[
+ {
+  "fips": "13051",
+  "county": "Chatham County",
+  "state": "GA",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: $95.6M (2013)",
+  "approved_year": 2006,
+  "approval_event": "Voters approved the Special Purpose Local Option Sales Tax (SPLOST) that funds the detention center expansion",
+  "evidence_quote": "million dollar project is being paid for by a Special Purpose Local Option Sales tax approved by voters in 2006.",
+  "source_urls": [
+   "https://sheriff.chathamcountyga.gov/docs/Sheriffic News/2011/Groundbreaking%20Sheriffic%20News.pdf",
+   "https://correctionalnews.com/2010/12/30/joint-venture-nabs-chatham-county-jail-project/",
+   "https://www.gpb.org/node/36646"
+  ],
+  "notes": "The source is the Chatham County Sheriff's official 2011 groundbreaking newsletter (PDF). The same newsletter says the commission chair and sheriff had been 'working together to fund and expand the overcrowded jail since 2004', but that is not a formal approval. The commission awarded the $71M Hunt-Mills construction contract in December 2010, and Correctional News (Dec 30, 2010) confirms 'It will be funded through SPLOST money.' Groundbreaking was in 2011 and completion in January 2014. Vera's 2013 appears to be a completion or near-completion year. A search summary also cited a county spokesperson saying voters approved the SPLOST for the expansion, but its Connect Savannah URL did not contain that text when fetched."
+ },
+ {
+  "fips": "13067",
+  "county": "Cobb County",
+  "state": "GA",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $158.2M (2010)",
+  "approved_year": 2005,
+  "approval_event": "Voters approved the 2005 SPLOST (sales tax increase) that financed the $110M Adult Detention Center expansion (C Tower)",
+  "evidence_quote": "This expansion is being financed by an increase in the county's sales tax that was approved by voters in 2005.",
+  "source_urls": [
+   "https://www.corrections1.com/archive/articles/ga-jails-110-million-expansion-nears-completion-NJfCDFtMChjHgSWP/",
+   "https://www.cobbsheriff.org/cobb-county-jail-history/",
+   "https://www.mdjonline.com/transit/timeline-how-cobb-county-has-voted-in-splost-referendums/article_72d2307a-b169-11ee-8b97-1fe65b3ef956.html"
+  ],
+  "notes": "The quote is from an AJC article carried by Corrections1 and dated June 11, 2009. The Cobb Sheriff's jail history says C Tower was 'completed in 2010 at a cost of $110 million' and funded by a special sales tax, so Vera's 2010 is the completion year. A search summary of the MDJ SPLOST timeline and Patch said the 2005 SPLOST passed narrowly in September 2005, but the MDJ page returned HTTP 429 when fetched, so that part comes only from the search summary."
+ },
+ {
+  "fips": "12083",
+  "county": "Marion County",
+  "state": "FL",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $46.0M (2007) | Jail Expansion: Amount unknown (2009)",
+  "approved_year": 2002,
+  "approval_event": "Voters approved a one-cent sales tax increase to fund capital improvement projects, including the jail expansion",
+  "evidence_quote": "Over the coming years, an additional 256 beds were funded, bringing the total capacity to 1,504 beds by 2002. That year, county residents approved a one-cent sales tax increase to fund capital improvement projects, including the expansion of the jail. Construction of that expansion was completed by 2006. By January 2007, the bed capacity was increased to 2,164.",
+  "source_urls": [
+   "https://www.ocala-news.com/2025/05/02/marion-county-jail-averaging-highest-daily-inmate-total-in-18-years/",
+   "https://www.marionso.com/dean"
+  ],
+  "notes": "This rests on one explicitly dated source: Ocala-News.com (2025), which recounts the sheriff's office capacity history. The MCSO Sheriff Dean page agrees on the project: the jail expansion was completed in 2007 and doubled the jail's size. So Vera's 2007 is the completion year. I could not independently confirm the 2002 sales-tax referendum: Florida Trend and WUFT mention only the 2016 and 2020 Marion penny-tax votes and do not cover 2002 either way. The verifier should weigh this single-source correction."
+ },
+ {
+  "fips": "06107",
+  "county": "Tulare County",
+  "state": "CA",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $88.3M (2019)",
+  "approved_year": 2011,
+  "approval_event": "Board of Supervisors approved applying for the AB 900 state grant to fund the South County Detention Facility (Porterville). The state awarded the $60M grant in 2012.",
+  "evidence_quote": "it began in late 2011 when supervisors approved for county administrators to apply for a grant to pay for the project.",
+  "source_urls": [
+   "https://correctionalnews.com/2016/05/10/tulare-county-break-ground-on-new-detention-facility/",
+   "https://correctionalnews.com/2014/05/28/tulare-county-approves-jail-contract/",
+   "https://tularecounty.ca.gov/sheriff/media/news-releases/sheriff-boudreaux-debuts-new-south-county-jail"
+  ],
+  "notes": "Vera's 2019 'New Jail' matches the South County Detention Facility, which received fire marshal occupancy in June 2019 (reported cost $72M; Vera lists $88.3M, so the cost figures differ). The 2014 Correctional News article says the $60M AB 900 grant was 'awarded to the county in 2012'. The 2011 board vote to apply is approval of financing, and it required a county match commitment. The 2011 date comes from one trade-press source and is not stated as a meeting date. The 2012 grant award date is corroborated. If grant-application votes are not counted, the next year to use is 2012."
+ },
+ {
+  "fips": "06111",
+  "county": "Ventura County",
+  "state": "CA",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $73.9M (2020)",
+  "approved_year": 2015,
+  "approval_event": "Board of Supervisors approved the roughly 10% county funding match for the state BSCC (SB 863) grant application for the Todd Road Jail medical/mental health expansion (HPU).",
+  "evidence_quote": "The Ventura County Board of Supervisors also had to approve about a 10 percent match in funding on behalf of the county ... which was passed two years ago in September 2015.",
+  "source_urls": [
+   "https://correctionalnews.com/?p=42870",
+   "https://publicworks.venturacounty.gov/?p=15680",
+   "https://www.kclu.org/local-news/2016-05-11/ventura-county-gets-55-million-dollars-for-new-jail-complex-to-house-sick-mentally-ill-inmates?_amp=true"
+  ],
+  "notes": "The target is the Todd Road Jail HPU expansion: 64 beds, $61.3M, 90% state BSCC funding, spring 2020 target. The BSCC made a partial award in November 2015 and the full award in April 2016. Supervisors formally accepted the grant in May 2016. The design-build contract was awarded September 18, 2018, and the groundbreaking was March 2019. The county's final BSCC application file appears to be dated August 2015, but that date is inferred from the file name. The Sept 2015 match approval comes from one trade article, dated Aug 2017. Vera's $73.9M probably reflects a later cost figure."
+ },
+ {
+  "fips": "06113",
+  "county": "Yolo County",
+  "state": "CA",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $41.2M (2020) | Jail Expansion: $50.9M (2021)",
+  "approved_year": 2013,
+  "approval_event": "Board of Supervisors approved and submitted a $40M state jail construction grant application with a 10% county match for the Monroe Detention Center expansion/renovation. The county was awarded $36.29M in 2014.",
+  "evidence_quote": "On Oct. 23, the Yolo County Board of Supervisors applied for a $40 million state grant ... If the application is accepted, the county will match the grant by 10 percent, bringing the total amount of funding for the facility to $44 million.",
+  "source_urls": [
+   "https://theaggie.org/2013/11/7/yolo-county-applies-for-state-jail-funding",
+   "https://correctionalnews.com/2015/07/01/yolo-county-plans-detention-center-expansion/",
+   "https://correctionalnews.com/2019/10/30/construction-underway-on-california-county-jail-project"
+  ],
+  "notes": "Vera's 2020 'New Jail' ($41.2M) and 2021 'Jail Expansion' ($50.9M) both appear to be the Monroe Detention Center expansion/renovation. That project broke ground in June 2019 at $33M, with completion around 2021, and added a 32-bed mental health unit. The 2014 award was $36.29M, which plus the match comes to about $40M, close to Vera's $41.2M. Sources disagree on the grant program: Correctional News calls it AB 900, but the 2013 application was most likely SB 1022. An earlier 158-bed AB 900 expansion (CEQA review around 2007\u20132010) was a different scope and was apparently abandoned around 2012, so it is not counted. The Oct 2013 date comes from one student-newspaper source. The county document was not reachable (HTTP 403)."
+ }
+]

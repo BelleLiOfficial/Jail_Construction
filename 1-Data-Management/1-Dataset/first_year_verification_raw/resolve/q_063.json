@@ -1,0 +1,76 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "37025",
+  "id": "941",
+  "state": "NC",
+  "county": "Cabarrus County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $152.3M (2010)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2003,
+  "approval_event": "In the FY2004 budget (adopted 2003), the Board approved certificates of participation to finance the jail/justice center project. On July 28, 2003 the Board adopted a Capital Project Ordinance for the jail/justice center and selected Ware-Bonsall as architect. The project was later re-scoped as the Sheriff's Office and Detention Center. Financing resolutions followed in 2006-2007, and $58.8M COPs were issued Dec 2008 for the inmate housing tower.",
+  "approval_date": "",
+  "evidence_quote": "The Board established the use of certificates of participation as the financing method for the Sheriff's Office and Detention Center project in the capital improvement programs (CIP) in the 2005 and 2006 budgets. The Board also approved the use of certificates of participation to finance the project prior to the addition of the sheriff's office in the CIP in the 2004 budget. (Agenda item, meeting 5/15/06). Also July 28, 2003 minutes: \"the Board approved the selection of Ware-Bonsai1 Architects for the jail/justice center project and adopted the following Project Ordinance and budget amendments.\"",
+  "source_urls": [
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617370/Page7.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617431/Page41.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1620810/Page1.aspx"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Approval clearly came before Vera's 2010, but the earliest formal approval year could not be pinned down with a verbatim, fetchable source. County WebLink pages could not be fetched (cookie wall), so everything here comes from search snippets only. The snippets say: a 2008 agenda item states the board 'approved the issuance of Certificates of Participation (COPS) for the funding of Law Enforcement Facilities in October 2007'. An earlier record says the Board 'established the use of certificates of participation as the financing method for the Sheriff's Office and Detention Center project in the capital improvement programs (CIP) in the 2005 and 2006 budgets'. Ware-Bonsall was selected as jail/justice center architect around 2003, and the board 'adopted the following Project Ordinance and budget amendments' at a meeting whose year is unclear. A Turner Construction contract vote was set for Nov 20, 2006 but stalled because of litigation over the Concord conditional-use permit. Best estimate: approved 2003-2005, with the financing approval dated to Oct 2007. Recommend manual check of the Cabarrus BOC minutes.",
+  "verdict": "accept",
+  "verifier_final_year": 2003,
+  "verifier_reason": "I read the WebLink page text myself through the PageTextData endpoint, using a session cookie. Doc 1617370 is 'AG 2006 05 15', and page 7 contains the quoted statement. It says the Board approved COPs to finance the project in the CIP of the 2004 budget, meaning FY2003-04, adopted mid-2003. That reading is consistent with the 2005 and 2006 budgets being the then-current ones. May 19, 2003 minutes on the proposed FY2004 budget corroborate it: the five-year plan assumes debt 'already committed (i.e., certificates of participation for three new schools and a new jail)'. The July 28, 2003 minutes on doc 1617431 p.41 confirm the Ware-Bonsall selection and the Capital Project Ordinance; that ordinance covers only architectural design ($500K). The jail/justice center project first appears on agendas in January 2003. The prior work in 2002 was only a space-needs study, which does not count, and I found no 2002 approval. The Sheriff's Office and Detention Center was the re-scoped continuation of the same jail/justice center, so it matches Vera's $152.3M 2010 New Jail.",
+  "verifier_quote": "The Board established the use of certificates of participation as the financing method for the Sheriff's Office and Detention Center project in the capital improvement programs (CIP) in the 2005 and 2006 budgets. The Board also approved the use of certificates of participation to finance the project prior to the addition of the sheriff's office in the CIP in the 2004 budget. (Agenda item, Meeting Date 5/15/06). Also May 19, 2003 minutes: \"the Five-Year Financial Plan does not assume any new [debt] beyond that already committed (i.e., certificates of participation for th[r]ee new schools and a new jail) through 2008.\"",
+  "verifier_sources": [
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617426/Page15.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617370/Page7.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617431/Page41.aspx"
+  ],
+  "final_status": "corrected",
+  "final_year": 2003,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "WebLink text was retrieved via the PageTextData endpoint with a session cookie. The 'CIP in the 2004 budget' is FY2003-04, adopted around June 2003. The July 28, 2003 project ordinance funded only $500K of architectural design, but together with the FY2004 COPs approval it dates the first formal approval to 2003. A Nov 27, 2006 statement says the board was poised on Nov 20, 2006 to approve the Turner Construction contract, but an appeal of Concord's CUP halted LGC financing. A 10/15/2007 agenda item adopted a COPs financing resolution up to $145M including the jail Housing Unit. If the 2003 design-only ordinance is judged insufficient, the next clear approval is the COPs financing in the FY2005 CIP (2004) or the 2006-2007 resolutions.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "37025",
+  "county": "Cabarrus County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2003,
+  "proposed_bound": null,
+  "evidence_quote": "Agenda item (Meeting Date 5/15/06): \"The Board established the use of certificates of participation as the financing method for the Sheriff's Office and Detention Center project in the capital improvement programs (CIP) in the 2005 and 2006 budgets. The Board also approved the use of certificates of participation to finance the project prior to the addition of the sheriff's office in the CIP in the 2004 budget.\" July 28, 2003 Capital Project Ordinance: \"Section 1. The project authorized the architectural design of a new Cabarrus County Justice Center. Architect expenses will be funded from the Capital Reserve Fund.\" ... \"Architect $ 500,000\". FY2005 Budget: \"it is important to note that the Five Year Financial Plan only provides funding for projects to which the Board has already committed.\"",
+  "evidence_urls": [
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617370/Page7.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617431/Page41.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617426/Page15.aspx",
+   "https://docs.cabarruscounty.us/WebLink/1/edoc/1879559/Fiscal-Year-2005-Budget.pdf",
+   "https://docs.cabarruscounty.us/WebLink/1/doc/1617417/Page8.aspx"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I read the WebLink page text myself through the PageTextData endpoint. Both quotes are verbatim. Addressing the 'architect' auto-flag: the July 28, 2003 ordinance authorizes only the architectural design ($500K), which is an excluded event and cannot carry the 2003 coding by itself. The 2003 year therefore rests entirely on the FY2004 budget (adopted about June 2003) placing the jail in the CIP and five-year plan with COP financing. That rests on a 2006 staff description ('approved the use of certificates of participation ... in the CIP in the 2004 budget') and on the May 19, 2003 proposed budget ('already committed ... a new jail'). The FY2005 budget confirms the five-year plan funds only projects 'to which the Board has already committed', so 2003 is defensible. But CIP or five-year-plan inclusion is a softer approval than a financing resolution or a vote approving the project. Under a stricter reading, the first clear approvals are later: the FY2005 CIP (June 2004), the Jan 2005 General Fund advance to be repaid from COPs (Dec 28, 2004 memo), the 2006 LGC application resolution, and the Oct 2007 COPs resolution. I found no 2002 approval; the May 2002 study and January 2003 goal-setting are not approvals. The jail/justice center was re-scoped into the Sheriff's Office and Detention Center, which plausibly matches Vera's $152.3M 2010 New Jail. I am not proposing a change, but the team should apply a consistent policy on CIP-only approvals."
+ },
+ "judge_votes": {}
+}

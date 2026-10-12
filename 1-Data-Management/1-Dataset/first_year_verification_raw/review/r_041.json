@@ -1,0 +1,253 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "29037",
+   "id": "789",
+   "state": "MO",
+   "county": "Cass County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2003) | Jail Expansion: Amount unknown (2019)",
+   "vera_year": 2003,
+   "final_year": 2003,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://ecode360.com/29287456"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "County Justice Center, Harrisonville ... Built: \"2001 \u2013 2003\" ... Architect: \"ACI/ Boland Inc.\" ... Contractor: \"J E Dunn Construction of Kansas City\" ... Address: \"2501 West Mechanic Street / East 255th Street\"",
+   "verifier_sources": [
+    "https://courthouses.co/?p=8434"
+   ],
+   "bound_event": "Construction of the Cass County Justice Center (jail and sheriff's office) at 2501 W. Mechanic St., Harrisonville, began in 2001 (built 2001-2003 by J.E. Dunn), so the project was approved and funded by 2001",
+   "bound_quote": "County Justice Center \u2013 Harrisonville ... 2501 West Mechanic Street / East 255th Street ... Built: 2001 \u2013 2003 ... Architect: ACI/ Boland Inc. ... Contractor: J E Dunn Construction of Kansas City",
+   "bound_urls": [
+    "https://courthouses.co/?p=8434"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The courthouses.co listing does give 'Built: 2001 \u2013 2003' for the Cass County Justice Center in Harrisonville, with ACI/Boland as architect and J.E. Dunn as contractor. That matches Vera's 'New Jail (2003)' completion year. Construction starting in 2001 means the project had been approved and funded by then, so 2001 works as an upper bound. A possible earlier approval, the 1996 quarter-cent law-enforcement sales tax tied to a 'criminal justice and detention center', still could not be confirmed: ecode360 blocks fetching, and a search returned only Cass County, ND material. So 1996 cannot be coded as exact. The source is a secondary enthusiast site, but its dates are consistent with Vera's year.",
+   "notes": "Search snippets of the Cass County MO code (ecode360 returned 403 to direct fetch, so I could not get a verbatim quote) describe a countywide quarter-cent law enforcement sales tax for 'construction, furnishing and equipping of a criminal justice and detention center', ending March 31, 2025. The snippets reportedly cite voter approval at an August 2, 2005 election and also an earlier 1996 county sales-tax approval, with the text amended by Ord. 06-12 (6-1-2006). The two dates conflict with each other and with Vera's 2003, and I could not confirm which vote approved the jail. A follow-up should read the ordinance text directly.",
+   "notes_pass2": "The likely true approval is an August 6, 1996 voter-approved quarter-cent county law enforcement sales tax. Search-tool excerpts of the Cass County code (ecode360 29287456) say the County Commission may impose it for law enforcement services 'including the construction, furnishing and equipping of a criminal justice and detention center', and that 'the duly qualified voters of Cass County, Missouri, on August 6, 1996, voted favorably on a sales tax question submitted by the County Commission.' The tax ends 3/31/2025 or when the justice center financing is paid off. The same page's intro also cites an August 2, 2005 election (with Ord. 06-12 amending it in 2006), possibly an extension or re-dedication. ecode360 is behind Cloudflare (403), so I could not fetch the text verbatim or confirm that the detention-center purpose dates to 1996 rather than the 2005 amendment. For that reason I did not code 1996 as exact. Upper bound: the courthouses.co listing dates construction of the Justice Center to 2001-2003, matching Vera's 2003 'New Jail' (the old jail was vacated around 2001-2003). Next step: read the ecode360 chapter text or the 1996 ballot language from the Cass County Clerk.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "29099",
+   "id": "802",
+   "state": "MO",
+   "county": "Jefferson County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: Amount unknown (2008) | New Jail (Pending): Amount unknown (2021)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.jcsd.org/sheriffs-office"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "\"The county stands to save about $1.9 million by refinancing Certificates of Participation 2007 Series for project costs associated with construction of the Justice Center and the Juvenile Detention Center, and jail renovation.\" (Apr 26, 2012); JCSD: \"After the Sheriff's Office moved out in 2008 the Jail was renovated to add an additional 150 beds.\"",
+   "verifier_sources": [
+    "https://molawyersmedia.com/2012/04/26/refinancing-will-save-1-9m-on-justice-center/",
+    "https://www.jcsd.org/sheriffs-office"
+   ],
+   "bound_event": "2007 Series Certificates of Participation issued to finance construction of the Justice Center and the Juvenile Detention Center, and the jail renovation (the 150-bed jail expansion after the Sheriff's Office moved out in 2008)",
+   "bound_quote": "refinancing Certificates of Participation 2007 Series for project costs associated with construction of the Justice Center and the Juvenile Detention Center, and jail renovation",
+   "bound_urls": [
+    "https://molawyersmedia.com/2012/04/26/refinancing-will-save-1-9m-on-justice-center/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "A Missouri Lawyers Media article dated 4/26/2012 confirms that the 2007 Series Certificates of Participation financed 'jail renovation' along with the Justice Center and the Juvenile Detention Center. The JCSD site confirms that the jail was renovated to add 150 beds after the Sheriff's Office moved out in 2008. That matches Vera's 'Jail Expansion (2008)'. COP financing in the 2007 series means the jail renovation was approved and financed by 2007. No earlier dated commission vote was found, but it would only tighten this bound.",
+   "notes": "The sheriff's site says only that after the Sheriff's Office moved out in 2008 the jail was renovated to add 150 beds. No dated council vote or funding approval was found. HB97 (2003) authorized a law-enforcement sales tax for the county, but local adoption was not confirmed.",
+   "notes_pass2": "The JCSD site says that after the Sheriff's Office moved to the new Justice Center (built 2008) 'the Jail was renovated to add an additional 150 beds'. Bids for the Jail Dorm Renovation were due July 15, 2008 (jeffcomo.gov DocumentCenter/View/733). The financing for the jail renovation was the 2007 Series COPs (about $18M, refinanced in 2012), so the project was approved and financed by 2007. I found no dated commission vote approving the Justice Center or jail renovation, which was likely 2006-2007. The HB97 (2003) enabling sales tax is not linked to this project, and the sheriff's existing half-cent sales tax dates to 1988.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "28059",
+   "id": "756",
+   "state": "MS",
+   "county": "Jackson County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $35.9M (2015)",
+   "vera_year": 2015,
+   "final_year": 2015,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2013,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.picayuneitem.com/?p=53693",
+    "https://www.bondbuyer.com/news/jail-gos-shot-down",
+    "https://correctionalnews.com/2012/10/03/the-goldberg-group-selected-design-new-mississippi-jail/",
+    "https://correctionalnews.com/tag/rhodes_tower/",
+    "https://correctionalnews.com/2014/07/09/jackson-county-jail-construction-underway/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "\"COP \u2013 Series 2013, Correctional Facility $ 26,465,000 3.50% 07/2032\" ... \"Certificates of Participation - In accordance with Section -31-8-1 et seq. Mississippi Code Ann., (1972), the County issued Certificates of Participation and transferred the proceeds to the Jackson County Governmental Facilities Corporation. The funds are to be used to construct a County Jail Complex.\" (FY2015 audit). Correctional News, 2013/05/01: \"After 12 years of delays, the Jackson County Jail is on track to begin construction this summer\" ... \"with a design by The Goldberg Group of St. Joseph, Mo., approved by the county's Board of Supervisors.\"",
+   "verifier_sources": [
+    "https://www.osa.ms.gov/sites/default/files/2024-08/15cJackson%2520County-cpa.pdf",
+    "https://correctionalnews.com/tag/rhodes_tower/",
+    "https://correctionalnews.com/2014/07/09/jackson-county-jail-construction-underway/"
+   ],
+   "bound_event": "The board of supervisors approved the Goldberg Group jail design by May 2013. The county also issued Certificates of Participation, Series 2013, through the Jackson County Governmental Facilities Corporation to finance the jail (lease-revenue/COP financing).",
+   "bound_quote": "COP \u2013 Series 2013, Correctional Facility $ 26,465,000 3.50% 07/2032 ... the County issued Certificates of Participation and transferred the proceeds to the Jackson County Governmental Facilities Corporation. The funds are to be used to construct a County Jail Complex. (FY2015 audit). Correctional News, May 1, 2013: \"After 12 years of delays, the Jackson County Jail is on track to begin construction this summer\" \"with a design by The Goldberg Group of St. Joseph, Mo., approved by the county's Board of Supervisors.\"",
+   "bound_urls": [
+    "https://www.osa.ms.gov/sites/default/files/2024-08/15cJackson%2520County-cpa.pdf",
+    "https://correctionalnews.com/tag/rhodes_tower/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I checked the FY2015 OSA audit PDF myself. It lists 'COP \u2013 Series 2013, Correctional Facility $26,465,000 3.50% 07/2032' under Limited Obligation Bonds. It says the County issued the COPs and passed the proceeds to the Jackson County Governmental Facilities Corporation 'to construct a County Jail Complex'. This is non-referendum lease-revenue financing. A Series 2013 issue means the financing had been authorized by 2013. The Correctional News article dated May 1, 2013 (by its URL) independently confirms the timing: it says the design was 'approved by the county's Board of Supervisors' and that construction would begin that summer. Correctional News (July 2014) reports that Caddell began construction in early 2014 on a roughly $30M detention center in Pascagoula. That is the same facility as Vera's 'New Jail: $35.9M (2015)', since Vera's year is the opening year. The 2008 GO referendum failed and does not count. The Oct 2012 Goldberg contract is an architect hire. I found no dated authorizing resolution, so 2013 stays an upper bound rather than an exact year; the true approval is probably 2012-2013.",
+   "notes": "History: in Oct 2008 supervisors approved a Kenneth Ave site 'if voters approve bond funding Nov. 4'. The $22M GO bond referendum then failed on Nov 4, 2008 (54% yes, 60% needed), so it does not count. In Aug 2012 the board dropped Pryor & Morrow's brick-and-mortar design. On Oct 1, 2012 it approved a Goldberg Group design contract with a $30M cap; this is an architect hire. Correctional News (May 2013) says the modular design was 'approved by the county\u2019s Board of Supervisors' and construction would begin that summer. Construction began early 2014 and the jail opened in 2015. No dated non-referendum financing or bond approval was found. The likely approval year is 2012-2013, but it is not explicitly dated. If the May 2013 design approval is accepted as project approval, the year would be 2013 (low confidence).",
+   "notes_pass2": "Pass 2: The FY2015 county audit shows the jail was financed by COP Series 2013 ($26.465M, 'Correctional Facility'), a non-referendum lease-revenue structure. The financing was therefore authorized and issued in 2013 at the latest, but the date of the authorizing resolution was not found, so 2013 is an upper bound. The Oct 1, 2012 Goldberg contract with a $30M cap is an architect hire and does not count. The 2008 GO referendum failed (54% yes), so it does not count. The 2013 MS State Bond Attorney report lists only a $6.9M GO refunding for Jackson County. The $36.61M MDB Series 2011 'Jackson County Limited Tax Note' was for Singing River Health System, not the jail. The true approval is likely 2012-2013.",
+   "auto_flags": []
+  },
+  {
+   "fips": "28121",
+   "id": "774",
+   "state": "MS",
+   "county": "Rankin County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $3.6M (2020)",
+   "vera_year": 2020,
+   "final_year": 2020,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2017,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://digital-release.wjtv.com/news/rankin-county-jail-to-be-expanded-new-courthouse-being-built/amp"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "18. A. NAME OF ISSUER: RANKIN COUNTY, MISSISSIPPI B. DESCRIPTION OF ISSUE: NOT TO EXCEED $25,000,000 RANKIN COUNTY, MISSISSIPPI, GENERAL OBLIGATION BOND, SERIES 2017 (CAPITAL IMPROVEMENTS PROJECT) C. AMOUNT OF THE BONDS: $25,000,000 ... E. DATE OF OPINION: February 17, 2017 || WJTV: \"The jail extension is a part of a $25 million bond approved to build a new courthouse. The courthouse will cost about $19 million to build, and the jail will take about $3 million.\"",
+   "verifier_sources": [
+    "https://www.dfa.ms.gov/sites/default/files/Bond%20Advisory%20Home/Other%20Reports/State%20Bond%20Attorney%20Report/state-bond-attorney-2017-report.pdf",
+    "https://digital-release.wjtv.com/news/rankin-county-jail-to-be-expanded-new-courthouse-being-built/amp",
+    "https://courts.ms.gov/news/2020/08.19.20New Rankin County Courthouse.php"
+   ],
+   "bound_event": "Rankin County $25M GO Bond, Series 2017 (Capital Improvements Project), which funded the new courthouse and about $3M jail extension; bond counsel opinion dated Feb. 17, 2017",
+   "bound_quote": "NOT TO EXCEED $25,000,000 RANKIN COUNTY, MISSISSIPPI, GENERAL OBLIGATION BOND, SERIES 2017 (CAPITAL IMPROVEMENTS PROJECT) ... AMOUNT OF THE BONDS: $25,000,000 ... DATE OF OPINION: February 17, 2017 [MS State Bond Attorney 2017 report]; WJTV: 'The jail extension is a part of a $25 million bond approved to build a new courthouse'",
+   "bound_urls": [
+    "https://www.dfa.ms.gov/sites/default/files/Bond%20Advisory%20Home/Other%20Reports/State%20Bond%20Attorney%20Report/state-bond-attorney-2017-report.pdf",
+    "https://digital-release.wjtv.com/news/rankin-county-jail-to-be-expanded-new-courthouse-being-built/amp"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I extracted the text of the MS State Bond Attorney 2017 report PDF myself. Item 18 is a Rankin County GO bond: not to exceed $25,000,000, Series 2017 (Capital Improvements Project), with a bond counsel opinion dated Feb. 17, 2017. It is the only Rankin County (non-school) issue in the report. The WJTV article is undated (shows '9 years ago', about 2017) and says the roughly $3M jail extension is part of a '$25 million bond approved to build a new courthouse'. That matches the amount, and the AOC reports courthouse site clearing began in fall 2017. Issuing the bond means the board had already approved the financing by Feb. 2017, so 2017 is a valid upper bound. The scope matches Vera's 'Jail Expansion: $3.6M (2020)', which is the opening year. Two caveats: the board resolution may date from 2016, and the link between the bond and the WJTV article rests on the matching $25M amount and timing. No earlier dated approval was found.",
+   "notes": "An undated WJTV article (page shows '9 years ago', so about 2017) says: 'The jail extension is a part of a $25 million bond approved to build a new courthouse' (about $3M for the jail). Site clearing for the courthouse began in fall 2017 and it opened in July 2020. This suggests the jail expansion was approved through the courthouse bond around 2016-2017, earlier than Vera's 2020, but no source gives an exact approval date. Not corrected.",
+   "notes_pass2": "WJTV (undated, about 2017) ties the jail expansion (about $3M) to the $25M bond approved for the new courthouse (about $19M). The Mississippi State Bond Attorney 2017 annual report lists the only matching county issue: a $25,000,000 Rankin County GO Bond, Series 2017 (Capital Improvements Project), with a validation opinion dated Feb. 17, 2017. So the jail expansion financing was approved by Feb. 2017 at the latest, and the board's bond resolution was probably late 2016 or early 2017. No exact resolution date was found; Rankin audits FY2016-2017 were unreadable or lacked a subsequent-events note on it. Vera's 2020 matches the courthouse/jail opening (Aug. 2020). A separate 2019 $28M Capital Improvements bond is later and not relevant.",
+   "auto_flags": []
+  },
+  {
+   "fips": "37051",
+   "id": "951",
+   "state": "NC",
+   "county": "Cumberland County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $66.8M (2002) | Jail Expansion: $19.9M (2014)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 1999,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.wral.com/news/local/story/101010",
+    "https://www.cumberlandcountync.gov/vd-public-information/news_releases/2014/February/Detention_Center_Expansion_Dedicated__02032014.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "$51,615,000 Installment Payment Revenue Bonds (Detention Center & Mental Health Facility Project), Series 1999 (search-engine extract of Dec 1, 2000 agenda); Sept 14, 1999 extract: Board had previously resolved to finance the detention center and the Mental Health Department renovation through Installment Revenue Bonds in an amount not to exceed $55,000,000.00",
+   "verifier_sources": [
+    "https://www.cumberlandcountync.gov/vd-commissioners/minutes/1999/September/091499m.pdf",
+    "https://www.cumberlandcountync.gov/vd-commissioners/agendas/2000/December/120100asp.pdf",
+    "https://www.cumberlandcountync.gov/vd-public-information/news_releases/2014/February/Detention_Center_Expansion_Dedicated__02032014.pdf"
+   ],
+   "bound_event": "Minutes of the Sept 14, 1999 special meeting held a public hearing on installment financing (up to $55M) for the detention center. The minutes state the Board had previously resolved to undertake the financing. The $51,615,000 Installment Payment Revenue Bonds (Detention Center & Mental Health Facility Project), Series 1999 were issued.",
+   "bound_quote": "The Board of Commissioners has previously resolved to undertake the financing of the construction and equipping of a detention center and the renovation of an office building for the County's Mental Health Department.",
+   "bound_urls": [
+    "https://www.cumberlandcountync.gov/vd-commissioners/minutes/1999/September/091499m.pdf",
+    "https://www.cumberlandcountync.gov/vd-commissioners/agendas/2000/December/120100asp.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I could not read either cited county PDF: both returned HTTP 500 through WebFetch and curl, and web.archive.org is blocked. Two other 1999 minutes/agenda PDFs also returned 500. A WebSearch whose results list exactly the two cited URLs returned extracts matching the claim. The Sept 14, 1999 minutes record a public hearing on financing the detention center and mental-health renovation, and say the Board had 'previously resolved' to finance them with Installment Revenue Bonds up to $55,000,000. The Dec 1, 2000 agenda refers to '$51,615,000 Installment Payment Revenue Bonds (Detention Center & Mental Health Facility Project), Series 1999'. A board financing resolution, a hearing and a named Series 1999 bond issue together prove the financing was approved by 1999, so 1999 is a valid upper bound. It is the same project Vera lists: the new Detention Center at 204 Gillespie St (Vera's New Jail, $66.8M, 2002) opened in 2003. The 2014 expansion is a separate project. Caveats: the verification rests on search-engine extracts, not text I read directly. The earlier authorizing resolution, possibly 1998 or early 1999, was not dated, so this stays a bound rather than an exact year. A second search found no earlier dated vote.",
+   "notes": "The new Detention Center at 204 Gillespie St was nearly finished in 2002, with opening delayed to at least January 2003 (WRAL), and opened in 2003 (county 2014 release). Approval was therefore almost certainly before 2002, likely 1998-2000, but no dated source for the commissioners' approval or financing was found. Cumberland's online minutes for that era were not located, and the 4 searches for this county are used up. The 2014 Jail Expansion was a separate, later project (pre-construction contract 2011, guaranteed maximum price 2012), so it does not affect first_project.",
+   "notes_pass2": "The quote comes from search-engine extracts of the county's Sept 14, 1999 minutes PDF. The county server returned HTTP 500 for all old minutes, so the full text could not be fetched. The Dec 2000 agenda refers to the '$51,615,000 Installment Payment Revenue Bonds (Detention Center & Mental Health Facility Project), Series 1999'. That proves financing approval and bond issuance in 1999, before vera_year 2002. The earlier authorizing resolution, possibly 1998 or 1999, was not dated. Design services contract was discussed in July 1995 Facilities Committee; architect hiring does not count. The facility opened in 2003. The 2014 expansion is a separate project.",
+   "auto_flags": []
+  },
+  {
+   "fips": "37085",
+   "id": "961",
+   "state": "NC",
+   "county": "Harnett County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $31.3M (2008)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.moseleyarchitects.com/?p=2777"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The increase in Total other Financing Sources is due to the issuance of the 2007 Certificates of Participation for the Law Enforcement Center, Overhills Elementary School, Coats Elementary School Gymnasium projects. ... COPS 2007 May 2007 53% Jail Facility ... Law Enforcement Expansion Capital Project Fund - accounts for the expenditures and revenues for the construction of a new law enforcement center/detention facility.",
+   "verifier_sources": [
+    "https://www.harnett.org/finance/downloads/fye2013harnettcountyacfr.pdf",
+    "https://www.moseleyarchitects.com/?p=2777"
+   ],
+   "bound_event": "County issued 2007 Certificates of Participation (May 2007), 53% ($23,220,225) for the Jail Facility / new Law Enforcement Center-detention facility, so the financing had been approved by then.",
+   "bound_quote": "COPS 2007 May 2007 4%-5% December 2027 ... 53% Jail Facility 23,220,225 ... The increase in Total other Financing Sources is due to the issuance of the 2007 Certificates of Participation for the Law Enforcement Center, Overhills Elementary School, Coats Elementary School Gymnasium projects. ... Law Enforcement Expansion Capital Project Fund - accounts for the expenditures and revenues for the construction of a new law enforcement center/detention facility.",
+   "bound_urls": [
+    "https://www.harnett.org/finance/downloads/fye2013harnettcountyacfr.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded the FY2013 ACFR and confirmed the quote. The Note 10 debt table lists 'COPS 2007 / May 2007 / 53% Jail Facility / 42% Construction of School Facilities / 5% Solid Waste Transfer Station'. The statistical section ties the 2007 COP issuance to the Law Enforcement Center, and the Law Enforcement Expansion Capital Project Fund is described as funding 'a new law enforcement center/detention facility'. That is the same project as Vera's 'New Jail: $31.3M (2008)', the 300-bed Lillington Law Enforcement and Detention Center. Issuing COPs in May 2007 requires a board financing resolution and LGC approval first, so approval came by 2007. One search turned up no earlier (2006) commission vote, so 2007 is a valid upper bound but not an exact year.",
+   "notes": "Moseley Architects page describes a feasibility study that recommended a replacement 300-bed Law Enforcement and Detention Center in Lillington, but gives no approval date. No dated commission vote or financing approval found. County Laserfiche minutes (treefree.harnett.org) need cookies and could not be searched.",
+   "notes_pass2": "Harnett County FY2013 ACFR, Note 10 debt table: COPS 2007 were issued in May 2007, with $23,220,225 (53%) for the Jail Facility. The Law Enforcement Expansion capital project fund shows $23,220,225 in bond issuance and $21.7M in construction. COP financing in May 2007 needs prior board resolution and LGC approval, so the approval came by 2007 at the latest, before Vera's 2008. The exact commission resolution date was not found. Board approval may have been in late 2006 or early 2007, but that is not proven. ACFRs before FY2013 are not online at the fyeYYYY URL pattern (404).",
+   "auto_flags": []
+  }
+ ]
+}

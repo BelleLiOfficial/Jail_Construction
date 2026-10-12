@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "17111",
+  "id": "368",
+  "state": "IL",
+  "county": "McHenry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $14.8M (2006)"
+ },
+ {
+  "fips": "17113",
+  "id": "369",
+  "state": "IL",
+  "county": "McLean County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $48.7M (2018)"
+ },
+ {
+  "fips": "17115",
+  "id": "370",
+  "state": "IL",
+  "county": "Macon County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $4.8M (2006)"
+ },
+ {
+  "fips": "17141",
+  "id": "375",
+  "state": "IL",
+  "county": "Ogle County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $30.3M (2020)"
+ },
+ {
+  "fips": "17163",
+  "id": "380",
+  "state": "IL",
+  "county": "St. Clair County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Defeated Jail Expansion: $49.0M (2014) | Jail Expansion: $64.0M (2017)"
+ }
+]

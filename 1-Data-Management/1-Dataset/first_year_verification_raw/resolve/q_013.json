@@ -1,0 +1,68 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "06077",
+  "id": "126",
+  "state": "CA",
+  "county": "San Joaquin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $133.5M (2004) | Defeated New Jail: $236.5M (2013) | Defeated Jail Expansion: $121.5M (2015)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.aclunorcal.org/docs/bscc/san_joaquin_county.pdf"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "I found no dated source for a 2004-era $133.5M San Joaquin jail expansion or its approval. The county's 2015 SB 863 proposal gives the jail history: John J. Zunino facility opened in 1992, with 'Two additional 66-bed housing units were later constructed and opened in 2003 in the Jail Core.' That small project is unlikely to be Vera's $133.5M project. A PPIC report lists a later AB 900 conditional award for 1,280 beds, but no approval date surfaced. Used 3 searches. Board of Supervisors minutes or Stockton Record archives from 2002-2005 would be needed.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2004,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2 found no source for a 2004-era $133.5M San Joaquin jail expansion. Searches for 2004 approval, the $133M figure, and 2003-2005 COP/financing returned only later items: the ~2013 AB 900/SB 1022 award of $33.3M to replace the Honor Farm, the 2015 SB 863 application, and the 2023 County Detention and Program Facility. Pass 1 found that two 66-bed units opened in 2003 in the Jail Core, but that small project does not match $133.5M. San Joaquin BOS minutes from 2002-2005 do not appear to be online in an indexed form. Still needed: the Stockton Record archive or the county's 2003-2005 budget/CAFR debt notes. 4 searches used.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06077",
+  "county": "San Joaquin County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable",
+   "defeat_ordering"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "\"Opened in 1992, the John J. Zunino Detention Facility (Main Jail/Jail Core) began housing inmates in the Type II, double-tiered, podular-designed housing units. Two additional 66-bed housing units were later constructed and opened in 2003 in the Jail Core.\" ... \"The San Joaquin County Honor Farm (Honor Farm) opened in 1949, with portions being remodeled and additions made in 1986 and 1988.\"",
+  "evidence_urls": [
+   "https://www.aclunorcal.org/docs/bscc/san_joaquin_county.pdf",
+   "https://lao.ca.gov/2009/crim/AB900/ab900_051409.aspx"
+  ],
+  "defeat_order_note": "The Defeated entries (New Jail 2013, Jail Expansion 2015) both come after the 2004 passed entry. Any first approval of a project Vera lists as passed by 2004 must fall in or before 2004, so neither defeat can come first, and defeat_before_pass is unaffected (0 for this first project). The auto-flag is resolved.",
+  "rationale": "I downloaded and text-extracted the county's 2015 SB 863 proposal and confirmed the quoted history. That history lists every facility built or changed: Zunino opened 1992, two 66-bed units 2003, Honor Farm 1949/1986/1988 plus a 124-cell building in 1988. It shows no roughly $133.5M expansion built around 2004 or later before 2015. The LAO's May 2009 AB 900 report lists San Joaquin among the 11 counties with conditional Phase I jail awards (around 2008), with no separate amount. That is a separate, later project and could not be a 2004 approval. Two new searches (Record/BOS 2004 approval; the 1,280-bed AB 900 award) found no 2002-2005 approval, financing or referendum for a $133.5M expansion. The 2003 66-bed units do not match $133.5M. The county's own facility history suggests Vera's 2004 'passed' $133.5M expansion was either never built (an approved plan that was abandoned) or is mis-dated or mis-costed. I flag it as vera_entry_questionable but propose no change: the record stays unverified."
+ },
+ "judge_votes": {}
+}

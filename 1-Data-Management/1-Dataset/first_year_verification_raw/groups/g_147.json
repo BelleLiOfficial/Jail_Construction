@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "39147",
+  "id": "1057",
+  "state": "OH",
+  "county": "Seneca County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: Amount unknown (2007)"
+ },
+ {
+  "fips": "39151",
+  "id": "1058",
+  "state": "OH",
+  "county": "Stark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $26.5M (2006) | Jail Expansion: $57.6M (2021)"
+ },
+ {
+  "fips": "39165",
+  "id": "1059",
+  "state": "OH",
+  "county": "Warren County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $0.0M (2011) | New Jail: $65.4M (2021)"
+ },
+ {
+  "fips": "39173",
+  "id": "1062",
+  "state": "OH",
+  "county": "Wood County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: Amount unknown (2015) | Jail Expansion: $35.1M (2020)"
+ },
+ {
+  "fips": "40005",
+  "id": "1064",
+  "state": "OK",
+  "county": "Atoka County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $3.1M (2006)"
+ }
+]

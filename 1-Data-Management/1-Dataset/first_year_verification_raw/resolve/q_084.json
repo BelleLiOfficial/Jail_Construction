@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "42017",
+  "id": "1119",
+  "state": "PA",
+  "county": "Bucks County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $38.0M (2019)",
+  "research_status": "confirmed",
+  "approved_year": 2019,
+  "approval_event": "Commissioners unanimously approved eight construction contracts (~$31M) for the 306-bed Women's Correctional Facility expansion",
+  "approval_date": "2019-07 (week of July 22, 2019)",
+  "evidence_quote": "Earlier this week, the Bucks County Commissioners unanimously approved eight contracts (article dated July 26, 2019)",
+  "source_urls": [
+   "https://levittownnow.com/2019/07/26/31-million-womens-correctional-facility-approved/",
+   "https://newtownpanow.com/2017/08/16/bucks-county-planning-addition-upgrades-correction-facilities/",
+   "https://levittownnow.com/2013/05/13/county-looks-to-build-bigger-womans-prison/"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Earlier county actions excluded by the coding rule: a feasibility study approved around late 2012, and $812,861 for conceptual design by USA Architects approved Aug 16, 2017 (architect/design only; no cost estimate or project approval). No 2018 approval or bond for the project was found. The July 2019 contract approval is the earliest formal approval found, but a 2018 capital-budget approval cannot be ruled out.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2019,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "42017",
+  "county": "Bucks County",
+  "outcome": "concern",
+  "issue_types": [
+   "unsupported_confirmation",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Levittown Now (Jul 26, 2019): \"the Bucks County Commissioners unanimously approved eight contracts with Clipper Pipe and Service Inc.\" ... \"The contracts total just over $31 million\" ... \"The new 306-bed facility off Route 611 in Doylestown Township\". Newtown Now (Aug 16, 2017): \"The Bucks County Commissioners Wednesday unanimously approved spending $812,861\" (conceptual design for an addition to the Women's Correctional Center); \"Spencer said he did not have an estimated cost for the project.\" Correctional News (Sept 14, 2017), headlined 'Bucks County OKs Expansion of Women's Correctional Facility': \"Last August, county administrators decided to move forward with a plan to alleviate inmate overcrowding\".",
+  "evidence_urls": [
+   "https://levittownnow.com/2019/07/26/31-million-womens-correctional-facility-approved/",
+   "https://newtownpanow.com/2017/08/16/bucks-county-planning-addition-upgrades-correction-facilities/",
+   "https://correctionalnews.com/?p=42959"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The 2019 quote and date are verified, and the project matches: $31M nominal is about $38.0M in 2024 dollars, the same as Vera. My concerns: (1) The coded event is a construction-contract award. Under the rule, that is mainly an upper-bound event, proving approval by 2019, not necessarily the first approval. No financing action (bond or capital budget) was found to confirm 2019 rather than 2018. (2) The August 2017 commissioners' vote was a conceptual-design contract with no cost estimate, which the rule excludes. Correctional News nonetheless headlined it as the county 'OKs Expansion' and wrote that the county 'decided to move forward with a plan'. If reviewers count that decision, the year would be 2017. I keep 2019 because the 2017 action was design-only and the 'move forward' decision was by administrators, not a recorded board vote. Two searches found no 2018 bond or capital-budget approval. The coder's medium confidence is appropriate."
+ },
+ "judge_votes": {}
+}

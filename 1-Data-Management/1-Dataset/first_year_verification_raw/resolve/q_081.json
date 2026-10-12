@@ -1,0 +1,68 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "40015",
+  "id": "1067",
+  "state": "OK",
+  "county": "Caddo County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: Amount unknown (2009)",
+  "research_status": "confirmed",
+  "approved_year": 2009,
+  "approval_event": "Voter-approved 0.75-cent county sales tax for a new jail and courthouse renovation, effective Jan 1, 2010",
+  "approval_date": "2009 (tax effective 1/1/2010)",
+  "evidence_quote": "0.75 cent 1/1/2010 until paid New Jail, Courthouse Renovation",
+  "source_urls": [
+   "https://extension.okstate.edu/programs/county-government-training-program/site-files/docs/publications/county-sales-use-lodging-tax-summary-report-2018.pdf",
+   "https://correctionalnews.com/2010/11/30/oklahoma-courthouse-gets-green-light/"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "The OSU Extension county sales tax summary lists Caddo's jail tax as effective 1/1/2010, which means the election had to happen in 2009. I could not find the exact election date. The OSU PDF returned 403, so the quote is from the search-indexed snippet. Correctional News (Nov 30, 2010) says residents 'have passed a bond issue approving construction of a new $12 million county jail project' (180-bed, AIP Architects), with bids opening Dec 9, 2010. That fits a 2009 vote but does not give its date. Low confidence because the year is inferred from the effective date.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2009,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "40015",
+  "county": "Caddo County",
+  "outcome": "concern",
+  "issue_types": [
+   "unsupported_confirmation"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Correctional News (Nov 30, 2010): \"Residents of Caddo County have passed a bond issue approving construction of a new $12 million county jail project.\" ... \"The 180-bed addition, which will span more than 56,000 square feet,\" ... \"The owner of this project is the Caddo County Commissioners\" ... \"The project bid date begins December 9.\"",
+  "evidence_urls": [
+   "https://correctionalnews.com/2010/11/30/oklahoma-courthouse-gets-green-light/",
+   "https://extension.okstate.edu/programs/county-government-training-program/site-files/docs/publications/county-sales-use-lodging-tax-summary-report-2018.pdf"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I could not read the main evidence, the OSU county sales-tax summary ('0.75 cent 1/1/2010 ... New Jail, Courthouse Renovation'). It returns HTTP 403 to both WebFetch and a direct request, and the original agent also took it from a search snippet. The State Auditor's Caddo audit PDFs, which might give the election date, timed out or reset. The only source I could read, Correctional News (Nov 2010), confirms a voter-approved measure for a $12M, 180-bed jail but gives no vote date. So '2009' is inferred from an unread effective date of 1/1/2010. That inference is plausible, since a tax effective Jan 1, 2010 was most likely approved in 2009. But an earlier election (2008) cannot be ruled out, and no source I read shows a 2009 vote. Two searches found no Caddo election record. Vera's 'Amount unknown' entry is still identifiable as this $12M jail, so it is not a vera_entry_questionable case. first_year stays 2009 under either coding. If confirmations require verbatim-read evidence, downgrade the status to unverified; otherwise keep confirmed at low confidence."
+ },
+ "judge_votes": {}
+}

@@ -1,0 +1,77 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "26161",
+  "id": "694",
+  "state": "MI",
+  "county": "Washtenaw County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $31.7M (2009)",
+  "research_status": "corrected",
+  "approved_year": 2005,
+  "approval_event": "In August 2005 the Board of Commissioners approved selling up to $32.5M in bonds for a 96-bed jail expansion.",
+  "approval_date": "",
+  "evidence_quote": "The bond initiative was approved by county commissioners in August.",
+  "source_urls": [
+   "https://www.wemu.org/wemu-news/2005-09-08/petition-drive-goes-slowly",
+   "https://www.wemu.org/wemu-news/2005-07-07/new-jail-plan-moves-forward-voters-to-decide-emergency-communications-issue",
+   "https://www.wemu.org/wemu-news/2005-12-08/commissioners-certify-jail-petitions",
+   "https://www.wemu.org/wemu-news/2006-11-16/jail-expansion-plan-moves-forward"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Timeline from WEMU: on 2005-07-07 Ways & Means 'approved selling up to 32-point-five million dollars in bonds to pay for an additional 96 beds in the jail', with the full board vote set for August. The 2005-09-08 article confirms the August 2005 approval. In December 2005 commissioners certified more than 17,000 referendum petition signatures, so the bonds could not be sold without a public vote. The vote was apparently never held; the county did not lose it. In Nov 2006, Ways & Means voted 9-1 for a revised space plan and bond sale (96 beds), and the full board approved the space plan around 2006-11-15. I applied the 'earlier approved version' rule to get 2005. If a petition-blocked approval is treated as void, use 2006 instead. Either way, Vera's 2009 is not the approval year.",
+  "verdict": "accept",
+  "verifier_final_year": 2005,
+  "verifier_reason": "Confirmed on WEMU. The Ways & Means committee approved up to $32.5M in bonds for 96 additional jail beds in July 2005, and the full board approved the bond initiative in August 2005. That is a formal approval of financing. The Ann Arbor Chronicle (2010-05-25) confirms that in August 2005 commissioners authorized a scaled-back expansion with a $30M bond. They dropped that bond in early 2006 after more than 17,000 referendum petition signatures were certified. It was not defeated at the polls. In November 2006 the board approved a revised version of the same 96-bed expansion with a $21.6M bond, sold in early 2007. Under the rule that an earlier approved version of the same facility counts, the year is 2005. The February 2005 $314M millage for a new jail and courts complex was defeated by voters, so it does not count. Caveat: if a petition-blocked approval is treated as void, the year would be 2006. Either way, Vera's 2009 is not the approval year.",
+  "verifier_quote": "The bond initiative was approved by county commissioners in August. (WEMU, Sept 8, 2005); [Ways & means] approved selling up to 32-point-five million dollars in bonds to pay for an additional 96 beds in the jail (WEMU, July 7, 2005)",
+  "verifier_sources": [
+   "https://annarborchronicle.com/2010/05/25/more-funds-requested-for-county-jail-court/index.html",
+   "https://www.wemu.org/wemu-news/2005-07-07/new-jail-plan-moves-forward-voters-to-decide-emergency-communications-issue",
+   "https://www.wemu.org/wemu-news/2005-09-08/petition-drive-goes-slowly"
+  ],
+  "final_year": 2005,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "26161",
+  "county": "Washtenaw County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "WEMU 2005-07-07: \"The county board's ways and means committee has approved selling up to 32-point-five million dollars in bonds\" ... \"to pay for an additional 96 beds in the jail plus court improvements.\" ... \"The county board has scheduled a formal vote on the plan for August.\" WEMU 2005-09-08: \"The bond initiative was approved by county commissioners in August.\" WEMU 2005-12-08: \"County commissioners certified the signatures Wednesday night\" ... \"bonds cannot be sold without a public vote.\" WEMU 2006-11-16: \"Plans to expand the Washtenaw County jail moved ahead Wednesday night when county commissioners approved the space plan\" ... \"The plan would add 96 beds to the jail\". Ann Arbor Chronicle 2010-05-25: in August 2005 commissioners \"authorized issuing a $30 million bond for the project\"; early 2006 the bond plans were dropped; November 2006 \"approving a $21.6 million bond issuance for the expansion\"; February 2005 voters rejected \"a 20-year millage proposal to raise $314 million to build a new jail and courts facility.\"",
+  "evidence_urls": [
+   "https://www.wemu.org/wemu-news/2005-07-07/new-jail-plan-moves-forward-voters-to-decide-emergency-communications-issue",
+   "https://www.wemu.org/wemu-news/2005-09-08/petition-drive-goes-slowly",
+   "https://www.wemu.org/wemu-news/2005-12-08/commissioners-certify-jail-petitions",
+   "https://www.wemu.org/wemu-news/2006-11-16/jail-expansion-plan-moves-forward",
+   "https://annarborchronicle.com/2010/05/25/more-funds-requested-for-county-jail-court/index.html"
+  ],
+  "defeat_order_note": "The tooltip lists no Defeated entry, so defeat_before_pass = 0 as coded. In fact, voters defeated a $314M jail-and-courts millage in February 2005, before the August 2005 approval. Vera does not list it.",
+  "rationale": "I read all the cited sources and they confirm the facts. The full board approved the 96-bed jail-expansion bond in August 2005. That is a formal financing approval, and it is the same 96-bed expansion that the board re-approved in a smaller form in November 2006 ($21.6M bond, sold in 2007) and that opened around 2010. Under the 'earlier approved version' rule, 2005 is the right code, and one search found no approval in 2004 or earlier. I am flagging two caveats rather than proposing a change. (1) The 2005 approval never took effect. More than 17,000 referendum signatures were certified in December 2005, so the bonds could not be sold without a public vote, and the county dropped the bond in early 2006. Someone could treat this as close to a defeat, which would make the year 2006. Either way, Vera's 2009 is not the approval year. (2) Voters defeated a $314M new jail-and-courts millage in February 2005, before this approval. Vera's tooltip leaves that defeat out, so defeat_before_pass = 0 may understate a real prior defeat. It was a different and larger proposal, but it was for the same jail need."
+ },
+ "judge_votes": {}
+}

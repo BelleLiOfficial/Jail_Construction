@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "13217",
+  "id": "295",
+  "state": "GA",
+  "county": "Newton County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $46.9M (2003)"
+ },
+ {
+  "fips": "13223",
+  "id": "298",
+  "state": "GA",
+  "county": "Paulding County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $95.0M (2009) | New Jail: $93.3M (2020)"
+ },
+ {
+  "fips": "13247",
+  "id": "305",
+  "state": "GA",
+  "county": "Rockdale County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: $39.5M (2009)"
+ },
+ {
+  "fips": "13255",
+  "id": "307",
+  "state": "GA",
+  "county": "Spalding County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: Amount unknown (2007)"
+ },
+ {
+  "fips": "13285",
+  "id": "316",
+  "state": "GA",
+  "county": "Troup County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: Amount unknown (2013)"
+ }
+]

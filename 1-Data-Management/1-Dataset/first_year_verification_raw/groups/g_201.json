@@ -1,0 +1,38 @@
+[
+ {
+  "fips": "26147",
+  "id": "688",
+  "state": "MI",
+  "county": "St. Clair County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $77.8M (2006)"
+ },
+ {
+  "fips": "32031",
+  "id": "873",
+  "state": "NV",
+  "county": "Washoe County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $34.9M (2004) | Jail Expansion: $29.1M (2008)"
+ },
+ {
+  "fips": "33001",
+  "id": "877",
+  "state": "NH",
+  "county": "Belknap County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "Defeated New Jail: $53.9M (2013) | New Jail: $10.2M (2017)"
+ },
+ {
+  "fips": "33005",
+  "id": "878",
+  "state": "NH",
+  "county": "Cheshire County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: Amount unknown (2010)"
+ }
+]

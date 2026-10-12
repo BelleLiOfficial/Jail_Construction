@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "37191",
+  "id": "998",
+  "state": "NC",
+  "county": "Wayne County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $12.6M (2014)",
+  "pass1_notes": "No dated approval found for a ~$12.6M 2014 jail project. Sources show the Carey Winders Detention Center Annex was built in 2016 (state treasurer) or 2017 (county site), about $10M, and a later 220-bed jail was financed in 2023. The 2013-14 commission vote for the annex could not be found. Vera's $12.6M figure equals the Wilkes County NC jail's construction cost (Correctional News, Oct 2014), so the data may be mixed up.",
+  "pass1_urls": [
+   "https://www.nctreasurer.gov/news/press-releases/2023/02/09/local-government-commission-approves-financing-220-bed-wayne-county-jail",
+   "https://waynegov.com/371/Detention-Center"
+  ]
+ },
+ {
+  "fips": "37193",
+  "id": "999",
+  "state": "NC",
+  "county": "Wilkes County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "Defeated New Jail: $20.3M (2009) | Defeated New Jail: $21.6M (2010) | Defeated New Jail: $32.1M (2012) | New Jail: $16.7M (2014)",
+  "pass1_notes": "The new 264-bed, $12.6M jail was dedicated Oct 22, 2014 (Vannoy Construction, Hemphill-Randel architects). No dated commission approval or financing vote was found; the Journal-Patriot archive returned 429. The approval most likely came between 2012 and 2013, after the defeated 2009/2010/2012 proposals, but that is unconfirmed. Earlier tooltip projects were defeated, so they don't count.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2014/10/29/wilkes-county-dedicates-new-jail/"
+  ]
+ },
+ {
+  "fips": "38057",
+  "id": "1006",
+  "state": "ND",
+  "county": "Mercer County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $14.1M (2017)",
+  "pass1_notes": "courthouses.co says the Stanton courthouse got an $11M east-side addition (including a jail section) built 2016-2018, with Klein McCarthy as architect and Contegrity Group as contractor. No dated commission approval or financing vote was found. Searches mostly returned Mercer County OH/PA results.",
+  "pass1_urls": [
+   "https://courthouses.co/?p=1119"
+  ]
+ },
+ {
+  "fips": "38061",
+  "id": "1007",
+  "state": "ND",
+  "county": "Mountrail County",
+  "first_project": "New Jail",
+  "vera_year": 2016,
+  "tooltip": "New Jail: $26.1M (2016)",
+  "pass1_notes": "A Feb 10, 2015 AP article says the county 'plans to begin construction in the spring on a 40-bed jail', funded from savings, oil tax revenue and grants with no tax increase. Minot Daily News (May 2017) says Justice Center construction 'began on July 14, 2015'. Together these suggest approval was in 2014-2015, before Vera's 2016, but no dated formal commission vote or financing approval was found.",
+  "pass1_urls": [
+   "https://www.corrections1.com/corrections/articles/north-dakota-counties-gear-up-for-new-bigger-jails-8S1oLxvr0faQXeYy/",
+   "https://minotdailynews.com/news/local-news/2017/05/mountrail-courthouse-addition-adds-space-functionality"
+  ]
+ }
+]

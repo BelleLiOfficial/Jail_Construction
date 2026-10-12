@@ -1,0 +1,60 @@
+[
+ {
+  "fips": "26073",
+  "id": "669",
+  "state": "MI",
+  "county": "Isabella County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $46.3M (2021)",
+  "pass1_notes": "Found no dated formal approval of the project itself. In 2020 commissioners voted to buy 36 acres in Union Township, but site purchase alone does not count, and the purchase agreement was ended in March 2021. Funding was a USDA loan, with no bond or millage vote. The bond/USDA loan resolutions ($41.5M LTGO) were on finance committee agendas in Oct/Nov 2022. I did not see the final vote, and that is later than vera_year anyway. A 2019 ad hoc committee did planning work. Possible approval years are 2019-2022, but none is documented.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2020/09/01/michigan-county-officials-vote-to-purchase-land-for-new-jail/",
+   "https://cm-life.com/article/2021/03/isabella-county-ends-agreement-for-new-jail-property",
+   "https://www.isabellacounty.org/wp-content/uploads/2022/11/FA_AGENDA_11-8-2022.pdf"
+  ]
+ },
+ {
+  "fips": "26075",
+  "id": "670",
+  "state": "MI",
+  "county": "Jackson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $22.2M (2002) | New Jail (Pending): $42.9M (2022)",
+  "pass1_notes": "Fox47 says the 1952 Wesley Street jail got an addition in 2002 (likely the completion year), but I found no source dating the commission approval or financing. The pending 2022 new-jail project was defeated by voters in Nov 2022, and a 2023 millage was later put on the ballot. That is irrelevant to whether the first project should change.",
+  "pass1_urls": [
+   "https://fox47news.com/neighborhoods/jackson-hillsdale/with-sewer-leaks-broken-locks-and-plumbing-issues-jackson-county-sheriff-says-its-time-a-new-jail"
+  ]
+ },
+ {
+  "fips": "26077",
+  "id": "671",
+  "state": "MI",
+  "county": "Kalamazoo County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Defeated New Jail: $258.1M (2002) | Defeated Jail Expansion: $147.0M (2005) | Jail Expansion: $31.0M (2013)",
+  "pass1_notes": "Sources give the context but not a board approval date. After a 2008 feasibility study, voters twice rejected a new jail, and then 'the county dug into its savings to complete a $23 million renovation and addition project.' Designs were completed in 2010, a March 2011 article said construction plans were being prepared for a $20M expansion, and construction began in fall 2011. The board approval was probably 2010-2011 but is not documented. It was self-funded, so there was no referendum.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2014/04/16/kalamazoo-jail-anticipates-june-opening/",
+   "https://correctionalnews.com/2011/03/31/plans-in-works-expand-mich-jail/",
+   "https://www.miller-davis.com/miller-davis-project/kalamazoo-county-jail/"
+  ]
+ },
+ {
+  "fips": "26081",
+  "id": "672",
+  "state": "MI",
+  "county": "Kent County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $36.9M (2012)",
+  "pass1_notes": "Context only: TowerPinkster's design contract was awarded Feb 2009, construction started June 2010 ($27M budget), and completion was Dec 2012. A June 2009 Grand Rapids Press article (via Corrections1) describes planned renovations, to be finished around 2011, as already decided. On Aug 5, 2008, voters renewed the existing 0.7893-mill corrections millage for 2010-2029 'to expand, operate, and maintain' the facilities. That is a renewal of a general millage dating from 1990, not a project-specific approval. The actual board approval was likely 2008-2009 but I could not document it, because the Kent County BOC minutes PDF was 403-blocked.",
+  "pass1_urls": [
+   "https://correctionalnews.com/?p=33907",
+   "https://www.corrections1.com/archive/articles/mich-jail-renovation-means-50-75-fewer-beds-p0hAbfLJVzNVsX6F/",
+   "https://electionstats.kentcountymi.gov/ballot_questions/view/7645/"
+  ]
+ }
+]

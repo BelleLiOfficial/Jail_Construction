@@ -1,0 +1,70 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "47035",
+  "id": "1194",
+  "state": "TN",
+  "county": "Cumberland County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $59.8M (2004) | Defeated Jail Expansion: $18.4M (2010) | Jail Expansion: $20.0M (2014)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Cumberland_County_Courthouse_(Tennessee)"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "I found no dated approval source. Wikipedia says the old courthouse served until 2009, 'when a new justice center was built'. The jail is at 90 Justice Center Dr, Crossville. Cumberland was not listed in the 2006 OREA survey appendix. Search results about a 1999 groundbreaking and 2003 opening concern Cumberland County, NC, not TN.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2004,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2: The FY2020 Cumberland TN audit's debt notes list only refunding series (E-3-A 2008, VII-B-2 2008, VII-F-1 2009) issued through the Sevier County PBA. They don't name the original purpose, so none of them can be tied to the jail. Searches found no TN jail approval, bond resolution or referendum. Possible Vera mix-up with Cumberland County, NC: the Correctional News 2014 article 'Cumberland County Dedicates New Jail Expansion' is about Fayetteville, NC. It says the NC original jail 'was only completed 11 years ago' (about 2003), and Vera's TN entries include a 2014 jail expansion. The NC original jail (about 2003), NC 2014 expansion and Vera's 2004/2014 TN entries line up suspiciously, so the Vera rows may be NC data under TN FIPS. Worth checking before use. TN's justice center (old high school, courts moved in 2009) is a separate courts project.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "47035",
+  "county": "Cumberland County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable",
+   "defeat_ordering"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "2006 OREA report, Appendix A (survey of sheriffs, July 2005): \"One county sheriff returned a survey reporting no jail construction or planned construction, but failed to identify the county.\" Cumberland is the only one of Tennessee's 95 counties not named anywhere else in Appendix A. Correctional News (Feb 5, 2014), dateline \"FAYETTEVILLE, N.C.\": the original structure \"was only completed 11 years ago\"; \"roughly $15 million project\"; \"316-bed expansion\".",
+  "evidence_urls": [
+   "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf",
+   "https://correctionalnews.com/2014/02/05/cumberland-county-dedicates-new-jail-expansion/",
+   "https://www.wral.com/archive/7826980/",
+   "https://en.wikipedia.org/wiki/Cumberland_County_Courthouse_(Tennessee)"
+  ],
+  "defeat_order_note": "Defeated Jail Expansion 2010 is after the coded 2004 passed entry, so defeat_before_pass = 0 under current coding. If the 2004 'New Jail' entry is spurious, the first passed entry becomes the 2014 expansion, the 2010 defeat would precede it, and defeat_before_pass would flip to 1.",
+  "rationale": "The Vera TN 'New Jail: $59.8M (2004)' is doubtful. I checked the 2006 OREA appendix programmatically. Every Tennessee county except Cumberland appears in it as built or started, planning, nothing planned, or non-respondent. Cumberland is therefore almost certainly the unidentified sheriff who reported no jail construction completed in July 2002-July 2005 and none planned. That conflicts with a $59.8M new jail around 2004. This is a deduction, not explicit text. The pass-2 hypothesis that NC data was put under TN FIPS needs a correction: target.csv has separate NC rows (37051: 'New Jail: $66.8M (2002)', 'Jail Expansion: $19.9M (2014)'), so the TN rows are not literal duplicates. Still, the TN 2014 $20.0M versus NC 2014 $19.9M match and the NC 2010 jail-expansion reserve (WRAL, June 2010) look suspicious. In 2 WebSearches (Crossville Chronicle jail votes, Crossville jail history) I found no TN jail project for 2004. Keep unverified, but flag the Vera entry and the possible defeat_before_pass effect."
+ },
+ "judge_votes": {}
+}

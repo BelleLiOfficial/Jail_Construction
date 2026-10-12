@@ -1,0 +1,59 @@
+[
+ {
+  "fips": "13179",
+  "id": "284",
+  "state": "GA",
+  "county": "Liberty County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $10.9M (2006)",
+  "pass1_notes": "County pages say SPLOST 3 'allocated $2.66 million to fund another jail pod construction', and that SPLOST 1/2 built the original 120-bed jail. None of the pages give dates, and nothing ties a SPLOST to Vera's $10.9M 2006 expansion. Searches mostly returned Liberty County TX/FL. Coastal Courier archives or 2003-2006 BOC minutes would be needed.",
+  "pass1_urls": [
+   "https://libertycountyga.gov/231/SPLOST-3-Jail",
+   "https://libertycountyga.gov/273/SPLOST-1-Jail",
+   "https://libertycountyga.gov/210/SPLOST-4-Jail"
+  ]
+ },
+ {
+  "fips": "13185",
+  "id": "286",
+  "state": "GA",
+  "county": "Lowndes County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $37.9M (2005)",
+  "pass1_notes": "A WALB report (Oct 2010) says the two-pod, 512-bed expansion was an '$18 million facility ... paid for by SPLOST V and VI' and opened in late 2010. The SPLOST V referendum and commission approval dates were not found. Vera lists $37.9M in 2005, which may differ in scope or cost. Used 4 searches and found no dated approval. Valdosta Daily Times archives or BOC minutes would be needed.",
+  "pass1_urls": [
+   "https://www.walb.com/story/13345874/lowndes-county-jail-expands/",
+   "https://allstateconstruction.com/project/lowndes-county-jail-expansion/"
+  ]
+ },
+ {
+  "fips": "13223",
+  "id": "298",
+  "state": "GA",
+  "county": "Paulding County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $95.0M (2009) | New Jail: $93.3M (2020)",
+  "pass1_notes": "No evidence was found of a 2008-2009 jail expansion approval. The only approval found is for the 2020 New Jail project: voters approved a $77M bond in November 2016 (34,973 to 24,729), and the BOC later approved $72M in GO bonds. In 2016 the sheriff said the 1989 jail 'cannot be expanded because of its design', so the 2009 $95M expansion entry may be spurious or mis-dated. The 2016 approval is later than 2009, so first_project is not changed.",
+  "pass1_urls": [
+   "https://www.fultonneighbor.com/news/paulding-board-oks-72m-jail-financing-plan-new-administrators/article_b07dab9a-199e-5972-a7b6-03f90d350640.html",
+   "https://patch.com/georgia/dallas-hiram/work-starts-soon-new-paulding-jail-sheriffs-office"
+  ]
+ },
+ {
+  "fips": "13247",
+  "id": "305",
+  "state": "GA",
+  "county": "Rockdale County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: $39.5M (2009)",
+  "pass1_notes": "No dated source was found for a jail expansion around 2002. Covington News (Rockdale archives) describes a 384-bed expansion funded with more than $27M in SPLOST money after 'years of planning', but the article is undated and most likely refers to the 2009 project. A July SPLOST ballot (probably 2010) included jail funding, but no result was found. The covnews article URL returned 404.",
+  "pass1_urls": [
+   "https://www.covnews.com/rockdale-archives/inside-the-new-jail-expansion/",
+   "https://www.covnews.com/rockdale-archives/early-voting-to-start-june-7/"
+  ]
+ }
+]

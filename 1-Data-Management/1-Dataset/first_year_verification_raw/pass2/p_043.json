@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "29037",
+  "id": "789",
+  "state": "MO",
+  "county": "Cass County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003) | Jail Expansion: Amount unknown (2019)",
+  "pass1_notes": "Search snippets of the Cass County MO code (ecode360 returned 403 to direct fetch, so I could not get a verbatim quote) describe a countywide quarter-cent law enforcement sales tax for 'construction, furnishing and equipping of a criminal justice and detention center', ending March 31, 2025. The snippets reportedly cite voter approval at an August 2, 2005 election and also an earlier 1996 county sales-tax approval, with the text amended by Ord. 06-12 (6-1-2006). The two dates conflict with each other and with Vera's 2003, and I could not confirm which vote approved the jail. A follow-up should read the ordinance text directly.",
+  "pass1_urls": [
+   "https://ecode360.com/29287456"
+  ]
+ },
+ {
+  "fips": "29095",
+  "id": "800",
+  "state": "MO",
+  "county": "Jackson County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $363.6M (2020)",
+  "pass1_notes": "Timeline found: the Legislature approved a $1.3M owner's-representative contract with JCDC Partners, but the article is undated. That contract looks like the 2019/2020 period, and it is a consultant hire, which the coding rule excludes. On July 12, 2021, Resolution 20721 approved buying the site at 7000 E 40 Hwy, but a site purchase alone does not count. In May 2023 the legislature unanimously approved the financing, the design and the guaranteed maximum price (Bond Buyer, 5/15/2023: 'The council signed off earlier this month on the financing, the project design, and the maximum price tag'). No source dated a formal 2020 approval. 2023 is the earliest clear financing approval, but an earlier resolution approving the project may exist (2021 or before), so I did not correct the year.",
+  "pass1_urls": [
+   "https://www.grainvalleynews.com/news/jackson-county-approves-purchase-of-property-for-new-detention-center",
+   "https://www.thekansascityglobe.com/node/5096",
+   "https://www.bondbuyer.com/news/jackson-county-missouri-tees-up-deal-for-long-planned-prison-facility",
+   "https://www.kshb.com/news/local-news/jackson-county-enters-contract-for-replacement-of-jail"
+  ]
+ },
+ {
+  "fips": "29099",
+  "id": "802",
+  "state": "MO",
+  "county": "Jefferson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: Amount unknown (2008) | New Jail (Pending): Amount unknown (2021)",
+  "pass1_notes": "The sheriff's site says only that after the Sheriff's Office moved out in 2008 the jail was renovated to add 150 beds. No dated council vote or funding approval was found. HB97 (2003) authorized a law-enforcement sales tax for the county, but local adoption was not confirmed.",
+  "pass1_urls": [
+   "https://www.jcsd.org/sheriffs-office"
+  ]
+ },
+ {
+  "fips": "29101",
+  "id": "803",
+  "state": "MO",
+  "county": "Johnson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $0.0M (2022)",
+  "pass1_notes": "3 searches found nothing on a Johnson County, MO (Warrensburg/Centerview) jail expansion. The results were dominated by Johnson County, IN and Johnson County, KS. Vera lists $0.0M. No dated approval evidence found.",
+  "pass1_urls": []
+ }
+]

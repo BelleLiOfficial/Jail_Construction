@@ -1,0 +1,116 @@
+{
+ "why": "proposed change rejected by judges (see judge_votes; dissent may name another year)",
+ "record": {
+  "fips": "06007",
+  "id": "97",
+  "state": "CA",
+  "county": "Butte County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Defeated Jail Expansion: $60.5M (2007) | Jail Expansion: $40.5M (2019)",
+  "research_status": "corrected",
+  "approved_year": 2015,
+  "approval_event": "Board of Supervisors unanimously approved documents/application seeking up to $40M in SB 863 state jail construction financing to restructure and expand Butte County Jail; BSCC conditionally awarded $40M Nov 12, 2015",
+  "approval_date": "2015-08-11 (Tuesday before Aug 12, 2015 article)",
+  "evidence_quote": "Butte County supervisors approve seeking $40 million for jail expansion ... the board unanimously approved documents that should help secure state funding (NSPR, Aug 12, 2015)",
+  "source_urls": [
+   "https://www.mynspr.org/news/2015-08-12/butte-county-supervisors-approve-seeking-40-million-for-jail-expansion",
+   "https://www.mynspr.org/news/2015-11-13/state-approves-500m-for-new-jails-butte-county-awarded-40m",
+   "https://krcrtv.com/archive/overcrowded-outdated-jail-spurs-butte-co-to-find-funds-for-new-one"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "Vera's $40.5M (2019) matches the $40M SB 863 award (Nov 2015) for the same jail expansion; 2019 likely reflects construction contract/start (board later approved $33M Slater & Son construction contract). Board approved the funding application in Aug 2015. A 2013 SB 1022 attempt was reportedly unsuccessful; no evidence found of a board vote then, so it isn't counted. The 2007 project was defeated and doesn't count.",
+  "verdict": "accept",
+  "verifier_final_year": 2015,
+  "verifier_reason": "I read the NSPR article of Aug 12, 2015. It confirms the Board of Supervisors unanimously approved the documents for the up-to-$40M SB 863 state financing application to restructure and expand the jail. That is a formal approval of financing for the project. The NSPR article of Nov 13, 2015 confirms the conditional $40M award, which matches Vera's $40.5M (2019) entry, so this is the same project. An earlier formal action also falls in 2015: NSPR (June 24, 2015) reports the board unanimously approved a revised jail-expansion proposal (614 to 666 beds), so the year is unchanged. One unresolved risk: Chico News & Review search snippets say the sheriff tried unsuccessfully in 2013 to get SB 1022 funding. SB 1022 applications normally required a board resolution, but I found no source confirming a 2013 board vote or that Butte formally submitted an application. The ACLU NorCal BSCC PDF that might settle it was too large to read. The 2007 project was defeated and does not count.",
+  "verifier_quote": "Plans to restructure and expand the Butte County Jail took moved forward Tuesday with the County Board of Supervisors unanimously approving documents that should help secure state funding ... Tuesday's action should make the county eligible for as much as $40 million in state funds (NSPR, published August 12, 2015)",
+  "verifier_sources": [
+   "https://www.mynspr.org/news/2015-08-12/butte-county-supervisors-approve-seeking-40-million-for-jail-expansion",
+   "https://www.mynspr.org/news/2015-11-13/state-approves-500m-for-new-jails-butte-county-awarded-40m",
+   "https://www.mynspr.org/post/new-butte-county-jail-closer-reality"
+  ],
+  "final_year": 2015,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06007",
+  "county": "Butte County",
+  "outcome": "change",
+  "issue_types": [
+   "earlier_approval_exists",
+   "missed_evidence"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2014,
+  "proposed_bound": null,
+  "evidence_quote": "CEQAnet SCH 2014052090, document 2: Document Title \"Butte County Supplemental Jail Facility Project CEQA14-0001\"; Document Type \"NOD - Notice of Determination\"; Received \"3/7/2016\"; Lead Agency \"Butte County\"; Approved On \"7/29/2014\"; MND prepared: Yes; mitigation measures made a condition of the approval: Yes; description: \"The proposed project would result in the construction and operation of a Supplemental Jail Facility\" (two-story ~75,000 sf, 256 beds, net +58). Document 3 (CEQA 15-0004 Addendum): Approved On \"6/23/2015\"; \"The Revised Supplemental Jail Facility would consist of the construction and operation of a two-story 63,000 sf structure\". NSPR Aug 12, 2015: the Board voted Tuesday, \"unanimously approving documents that should help secure state funding that will cover most of the cost\" (up to $40M; +50 beds).",
+  "evidence_urls": [
+   "https://ceqanet.lci.ca.gov/2014052090/2",
+   "https://ceqanet.lci.ca.gov/2014052090/3",
+   "https://ceqanet.lci.ca.gov/2014052090",
+   "https://www.mynspr.org/news/2015-08-12/butte-county-supervisors-approve-seeking-40-million-for-jail-expansion",
+   "https://www.mynspr.org/news/2015-11-13/state-approves-500m-for-new-jails-butte-county-awarded-40m"
+  ],
+  "defeat_order_note": "The only Defeated entry ($60.5M, 2007) is well before both 2014 and 2015, so defeat_before_pass = 1 is unaffected.",
+  "rationale": "I confirmed the coded 2015 event: NSPR (Aug 12, 2015) reports the Board unanimously approving the SB 863 financing documents (up to $40M), and NSPR (Nov 13, 2015) reports the $40M conditional award that matches Vera's $40.5M (2019) entry. But there is an earlier formal approval of an earlier version of the same facility. CEQAnet shows Butte County as lead agency approving the 'Supplemental Jail Facility' (CEQA14-0001: 256-bed, two-story building beside the existing Oroville jail, net +58 beds) on 7/29/2014, a Tuesday Board meeting date, with an MND and mitigation as conditions of approval. The 6/23/2015 addendum approved the 'Revised Supplemental Jail Facility' (63,000 sf, net +52 beds). That is the re-scoped project the June 2015 NSPR revised-proposal vote and the Aug 2015 SB 863 application refer to (NSPR: +50 beds). Both NODs were filed together in March 2016, presumably for the state-financed project, which ties the 2014 approval to the same project chain. Under the rule, CEQA project approval counts, and an approved earlier version of the same facility counts, so the earliest approval is 2014. Caveat: the NOD's 'Approved On' field is the only dating source, and it was filed retroactively in 2016. I did not see 2014 minutes, but the date and lead-agency fields are explicit. Two searches found no 2013 SB 1022 board vote.",
+  "judge_votes": {
+   "source": {
+    "support": true,
+    "alternative_year": null,
+    "reason": "I read the sources the auditor cites, and they say what the auditor claims. The official CEQAnet Notice of Determination for CEQA14-0001 (SCH 2014052090) names Butte County as lead and approving agency. It gives \"Approved On 7/29/2014\" for building and operating the \"Supplemental Jail Facility\" (two stories, about 75,000 sf, 256 beds, net +58), with an MND prepared and mitigation made a condition of approval. A CEQA NOD records that the agency approved the project, and the coding rule counts CEQA project approval explicitly.\n\nThe 2014 project and the funded 2015 project are the same project ch",
+    "quote_read": "CEQAnet SCH 2014052090/2: Document Title \"Butte County Supplemental Jail Facility Project CEQA14-0001\"; Document Type \"NOD - Notice of Determination\"; Received 3/7/2016; Lead Agency Butte County; Approving Agency \"Butte County\", Approving Agency Role \"Lead Agency\", \"Approved On\": \"7/29/2014\"; \"The proposed project would result in the construction and operation of a Supplemental Jail Facility\"; \"Th"
+   },
+   "project": {
+    "support": false,
+    "alternative_year": null,
+    "reason": "The auditor's CEQAnet facts check out. I also found the underlying Board record: agenda item 5.02 of the July 29, 2014 meeting and the signed Resolution 14-094, passed 5-0 (buttecounty.granicus.com AgendaViewer clip_id=186, meta_id=31209 and 70871). Project identity is fine. The 2014 256-bed Supplemental Jail Facility is an earlier version of the same project: the 2015 revised 63,000 sf addendum is filed under the same SCH 2014052090, and that revised project became the SB 863 $40M (Vera $40.5M) expansion. Defeat ordering is unaffected, since the only defeat was in 2007.\n\nThe 2014 action still",
+    "quote_read": "Butte County BOS agenda transmittal 5.02, July 29, 2014 (Development Services memo): \"While often a CEQA document and a project are approved at the same time, for the jail project, adoption of the mitigated negative declaration is being requested prior to approval of the project as an advantage towards securing funding for the proposed Supplemental Jail Facility.\" Transmittal: \"Fiscal Impact: None"
+   },
+   "rule": {
+    "support": false,
+    "alternative_year": 2013,
+    "reason": "The auditor is right that 2015 is too late, and the 2014 event checks out. I confirmed the CEQAnet NOD (Approved On 7/29/2014, 256 beds, MND, mitigation made a condition of approval). The county's own SB 863 packet also has a County Counsel letter stating that the Board of Supervisors adopted the IS/MND for the Supplemental Jail Facility on July 29, 2014. The same letter says the June 23, 2015 addendum (Res. 15-090) only modified that project's location. That settles the caveat about the \"retroactive\" NOD.\n\nBut 2014 is not the earliest approval. I downloaded the 522-page Butte SB 863 proposal ",
+    "quote_read": "Butte County SB 863 proposal (https://www.aclunc.org/docs/bscc/butte_county.pdf), Sheriff/CAO staff report to the Board dated July 27, 2015, OCR of PDF p.12: \"Funding changes from SB 1022 -- In the fall of 2013 Butte County applied for state funding for a similar jail project under SB 1022, but was not successful. At that time the Board of Supervisors authorized $905,000 of in kind match and $3,54"
+   }
+  }
+ },
+ "judge_votes": {
+  "source": {
+   "support": true,
+   "alternative_year": null,
+   "reason": "I read the sources the auditor cites, and they say what the auditor claims. The official CEQAnet Notice of Determination for CEQA14-0001 (SCH 2014052090) names Butte County as lead and approving agency. It gives \"Approved On 7/29/2014\" for building and operating the \"Supplemental Jail Facility\" (two stories, about 75,000 sf, 256 beds, net +58), with an MND prepared and mitigation made a condition of approval. A CEQA NOD records that the agency approved the project, and the coding rule counts CEQA project approval explicitly.\n\nThe 2014 project and the funded 2015 project are the same project ch",
+   "quote_read": "CEQAnet SCH 2014052090/2: Document Title \"Butte County Supplemental Jail Facility Project CEQA14-0001\"; Document Type \"NOD - Notice of Determination\"; Received 3/7/2016; Lead Agency Butte County; Approving Agency \"Butte County\", Approving Agency Role \"Lead Agency\", \"Approved On\": \"7/29/2014\"; \"The proposed project would result in the construction and operation of a Supplemental Jail Facility\"; \"Th"
+  },
+  "project": {
+   "support": false,
+   "alternative_year": null,
+   "reason": "The auditor's CEQAnet facts check out. I also found the underlying Board record: agenda item 5.02 of the July 29, 2014 meeting and the signed Resolution 14-094, passed 5-0 (buttecounty.granicus.com AgendaViewer clip_id=186, meta_id=31209 and 70871). Project identity is fine. The 2014 256-bed Supplemental Jail Facility is an earlier version of the same project: the 2015 revised 63,000 sf addendum is filed under the same SCH 2014052090, and that revised project became the SB 863 $40M (Vera $40.5M) expansion. Defeat ordering is unaffected, since the only defeat was in 2007.\n\nThe 2014 action still",
+   "quote_read": "Butte County BOS agenda transmittal 5.02, July 29, 2014 (Development Services memo): \"While often a CEQA document and a project are approved at the same time, for the jail project, adoption of the mitigated negative declaration is being requested prior to approval of the project as an advantage towards securing funding for the proposed Supplemental Jail Facility.\" Transmittal: \"Fiscal Impact: None"
+  },
+  "rule": {
+   "support": false,
+   "alternative_year": 2013,
+   "reason": "The auditor is right that 2015 is too late, and the 2014 event checks out. I confirmed the CEQAnet NOD (Approved On 7/29/2014, 256 beds, MND, mitigation made a condition of approval). The county's own SB 863 packet also has a County Counsel letter stating that the Board of Supervisors adopted the IS/MND for the Supplemental Jail Facility on July 29, 2014. The same letter says the June 23, 2015 addendum (Res. 15-090) only modified that project's location. That settles the caveat about the \"retroactive\" NOD.\n\nBut 2014 is not the earliest approval. I downloaded the 522-page Butte SB 863 proposal ",
+   "quote_read": "Butte County SB 863 proposal (https://www.aclunc.org/docs/bscc/butte_county.pdf), Sheriff/CAO staff report to the Board dated July 27, 2015, OCR of PDF p.12: \"Funding changes from SB 1022 -- In the fall of 2013 Butte County applied for state funding for a similar jail project under SB 1022, but was not successful. At that time the Board of Supervisors authorized $905,000 of in kind match and $3,54"
+  }
+ }
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "13095",
+  "id": "252",
+  "state": "GA",
+  "county": "Dougherty County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002)",
+  "pass1_notes": "WALB says the jail was built in 1995 and is now a 1,230-bed facility. Earlier SPLOST packages funded jail work, but no source dates the formal approval of the expansion around 2002.",
+  "pass1_urls": [
+   "https://www.walb.com/2026/03/30/behind-bars-renovation-needs-doco-jail"
+  ]
+ },
+ {
+  "fips": "13097",
+  "id": "253",
+  "state": "GA",
+  "county": "Douglas County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: Amount unknown (2004) | New Jail: $159.0M (2014)",
+  "pass1_notes": "No source found on the 2004 jail expansion. Search results were dominated by Douglas County KS and NV. The second project (2014 New Jail) was funded by bonds repaid from a voter-approved SPLOST that took effect April 1, 2010. That approval came after 2004, so the first project should not change.",
+  "pass1_urls": [
+   "https://patch.com/georgia/douglasville/new-douglas-jail-construction-moving-along"
+  ]
+ },
+ {
+  "fips": "13113",
+  "id": "258",
+  "state": "GA",
+  "county": "Fayette County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $21.0M (2003)",
+  "pass1_notes": "A Fayette Citizen article dated Dec 6, 2000 ('Jail dispute holds impact fees hostage') discusses impact fees and debt payments for the planned new county jail. This shows the project was already committed by late 2000, likely approved in 2000 or earlier, but no source with an explicit approval date was found. Search results also mention 2002 BOC minutes on utility costs for 'the new jail and justice center'. The vandaliaradio results are about Fayette County IL and were ignored.",
+  "pass1_urls": [
+   "https://archive.thecitizen.com/archive/main/archive-001206/news/fp-01.html"
+  ]
+ },
+ {
+  "fips": "13117",
+  "id": "260",
+  "state": "GA",
+  "county": "Forsyth County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Defeated New Jail: $130.8M (2002) | Defeated New Jail: $107.9M (2004) | Defeated New Jail: $109.3M (2008) | Jail Expansion: Amount unknown (2009) | New Jail: $55.9M (2013)",
+  "pass1_notes": "I found no 2009 jail expansion approval. Jail bond referenda were defeated in 2000, 2001, 2004 and 2008. A letter to the editor (undated, around 2008) describes a 2-2 commission vote to put the new-jail design phase on hold. The first passed approval I found is the SPLOST VII sales-tax referendum, which passed with 52% in November 2011. Forsyth News called it 'The six-year tax extension, which will fund construction of a jail expansion and new courthouse'. That referendum funded the jail Vera lists as 'New Jail $55.9M (2013)', which opened in 2015. If Vera's 2009 entry is actually that same SPLOST VII jail expansion, the approval year would be 2011. That is unconfirmed, so I left this unverified.",
+  "pass1_urls": [
+   "https://www.forsythnews.com/local/relief-on-way-for-tight-jail/",
+   "https://www.forsythnews.com/local/crime-courts/lowdown-on-the-lockup/",
+   "https://correctionalnews.com/2013/07/17/forsyth-county-breaks-ground-on-courthouse-and-jail/"
+  ]
+ }
+]

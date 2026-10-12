@@ -1,0 +1,111 @@
+{
+ "why": "proposed change manual by judges (see judge_votes; dissent may name another year)",
+ "record": {
+  "fips": "40109",
+  "id": "1088",
+  "state": "OK",
+  "county": "Oklahoma County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "Defeated New Jail: $540.5M (2002) | New Jail: $321.6M (2022)",
+  "research_status": "confirmed",
+  "approved_year": 2022,
+  "approval_event": "Oklahoma County voters approved a $260 million jail bond for a new jail on June 28, 2022 (59.3% yes).",
+  "approval_date": "2022-06-28",
+  "evidence_quote": "Oklahoma County voters have approved a $260 million jail bond. ... The bond passed, collecting 59.3% of the vote. (News 9, June 29, 2022)",
+  "source_urls": [
+   "https://www.news9.com/story/62bbcc1bac9d32072a26554c/oklahoma-county-260-million-jail-bond-passes",
+   "https://www.bondbuyer.com/news/oklahoma-county-voters-pass-260-million-bond-measure-for-new-jail",
+   "https://nondoc.com/2022/06/28/oklahoma-county-voters-approve-bonds-for-new-jail-send-blumert-to-runoff/"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "The 2002 proposal was defeated, so it does not count. Commissioners accepted a new jail plan in December 2021, but the formal financing approval was the June 2022 bond vote. I found no earlier approved version of this facility.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2022,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "40109",
+  "county": "Oklahoma County",
+  "outcome": "change",
+  "issue_types": [
+   "earlier_approval_exists"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2021,
+  "proposed_bound": null,
+  "evidence_quote": "Free Press OKC (Marty Peercy, Dec 6, 2021): \"Calvey moved to accept the recommendations, Blumert seconded.\" \"The Board passed the motion unanimously.\" The recommendations included \"Build a new better facility that meets American Correctional Association (ACA) standards.\" and \"Hold a public vote to continue existing bonds to fund the construction.\" and \"The new facility will have no more than 950 housing units for a maximum population not to exceed 1,800.\" The article also says \"Monday's vote is aspirational, as it is not a concrete plan of action\" but that it \"does, however, begin the formal process of building a new Jail facility.\" News9 (Dec 7, 2021): \"The county commissioners voted on Monday to move forward with trying to build a new facility.\" Maughan: \"But it didn't bind any kind of a commitment or timeline.\" The 2022 bond itself is confirmed by News9: \"Oklahoma County voters have approved a $260 million jail bond.\" \"The bond passed, collecting 59.3% of the vote.\"",
+  "evidence_urls": [
+   "https://freepressokc.com/?p=16524",
+   "https://news9.com/story/61af963f012bce0bd95c8bfc/new-jail-plan-in-the-works-for-oklahoma-county",
+   "https://www.news9.com/story/62bbcc1bac9d32072a26554c/oklahoma-county-260-million-jail-bond-passes",
+   "https://nondoc.com/2021/12/06/oklahoma-county-commissioners-accept-new-jail-plan"
+  ],
+  "defeat_order_note": "The Defeated $540.5M entry (2002) comes before both the Dec 2021 board vote and the June 28, 2022 bond, so defeat_before_pass = 1 either way. I did not check the date of the 2002 defeat itself.",
+  "rationale": "The June 28, 2022 bond vote is confirmed (News9: $260M, 59.3%). However, on Dec 6, 2021 the Board of County Commissioners, the governing body, unanimously voted to accept recommendations to build a new jail of at most 1,800 beds, funded by a public vote to continue existing bonds. This is the same project: the 2022 bond is that funding vote, and Vera's $321.6M is about $300M nominal ($260M bond plus ARPA). The coder saw this vote but discounted it. Elsewhere in this dataset, similar votes 'to proceed/move forward' or to back a recommendation to build were coded as approvals (e.g., Miami-Dade FL 2020, Deschutes OR 2013, Hendricks IN 2019, Barnes ND 2020). For consistency, the earliest formal approval is therefore 2021, so I propose corrected 2021. This is a judgment call: Free Press called the vote 'aspirational' and Commissioner Maughan said it was non-binding. If the project requires a binding commitment, 2022 should stay. NonDoc's Dec 6, 2021 article (403 to WebFetch) reportedly gives a $297M cost estimate, but I could not read it.",
+  "judge_votes": {
+   "source": {
+    "support": false,
+    "alternative_year": 2022,
+    "reason": "The quotes are accurate. I read the Free Press OKC and News9 articles myself, and both date the commissioners' vote to accept the CJAC recommendations to Monday, Dec 6, 2021. The June 28, 2022 bond (59.3%) is also confirmed. But those same verified sources say the 2021 vote was not a formal project approval. Free Press calls it \"aspirational, as it is not a concrete plan of action\". Commissioner Maughan says it \"didn't bind any kind of a commitment or timeline\". News9 describes it as a vote to move forward \"with trying to build\". The recommendations the board accepted left both funding and app",
+    "quote_read": "Free Press OKC (Marty Peercy, Dec 6, 2021): \"Calvey moved to accept the recommendations, Blumert seconded.\" \"The Board passed the motion unanimously.\" Recommendations: \"Build a new better facility that meets American Correctional Association (ACA) standards.\" \"Hold a public vote to continue existing bonds to fund the construction.\" \"The new facility will have no more than 950 housing units for a m"
+   },
+   "rule": {
+    "support": false,
+    "alternative_year": 2022,
+    "reason": "I oppose the change. I read the sources the auditor cited, and the Dec 6, 2021 vote did happen. But it was a vote to accept an advisory council's (CJAC) recommendations, not approval of a jail project.\n\n1. The vote approved nothing concrete. Free Press calls it \"aspirational\" and \"not a concrete plan of action.\" Commissioner Maughan said it \"didn't bind any kind of a commitment or timeline.\" News9 says design and site were \"still up in the air,\" and the recommendations still called for appointing a site-selection committee. No site, design, cost or financing was approved. Adopting a study's re",
+    "quote_read": "Free Press OKC (Marty Peercy, Dec 6, 2021): \"voted Monday to accept recommendations for a new Jail facility on a new site.\" \"Calvey moved to accept the recommendations, Blumert seconded.\" \"The Board passed the motion unanimously.\" \"Monday's vote is aspirational, as it is not a concrete plan of action.\" \"It does, however, begin the formal process of building a new Jail facility.\" \"Developing a plan"
+   },
+   "project": {
+    "support": false,
+    "alternative_year": 2022,
+    "reason": "The quotes are accurate. Both articles are dated Dec 6\u20137, 2021, and project identity is not in question: the plan for an 1,800-bed jail on a new site, funded by continuing bonds, is the same project the June 28, 2022 bond financed and that Vera lists as New Jail $321.6M (2022). The defeat ordering is also fine, because the 2002 defeat comes first under either year.\n\nWhat fails is the claim that the Dec 2021 vote was a formal approval. The board voted to accept the advisory council's (CJAC's) recommendations, which amounts to endorsing a study's conclusions. The motion fixed no cost, site, desi",
+    "quote_read": "Free Press OKC (Marty Peercy, Dec 6, 2021): \"The Oklahoma County Board of County Commissioners (BoCC) voted Monday to accept recommendations for a new Jail facility\" ... \"The recommendations come from the Oklahoma County Criminal Justice Advisory Council (CJAC)\" ... \"Calvey moved to accept the recommendations, Blumert seconded.\" \"The Board passed the motion unanimously.\" ... \"Build a new better fa"
+   }
+  },
+  "judges_alternative_year": 2022
+ },
+ "judge_votes": {
+  "source": {
+   "support": false,
+   "alternative_year": 2022,
+   "reason": "The quotes are accurate. I read the Free Press OKC and News9 articles myself, and both date the commissioners' vote to accept the CJAC recommendations to Monday, Dec 6, 2021. The June 28, 2022 bond (59.3%) is also confirmed. But those same verified sources say the 2021 vote was not a formal project approval. Free Press calls it \"aspirational, as it is not a concrete plan of action\". Commissioner Maughan says it \"didn't bind any kind of a commitment or timeline\". News9 describes it as a vote to move forward \"with trying to build\". The recommendations the board accepted left both funding and app",
+   "quote_read": "Free Press OKC (Marty Peercy, Dec 6, 2021): \"Calvey moved to accept the recommendations, Blumert seconded.\" \"The Board passed the motion unanimously.\" Recommendations: \"Build a new better facility that meets American Correctional Association (ACA) standards.\" \"Hold a public vote to continue existing bonds to fund the construction.\" \"The new facility will have no more than 950 housing units for a m"
+  },
+  "rule": {
+   "support": false,
+   "alternative_year": 2022,
+   "reason": "I oppose the change. I read the sources the auditor cited, and the Dec 6, 2021 vote did happen. But it was a vote to accept an advisory council's (CJAC) recommendations, not approval of a jail project.\n\n1. The vote approved nothing concrete. Free Press calls it \"aspirational\" and \"not a concrete plan of action.\" Commissioner Maughan said it \"didn't bind any kind of a commitment or timeline.\" News9 says design and site were \"still up in the air,\" and the recommendations still called for appointing a site-selection committee. No site, design, cost or financing was approved. Adopting a study's re",
+   "quote_read": "Free Press OKC (Marty Peercy, Dec 6, 2021): \"voted Monday to accept recommendations for a new Jail facility on a new site.\" \"Calvey moved to accept the recommendations, Blumert seconded.\" \"The Board passed the motion unanimously.\" \"Monday's vote is aspirational, as it is not a concrete plan of action.\" \"It does, however, begin the formal process of building a new Jail facility.\" \"Developing a plan"
+  },
+  "project": {
+   "support": false,
+   "alternative_year": 2022,
+   "reason": "The quotes are accurate. Both articles are dated Dec 6\u20137, 2021, and project identity is not in question: the plan for an 1,800-bed jail on a new site, funded by continuing bonds, is the same project the June 28, 2022 bond financed and that Vera lists as New Jail $321.6M (2022). The defeat ordering is also fine, because the 2002 defeat comes first under either year.\n\nWhat fails is the claim that the Dec 2021 vote was a formal approval. The board voted to accept the advisory council's (CJAC's) recommendations, which amounts to endorsing a study's conclusions. The motion fixed no cost, site, desi",
+   "quote_read": "Free Press OKC (Marty Peercy, Dec 6, 2021): \"The Oklahoma County Board of County Commissioners (BoCC) voted Monday to accept recommendations for a new Jail facility\" ... \"The recommendations come from the Oklahoma County Criminal Justice Advisory Council (CJAC)\" ... \"Calvey moved to accept the recommendations, Blumert seconded.\" \"The Board passed the motion unanimously.\" ... \"Build a new better fa"
+  }
+ }
+}

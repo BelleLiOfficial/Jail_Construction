@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "21185",
+  "id": "581",
+  "state": "KY",
+  "county": "Oldham County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $28.7M (2018)"
+ },
+ {
+  "fips": "21195",
+  "id": "582",
+  "state": "KY",
+  "county": "Pike County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $10.3M (2005)"
+ },
+ {
+  "fips": "21199",
+  "id": "584",
+  "state": "KY",
+  "county": "Pulaski County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: Amount unknown (2013) | New Jail (Pending): Amount unknown (2018)"
+ },
+ {
+  "fips": "21205",
+  "id": "585",
+  "state": "KY",
+  "county": "Rowan County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $27.4M (2014)"
+ },
+ {
+  "fips": "21211",
+  "id": "588",
+  "state": "KY",
+  "county": "Shelby County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $17.9M (2008)"
+ }
+]

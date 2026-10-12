@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "20091",
+  "id": "529",
+  "state": "KS",
+  "county": "Johnson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $87.9M (2008)"
+ },
+ {
+  "fips": "20169",
+  "id": "542",
+  "state": "KS",
+  "county": "Saline County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $103.0M (2021)"
+ },
+ {
+  "fips": "20173",
+  "id": "543",
+  "state": "KS",
+  "county": "Sedgwick County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Defeated Jail Expansion: $69.9M (2008) | Jail Expansion: $8.3M (2019)"
+ },
+ {
+  "fips": "20191",
+  "id": "544",
+  "state": "KS",
+  "county": "Sumner County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $15.8M (2004)"
+ },
+ {
+  "fips": "21009",
+  "id": "547",
+  "state": "KY",
+  "county": "Barren County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $10.3M (2011)"
+ }
+]

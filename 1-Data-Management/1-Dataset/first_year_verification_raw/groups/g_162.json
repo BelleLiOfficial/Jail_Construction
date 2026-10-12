@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "48027",
+  "id": "1273",
+  "state": "TX",
+  "county": "Bell County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $55.6M (2009) | Jail Expansion: $121.1M (2022)"
+ },
+ {
+  "fips": "48029",
+  "id": "1275",
+  "state": "TX",
+  "county": "Bexar County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $40.0M (2018)"
+ },
+ {
+  "fips": "48041",
+  "id": "1278",
+  "state": "TX",
+  "county": "Brazos County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $79.1M (2010)"
+ },
+ {
+  "fips": "48061",
+  "id": "1284",
+  "state": "TX",
+  "county": "Cameron County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $33.1M (2002) | Jail Expansion: $40.7M (2003) | Jail Expansion: $42.0M (2006)"
+ },
+ {
+  "fips": "48085",
+  "id": "1293",
+  "state": "TX",
+  "county": "Collin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $30.2M (2003) | Jail Expansion: $69.3M (2007) | Jail Expansion: $155.2M (2021)"
+ }
+]

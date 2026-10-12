@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "47043",
+  "id": "1198",
+  "state": "TN",
+  "county": "Dickson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $27.9M (2011) | Jail Expansion: $30.7M (2019)",
+  "pass1_notes": "Correctional News (Oct 24, 2006) reported that a 'proposed $14.7 million renovation plan for the jail has been delayed while new committee members familiarize themselves with the proposal'. The plan was for a new facility next to the jail, raising capacity from 211 to 385. That shows planning back to 2006, but I found no dated commission approval. Wold architects later did the jail renovation and additions (267 beds), with no date given. The 2010 vote mentioned by Mayor Rial was for the Justice Center (courts), which is a different project. Dickson County minutes are online only from 2018.",
+  "pass1_urls": [
+   "https://correctionalnews.com/?p=2938",
+   "https://www.woldae.com/portfolio/dickson-county-justice-center",
+   "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf"
+  ]
+ },
+ {
+  "fips": "47059",
+  "id": "1206",
+  "state": "TN",
+  "county": "Greene County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: Amount unknown (2014)",
+  "pass1_notes": "The 2002 project is likely the Workhouse annex on West Summer Street (capacity 273, built circa 2002, per a third-party guide). The 2006 OREA report lists Greene among counties with no jail construction completed since July 2002, which suggests the work finished before mid-2002. I found no dated commission or bond approval, and approval was probably around 2000-2001. The Greeneville Sun article on the detention center and workhouse returned HTTP 429.",
+  "pass1_urls": [
+   "https://penmateapp.com/guides/facility/greene-county-detention-tn/articles/understanding-countys-two-sites-jail",
+   "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf"
+  ]
+ },
+ {
+  "fips": "47063",
+  "id": "1208",
+  "state": "TN",
+  "county": "Hamblen County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005) | Jail Expansion: Amount unknown (2009) | New Jail: $89.6M (2019)",
+  "pass1_notes": "Search snippets of the Moseley Architects 2017 report say the jail and justice center was built in 1979 with additions in 2005 and 2008. That matches the Vera project years, but the report gives no approval date. The PDF was too large to fetch. No 2003-2005 commission minutes or news coverage of the approval turned up. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.hamblencountytn.gov/wp-content/uploads/delightful-downloads/2020/03/Moseley-Architects-Report-%E2%80%93-June-2017.pdf"
+  ]
+ },
+ {
+  "fips": "47065",
+  "id": "1209",
+  "state": "TN",
+  "county": "Hamilton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $7.0M (2002) | Jail Expansion: Amount unknown (2007) | Jail Expansion: $25.6M (2017)",
+  "pass1_notes": "No source found for a $7.0M expansion around 2002 or its approval. A 2016 Times Free Press article (via PLN) mentions only the 1993 $8M expansion, the 1999 decertification and later 'minor expansions'. A 128-bed Silverdale expansion approved around early 2007 is probably the 2007 tooltip project, not the target. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.prisonlegalnews.org/in-the-news/2016/article-about-building-new-jail-chattanooga-tn-quotes-pln/"
+  ]
+ }
+]

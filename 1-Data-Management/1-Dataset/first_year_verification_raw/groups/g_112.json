@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "22005",
+  "id": "594",
+  "state": "LA",
+  "county": "Ascension Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $13.1M (2008)"
+ },
+ {
+  "fips": "22015",
+  "id": "596",
+  "state": "LA",
+  "county": "Bossier Parish",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: Amount unknown (2004) | New Jail: $35.3M (2005)"
+ },
+ {
+  "fips": "22035",
+  "id": "600",
+  "state": "LA",
+  "county": "East Carroll Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $13.5M (2009)"
+ },
+ {
+  "fips": "22057",
+  "id": "606",
+  "state": "LA",
+  "county": "Lafourche Parish",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $51.5M (2019)"
+ },
+ {
+  "fips": "22063",
+  "id": "608",
+  "state": "LA",
+  "county": "Livingston Parish",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $26.3M (2009)"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "fips": "48339",
+  "id": "1356",
+  "state": "TX",
+  "county": "Montgomery County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $24.9M (2004) | New Jail: $65.3M (2008) | Jail Expansion: Amount unknown (2010) | Defeated New Jail: $267.3M (2015) | Jail Expansion: $7.5M (2021)",
+  "pass1_notes": "Four searches found no dated source for the approval of the ~2004 $24.9M jail expansion; sources found cover only the 1987 jail and later (2013-2026) expansion debates. Prison Legal News says voters approved a bond for the Joe Corley Detention Center (the 2008 'New Jail'), but gives no election year. A mcarchives 'GO Public Improvement Bonds Series 2003 ($25M)' listing turned up, but it appears to be a different Montgomery County (school bonds) and was not used.",
+  "pass1_urls": [
+   "https://communityimpact.com/conroe-montgomery/government/montgomery-county-reviews-jail-expansion-options-as-overcrowding-aging-facility-concerns-mount/",
+   "https://www.prisonlegalnews.org/news/2016/aug/4/jail-crowding-texas-county-recently-sold-expansion-jail/"
+  ]
+ },
+ {
+  "fips": "48491",
+  "id": "1389",
+  "state": "TX",
+  "county": "Williamson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $102.3M (2003)",
+  "pass1_notes": "Sources confirm the jail (built 1990) was expanded in 2003/2004 to 1,104 beds, but no dated commissioners court approval or financing vote was found. Williamson County's 2000 bond election was for roads/parks only. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.wilcosun.com/node/7778",
+   "https://www.wilcotx.gov/1801/Justice-Complex-Strategic-Planning"
+  ]
+ },
+ {
+  "fips": "49001",
+  "id": "1394",
+  "state": "UT",
+  "county": "Beaver County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $11.7M (2006)",
+  "pass1_notes": "Only state-level evidence was found. Utah H.J.R. 101 (2005 First Special Session) supported jail expansion in Beaver, Millard and Sanpete counties under DOC contracts (Beaver add-on about $7.5M, 20-year bonds). A search summary also mentioned a Dec 2005 brief saying Sahara Construction won the design-build contract, but it could not be retrieved. Both point to a likely 2005 county approval, but no county commission vote or bond resolution was found, and the legislative PDF could not be fetched (certificate error). H.J.R. 14 (2001) concerned an earlier Beaver expansion contract.",
+  "pass1_urls": [
+   "https://le.utah.gov/~2005S1/bills/hbillenr/HJR101.pdf",
+   "https://le.utah.gov/~2001/bills/hbillint/HJR014.pdf"
+  ]
+ },
+ {
+  "fips": "49037",
+  "id": "1404",
+  "state": "UT",
+  "county": "San Juan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $13.9M (2011)",
+  "pass1_notes": "No dated county commission or voter approval found. Utah Legislature's 2011 S.J.R. 24 (enrolled) 'approves expansion of the San Juan jail facility from 70 to 110 beds', financed by a planned $4-5M CIB grant and $4-5M CIB loan. That is a state legislative approval of a contract-bed expansion, not a county governing-body approval, and it is consistent with 2011. An earlier 2009 S.J.R. 12 also supported San Juan jail expansion, but its passage and any county vote are unconfirmed. San Juan Record and CIB minutes were not accessible. le.utah.gov pages could not be fetched (certificate error), so the text comes from search snippets only.",
+  "pass1_urls": [
+   "https://le.utah.gov/~2011/bills/sbillenr/sjr024.pdf",
+   "https://le.utah.gov/~2009/bills/sbillint/SJR012.htm"
+  ]
+ }
+]

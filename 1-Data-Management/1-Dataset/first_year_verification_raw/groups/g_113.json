@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "22073",
+  "id": "610",
+  "state": "LA",
+  "county": "Ouachita Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $0.0M (2010)"
+ },
+ {
+  "fips": "22075",
+  "id": "611",
+  "state": "LA",
+  "county": "Plaquemines Parish",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $165.6M (2014)"
+ },
+ {
+  "fips": "22079",
+  "id": "612",
+  "state": "LA",
+  "county": "Rapides Parish",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $7.0M (2007)"
+ },
+ {
+  "fips": "22095",
+  "id": "613",
+  "state": "LA",
+  "county": "St. John the Baptist Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006)"
+ },
+ {
+  "fips": "23011",
+  "id": "620",
+  "state": "ME",
+  "county": "Kennebec County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $0.0M (2017)"
+ }
+]

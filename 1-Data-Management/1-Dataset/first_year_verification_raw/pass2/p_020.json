@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "16083",
+  "id": "348",
+  "state": "ID",
+  "county": "Twin Falls County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $2.5M (2019)",
+  "pass1_notes": "It is unclear which project Vera's $2.5M figure refers to. Voters defeated a $25M jail bond in Nov 2019, and defeats do not count. On Dec 16, 2019, commissioners only discussed buying 3-4 modular units at about $613,175 each (4 units \u2248 $2.45M, close to Vera's $2.5M), with no decision. On June 10, 2020, KMVT reported the county was 'working on getting three modular units' using existing funds, but it gave no dated approval. A roughly 6,000 sq ft addition was funded by $2M in CARES Act money approved by the state committee in late Aug 2020, and ground was broken in Sept 2020. I found no dated commissioner approval vote.",
+  "pass1_urls": [
+   "https://www.boisestatepublicradio.org/news/2019-12-16/twin-falls-county-discusses-options-for-dealing-with-jail-overcrowding",
+   "https://www.kmvt.com/content/news/Twin-Falls-County-Commissioners-and-Sheriffs-Office-work-on-new-plan-to-help-overcrowding-in-the-jail-571171141.html",
+   "https://www.boisestatepublicradio.org/news/2020-09-14/twin-falls-county-uses-cares-act-funds-to-pay-for-jail-expansion"
+  ]
+ },
+ {
+  "fips": "17007",
+  "id": "350",
+  "state": "IL",
+  "county": "Boone County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003)",
+  "pass1_notes": "I found no dated county board approval or referendum for the Boone County, IL jail expansion. Most search results were about Boone County, Indiana or Missouri. One unreliable aggregator says an expansion was completed in early 2003. Correctional News (2006) calls the jail 'relatively new.' I used 4 searches.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2006/03/03/illinois-jail-implements-video-arraignments-boosts-staff-numbers/"
+  ]
+ },
+ {
+  "fips": "17037",
+  "id": "355",
+  "state": "IL",
+  "county": "DeKalb County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $43.7M (2018) | Defeated Jail Expansion: $45.0M (2018)",
+  "pass1_notes": "No dated source found for the County Board vote that approved the ~$35M Sycamore jail expansion. The evidence puts approval well before 2018. Correctional News (June 2, 2015) said 'Funding for the project is not yet guaranteed' and that the Jail Solutions Committee was preparing recommendations, so there was no approval as of mid-2015. NPR (Jan 20, 2016) said the $35M plan, funded by landfill fees, was on track for a 2016 groundbreaking. Construction began in June 2016. Shaw Local (2018) said 'In June 2017, the county issued about $33 million in bonds at a 3.6 percent interest rate for the project.' The actual approval was most likely in late 2015, and in any case no later than 2017 (the bond issue). The 2018 year in Vera's data reflects completion. The 'Defeated' 2018 entry in the tooltip is unclear. DeKalb voters defeated jail sales-tax referenda in 2004 and 2006, but those are defeats",
+  "pass1_urls": [
+   "https://www.shawlocal.com/2018/09/05/dekalb-county-jail-inmates-talk-move-into-expanded-facility/a5tes1a",
+   "https://correctionalnews.com/2015/06/02/dekalb-county-anticipates-jail-expansion/",
+   "https://www.northernpublicradio.org/government/2016-01-20/dekalb-county-jail-expansion-on-track-for-spring-groundbreaking",
+   "https://www.waste360.com/operations/dekalb-county-ill-formalizing-landfill-fees"
+  ]
+ },
+ {
+  "fips": "17043",
+  "id": "356",
+  "state": "IL",
+  "county": "DuPage County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $95.9M (2002)",
+  "pass1_notes": "Four searches turned up no source on the DuPage County jail expansion (~$95.9M around 2002): no board approval, bond, or construction dates.",
+  "pass1_urls": []
+ }
+]

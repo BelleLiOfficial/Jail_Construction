@@ -1,0 +1,58 @@
+[
+ {
+  "fips": "26093",
+  "id": "675",
+  "state": "MI",
+  "county": "Livingston County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003) | Jail Expansion: $22.1M (2015)",
+  "pass1_notes": "I found no source on a 2003 expansion. Correctional News (2014) says 'Smaller expansions in 1996 and 2000 brought the jail to its current capacity,' which suggests the Vera 2003 entry may be mis-dated or a minor project, but neither is confirmed. The second project (2015, $22.1M) was approved in July 2014, when commissioners approved construction contracts and up to $15M in GO bonds. That is later than the target, so the first project should not change.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2014/07/30/crowded-michigan-jail-receive-third-expansion/"
+  ]
+ },
+ {
+  "fips": "26099",
+  "id": "677",
+  "state": "MI",
+  "county": "Macomb County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $276.3M (2020)",
+  "pass1_notes": "Pass-1 claim of 2023 was rejected or post-2022: C&G News (Aug 3, 2023) and the Board's press release (posted July 25, 2023) both confirm the formal board approval of the jail intake center/expansion funding at the July 20, 2023 meeting, by an 11-2 vote. I found no earlier formal approval. The 2019 millage plan never reached voters, and December 2022 Macomb Daily coverage describes commissioners objecting to the planned ARPA use and says board a | Only a post-2022 approval was found; Vera lists the project as passed by 2020, so the earliest approval was not located. C&G News article dated Aug 3, 2023 and Board press release (posted July 25, 2023) both date the approval to the July 20, 2023 meeting; CBS Detroit corroborates. The 2019 proposal for a $371M new jail funded by a 20-year millage never went to voters and was not approved. No earlier board approval was found in 2020-2022: the July 2023 ARPA Recovery Plan lists the intake center as 'proposing to use' SLFRF funds. Caveat: the approved project is a re-scoped intake center plus jail expansion (1,034 to 1,218 beds), which I assume is the same project as Vera's 'New Jail $276.3M (2020)'. Vera's 2020 likely reflects the proposal o",
+  "pass1_urls": [
+   "https://www.candgnews.com/news/board-of-commissioners-approves-funds-for-jail-project-3083",
+   "https://bocmacomb.org/pr-central-intake-assessment-approval/",
+   "https://www.cbsnews.com/detroit/news/macomb-county-approves-230-million-for-center-at-county-jail/"
+  ]
+ },
+ {
+  "fips": "26121",
+  "id": "681",
+  "state": "MI",
+  "county": "Muskegon County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $59.6M (2015)",
+  "pass1_notes": "No dated source for the formal board approval or the $39M bond for the new jail and Juvenile Transition Center was found. Vera's 2015 is the opening year: groundbreaking was Jan 14, 2014 and the jail opened Aug 2015. The HIA case study (2013) says the county approved millage ballot language in 2008 but removed it from the ballot in 2009, so that does not count. Its timeline had Phase 1 ending by July 31, 2012 with a recommendation to the County Board on site and financing, and construction set for Oct 2013. The approval was therefore likely 2012-2013, but no explicit dated evidence was found.",
+  "pass1_urls": [
+   "https://www.pew.org/-/media/assets/external-sites/health-impact-project/muskegoncountyjail_hiacasestudy.pdf",
+   "https://correctionalnews.com/2014/02/05/muskegon-county-holds-jail-groundbreaking-ceremony/"
+  ]
+ },
+ {
+  "fips": "26147",
+  "id": "688",
+  "state": "MI",
+  "county": "St. Clair County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $77.8M (2006)",
+  "pass1_notes": "Used all 4 searches and found no dated approval (board vote, bond or millage). The county's 2006 budget book says 'In 2005 the County opened its new Jail/Juvenile facility to house 400 adult inmates and 70 juvenile inmates'. So Vera's 2006 is after the opening, and the real approval was probably several years earlier (around 2001-2003), but no source shows it. Next step: Port Huron Times Herald archives or Board of Commissioners minutes from 2000-2003.",
+  "pass1_urls": [
+   "https://stclaircounty.org/Uploads/Administrator Controller/forms/2006BudgetBook.pdf",
+   "https://wgrt.com/page/978/?p=contact"
+  ]
+ }
+]

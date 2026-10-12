@@ -1,0 +1,79 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "39133",
+  "id": "1051",
+  "state": "OH",
+  "county": "Portage County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $25.5M (2020)",
+  "research_status": "corrected",
+  "approved_year": 2015,
+  "approval_event": "Commissioners approved a 0.25% five-year sales tax increase (effective Jan 2016) to fund the jail expansion (women's pods) and staffing. The expansion grew into a ~$21M jail expansion: groundbreaking reported April 2018, construction finished December (2020).",
+  "approval_date": "2015-09 (vote scheduled Thursday after 2015-09-22)",
+  "evidence_quote": "Commissioners plan to approve a sales tax increase projected to raise $5 million over five years ... would fund 'expansion at the jail' ... 'The official vote will take place Thursday morning.' (News5, photo path 2015/09/22); WKSU: commissioners approved a quarter-percent sales tax hike that will go into effect starting next year ... used to fund expansion of the women's wing in the county jail; News5 e-team: 'The county's $21 million dollar jail expansion is already underway, and it's paid for by a five-year sales tax increase.'",
+  "source_urls": [
+   "https://www.news5cleveland.com/news/local-news/oh-portage/portage-county-to-increase-sales-tax-to-combat-jail-overcrowding",
+   "https://www.wksu.org/news/story/44525",
+   "https://www.news5cleveland.com/news/e-team/rising-costs-of-opioid-epidemic-challenging-portage-countys-budgets",
+   "https://theportager.com/sheriff-wants-1-7-million-to-hire-jail-staff-but-commissioners-say-theyve-already-paid"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The 2015 sales tax approval funded the jail expansion that was later built as the ~$21M expansion, which News5 says is 'paid for by a five-year sales tax increase'. It is treated as an earlier approved version of the same project. Caveats: the WKSU page now redirects, so the approval wording comes from a search snippet. The News5 Sept 2015 article reports the scheduled vote, with all three commissioners planning to vote yes. The scope grew from about $5M to $21M+. The 2018 groundbreaking and 'Dec completion' dates come from The Portager (June 9, 2021) and search snippets. A $20M construction-cost approval vote (PREA Resource Center repost, undated, 403) happened later, around 2017-2018.",
+  "verdict": "accept",
+  "verifier_final_year": 2015,
+  "verifier_reason": "The 2015 sales tax approval holds up as the earliest formal financing approval. The News5 article I read says all three commissioners planned to pass a sales tax increase that would 'allow for expansion at the jail' (new pods for women), with the official vote set for Thursday and the tax starting in January. It is dated 2015 by its reference to the property-tax levy voters rejected 'last year', which Kent Stater coverage shows was Issue 18 in the 2014 election. A WKSU search snippet confirms the commissioners then approved the quarter-percent increase, effective the following year, for the women's wing expansion. The News5 e-team piece I read ties the $21M expansion to this tax ('paid for by a five-year sales tax increase'). The Portager (June 9, 2021) says the $21M expansion finished construction in December, consistent with Vera's 2020. So the later ~$20M construction-cost vote (~2017-18) is a re-scoped version of the same project, already financed in 2015. I found no earlier passed approval: the 2014 levy was defeated. Caveat: the exact vote date comes from a snippet and URL metadata, since the WKSU page redirects.",
+  "verifier_quote": "All three Portage County commissioners plan to vote in favor of a sales tax increase that would generate $5 million over five years and allow for expansion at the jail ... The official vote will take place Thursday morning. ... If passed, the county sales tax would jump from 7 percent to 7.25 percent beginning in January. (News5) | The county's $21 million dollar jail expansion is already underway, and it's paid for by a five-year sales tax increase. (News5 e-team) | which cost $21 million and has never been full since construction finished in December. (The Portager, June 9, 2021)",
+  "verifier_sources": [
+   "https://www.news5cleveland.com/news/local-news/oh-portage/portage-county-to-increase-sales-tax-to-combat-jail-overcrowding",
+   "https://www.news5cleveland.com/news/e-team/rising-costs-of-opioid-epidemic-challenging-portage-countys-budgets",
+   "https://theportager.com/sheriff-wants-1-7-million-to-hire-jail-staff-but-commissioners-say-theyve-already-paid",
+   "https://kentstater.com/35359/election-2014/jail-levy-fails-to-pass"
+  ],
+  "final_year": 2015,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "39133",
+  "county": "Portage County",
+  "outcome": "concern",
+  "issue_types": [
+   "wrong_project",
+   "not_formal_approval"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "News5 (photo path 2015/09/22): commissioners \"plan to vote in favor of a sales tax increase that would generate $5 million over five years\" ... \"allow for expansion at the jail in order to address overcrowding issues with female inmates\" ... \"In addition to providing more \"pods\" for women\" ... \"The official vote will take place Thursday morning.\" ... \"Last year, voters overwhelmingly rejected a property tax that would have paid for a $1.6 million jail expansion.\" | News5 e-team (undated): \"The county's $21 million dollar jail expansion is already underway, and it's paid for by a five-year sales tax increase.\" | Record-Courier via PREA Resource Center, Mar 06, 2018: \"Portage County Commissioners will likely vote Thursday on approving roughly $20 million in construction costs\" \"for a new jail pod and extensive renovations to the current facility.\" | Kent Stater, November 5, 2014: Issue 18 levy failed (would have funded 32 beds for female inmates)",
+  "evidence_urls": [
+   "https://www.news5cleveland.com/news/local-news/oh-portage/portage-county-to-increase-sales-tax-to-combat-jail-overcrowding",
+   "https://www.news5cleveland.com/news/e-team/rising-costs-of-opioid-epidemic-challenging-portage-countys-budgets",
+   "https://cdn.prearesourcecenter.org/node/5607",
+   "https://kentstater.com/35359/election-2014/jail-levy-fails-to-pass",
+   "https://theportager.com/sheriff-wants-1-7-million-to-hire-jail-staff-but-commissioners-say-theyve-already-paid"
+  ],
+  "defeat_order_note": "Vera's tooltip has no Defeated entry. Note that the November 2014 failed Issue 18 levy (32 female beds, about $1.2-1.6M) was a defeated earlier attempt at the women's-housing expansion that Vera does not list. defeat_before_pass is based on the tooltip, so it is not changed, but this is worth knowing.",
+  "rationale": "The auto-flag about 'groundbreak' is a false alarm: the coded event is the 2015 sales-tax approval, not the April 2018 groundbreaking. Still, coding 2015 is debatable. (1) The 2015 action was a general 0.25% county sales-tax increase for several purposes: jail expansion, plus jail staffing, road-patrol deputies and, according to snippets, a drug program. It was not a dedicated jail tax or an approval of a defined project. (2) In 2015 the expansion was a small women's-pod concept (the defeated 2014 levy was $1.2-1.6M), while the project actually built was a ~$20-21M new pod plus extensive renovations. The project-specific construction-cost approval was scheduled for March 2018 (Record-Courier, Mar 6, 2018). (3) I could not read the actual passage of the 2015 vote: the WKSU page redirects to the ideastream homepage, and News5 only reports the scheduled Thursday vote. The undated e-team article does tie the $21M expansion to 'a five-year sales tax increase', which supports the financing link and the 'earlier approved version' reading. Under the rule's re-scoping clause, 2015 is defensible, so I am not proposing a change. A stricter project-specific reading would give 2018 (exact vote not confirmed). Flagging this for a human judgment call."
+ },
+ "judge_votes": {}
+}

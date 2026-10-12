@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "42041",
+  "id": "1125",
+  "state": "PA",
+  "county": "Cumberland County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: $40.4M (2013)",
+  "pass1_notes": "No evidence found of a ~$40M Cumberland County PA prison expansion around 2013. Search results returned only Cumberland County NC: a 316-bed, ~$15M detention center expansion, construction begun Sept 2012 and dedicated Feb 2014. The Vera record may conflate the two counties; worth checking.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "42045",
+  "id": "1126",
+  "state": "PA",
+  "county": "Delaware County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $13.6M (2003)",
+  "pass1_notes": "George W. Hill Correctional Facility opened in 1998. A contractor page describes an undated 200-bed housing unit and medical department expansion. No dated approval by County Council or the Board of Prison Inspectors was found.",
+  "pass1_urls": [
+   "https://bedwell.net/hill.html",
+   "https://correctionalnews.com/2006/07/14/geo-renews-contract-pennsylvania-facility/"
+  ]
+ },
+ {
+  "fips": "42051",
+  "id": "1128",
+  "state": "PA",
+  "county": "Fayette County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $0.0M (2021)",
+  "pass1_notes": "Pass-1 claim of 2013 was rejected or post-2022: The Oct 2013 vote is real. CBS Pittsburgh (Oct 15, 2013) reports commissioners 'voted 2-1 Tuesday to replace the 124-year-old facility' with a $31M prison next to the Fayette County Fairgrounds. That project was later abandoned, not revised. A Herald-Standard article (Nov 17, 2016) calls the earlier Dunbar Township/fairgrounds prison 'later scuttled.' A new administration then restarted from scrat | Vera's 2021 matches the March 2021 groundbreaking and bid awards (~$39.3M). The commissioners formally voted in Oct 2013 to replace the 1892 jail with a new prison (planned then at the fairgrounds site, $31M). The project stalled and was later re-sited and re-scoped under new commissioners. A 2019 budget also funded it. Under the earlier-approved-version rule this gives 2013. Confidence is medium because the site changed and a later formal re-approval may have reset the project.",
+  "pass1_urls": [
+   "https://www.cbsnews.com/pittsburgh/news/fayette-co-commissioners-vote-in-favor-of-building-new-prison/",
+   "https://www.heraldstandard.com/news/2013/sep/25/prison-board-recommends-building-new-county-lockup/",
+   "https://correctionalnews.com/2021/06/16/fayette-county-prison-construction-moves-ahead-in-pa/"
+  ]
+ },
+ {
+  "fips": "42055",
+  "id": "1129",
+  "state": "PA",
+  "county": "Franklin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $36.3M (2007)",
+  "pass1_notes": "The new Franklin County Jail (Chambersburg) appears to have opened in about 2007 ('original jail in 2007'). The CJAB award document describes the project's planning but gives no dates. No dated commissioners' approval or bond vote found.",
+  "pass1_urls": [
+   "https://ccapweb.pacounties.org/getmedia/b9125f16-87c4-4a2e-818d-e3f60b943463/2013_FranklinCJABAward.pdf",
+   "https://localnews1.org/franklin-commissioners-to-consider-2-4-million-jail-security-upgrade"
+  ]
+ }
+]

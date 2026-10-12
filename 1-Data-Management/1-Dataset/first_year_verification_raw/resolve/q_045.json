@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "22073",
+  "id": "610",
+  "state": "LA",
+  "county": "Ouachita Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $0.0M (2010)",
+  "research_status": "confirmed",
+  "approved_year": 2010,
+  "approval_event": "Ouachita Parish Police Jury approved the $422,931 low bid from Hayco Enterprises to build a 100-bed men's dorm at Ouachita Correctional Center",
+  "approval_date": "late Jan/early Feb 2010 (Monday before 2010-02-02)",
+  "evidence_quote": "The Ouachita Parish Police Jury approved on Monday a low bid of $422,931 by Hayco Enterprises of Tallulah to build the new dorm.",
+  "source_urls": [
+   "https://correctionalnews.com/2010/02/02/ouachita-parish-adds-100-beds-jail-wxvt-15-greenville/",
+   "https://correctionalnews.com/2010/04/14/occ-dorm-construction-delayed/",
+   "https://correctionalnews.com/2010/09/10/fire-marshal-delays-occ-dorm-opening"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Article dated Feb 2, 2010. The earliest dated governing-body action found is the bid award, a construction contract approval. The dorm replaced a temporary tent, so the Police Jury may have approved the project in late 2009, but no source documents that. I found no earlier approval.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2010,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "22073",
+  "county": "Ouachita Parish",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable",
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Correctional News (Feb 2, 2010): \"The Ouachita Parish Police Jury approved on Monday a low bid of $422,931 by Hayco Enterprises of Tallulah\"; \"Construction could begin as early as next week on a new 100-bed men's dorm at the Ouachita Correctional Center.\" Correctional News (Apr 14, 2010): \"Crews are building a dorm at the Ouachita Parish Correctional Center to replace a temporary tent used for housing.\" Correctional News (Sept 5, 2010) on a separate 2010 project: the Sheriff's Office is \"using inmate labor to transform the former Ridgedale Academy facility\" into \"housing for its work-release program and departmental offices.\"",
+  "evidence_urls": [
+   "https://correctionalnews.com/2010/02/02/ouachita-parish-adds-100-beds-jail-wxvt-15-greenville/",
+   "https://correctionalnews.com/2010/04/14/occ-dorm-construction-delayed/",
+   "https://correctionalnews.com/2010/09/05/sheriff-snubs-bid-law/"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The quote and the Feb 2010 date are verified. On the auto-flag: Vera's '$0.0M' means the amount is unknown, since the $422,931 dorm would display as $0.4M. A second 2010 detention-housing project also exists, the Sheriff's conversion of Ridgedale Academy into work-release housing. Vera's entry therefore cannot be tied firmly to the 100-bed dorm, though the dorm is the most plausible 'Jail Expansion'. The coded event is a construction bid award, which the rule treats as bound-type evidence. An earlier Police Jury authorization to design the dorm or advertise bids (possibly late 2009) is likely but undocumented. My one search found nothing dated 2009. The earliest documented approval equals Vera's year, so confirmed 2010 is defensible but rests on weak identification."
+ },
+ "judge_votes": {}
+}

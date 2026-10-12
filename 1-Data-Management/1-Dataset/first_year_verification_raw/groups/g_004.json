@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "13139",
+  "id": "269",
+  "state": "GA",
+  "county": "Hall County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $81.7M (2007)"
+ },
+ {
+  "fips": "13151",
+  "id": "273",
+  "state": "GA",
+  "county": "Henry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: $25.0M (2007)"
+ },
+ {
+  "fips": "13153",
+  "id": "274",
+  "state": "GA",
+  "county": "Houston County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $83.7M (2002) | Jail Expansion: $10.1M (2020)"
+ },
+ {
+  "fips": "13179",
+  "id": "284",
+  "state": "GA",
+  "county": "Liberty County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $10.9M (2006)"
+ },
+ {
+  "fips": "13185",
+  "id": "286",
+  "state": "GA",
+  "county": "Lowndes County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $37.9M (2005)"
+ }
+]

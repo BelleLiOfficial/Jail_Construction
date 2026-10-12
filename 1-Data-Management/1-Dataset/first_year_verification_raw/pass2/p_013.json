@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "13045",
+  "id": "237",
+  "state": "GA",
+  "county": "Carroll County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006)",
+  "pass1_notes": "The Times-Georgian confirms the project exists: 'Capacity in the men's jail grew by another 48 inmates with a 2006 expansion of the men's maximum security area.' I found no source dating the commission's approval. The J.M. Wilkerson '514 bed jail expansion' page has no project date. 3 searches used.",
+  "pass1_urls": [
+   "https://www.times-georgian.com/news/local/commission-to-select-jail-architect/article_73196e0a-e0a0-5382-996a-b2b263690151.html"
+  ]
+ },
+ {
+  "fips": "13057",
+  "id": "241",
+  "state": "GA",
+  "county": "Cherokee County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $52.3M (2002) | Jail Expansion: $42.9M (2022)",
+  "pass1_notes": "Used all 3 searches. A 2022 ACA audit says the Adult Detention Center opened in 1989 and an expansion was built in 2002, so Vera's 2002 is probably the completion year. The approval was likely around 1999-2001 (SPLOST or bonds), but no dated source for it was found, and Cherokee Tribune archives from that period are not indexed. The 2022 tooltip project ($42.9M) was funded by a 2012 SPLOST jail item and completed in 2021. It came after the 2002 project, so first_project stays as is.",
+  "pass1_urls": [
+   "https://sheriff.cherokeecountyga.gov/jail/assets/docs/ACA2022.pdf",
+   "https://correctionalnews.com/2019/04/09/cherokee-county-begins-adult-detention-center-expansion/"
+  ]
+ },
+ {
+  "fips": "13063",
+  "id": "243",
+  "state": "GA",
+  "county": "Clayton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005)",
+  "pass1_notes": "Used all 3 searches. No source was found describing the Clayton County, GA 2005 jail expansion or its approval. Results were about Clay County FL/IN, Clayton County IA (a 2004 bond), or Sheriff Victor Hill's controversies. Clayton SPLOST audit documents exist on open.ga.gov, but they do not date a jail item.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "13073",
+  "id": "246",
+  "state": "GA",
+  "county": "Columbia County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $26.0M (2002)",
+  "pass1_notes": "Used all 3 searches. A McKnight Construction search snippet (the page now returns 404) describes a Columbia County Detention Center (Appling) project that expanded capacity from 80 to 240 inmates, with no dates. The Augusta Press (2023) says the Appling facility was built about two decades earlier. Several results were about Columbia County, OR (a jail 'built in 2000') and do not apply. No dated approval was found; Augusta Chronicle archives from around 2000 are not indexed.",
+  "pass1_urls": [
+   "https://www.mcknightconstructionco.com/projects?id=1243",
+   "https://theaugustapress.com/sheriff-whittle-columbia-county-jail-is-not-overcrowded/"
+  ]
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "31153",
+  "id": "860",
+  "state": "NE",
+  "county": "Sarpy County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "Defeated Jail Expansion: $27.0M (2002) | New Jail: $80.3M (2021)"
+ },
+ {
+  "fips": "31155",
+  "id": "861",
+  "state": "NE",
+  "county": "Saunders County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $18.9M (2009)"
+ },
+ {
+  "fips": "31157",
+  "id": "862",
+  "state": "IA",
+  "county": "Scotts Bluff County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $23.0M (2007) | Jail Expansion: $5.5M (2018)"
+ },
+ {
+  "fips": "32001",
+  "id": "875",
+  "state": "NV",
+  "county": "Churchill County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $22.1M (2017)"
+ },
+ {
+  "fips": "32003",
+  "id": "866",
+  "state": "NV",
+  "county": "Clark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $209.2M (2002) | New Jail: $285.1M (2009)"
+ }
+]

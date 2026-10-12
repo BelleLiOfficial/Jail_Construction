@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "30029",
+  "id": "832",
+  "state": "MT",
+  "county": "Flathead County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Defeated New Jail: Amount unknown (2015) | Jail Expansion: $1.7M (2017) | New Jail (Pending): $88.5M (2020)"
+ },
+ {
+  "fips": "30031",
+  "id": "833",
+  "state": "MT",
+  "county": "Gallatin County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $44.6M (2011)"
+ },
+ {
+  "fips": "30049",
+  "id": "835",
+  "state": "MT",
+  "county": "Lewis and Clark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Defeated New Jail: $52.8M (2014) | Jail Expansion: $10.6M (2017)"
+ },
+ {
+  "fips": "30085",
+  "id": "837",
+  "state": "MT",
+  "county": "Roosevelt County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $15.9M (2014)"
+ },
+ {
+  "fips": "30105",
+  "id": "839",
+  "state": "MT",
+  "county": "Valley County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $4.9M (2011)"
+ }
+]

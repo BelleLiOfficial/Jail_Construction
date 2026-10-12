@@ -1,0 +1,256 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "42029",
+   "id": "1122",
+   "state": "PA",
+   "county": "Chester County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $91.8M (2006)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2006/10/24/addition-chesco-ease-overcrowded-conditions/",
+    "https://www.tutorperini.com/projects/justice/chester-county-prison-and-juvenile-detention-center/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Prison Expansion and Renovation \u2013 Due to the increased court activity construction of a 130,000 square foot addition to the prison adding 256 new cells, 512 beds, to the facility was started in October 2004. Renovation of the existing prison will begin when the new construction is completed. ... The estimated cost for this project is $43.9 million. The prison expansion and renovation will be completed during 2007.",
+   "verifier_sources": [
+    "https://www.chesco.org/DocumentCenter/View/5244",
+    "https://correctionalnews.com/2006/10/24/addition-chesco-ease-overcrowded-conditions/",
+    "https://www.tutorperini.com/projects/justice/chester-county-prison-and-juvenile-detention-center/"
+   ],
+   "bound_event": "Construction of the 512-bed prison addition started in October 2004, according to the county Controller's Annual Report Summary (CAFR summary) for FY2006. The project must have been approved before construction started.",
+   "bound_quote": "Prison Expansion and Renovation \u2013 Due to the increased court activity construction of a 130,000 square foot addition to the prison adding 256 new cells, 512 beds, to the facility was started in October 2004. Renovation of the existing prison will begin when the new construction is completed. ... The estimated cost for this project is $43.9 million. The prison expansion and renovation will be completed during 2007.",
+   "bound_urls": [
+    "https://www.chesco.org/DocumentCenter/View/5244"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the cited chesco.org PDF (Annual Report Summary for FY ended Dec 31, 2006) with pdftotext, and it contains the quote word for word: construction of the 512-bed, 256-cell prison addition started in October 2004. A construction start is a valid upper bound, so the project was approved by 2004 at the latest. It is the same project as Vera's 'Jail Expansion (2006)', the 512-bed Chester County Prison addition. Correctional News (2006) and Tutor Perini (completed 2006) describe the same 512-bed expansion. Vera's $91.8M does not match the $38M, $43.9M and $59M figures, which probably reflects scope differences such as the juvenile detention center or the renovation phase, not a different project. Two searches turned up no earlier dated approval, such as a commissioners' vote or a bond ordinance, so 2004 stays the upper bound and the exact approval year is unknown.",
+   "notes": "512-bed Chester County Prison addition ($38M per Correctional News Oct 2006; Tutor Perini lists a $59M contract for the prison expansion plus the juvenile detention center, completed 2006). No dated commissioners' approval or bond vote found. Approval was probably before 2006, but that is unconfirmed.",
+   "notes_pass2": "The County of Chester Annual Report Summary for the fiscal year ended 2006 (PDF, last modified Sept 2007) dates the construction start of the 512-bed addition to October 2004, so approval came in 2004 or earlier, before Vera's 2006. Vera's 2006 likely reflects completion; Tutor Perini lists 2006 completion with a $59M contract that also covers the juvenile detention center. Cost figures are inconsistent across sources ($38M, $43.9M, $59M). No exact commissioners' vote or bond-ordinance date was found; 2002-2004 commissioners' minutes or the 2003-2004 CAFR debt notes may give it.",
+   "auto_flags": []
+  },
+  {
+   "fips": "42051",
+   "id": "1128",
+   "state": "PA",
+   "county": "Fayette County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $0.0M (2021)",
+   "vera_year": 2021,
+   "final_year": 2021,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2020,
+   "approved_year": 2013,
+   "approval_event": "Fayette County commissioners voted 2-1 to replace the 124-year-old county prison with a new ~$31M facility (Oct 2013)",
+   "approval_date": "",
+   "evidence_quote": "Fayette Co. Commissioners Vote In Favor Of Building New Prison ... voted 2-1 Tuesday to replace the 124-year-old facility (CBS Pittsburgh, Oct 15, 2013)",
+   "source_urls": [
+    "https://www.cbsnews.com/pittsburgh/news/fayette-co-commissioners-vote-in-favor-of-building-new-prison/",
+    "https://www.heraldstandard.com/news/2013/sep/25/prison-board-recommends-building-new-county-lockup/",
+    "https://correctionalnews.com/2021/06/16/fayette-county-prison-construction-moves-ahead-in-pa/"
+   ],
+   "confidence": "medium",
+   "verdict": "reject",
+   "verifier_final_year": null,
+   "verifier_reason": "The Oct 2013 vote is real. CBS Pittsburgh (Oct 15, 2013) reports commissioners 'voted 2-1 Tuesday to replace the 124-year-old facility' with a $31M prison next to the Fayette County Fairgrounds. That project was later abandoned, not revised. A Herald-Standard article (Nov 17, 2016) calls the earlier Dunbar Township/fairgrounds prison 'later scuttled.' A new administration then restarted from scratch: it hired CGL for a new prison population study in Nov 2016. The contractor history says commissioners 'first began planning for a new jail in 2016' and secured the former Army Reserve Center site in 2018. Vera's 2021 project ($39.3M, McClellandtown Road site) is therefore a new project, not a re-scoped version of the 2013 one, so the 2013 approval does not count under the rule. I found no formal approval of the current project before 2021 that I could quote. The 2018 site acquisition is excluded by the rule, and the May 2020 construction-manager selection is not a clear project approval. A 2018-2020 board resolution or financing approval may exist but is unconfirmed, so the year stays at Vera's 2021 for now.",
+   "verifier_quote": "June 9, 2020 ... Uniontown, PA \u2013 Fayette County commissioners voted last month to finalize a construction management services contract with SiteLogIQ of Oakmont for the ongoing prison project. ... Commissioner Scott Dunn said SiteLogIQ's role will evolve throughout the life of the project, with Palmquist's team serving different purposes for each of the design, documentation, bidding and on-site management phases.",
+   "verifier_sources": [
+    "https://www.fayettecountypa.org/DocumentCenter/View/3794/Construction-Manager-Moving-Prison-Project-Forward",
+    "https://fayettecountypa.org/DocumentCenter/View/4038/Fayette-County-Prison-Project-Fact-Sheet-",
+    "https://umwa.org/?p=9774"
+   ],
+   "bound_event": "May 2020: commissioners voted to finalize the construction management services contract (SiteLogIQ) for the ongoing new-prison project at the McClellandtown Road site. Schematic design was completed by Dec 2020.",
+   "bound_quote": "June 9, 2020 ... Uniontown, PA \u2013 Fayette County commissioners voted last month to finalize a construction management services contract with SiteLogIQ of Oakmont for the ongoing prison project.",
+   "bound_urls": [
+    "https://www.fayettecountypa.org/DocumentCenter/View/3794/Construction-Manager-Moving-Prison-Project-Forward",
+    "https://www.fayettecountypa.org/DocumentCenter/View/3795/Fayette-County-Prison-Project-Moving-Forward"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Verified the county release (PDF dated June 9, 2020): commissioners voted in May 2020 to finalize the construction-management services contract with SiteLogIQ for the 'ongoing prison project'. L.R. Kimball was already the architect and the layout was in schematic design. The county Fact Sheet confirms this is the same 330-bed facility on the former Army Reserve Training Center site, with SiteLogIQ as construction manager and construction bids in March 2021, matching Vera's 2021 entry. A search snippet of a UMWA release dated Dec 23, 2019 also says the commissioners included funding for the new prison in the 2020 budget, which corroborates that the project was funded and committed by 2020. I could not read that page (403). A CM contract is weaker than a construction award, but a formal commissioners' vote on a contract for the construction phases of an already-sited project, together with the 2020 budget funding, supports 2020 as an upper bound. The exact approval may fall in 2018-2019, when the site was acquired and an A&E RFQ was issued, but I found no dated formal vote. The 2013 fairgrounds vote was for an abandoned project.",
+   "notes": "Vera's 2021 matches the March 2021 groundbreaking and bid awards (~$39.3M). The commissioners formally voted in Oct 2013 to replace the 1892 jail with a new prison (planned then at the fairgrounds site, $31M). The project stalled and was later re-sited and re-scoped under new commissioners. A 2019 budget also funded it. Under the earlier-approved-version rule this gives 2013. Confidence is medium because the site changed and a later formal re-approval may have reset the project.",
+   "notes_pass2": "Current project: 330-bed jail on the former Army Reserve Center site, McClellandtown Rd. The formal financing approval, a USDA Community Facilities Direct Loan of up to $51M, was closed or finalized in early 2021. Feb 18, 2021 release: 'Fayette County Commissioners recently finalized the funding process ... The county was approved for a Community Facilities Direct Loan from the United States Department of Agriculture (USDA), in the amount of up to $51 million.' The May 2020 vote on the construction-management contract proves the project was committed by 2020. However, a CM contract is a weaker signal than a construction contract, so medium confidence. If the CM vote is not accepted as an upper bound, use approved_year 2021 (USDA financing), status confirmed. The Oct 2013 2-1 vote for a $31M fairgrounds prison (CBS Pittsburgh) was later scuttled. Pass 1 rejected it as a different, abandoned project. Site interest dates to Nov 2016 (Herald-Standard) but no dated commissioner vote approving the new project in 2017-2019 was found.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year.",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "42055",
+   "id": "1129",
+   "state": "PA",
+   "county": "Franklin County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $36.3M (2007)",
+   "vera_year": 2007,
+   "final_year": 2007,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2006,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://ccapweb.pacounties.org/getmedia/b9125f16-87c4-4a2e-818d-e3f60b943463/2013_FranklinCJABAward.pdf",
+    "https://localnews1.org/franklin-commissioners-to-consider-2-4-million-jail-security-upgrade"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "In 2004, CGL was hired as the County's program manager to oversee the design and construction efforts for the new $35 million (planned) Franklin County Jail. ... Size 130,000 SF 468 Beds Cost $30,000,000 Completion Date January 2007",
+   "verifier_sources": [
+    "https://cglcompanies.com/wp-content/uploads/2024/02/franklin_case_study.pdf",
+    "https://localnews1.org/franklin-commissioners-to-consider-2-4-million-jail-security-upgrade"
+   ],
+   "bound_event": "The new 468/470-bed, 130,000 sf Franklin County Jail (Chambersburg) was completed January 2007, so it was under construction (and therefore approved) by 2006. CGL had been hired in 2004 as program manager to oversee design and construction of the planned $35M jail.",
+   "bound_quote": "In 2004, CGL was hired as the County's program manager to oversee the design and construction efforts for the new $35 million (planned) Franklin County Jail. ... Cost $30,000,000 Completion Date January 2007",
+   "bound_urls": [
+    "https://cglcompanies.com/wp-content/uploads/2024/02/franklin_case_study.pdf",
+    "https://localnews1.org/franklin-commissioners-to-consider-2-4-million-jail-security-upgrade"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the CGL case study PDF. It says CGL was hired in 2004 as program manager for the new $35M (planned) jail and gives the 130,000 SF, 468/470-bed facility a $30M cost and a January 2007 completion date. That is the same project as Vera's 2007 'Jail Expansion' ($36.3M). LocalNews1 confirms the 'original jail in 2007'. A facility completed in January 2007 was necessarily under construction during 2006, so a construction start/approval by 2006 is a sound upper bound. The case study itself is undated, which is a weakness, and a 2004-2005 approval is likely but unproven: two searches found no dated commissioners' vote or bond issue. Hiring CGL in 2004 is a consultant hire, not a formal approval, so it is correctly not used.",
+   "notes": "The new Franklin County Jail (Chambersburg) appears to have opened in about 2007 ('original jail in 2007'). The CJAB award document describes the project's planning but gives no dates. No dated commissioners' approval or bond vote found.",
+   "notes_pass2": "The bound rests on a contractor case study, not a primary county record. A 130,000 sf facility completed in January 2007 must have been under construction in 2006, which gives the upper bound of 2006. The 2004 hiring of a program manager for the 'new $35 million (planned) Franklin County Jail' suggests the commissioners had decided to build by 2004. Hiring a manager does not count as formal approval under the rules, so 2004 is noted but not used. Searches for 2004/2005 GO bond series, a commissioners' vote, or a groundbreaking turned up only other Franklin Counties (OH, AR, GA, TN, MO, WA). The county website has no online ACFRs. EMMA or Public Opinion (Chambersburg) archives from 2003-2005 would likely give the exact year.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  },
+  {
+   "fips": "42085",
+   "id": "1135",
+   "state": "PA",
+   "county": "Mercer County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $34.2M (2006)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Beader, who took office in 2004 after work on the new jail started ... The jail was completed in January 2006.",
+   "verifier_sources": [
+    "https://www.sharonherald.com/news/local_news/mercer-county-jail-was-built-too-small-commissioner-beader-complains/article_eeab5f94-2c61-5b7e-a3a6-247ff71ef984.html"
+   ],
+   "bound_event": "Construction of the new $22M, 282-bed jail (55 Thompson Road, Mercer) had already started before Commissioner Brian Beader took office in January 2004; the jail was completed January 2006.",
+   "bound_quote": "Sharon Herald, Jul 12, 2007: Commissioner Brian Beader \"took office in 2004 after work on the new jail started\" ... \"The jail was completed in January 2006.\"",
+   "bound_urls": [
+    "https://www.sharonherald.com/news/local_news/mercer-county-jail-was-built-too-small-commissioner-beader-complains/article_eeab5f94-2c61-5b7e-a3a6-247ff71ef984.html"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I fetched the Sharon Herald article (Jul 12, 2007) and it supports the quote. Beader 'took office in 2004 after work on the new jail started', and the jail was completed in January 2006. Construction had therefore begun by the time he took office in January 2004, which means the project was approved by 2003 at the latest. It is the same facility Vera lists: the new jail completed in 2006, at $22M for 282 beds; Vera's $34.2M looks like an inflation-adjusted figure. One residual risk is that work could have started in the first days of January 2004, but approval and contracting would still have come in 2003 or earlier. One search turned up no exact approval or bond year.",
+   "notes": "No dated source for a Mercer County, PA jail approval. Search results were dominated by Mercer County, OHIO (Celina Daily Standard): voters passed a 0.5% sales tax for a $12-13.2M jail in Nov 2007, and it opened in 2009. That is a different county, but worth checking whether Vera's record was misattributed. Mercer County PA commissioner minutes online cover 2017+ only.",
+   "notes_pass2": "Vera's 2006 is the completion year (January 2006). Construction began before January 2004, so the approval was in 2003 or earlier. Commissioner Olivia Lazor was on the board when the plans were made. I could not find an exact approval or bond year, and county minutes online start in 2013. Daily Standard (Celina) results are about Mercer County, OHIO, a different county that passed a jail sales tax in 2006-07; do not use them.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  },
+  {
+   "fips": "45075",
+   "id": "1158",
+   "state": "SC",
+   "county": "Orangeburg County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $35.1M (2020)",
+   "vera_year": 2020,
+   "final_year": 2020,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2018,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://int.wach.com/news/local/officials-calling-for-investigation-into-orangeburg-prison-escape",
+    "https://www.mcknightconstructionco.com/case-studies/orangeburg-detention-center/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "County officials have approved construction of a new $26 million jail (CBS News, Updated on: May 21, 2018)",
+   "verifier_sources": [
+    "https://www.cbsnews.com/news/orangeburg-county-south-carolina-jail-escape-manhunt-murder-suspects"
+   ],
+   "bound_event": "A CBS News report (updated May 21, 2018) says county officials had already approved construction of a new $26 million jail.",
+   "bound_quote": "County officials have approved construction of a new $26 million jail, but it's expected to be at least two years before it's completed. (CBS News, Updated on: May 21, 2018)",
+   "bound_urls": [
+    "https://www.cbsnews.com/news/orangeburg-county-south-carolina-jail-escape-manhunt-murder-suspects",
+    "https://int.wach.com/news/local/officials-calling-for-investigation-into-orangeburg-prison-escape"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I fetched the CBS article; it is dated (updated) May 21, 2018 and says officials had already approved the new $26M jail, with completion at least two years away. That timing fits Vera's 2020 entry ($35.1M) as the completion year for the same new jail. One search found no earlier dated approval, so 2018 holds as an upper bound.",
+   "notes": "WACH (May 21, 2018) says the county was 'in the process of building a new $30 million county jail' next to the current facility. Approval therefore came before 2018, and Vera's 2020 is likely the completion year. I found no dated council vote or bond approval (4 searches used).",
+   "notes_pass2": "Six searches found no dated council vote or bond/installment-purchase ordinance. CBS and WACH (May 2018) show the jail had already been approved by May 2018. It is a 354-bed facility designed by Moseley Architects and built by McKnight; neither firm's page gives dates. Vera's 2020 is likely the completion year. Next places to look are Times and Democrat archives or council minutes from 2016-2017.",
+   "auto_flags": []
+  },
+  {
+   "fips": "45079",
+   "id": "1160",
+   "state": "SC",
+   "county": "Richland County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2005)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20010626.htm"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "(From the WebSearch indexed copy of the 4/22/2003 A&F documents; I could not read the PDF directly because it returns 404) 'the Administration and Finance Committee recommended that Council award a contract for the base bid of $11,188,200.00 to LPS Construction Company to construct the 280 bed expansion' [item: 'Detention Center: Phase V Addition']",
+   "verifier_sources": [
+    "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20030422.pdf",
+    "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/recommend/afrec20030422.pdf",
+    "https://www.richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20010626.htm"
+   ],
+   "bound_event": "On April 22, 2003, the Richland County Council Administration & Finance Committee recommended that Council award an $11.19M construction contract to LPS Construction for the 280-bed Phase V expansion of the Alvin S. Glenn Detention Center. This is a construction contract award stage, so the project must already have been approved.",
+   "bound_quote": "The Committee recommended that Council award a contract for the base bid of $11,188,200.00 to LPS Construction Company to construct the 280 bed expansion.",
+   "bound_urls": [
+    "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20030422.pdf",
+    "https://richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/recommend/afrec20030422.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I could not read either cited PDF directly. Both return 404, the www. variants also return 404, and archive.org cannot be fetched. Two related A&F action and minutes PDFs from 2004 are also 404. My own WebSearch returned the indexed content of af20030422.pdf and afrec20030422.pdf, which independently corroborates the quote and its date. It says the April 22, 2003 A&F Committee item 'Detention Center: Phase V Addition' recommended awarding the $11,188,200 base bid to LPS Construction 'to construct the 280 bed expansion'. Two conditions applied: a satisfactory review of the low bidder, and sending a $779,750 add-on bid for a 112-bed worker unit to the Detention Advisory Committee. Reaching construction bid award in April 2003 implies the project had already been authorized and funded. That fits the 2001 steps: the GO bond ordinance of up to $20.6M including detention center projects, and the June 26, 2001 design contract for the 'expansion of the Alvin S. Glenn Detention Center'. So 2003 is a valid upper bound. Caveats: (1) this is a committee recommendation, and I did not see Council's adoption, although the project being at bid stage alone proves earlier approval; (2) the match to Vera's 2005 'New Jail' (amount unknown) is plausible but unconfirmed, since a 280-bed addition bid in 2003 would likely open around 2005, and Richland has no other known jail project from that period; (3) the true approval year is likely 2001, but no readable source proves full-council adoption, so ",
+   "notes": "Could not identify Vera's 2005 'New Jail' project. Search snippets show that on June 26, 2001, the A&F Committee recommended Council authorize a contract (about $652,397) with CGA for 'engineering design and construction for the expansion of the Alvin S. Glenn Detention Center'. The page now returns 404, and I could not tie that expansion to the 2005 project. Results otherwise covered only the 2024-2025 expansion. 4 searches used.",
+   "notes_pass2": "Vera's 2005 'New Jail' is probably the 280-bed Phase V expansion of the Alvin S. Glenn Detention Center, which was likely completed around 2005, but I could not confirm that match. The earlier steps all date to 2001, and each is only an A&F Committee recommendation. (a) On Apr 30, 2001 the committee recommended first reading of a GO bond ordinance of up to $20.6M covering 'projects associated with the Detention Center' and other items; per snippets about $12M was for the detention center. (b) On June 26, 2001 it recommended that Council authorize a contract for 'engineering design and construction for the expansion of the Alvin S. Glenn' Detention Center. I found no record of the full council's adoption, so I did not code 2001 as the exact year, although 2001 is the likely true approval year. All richlandcountysc.gov minute files return 403 or 404 to direct fetch. The quote comes from the search engine's indexed copy of the 4/22/2003 actions document, so it should be spot-checked. 7 searches used.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  }
+ ]
+}

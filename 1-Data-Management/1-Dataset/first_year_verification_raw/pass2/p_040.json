@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "26159",
+  "id": "693",
+  "state": "MI",
+  "county": "Van Buren County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $6.6M (2018)",
+  "pass1_notes": "The county project page says 'The Building Authority issued bonds worth $5,150,000, with additional funding from Van Buren County, to expand and renovate the County Jail in downtown Paw Paw' and 'Construction began in March 2017.' That suggests approval came before 2018, probably 2016, but no dated board or building-authority approval was found after 4 searches.",
+  "pass1_urls": [
+   "https://vanburencountymi.gov/?p=13437"
+  ]
+ },
+ {
+  "fips": "27007",
+  "id": "700",
+  "state": "MN",
+  "county": "Beltrami County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $0.0M (2004) | Jail Expansion (Pending): $31.6M (2022)",
+  "pass1_notes": "The target appears to be the remodel that added a 60-bed minimum-security unit in the basement, completed and opened in 2004 according to the county fact sheet and the 2016 PREA audit. No dated county board approval was found; it may have been 2003 or 2004. The later 2022 'Pending' project, approved by the board on 2022-11-15 with a sales tax passed by referendum in Nov 2023, is later and irrelevant.",
+  "pass1_urls": [
+   "https://www.beltramicountymn.gov/media/dmbfvr53/jail-replacement-fact-sheet.pdf",
+   "https://beltrami-001-us.govstack.com/media/zpykom0e/prea-audit-report-2016.pdf"
+  ]
+ },
+ {
+  "fips": "27035",
+  "id": "705",
+  "state": "MN",
+  "county": "Crow Wing County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $27.4M (2007)",
+  "pass1_notes": "The jail opened in 2007; the county says 'The County campus expanded during the period of 2004 - 2007 with the addition of a new Jail, Judicial Center and Community Services buildings.' That suggests approval came before 2007, likely 2004-2005, but no dated board approval or bond authorization was found after 3 searches.",
+  "pass1_urls": [
+   "https://crowwing.gov/730/History-Facts",
+   "https://www.brainerddispatch.com/news/local/cass-county-expected-to-terminate-jail-contract-with-crow-wing-county"
+  ]
+ },
+ {
+  "fips": "27067",
+  "id": "716",
+  "state": "MN",
+  "county": "Kandiyohi County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: $3.0M (2021)",
+  "pass1_notes": "Found no source for a 2021 $3.0M jail expansion approval. The 2020 jail annual report mentions no planned expansion. The only related items are a 2018 security and camera upgrade (~$644K, paid from boarding revenue) and a 2023 ConstructConnect listing for a $265.5K jail programs remodel. Used 4 searches.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2018/09/26/upgrades-to-kandiyohi-county-jail-security-system-underway/",
+   "https://cms3.revize.com/revize/kandiyohicounty/Document%20Center/Sheriff%27s%20Office/Jail/KandiyohiJailAnnualReport-2020.pdf"
+  ]
+ }
+]

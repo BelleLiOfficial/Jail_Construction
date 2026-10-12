@@ -1,0 +1,83 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "27145",
+  "id": "738",
+  "state": "MN",
+  "county": "Stearns County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011) | Jail Expansion (Pending): $49.3M (2022)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://m.startribune.com/stearns-county-weighs-options-as-jail-overflows/600049806",
+   "https://www.kvsc.org/?p=9372",
+   "https://knsiradio.com/?p=417315",
+   "https://www.kvsc.org/?p=8470"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Sources conflict on the year. The Star Tribune (seen only as a search snippet, page returned 403) says 'A 2011 study concluded the law enforcement center... was nearing the end of its useful life. At the time, the county board approved a partial remodel', which may support 2011. KVSC (Sep 13, 2012) says the Board reviewed the Criminal Justice Space Study 'earlier this year' and appointed a committee and directed Phase 1 work. KNSI says the county 'allocated $5 million for the Law Enforcement Center in 2012'. Bids (about $2.7M of a $5.1M remodel adding 20 cells) were approved Oct 8, 2013. The formal approval is probably 2011 or 2012, but no source clearly dates it. Used 3 searches.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "Bond 2 - LEC (2009) ... LEC Spaceplanning $100,000 ... Jail Space Remodel $2,000,000 $2,000,000 $4,000,000 Total Bond 2 Project Cost ... $10,603,025 ... Bond Issue $10,211,025; 2008 CIP (B2 for $10.6MM issued in 1/2010)",
+  "verifier_sources": [
+   "https://web.archive.org/web/2012/http://co.stearns.mn.us/Portals/0/docs/BudgetFinance/2010_CIP_Bond.pdf",
+   "https://web.archive.org/web/2018/https://co.stearns.mn.us/Portals/0/docs/Department%20Files/CountyAdmin/2017%20Proposed%20Budget%20Book%20-%20Commissioners.pdf",
+   "https://www.kvsc.org/?p=8470",
+   "https://www.kvsc.org/?p=9372"
+  ],
+  "final_status": "bounded",
+  "final_year": 2011,
+  "pass_": 2,
+  "upper_bound": 2010,
+  "bound_event": "The county's capital improvement bond schedule 'Bond 2 - LEC (2009)' includes a $4,000,000 'Jail Space Remodel' (2011-2012) funded by a $10.2M bond issue. The county's 2017 budget book says this '2008 CIP (B2 for $10.6MM)' bond was issued in January 2010.",
+  "bound_quote": "Bond 2 - LEC (2009) ... Jail Space Remodel $2,000,000 $2,000,000 $4,000,000 Total Bond 2 Project Cost ... $10,603,025 ... Bond Issue $10,211,025 [CIP schedule]; '2008 CIP (B2 for $10.6MM issued in 1/2010)' [2017 Proposed Budget Book debt service schedule]",
+  "bound_urls": [
+   "https://web.archive.org/web/2012/http://co.stearns.mn.us/Portals/0/docs/BudgetFinance/2010_CIP_Bond.pdf",
+   "https://web.archive.org/web/2018/https://co.stearns.mn.us/Portals/0/docs/Department%20Files/CountyAdmin/2017%20Proposed%20Budget%20Book%20-%20Commissioners.pdf"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I downloaded and checked both documents. The 2010 CIP bond schedule (Bond 2 - LEC (2009)) lists a $4,000,000 'Jail Space Remodel' spread over 2011-2012, funded by a $10,211,025 bond issue. The 2017 budget book confirms '2008 CIP (B2 for $10.6MM issued in 1/2010)'. Bond financing for a jail space remodel at the LEC, issued Jan 2010, proves a financed approval by 2010. Same project: KVSC (Oct 9, 2013) describes the $5.1M LEC jail remodel adding 20 cells, and the CIP's 2010 'LEC Spaceplanning' line plus the 2011-2012 remodel line fit the space study followed by that remodel. Low-confidence caveat: no source explicitly says the 2010 bond proceeds paid for the 2013-15 remodel. KVSC (Sep 13, 2012) says the board only directed 'preliminary work on a Phase 1 short-term solution' in 2012 after the space study. If the CIP line is not accepted as the same project, the direct evidence points to 2011-2012.",
+  "notes_pass2": "Vera's 2011 project is the LEC jail remodel and expansion that added 20 cells. KVSC Oct 9, 2013: commissioners approved $2.7M in bids for a $5.1M remodel. Phase 1 was done by Jul 2014 and the work was completed in 2015. Other sources: the Star Tribune (search snippet only; the page returns 403/429) says 'A 2011 study ... At the time, the county board approved a partial remodel'. KVSC Sep 13, 2012 says the Board reviewed the Criminal Justice Space Study 'earlier this year' and directed Phase 1 work. KNSI (2023) says the county 'allocated $5 million for the Law Enforcement Center in 2012'. Correctional News 2025 dates the Wold study to 2010. The bound to 2010 assumes the 2008-CIP 'Jail Space Remodel' line item, financed by bonds issued Jan 2010, is an earlier version of this remodel. That link is my inference, hence low confidence. If it is not accepted, the earliest direct approval evidence is 2012 (the Phase 1 direction and the $5M allocation). That is later than Vera's 2011, and the Star Tribune's '2011' leaves it ambiguous. No exact approval year was established. Archived board minutes for 2011-2012 were not retrievable. Used 3 WebSearches plus archive fetches.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "27145",
+  "county": "Stearns County",
+  "outcome": "concern",
+  "issue_types": [
+   "wrong_project",
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Bond 2 - LEC (2009) ... LEC Spaceplanning $100,000 ... Jail Space Remodel $2,000,000 $2,000,000 $4,000,000 Total Bond 2 Project Cost $0 $0 $0 $4,220,000 $4,383,025 $2,000,000 $0 $10,603,025 ... Bond Issue $10,211,025\" [CIP schedule]; \"2008 CIP (B2 for $10.6MM issued in 1/2010)\" [2017 Proposed Budget Book]; KVSC Sep 13, 2012: board directed staff to \"begin preliminary work on a Phase 1 short-term solution\"; KVSC Oct 9, 2013: \"County Commissioners Tuesday approved $2.7 million in bids ... the total estimated construction cost for the remodel is $5.1 million.",
+  "evidence_urls": [
+   "https://web.archive.org/web/2012/http://co.stearns.mn.us/Portals/0/docs/BudgetFinance/2010_CIP_Bond.pdf",
+   "https://web.archive.org/web/2018/https://co.stearns.mn.us/Portals/0/docs/Department%20Files/CountyAdmin/2017%20Proposed%20Budget%20Book%20-%20Commissioners.pdf",
+   "https://www.kvsc.org/?p=9372",
+   "https://www.kvsc.org/?p=8470",
+   "https://knsiradio.com/?p=417315",
+   "https://www.kvsc.org/?p=14165"
+  ],
+  "defeat_order_note": "No Defeated entries; the 2022 entry is Pending, not Defeated, so defeat_before_pass is unaffected.",
+  "rationale": "Both cited documents check out. I downloaded and read the CIP schedule: by column totals, the Jail Space Remodel is $2M in 2011 and $2M in 2012 within Bond 2 - LEC (2009), with a bond issue of $10,211,025. I also read the 2017 budget book's debt schedule line '2008 CIP (B2 for $10.6MM issued in 1/2010)'. The weak point is project identity. No source links the 2008-CIP 'Jail Space Remodel' line, which predates the LEC space study, to the remodel actually built. That remodel came out of the 2010/2011 Criminal Justice Space Study. The board directed only 'preliminary work on a Phase 1 short-term solution' in 2012 and was still to hire an architect then. KNSI (May 16, 2023) says the county 'allocated $5 million for the Law Enforcement Center in 2012'. Bids were approved in Oct 2013 for a $5.1M remodel adding 20 cells, with a final cost of $4.7M (KVSC). None of the sources I read names the 2010 bond proceeds as the funding. The $4M amount and the 2011-12 timing make the 'earlier version' reading plausible, but it remains inference, so the 2010 bound is not proven to the standard applied to other records. If the CIP line is not accepted, the earliest directly evidenced approval is 2012 (Phase 1 direction and the $5M allocation), after Vera's 2011. The Star Tribune line 'A 2011 study ... At the time, the county board approved a partial remodel' is still snippet-only (fetch returned 429, and the AOL mirror 404), so it cannot be confirmed. Since bounded status keeps first_year at Vera's 2011, the analysis variable is unaffected either way. I am not proposing a change, but the bound should be flagged as inference-based or downgraded to unverified under a strict reading. Vera's 2011 date with 'Amount unknown' itself looks like a study or planning year, not a clearly dated approval. Two WebSearches found no bond-to-remodel link and no dated 2011 board vote."
+ },
+ "judge_votes": {}
+}

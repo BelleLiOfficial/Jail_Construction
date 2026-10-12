@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "26005",
+  "id": "647",
+  "state": "MI",
+  "county": "Allegan County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $26.5M (2015)",
+  "pass1_notes": "Vera's 2015 is likely too late. The $20M jail had its groundbreaking in March 2012, debuted in March 2014 and took inmates in October 2014. Voters defeated millages in August 2010 ($20M) and November 2010 ($31M). The board then went ahead in 2011 with a $19M/248-bed design paid without a millage, but no exact vote date was found. Correctional News also mentions a board 2007 decision to build at Dumont Lake, but its wording is ambiguous. The likely true approval is 2011 or earlier, but no explicitly dated approval vote was found.",
+  "pass1_urls": [
+   "https://correctionalnews.com/?p=37689",
+   "https://correctionalnews.com/2011/03/31/mich-jail-project-on-track/",
+   "https://fox17online.com/2014/10/04/allegan-county-inmates-moved-to-new-facility-overnight/"
+  ]
+ },
+ {
+  "fips": "26047",
+  "id": "659",
+  "state": "MI",
+  "county": "Emmet County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $20.7M (2006)",
+  "pass1_notes": "I used 4 searches and found no dated source for when Emmet County, MI approved the jail expansion by vote, bond or resolution. Results were about other counties, such as Washtenaw and Livingston, or about Emmet County, Iowa. A TowerPinkster page mentioning a 40-bed jail addition turned out to be the Calhoun County project, not Emmet. The board minutes from 2004-2006 or the Petoskey News-Review archives would be the place to check.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "26049",
+  "id": "660",
+  "state": "MI",
+  "county": "Genesee County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $3.0M (2012)",
+  "pass1_notes": "I found no source on a formal approval of a $3.0M Genesee County (MI) jail expansion. Most search results were about Genesee County, NY (Batavia), which is the wrong county. The only Michigan items from 2012 are a state, city and county partnership for a 110-bed Flint city lockup inside the Flint Police HQ (Snyder press release, Aug 1, 2012) and a jail overcrowding emergency in Sept 2012, when capacity was 580. The lockup is a city facility, so it is not clearly the Vera project, and neither item records a county vote approving a jail expansion.",
+  "pass1_urls": [
+   "https://www.michigan.gov/formergovernors/recent/snyder/press-releases/2012/08/01/snyder-applauds-local-state-partnership-to-enhance-protection-for-flint-residents",
+   "https://www.michiganpublic.org/politics-government/2012-09-20/genesee-county-jail-to-release-inmates-because-of-overcrowding-emergency"
+  ]
+ },
+ {
+  "fips": "26055",
+  "id": "663",
+  "state": "MI",
+  "county": "Grand Traverse County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $1.8M (2005) | New Jail (Pending): $36.8M (2019)",
+  "pass1_notes": "The 2005 date is construction or spending: a county administrator update (ADID=114, c.2009) says 'In 2005, the County spent approximately $2,000,000 to add 42 beds to the jail.' The same update suggests a possible 2003 approval: 'the large remodeling program the County Board initiated in 2003. That remodeling included ... expansion of the jail.' This is a single source that does not explicitly date a vote approving the jail expansion, so it does not meet the bar for a correction. Board minutes from 2003-2004 are needed. A 2018 Ticker article dates the reconstruction to 2004. The tooltip's other project (New Jail, Pending, 2019) is later, so first_project should not change.",
+  "pass1_urls": [
+   "https://gtcountymi.gov/Archive.aspx?ADID=114",
+   "https://gtcountymi.gov/Archive.aspx?ADID=108",
+   "https://www.traverseticker.com/news/a-look-inside-the-grand-traverse-county-jail"
+  ]
+ }
+]

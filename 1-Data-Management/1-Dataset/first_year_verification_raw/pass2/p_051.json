@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "37071",
+  "id": "956",
+  "state": "NC",
+  "county": "Gaston County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $13.0M (2020)",
+  "pass1_notes": "No dated approval was found for the $13.0M expansion. Around 2017, Sheriff Cloninger asked commissioners for $10M to expand the jail, but WSOC reports 'a vote never happened.' No 2018-2020 commission approval was found in four searches.",
+  "pass1_urls": [
+   "https://wsoctv.com/news/local/sheriff-asks-gaston-county-to-expand-jail-ease-overcrowding/645280734"
+  ]
+ },
+ {
+  "fips": "37085",
+  "id": "961",
+  "state": "NC",
+  "county": "Harnett County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $31.3M (2008)",
+  "pass1_notes": "Moseley Architects page describes a feasibility study that recommended a replacement 300-bed Law Enforcement and Detention Center in Lillington, but gives no approval date. No dated commission vote or financing approval found. County Laserfiche minutes (treefree.harnett.org) need cookies and could not be searched.",
+  "pass1_urls": [
+   "https://www.moseleyarchitects.com/?p=2777"
+  ]
+ },
+ {
+  "fips": "37087",
+  "id": "962",
+  "state": "NC",
+  "county": "Haywood County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $16.9M (2005) | Jail Expansion (Pending): $24.9M (2021)",
+  "pass1_notes": "Found no source for the approval of the original new jail (Law Enforcement Center, 1620 Brown Ave). Search results covered only the later expansion: financing contract approved March 2024, LOBs not to exceed $28.5M (Smoky Mountain News). That expansion is later than 2005, so first_project stays.",
+  "pass1_urls": [
+   "https://www.haywoodncsheriff.com/detention-center/"
+  ]
+ },
+ {
+  "fips": "37101",
+  "id": "967",
+  "state": "NC",
+  "county": "Johnston County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $51.5M (2019)",
+  "pass1_notes": "In Nov 2016 commissioners voted 4-3 to buy a Buffalo Road site for the jail, but that is a site purchase only, and the option expired July 31, 2017 (CBS17, Aug 7, 2017). The final project at 2879 US 70 Business E, $41.2M, opened about late 2023 (WRAL). Moseley says it bid about $12M under budget in April 2020. No dated formal approval of the final project or its financing was found.",
+  "pass1_urls": [
+   "https://digital-release.cbs17.com/?p=106093",
+   "https://www.moseleydesigns.com/portfolio-item/johnston-detention-center/",
+   "https://www.wral.com/amp/21375632/"
+  ]
+ }
+]

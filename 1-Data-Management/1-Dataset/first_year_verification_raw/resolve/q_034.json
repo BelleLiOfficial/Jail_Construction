@@ -1,0 +1,115 @@
+{
+ "why": "applied change with a dissenting judge naming another year",
+ "record": {
+  "fips": "18017",
+  "id": "391",
+  "state": "IN",
+  "county": "Cass County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $28.8M (2019)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.in.gov/counties/cass/files/COUNCIL-agenda-022120.pdf",
+   "https://secure.in.gov/counties/cass/files/COMMISSIONERS-agenda-070620.pdf"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "No dated approval vote found. A Feb 21, 2020 council agenda lists 'Res. 20-01 - Authorizing Transfer of Funds to Jail Expansion Fund', and change orders appear on commissioners' agendas from mid-2020, so the project was approved and funded before 2020. That is consistent with the 2019 Vera year, but nothing gives the date. The Pharos-Tribune articles (URL suggests about Nov 2019) on the Elevatus/Baker Tilly public meeting could not be read (HTTP 429).",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "corrected",
+  "final_year": 2018,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2 used 4 searches. A Feb 3, 2020 commissioners agenda lists 'Jail Expansion Project - Joe Hoffman - Bid Approvals', and the Feb 21, 2020 council agenda lists Res. 20-01 for a transfer to the Jail Expansion Fund. Both show approval before early 2020, but that bound is not earlier than vera_year 2019. DLGF certified LIT reports show Cass levies a Jail LIT from at least 2021 (about $1.6M). It was probably adopted in 2019 under HEA 1263 (2018), but no adoption date was found. The Pharos-Tribune article on the Elevatus/Baker Tilly public meeting (URL 85b4220e-0680-11ea, likely Nov 2019) is still unreadable (429; archive fetch blocked). Next step: the 2020 DLGF certified LIT report for Cass, or 2019 council minutes.",
+  "review_change": "exact_year_found,missed_evidence",
+  "review_prev_status": "unverified",
+  "review_prev_year": 2019,
+  "review_prev_bound": null,
+  "review_quote": "Ord. #2019-10 (Cass County Council): \"BE IT FURTHER ORDAINED by the County Council of Cass County, Indiana that a need now exists to re-adopt Ordinance #2018-09 originally adopted by the County Council on October 29, 2018 to establish that the Correctional or Rehabilitation Facilities Rate will have a 22-year term from the effective date of January 1, 2019.\" Ord. #2018-09 table: \"Correctional or Rehabilitation Facilities (IC 6-3.6-6-2.7) | 0.0000 | 0.2000\" and \"The local income tax rates proposed above will become effective on January 1, 2019.\" Ord. No. 2019-12 (Dec 13, 2019): \"providing for the renovation and expansion of a County jail facility ... by the Cass County Government Building Corporation\" ... \"two tenths of one percent (0.2%) (\"Jail LIT Rate\")\" ... \"the County Council hereby pledges General Revenues and Jail LIT for the payment of lease rentals due under the Lease.\" Res. 2019-09: \"the County Council hereby determines, after investigation, that a need exists for the construction of the Project\" ... \"Dated this l5th day of November, 2019.\"",
+  "review_urls": [
+   "https://www.in.gov/counties/cass/files/2018-ordinance-and-resolutions2.zip",
+   "https://www.in.gov/counties/cass/files/2019-ordinance-and-resolutions2.zip",
+   "https://www.in.gov/dor/files/2019-county-tax-rates-and-codes.pdf",
+   "https://www.in.gov/counties/cass/administration/county-council/ordinances-and-resolutions/"
+  ],
+  "review_rationale": "The Cass County Council's ordinance and resolution archives (official in.gov ZIPs; I OCR'd the scanned PDFs and read them) settle the year. On Oct 29, 2018 the council adopted Ord. 2018-09, creating a dedicated 0.2% Correctional/Rehabilitation Facilities (jail) LIT under IC 6-3.6-6-2.7, effective Jan 1, 2019. The 2018-09 sheet itself reads 'October 29, 2019', but that is evidently a typo: it is numbered 2018-09, sits in the 2018 archive, takes effect Jan 1, 2019, and Ord. 2019-10 states it was 'originally adopted ... on October 29, 2018'. The DOR chart also shows Cass's total rate changing from .025 to .026* for 2019 (1.0+0.25+0.15+1.0+0.2=2.6%). This same Jail LIT was then pledged by Ord. 2019-12 (Dec 13, 2019) to lease-rental bonds of the Cass County Government Building Corporation for the 'renovation and expansion of a County jail facility' (financing not to exceed $24M). That is the same project as Vera's 2019 'Jail Expansion' (bids approved Feb 2020, Res. 20-01 transfer to the Jail Expansion Fund). The coding rule counts 'adoption of a dedicated jail tax', so the earliest formal approval is 2018, and I propose corrected 2018. Caveat: the 2018 ordinance does not name the project, and IC 6-3.6-6-2.7 revenue may also fund jail operations. If the reviewer requires project-specific approval, the fallback is confirmed 2019: Res. 2019-09 (Nov 15, 2019) finds a need for and approves proceeding with the jail expansion under IC 36-1-10, and Ord. 2019-12 (Dec 13, 2019) approves the lease-bond financing. Either way, unverified is no longer appropriate. The 2018 resolutions and other ordinances I OCR'd contain no earlier jail-project action. I used 2 searches.",
+  "review_judges": "2/3",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "18017",
+  "county": "Cass County",
+  "outcome": "change",
+  "issue_types": [
+   "exact_year_found",
+   "missed_evidence"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2018,
+  "proposed_bound": null,
+  "evidence_quote": "Ord. #2019-10 (Cass County Council): \"BE IT FURTHER ORDAINED by the County Council of Cass County, Indiana that a need now exists to re-adopt Ordinance #2018-09 originally adopted by the County Council on October 29, 2018 to establish that the Correctional or Rehabilitation Facilities Rate will have a 22-year term from the effective date of January 1, 2019.\" Ord. #2018-09 table: \"Correctional or Rehabilitation Facilities (IC 6-3.6-6-2.7) | 0.0000 | 0.2000\" and \"The local income tax rates proposed above will become effective on January 1, 2019.\" Ord. No. 2019-12 (Dec 13, 2019): \"providing for the renovation and expansion of a County jail facility ... by the Cass County Government Building Corporation\" ... \"two tenths of one percent (0.2%) (\"Jail LIT Rate\")\" ... \"the County Council hereby pledges General Revenues and Jail LIT for the payment of lease rentals due under the Lease.\" Res. 2019-09: \"the County Council hereby determines, after investigation, that a need exists for the construction of the Project\" ... \"Dated this l5th day of November, 2019.\"",
+  "evidence_urls": [
+   "https://www.in.gov/counties/cass/files/2018-ordinance-and-resolutions2.zip",
+   "https://www.in.gov/counties/cass/files/2019-ordinance-and-resolutions2.zip",
+   "https://www.in.gov/dor/files/2019-county-tax-rates-and-codes.pdf",
+   "https://www.in.gov/counties/cass/administration/county-council/ordinances-and-resolutions/"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "The Cass County Council's ordinance and resolution archives (official in.gov ZIPs; I OCR'd the scanned PDFs and read them) settle the year. On Oct 29, 2018 the council adopted Ord. 2018-09, creating a dedicated 0.2% Correctional/Rehabilitation Facilities (jail) LIT under IC 6-3.6-6-2.7, effective Jan 1, 2019. The 2018-09 sheet itself reads 'October 29, 2019', but that is evidently a typo: it is numbered 2018-09, sits in the 2018 archive, takes effect Jan 1, 2019, and Ord. 2019-10 states it was 'originally adopted ... on October 29, 2018'. The DOR chart also shows Cass's total rate changing from .025 to .026* for 2019 (1.0+0.25+0.15+1.0+0.2=2.6%). This same Jail LIT was then pledged by Ord. 2019-12 (Dec 13, 2019) to lease-rental bonds of the Cass County Government Building Corporation for the 'renovation and expansion of a County jail facility' (financing not to exceed $24M). That is the same project as Vera's 2019 'Jail Expansion' (bids approved Feb 2020, Res. 20-01 transfer to the Jail Expansion Fund). The coding rule counts 'adoption of a dedicated jail tax', so the earliest formal approval is 2018, and I propose corrected 2018. Caveat: the 2018 ordinance does not name the project, and IC 6-3.6-6-2.7 revenue may also fund jail operations. If the reviewer requires project-specific approval, the fallback is confirmed 2019: Res. 2019-09 (Nov 15, 2019) finds a need for and approves proceeding with the jail expansion under IC 36-1-10, and Ord. 2019-12 (Dec 13, 2019) approves the lease-bond financing. Either way, unverified is no longer appropriate. The 2018 resolutions and other ordinances I OCR'd contain no earlier jail-project action. I used 2 searches.",
+  "judge_votes": {
+   "project": {
+    "support": true,
+    "alternative_year": null,
+    "reason": "I downloaded both official Cass County ZIP archives from in.gov myself and OCR'd the scanned PDFs. Every quote the auditor gave matches what I read.\n\nOrd. 2018-09 adopted a dedicated 0.2% Correctional/Rehabilitation Facilities (jail) local income tax under IC 6-3.6-6-2.7, effective Jan 1, 2019. The sheet says it was adopted \"29th day of October, 2019\", but that is a typo, and four independent facts put it in 2018:\n- the PDF's creation date is Oct 29, 2018, and it sits in the 2018 archive;\n- the rate took effect Jan 1, 2019;\n- Ord. 2019-10 says it was \"originally adopted ... on October 29, 2018",
+    "quote_read": "Ord. #2019-10 (OCR of the official in.gov 2019 ZIP): \"BE IT FURTHER ORDAINED by the County Council of Cass County, Indiana that a need now exists to re-adopt Ordinance #2018-09 originally adopted by the County Council on October 29, 2018 to establish that the Correctional or Rehabilitation Facilities Rate will have a 22-year term from the effective date of January 1, 2019.\" Ord. #2018-09: \"Correct"
+   },
+   "source": {
+    "support": false,
+    "alternative_year": 2019,
+    "reason": "On source fidelity, the auditor's quotes check out. I downloaded both official in.gov ZIPs and OCR'd Ord. 2018-09, 2019-10 and 2019-12; Res. 2019-09 has a text layer. The quotes match. The 2018 adoption date is also well supported. The \"2019\" printed on the 2018-09 sheet is a typo, for three reasons: (1) the scan's ZIP timestamp is 10-15-2019, before Oct 29, 2019; (2) Ord. 2019-10 says it was adopted \"October 29, 2018\" with a 22-year term, which the statute allows only for ordinances adopted before Jan 1, 2019; (3) the DOR 2019 chart shows Cass changing to .026, and 1.0+0.25+0.15+1.0+0.2 = 2.6",
+    "quote_read": "Ord. #2018-09 (OCR of the scanned PDF from the official in.gov 2018 ZIP): \"Correctional or 0.0000 0.2000 Rehabilitation Facilities* (IC 6-3.6-6-2.7) ... The local income tax rates proposed above will become effective on January 1, 2019. ... Duly adopted by the following vote of the members of said Cass County Council this 29th day of October, 2019.\" Ord. #2019-10: \"a need now exists to re-adopt Or"
+   },
+   "rule": {
+    "support": true,
+    "alternative_year": null,
+    "reason": "I support corrected 2018, with medium confidence. I downloaded the official in.gov council ordinance ZIPs myself; their hashes match the auditor's copies. I OCR'd and read the scans, and the quotes are accurate.\n\n1. **The 2018 tax adoption.** On Oct 29, 2018 the council adopted Ord. 2018-09, a dedicated 0.2% Correctional/Rehabilitation Facilities (\"Jail\") LIT under IC 6-3.6-6-2.7, effective Jan 1, 2019. The ordinance's own \"2019\" date is a typo: Ord. 2019-10 says it was \"originally adopted ... on October 29, 2018\", and the file sits in the 2018 archive. The coding rule explicitly lists \"adopti",
+    "quote_read": "Ord. #2018-09 (Cass County Council): \"Correctional or Rehabilitation Facilities (IC 6-3.6-6-2.7) | 0.0000 | 0.2000\" ... \"The local income tax rates proposed above will become effective on January 1, 2019.\" (signature line reads \"29th day of October, 2019\", an evident typo). Ord. #2019-10: \"BE IT FURTHER ORDAINED by the County Council of Cass County, Indiana that a need now exists to re-adopt Ordin"
+   }
+  }
+ },
+ "judge_votes": {
+  "project": {
+   "support": true,
+   "alternative_year": null,
+   "reason": "I downloaded both official Cass County ZIP archives from in.gov myself and OCR'd the scanned PDFs. Every quote the auditor gave matches what I read.\n\nOrd. 2018-09 adopted a dedicated 0.2% Correctional/Rehabilitation Facilities (jail) local income tax under IC 6-3.6-6-2.7, effective Jan 1, 2019. The sheet says it was adopted \"29th day of October, 2019\", but that is a typo, and four independent facts put it in 2018:\n- the PDF's creation date is Oct 29, 2018, and it sits in the 2018 archive;\n- the rate took effect Jan 1, 2019;\n- Ord. 2019-10 says it was \"originally adopted ... on October 29, 2018",
+   "quote_read": "Ord. #2019-10 (OCR of the official in.gov 2019 ZIP): \"BE IT FURTHER ORDAINED by the County Council of Cass County, Indiana that a need now exists to re-adopt Ordinance #2018-09 originally adopted by the County Council on October 29, 2018 to establish that the Correctional or Rehabilitation Facilities Rate will have a 22-year term from the effective date of January 1, 2019.\" Ord. #2018-09: \"Correct"
+  },
+  "source": {
+   "support": false,
+   "alternative_year": 2019,
+   "reason": "On source fidelity, the auditor's quotes check out. I downloaded both official in.gov ZIPs and OCR'd Ord. 2018-09, 2019-10 and 2019-12; Res. 2019-09 has a text layer. The quotes match. The 2018 adoption date is also well supported. The \"2019\" printed on the 2018-09 sheet is a typo, for three reasons: (1) the scan's ZIP timestamp is 10-15-2019, before Oct 29, 2019; (2) Ord. 2019-10 says it was adopted \"October 29, 2018\" with a 22-year term, which the statute allows only for ordinances adopted before Jan 1, 2019; (3) the DOR 2019 chart shows Cass changing to .026, and 1.0+0.25+0.15+1.0+0.2 = 2.6",
+   "quote_read": "Ord. #2018-09 (OCR of the scanned PDF from the official in.gov 2018 ZIP): \"Correctional or 0.0000 0.2000 Rehabilitation Facilities* (IC 6-3.6-6-2.7) ... The local income tax rates proposed above will become effective on January 1, 2019. ... Duly adopted by the following vote of the members of said Cass County Council this 29th day of October, 2019.\" Ord. #2019-10: \"a need now exists to re-adopt Or"
+  },
+  "rule": {
+   "support": true,
+   "alternative_year": null,
+   "reason": "I support corrected 2018, with medium confidence. I downloaded the official in.gov council ordinance ZIPs myself; their hashes match the auditor's copies. I OCR'd and read the scans, and the quotes are accurate.\n\n1. **The 2018 tax adoption.** On Oct 29, 2018 the council adopted Ord. 2018-09, a dedicated 0.2% Correctional/Rehabilitation Facilities (\"Jail\") LIT under IC 6-3.6-6-2.7, effective Jan 1, 2019. The ordinance's own \"2019\" date is a typo: Ord. 2019-10 says it was \"originally adopted ... on October 29, 2018\", and the file sits in the 2018 archive. The coding rule explicitly lists \"adopti",
+   "quote_read": "Ord. #2018-09 (Cass County Council): \"Correctional or Rehabilitation Facilities (IC 6-3.6-6-2.7) | 0.0000 | 0.2000\" ... \"The local income tax rates proposed above will become effective on January 1, 2019.\" (signature line reads \"29th day of October, 2019\", an evident typo). Ord. #2019-10: \"BE IT FURTHER ORDAINED by the County Council of Cass County, Indiana that a need now exists to re-adopt Ordin"
+  }
+ }
+}

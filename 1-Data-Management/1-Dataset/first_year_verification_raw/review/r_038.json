@@ -1,0 +1,253 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "21145",
+   "id": "575",
+   "state": "KY",
+   "county": "McCracken County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $5.5M (2012)",
+   "vera_year": 2012,
+   "final_year": 2012,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2010,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.wkms.org/news-archive/2009-10-26/mccracken-may-build-jail-annex",
+    "https://www.wkms.org/news-archive/2011-01-13/mccracken-county-to-move-ahead-with-jail-expansion"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "F. Jail and Sheriff's Office Expansion On December 20, 2010, the fiscal court entered into an agreement with the Kentucky Association of Counties Leasing Trust Program in the sum of $4,145,000 at a 4.25% effective interest rate. The financing obligation is for the purpose of refinancing the expansion of the jail and sheriff's office.",
+   "verifier_sources": [
+    "https://www.auditor.ky.gov/Auditreports/McCracken/2012McCrackenFCaudit.pdf",
+    "https://www.wkms.org/news-archive/2011-01-13/mccracken-county-to-move-ahead-with-jail-expansion",
+    "https://www.wkms.org/news-archive/2009-10-26/mccracken-may-build-jail-annex"
+   ],
+   "bound_event": "On Dec 20, 2010 the fiscal court entered a $4.145M KACo Leasing Trust financing agreement for the jail and sheriff's office expansion. This came just before the Jan 2011 award of the $2.6M M.P. Lawson contract for the 132-bed jail addition.",
+   "bound_quote": "F. Jail and Sheriff\u2019s Office Expansion On December 20, 2010, the fiscal court entered into an agreement with the Kentucky Association of Counties Leasing Trust Program in the sum of $4,145,000 at a 4.25% effective interest rate. The financing obligation is for the purpose of refinancing the expansion of the jail and sheriff\u2019s office.",
+   "bound_urls": [
+    "https://www.auditor.ky.gov/Auditreports/McCracken/2012McCrackenFCaudit.pdf",
+    "https://www.wkms.org/news-archive/2011-01-13/mccracken-county-to-move-ahead-with-jail-expansion"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I extracted the text of the KY APA FY2012 McCracken audit PDF, and Note F matches the quote verbatim. On Dec 20, 2010 the fiscal court entered a $4.145M KACo Leasing Trust agreement for the jail and sheriff's office expansion, which proves the jail expansion was approved and financed by 2010. The word 'refinancing' would only push approval earlier, so the bound still holds. WKMS (Jan 13, 2011) confirms the 132-bed annex was going ahead with a $2.6M low bid and a contract to be awarded that month. WKMS (Oct 26, 2009) shows the jailer was to ask fiscal court permission for a 130-bed annex, but the outcome is unreported, so 2009 cannot be confirmed as exact. One caveat: the link to Vera's $5.5M 2012 'New Jail' is inferred from timing and scope (jail plus sheriff's expansion of about $4.1M, with the annex opening around 2011-12), so confidence is moderate.",
+   "notes": "The likely target is the 130/132-bed Regional Jail annex for work-release and Class D inmates. On Oct 26, 2009 the jailer was expected to ask fiscal court for permission to begin construction, but the outcome was not found. On Jan 13, 2011 the county was 'to move ahead' after a $2.6M low bid from M.P. Lawson, with the contract to be awarded later that month. I could not confirm the 2009 vote or link the annex to Vera's $5.5M 'New Jail'. Approval was probably 2009-2011, but there is no dated approval quote.",
+   "notes_pass2": "Source is the Note 5F debt note in the KY APA audit of McCracken County Fiscal Court for FY ended June 30, 2012. The FY2010 audit lists no jail expansion debt. The FY2011 audit carries the same Note F heading but its text wrongly copies the convention-center wording. Caveats: the note says 'refinancing', and the link between this financing, the 130/132-bed regional jail annex (proposed Oct 2009; bid Jan 2011) and Vera's $5.5M 2012 'New Jail' is inferred from timing and purpose. Confidence is therefore low. The Oct 26, 2009 WKMS report says the jailer was expected to seek fiscal court permission to start the annex. The outcome of that request was not found; if it was approved, 2009 would be the exact approval year.",
+   "auto_flags": []
+  },
+  {
+   "fips": "22015",
+   "id": "596",
+   "state": "LA",
+   "county": "Bossier Parish",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2004) | New Jail: $35.3M (2005)",
+   "vera_year": 2004,
+   "final_year": 2004,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2006/04/06/facility-the-month-bossier-parish-maximum-security-jail/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "a voter-approved $40 million bond measure that provided $27 million for jail construction ... Construction Start Date: May 2003 ... Completion Date: August 2005",
+   "verifier_sources": [
+    "https://correctionalnews.com/2006/04/06/facility-the-month-bossier-parish-maximum-security-jail/"
+   ],
+   "bound_event": "Construction of the Bossier Parish Maximum Security Jail began in May 2003. It was funded by a voter-approved $40M bond measure ($27M for the jail), so approval came before construction.",
+   "bound_quote": "Officials received support from the public for the new facility in the form of a voter-approved $40 million bond measure ... Construction Start Date: May 2003",
+   "bound_urls": [
+    "https://correctionalnews.com/2006/04/06/facility-the-month-bossier-parish-maximum-security-jail/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Correctional News 'Facility of the Month' article (2006) confirms the quote. It says the jail was funded by 'a voter-approved $40 million bond measure that provided $27 million for jail construction', that the sheriff 'received approval from the parish's police jury', and that the 'Construction Start Date' was May 2003, with completion in August 2005. Construction start is a valid upper bound because approval must come before it. This is the Bossier Maximum Security Jail, completed in 2005, which matches Vera's New Jail entries for 2004 and 2005 ($35.3M). The article's own construction budget ($22M) differs from the $27M bond allocation, but the facility is the same. I found no source dating the bond or sales-tax election, so the exact year is still unknown. The 2000 half-cent sales tax is only a lead.",
+   "notes": "Bossier Maximum Security Facility. Correctional News (2006) says it was funded by a 'voter-approved $40 million bond measure that provided $27 million for jail construction', with construction starting May 2003 and completing August 2005, and that the police jury signed off. That puts the approval in or before 2003, earlier than Vera's 2004, but no source dates the bond election. The LLA police jury audit PDFs are scanned images and unreadable. Likely needs a correction to about 2001-2003 if the election date can be found.",
+   "notes_pass2": "Lead, not proven: the Bossier Parish government 'About' page says the $28M courthouse expansion/renovation 'was funded by a half-cent sales tax approved by voters in 2000' (https://www.bossierparishla.gov/experience-bossier-parish/about-bossier-parish). A 2010 State Bond Commission agenda lists Police Jury 'Sales Tax Bonds, Series 2002'. Correctional News says the voter-approved $40M bond paid for the jail ($27M) and courthouse renovations. So the jail's voter approval was likely the 2000 half-cent sales tax election, but no source explicitly ties that election to the jail, so the year is not coded as exact. The 6-search budget for this parish is used up. Next step: Bossier Police Jury 2000-2002 audit notes or the Louisiana Secretary of State 2000 election results.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "22075",
+   "id": "611",
+   "state": "LA",
+   "county": "Plaquemines Parish",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $165.6M (2014)",
+   "vera_year": 2014,
+   "final_year": 2014,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2011,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Hingletestimony.pdf",
+    "https://correctionalnews.com/2010/09/15/kimball-drives-replacement-katrina-ravaged-jail/",
+    "https://lemoinecompany.com/plaquemines-parish-fema-officials-break-ground-on-89-million-jail/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Construction has finally started on a new $89 million prison in Plaquemines Parish ... Parish and federal officials gathered in Davant on Thursday to break ground on the 207,000-square-foot facility",
+   "verifier_sources": [
+    "https://correctionalnews.com/2010/09/15/kimball-drives-replacement-katrina-ravaged-jail/"
+   ],
+   "bound_event": "Construction start: groundbreaking at Davant for the FEMA-funded replacement jail, August 2011",
+   "bound_quote": "Construction has finally started on a new $89 million prison in Plaquemines Parish ... Parish and federal officials gathered in Davant on Thursday to break ground on the 207,000-square-foot facility",
+   "bound_urls": [
+    "https://lemoinecompany.com/plaquemines-parish-fema-officials-break-ground-on-89-million-jail/",
+    "https://correctionalnews.com/2010/09/15/kimball-drives-replacement-katrina-ravaged-jail/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Lemoine repost of the Times-Picayune article, dated Aug 18, 2011, does contain the groundbreaking quote. It is the same Davant FEMA-funded replacement jail that Vera lists (New Jail, $165.6M, completed 2014). A construction start is a valid upper bound. The Sep 15, 2010 Correctional News article shows the project was still in design, not yet bid ('hopefully we can get this thing out to bid before the end of the year'). Its only approval is FEMA's, which is not a governing-body action, so no earlier proven bound exists. One search found no Parish Council resolution.",
+   "notes": "This is the post-Katrina FEMA-funded Davant detention center. Ground was broken in Aug 2011 and the jail was completed around late 2014. The sheriff's office hired an A&E firm in May 2007. FEMA obligated PW 14223 funds for a temporary facility on June 2, 2009, and later approved a single permanent facility. These are FEMA and sheriff actions, not approvals by the parish council or voters. I found no dated parish council vote or financing approval.",
+   "notes_pass2": "Vera's 2014 is the completion year (opened Feb 2015). The groundbreaking is from a repost of a Times-Picayune article dated Aug 18, 2011. A Correctional News article (Sep 15, 2010) shows the project was well into design, with 'FEMA initially approved construction of both temporary and permanent facilities'. It is entirely FEMA-funded and was driven by Sheriff Hingle. FEMA and sheriff actions are not governing-body approvals. I found no Parish Council vote, resolution or financing approval for 2007-2010 despite targeted searches, so the upper bound rests on the 2011 construction start. prisonlegalnews.org could not be fetched (rate limit).",
+   "auto_flags": []
+  },
+  {
+   "fips": "22095",
+   "id": "613",
+   "state": "LA",
+   "county": "St. John the Baptist Parish",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: Amount unknown (2006)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2005,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://lobservateur.com/2006/02/02/old-st-john-jail-modernized-2",
+    "https://stjohnsheriff.org/crime-arrests/parish-prison/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "\"The parish helped us fund the project,\" ... renovation was finished last year",
+   "verifier_sources": [
+    "https://lobservateur.com/2006/02/02/old-st-john-jail-modernized-2"
+   ],
+   "bound_event": "Parish-funded renovation and expansion of the old 60-cell jail into a maximum-security block, completed in 2005 (reported Feb 2, 2006)",
+   "bound_quote": "ever since a much-needed renovation was finished last year to create a top notch, maximum security facility in the old jail building ... \"The parish helped us fund the project, and we used trustee labor that saved us nearly $30,000,\" Jones said.",
+   "bound_urls": [
+    "https://lobservateur.com/2006/02/02/old-st-john-jail-modernized-2"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The L'Observateur article dated Thursday, Feb 2, 2006 confirms the renovation of the old jail into a maximum-security facility was 'finished last year' (2005), with parish funding. That proves parish funding and the project itself existed by 2005. Matching it to Vera's 'Jail Expansion: Amount unknown (2006)' is an inference: the year matches the article and nothing else turned up. One search found no other St. John jail expansion around 2006. The Sherman Walker facility opened in 1997 and is a separate project. There is no evidence of a council vote, so this stays a bound, not an exact year. Caveat: if Vera's entry is a different project, the bound does not apply.",
+   "notes": "A Feb 2, 2006 L'Observateur article describes the sheriff converting the old 60-bed jail into a maximum-security facility, finished in 2005. The work used mostly trustee labor, partly parish-funded. This may be the project Vera lists, but the article cites no council approval or vote. I found no dated governing-body approval.",
+   "notes_pass2": "Vera's 'Jail Expansion: Amount unknown (2006)' most likely matches this Feb 2006 L'Observateur article, but that is an inference. The article shows the renovation was finished in 2005 with parish funding, so any approval and funding happened by 2005. I found no dated Parish Council vote. The Sherman Walker Correctional Facility itself opened Feb 1997 and is a separate, earlier project. If Vera's 2006 entry is a different project, this bound does not apply.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year.",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "25001",
+   "id": "640",
+   "state": "MA",
+   "county": "Barnstable County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $66.4M (2004)",
+   "vera_year": 2004,
+   "final_year": 2004,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2002,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://bsheriff.net/159/History",
+    "https://en.wikipedia.org/wiki/Barnstable_County_Jail_and_House_of_Correction",
+    "https://en.wikipedia.org/wiki/Barnstable_County_Correctional_Facility"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "A ground Breaking ceremony for the ne BCCF was held in September 2002. The building is cement construction and was built at a cost of $40 million. The facility is located on Joint Base Cape Cod in Bourne, Massachusetts, at 6000 Sheriff's Place, the new address of BCCF, opened in October 2004.",
+   "verifier_sources": [
+    "https://www.bsheriff.net/Archive.aspx?ADID=59"
+   ],
+   "bound_event": "Construction start: groundbreaking for the new Barnstable County Correctional Facility in Bourne, September 2002",
+   "bound_quote": "A ground Breaking ceremony for the ne BCCF was held in September 2002. The building is cement construction and was built at a cost of $40 million. The facility is located on Joint Base Cape Cod in Bourne, Massachusetts, at 6000 Sheriff's Place, the new address of BCCF, opened in October 2004.",
+   "bound_urls": [
+    "https://www.bsheriff.net/Archive.aspx?ADID=59",
+    "https://bsheriff.net/159/History",
+    "https://en.wikipedia.org/wiki/Barnstable_County_Jail_and_House_of_Correction"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I extracted the text of the PREA audit PDF on bsheriff.net (Archive.aspx?ADID=59) and confirmed the quote. The groundbreaking in September 2002 for the same Bourne BCCF facility is a valid construction-start upper bound. The facility opened in Oct 2004, which matches Vera's New Jail (2004). The cost differs ($40M vs Vera's $66.4M) but the facility is the same. One search found no earlier dated legislative or county authorization.",
+   "notes": "Vera's 2004 is the opening/completion year. Sources say the new Bourne facility was built 2002-2004 and 'completed in Bourne in 2004', with the last prisoners transferred October 2004. Approval most likely came via state legislation/funding in the late 1990s, but I found no dated authorization. The 4-search limit was reached.",
+   "notes_pass2": "Vera's 2004 is the opening year (Oct 2004). The groundbreaking date comes from the sheriff's PREA audit report on bsheriff.net. The sheriff's history page and Cape News also put the start of construction in 2002. The project was likely authorized by state legislation or a capital bond in the late 1990s to 2001, but I found no dated Act, Assembly of Delegates ordinance or DCAM record in four searches.",
+   "auto_flags": []
+  },
+  {
+   "fips": "24025",
+   "id": "633",
+   "state": "MD",
+   "county": "Harford County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $44.6M (2011)",
+   "vera_year": 2011,
+   "final_year": 2011,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://harfordsheriff.org/?p=295",
+    "https://correctionalnews.com/2015/12/02/harford-county-sheriff-seeks-staff-jail-addition/",
+    "https://www.cra-architects.com/project/harford-county-adult-detention-center"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "APPROVED ANNUAL CAPITAL BUDGET AND CAPITAL IMPROVEMENT PROGRAM FISCAL YEAR 2007-2008 ... July, 2007 ... Project Number: E044106 Project Title: Detention Center Expansion ... The Harford County Detention Center is planning for the programming, design, and construction of a 288 bed expansion for medium security level male and female inmates. ... Engineering/Design 1,786,000 1,786,000 ... Total Cost 25,606,000 1,786,000 11,490,000 12,330,000 ... R7100 Prior Bonds 853,000 853,000",
+   "verifier_sources": [
+    "https://harfordcountymd.gov/Archive.aspx?ADID=339"
+   ],
+   "bound_event": "The County's FY2007-2008 Approved Annual Capital Budget (dated July 2007) shows the 288-bed Detention Center Expansion (project E044106, $25.6M) was already funded. It lists a $1,786,000 prior appropriation for engineering/design, funded by $853,000 prior county bonds plus State funds, and appropriates $11,490,000 for FY2008 construction.",
+   "bound_quote": "The Harford County Detention Center is planning for the programming, design, and construction of a 288 bed expansion for medium security level male and female inmates. ... the programming, design and construction cost is estimated at approximately $25,606,000. The State will contribute approximately 50% of design funding in FY 07, and 50% of construction funding in FY 08, FY 09 ... [Expenditure schedule:] Engineering/Design 1,786,000 [Prior Appro.] 1,786,000 ... R7100 Prior Bonds 853,000 853,000 ... Total Cost 25,606,000 1,786,000 11,490,000 [FY 2008] 12,330,000 [FY 2009]",
+   "bound_urls": [
+    "https://harfordcountymd.gov/Archive.aspx?ADID=339",
+    "https://harfordcountymd.gov/Archive.aspx?ADID=343"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded ADID=339 and extracted its text. It is the 'HARFORD COUNTY, MARYLAND APPROVED ANNUAL CAPITAL BUDGET AND CAPITAL IMPROVEMENT PROGRAM FISCAL YEAR 2007-2008', dated July 2007. Project E044106, Detention Center Expansion (288 beds, $25.6M), shows a $1,786,000 prior appropriation funded partly by $853,000 in prior county bonds. It also appropriates $11,490,000 for FY2008 construction. So the council had formally funded the project by 2007, and probably by the FY2007 budget in 2006. This is the 288-bed expansion completed in 2011 that Vera lists. I could not find the FY2007 approved capital budget among nearby archive IDs, so 2006 cannot be proven and 2007 stands as the upper bound.",
+   "notes": "Vera's 2011 is the completion year. The sheriff's site says 'The latest expansion was completed in 2011, which added 288 beds' (a $32M addition designed by Crabtree, Rohrbaugh & Associates). I found no dated county council or capital budget approval; it was probably around 2007-2009 but is not verified. The 4-search limit was reached.",
+   "notes_pass2": "Vera's 2011 is the completion year (sheriff: 'The latest expansion was completed in 2011, which added 288 beds'). The design appropriation from prior county bonds came in FY2007 or earlier, which means a council budget adopted around spring 2006 or a supplemental during FY07. So the true approval year is probably 2006, but the exact year is not documented, so 2007 is used as the proven upper bound. The FY2008-09 approved CIP (ADID=343) shows a total of $29,358,131 and the FY2009-10 CIP (ADID=347) shows $32,438,131 for the same project. I didn't find the FY2006-07 approved capital budget on the county archive.",
+   "auto_flags": []
+  }
+ ]
+}

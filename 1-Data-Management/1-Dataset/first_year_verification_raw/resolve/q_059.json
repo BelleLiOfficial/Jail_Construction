@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "28071",
+  "id": "759",
+  "state": "MS",
+  "county": "Lafayette County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: Amount unknown (2021)",
+  "research_status": "confirmed",
+  "approved_year": 2021,
+  "approval_event": "Lafayette County Board of Supervisors approved first steps (design contract with Howorth & Associates and bid process) for detention center Phase 1: new commissary addition and security fencing, ~$300,000 budget",
+  "approval_date": "2021-02-01 (Monday meeting before Feb 3, 2021 article)",
+  "evidence_quote": "The Lafayette County Board of Supervisors approved taking the first steps on two renovation projects at the Lafayette County Detention Center ... a new commissary addition to the back of the detention center (Hotty Toddy, February 3, 2021)",
+  "source_urls": [
+   "https://hottytoddy.com/2021/02/03/new-fence-commissary-to-be-added-to-lafayette-county-detention-center",
+   "https://hottytoddy.com/2020/10/14/lafayette-supervisors-consider-13m-bond-for-county-projects"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Oct 2020 special session discussed a $13M bond including detention center renovations but 'No vote was taken'. Feb 2021 approval of commissary addition/fencing matches Vera's 2021 'Jail Expansion' (amount unknown). Medium confidence because it is unclear Vera's entry refers to this commissary addition; a later $20M bond (May 2023) funded a new sheriff's building and detention-center renovations, which is a separate later phase.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2021,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "28071",
+  "county": "Lafayette County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Hotty Toddy, Feb 3, 2021: \"The Lafayette County Board of Supervisors approved taking the first steps on two renovation projects\" ... \"Phase 1 of the project includes a new commissary addition to the back of the detention center\" ... \"The proposed budget for the two projects is $300,000.\" ... \"The Board first approved a contract with Howorth and Associates to design the renovations\" ... \"and then approved putting the projects out to bid.\" Board agenda, May 3, 2021: \"b) Award bid for 2020 Alterations and Additions to the Lafayette County Detention Center.\" Hotty Toddy, Oct 14, 2020: \"No vote was taken Wednesday by the Supervisors\".",
+  "evidence_urls": [
+   "https://hottytoddy.com/2021/02/03/new-fence-commissary-to-be-added-to-lafayette-county-detention-center",
+   "https://hottytoddy.com/2020/10/14/lafayette-supervisors-consider-13m-bond-for-county-projects",
+   "https://lafayettems.com/wp-content/uploads/2021/04/5-3-21-agenda.pdf"
+  ],
+  "defeat_order_note": "",
+  "rationale": "Both cited sources were read and confirm the quotes and dates. The Feb 2021 action combined a design contract, which alone is excluded, with authorization to put the work out to bid; that amounts to the board deciding to proceed with construction. I also found a May 3, 2021 agenda item awarding the bid for \"Alterations and Additions to the Lafayette County Detention Center\", a construction contract award, so 2021 is solid for this small project. Addressing the auto-flag: Vera's 'Jail Expansion: Amount unknown (2021)' cannot be firmly tied to this roughly $300K commissary addition and fencing, which adds no beds. The larger detention-center and sheriff's renovation package was only discussed in Oct 2020 (no vote) and financed by a $20M bond approved in May 2023, after vera_year. The bid name \"2020 Alterations and Additions\" suggests planning began in 2020, but the Feb 2021 article says the design contract was approved only then, and two searches found no 2020 approval. Keep 2021 confirmed; the concern is only about whether this is the project Vera meant."
+ },
+ "judge_votes": {}
+}

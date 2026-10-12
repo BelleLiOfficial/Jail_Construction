@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "38093",
+  "id": "1010",
+  "state": "ND",
+  "county": "Stutsman County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: Amount unknown (2018)",
+  "pass1_notes": "The county site says the correctional center opened in 1986 with 44 beds and now has 92 beds after 'several adjustments and additions of double bunking'. No dated source was found for a 2018 or earlier jail expansion approval. Commission minutes PDFs returned 404.",
+  "pass1_urls": [
+   "https://www.stutsmancounty.gov/departments/correctional-center/"
+  ]
+ },
+ {
+  "fips": "31155",
+  "id": "861",
+  "state": "NE",
+  "county": "Saunders County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $18.9M (2009)",
+  "pass1_notes": "The target is the Saunders County Law Enforcement and Judicial Center in Wahoo (architect Carlson West Povondra, contractor Sampson Construction). courthouses.co says 'The County Judicial Center was constructed in 2007 to 2009', so approval was probably around 2006-2007, but I found no dated board vote, bond resolution or referendum. Board of Supervisors minutes from 2005-2007 or the Wahoo Newspaper would be the next sources to check. Used 4 searches.",
+  "pass1_urls": [
+   "https://courthouses.co/?p=6140"
+  ]
+ },
+ {
+  "fips": "33001",
+  "id": "877",
+  "state": "NH",
+  "county": "Belknap County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "Defeated New Jail: $53.9M (2013) | New Jail: $10.2M (2017)",
+  "pass1_notes": "Used all 4 searches. The only evidence is that the county Delegation voted down a $2.96M jail-planning bond in June 2014; a defeated vote does not count. No dated source was found for the Delegation approving the community corrections center / jail bond for the target project; from memory it may have been around 2015-2016, but this is unconfirmed. Next step: Laconia Daily Sun coverage or Delegation minutes from 2015-2016.",
+  "pass1_urls": [
+   "https://cmsarchive.civicplus.com/Belknap%20County%20MA/belknapcounty_delegationmin/2014/06 16 14 final.pdf",
+   "https://cglcompanies.com/?p=5951"
+  ]
+ },
+ {
+  "fips": "33005",
+  "id": "878",
+  "state": "NH",
+  "county": "Cheshire County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: Amount unknown (2010)",
+  "pass1_notes": "Correctional News (April 9, 2010) says 'after more than 10 years of debate and two years of construction' the Keene facility was almost ready. So 2010 is about when it opened, and construction began around 2008, meaning the Delegation's bond approval was probably around 2007. No dated source confirms the approval vote. Next step: Keene Sentinel archives or Cheshire County Delegation minutes from 2006-2008.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2010/04/09/jailhouse-ready-rock/"
+  ]
+ }
+]

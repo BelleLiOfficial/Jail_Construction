@@ -1,0 +1,48 @@
+[
+ {
+  "fips": "21179",
+  "id": "579",
+  "state": "KY",
+  "county": "Nelson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011)",
+  "pass1_notes": "Four searches found no information on a 2010-2011 Nelson County jail expansion. Results only covered the historic jail (1797-1987) and the 2002-03 Justice Center.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "21195",
+  "id": "582",
+  "state": "KY",
+  "county": "Pike County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $10.3M (2005)",
+  "pass1_notes": "Three searches found no dated source for a Pike County KY detention center expansion approval around 2005. Results were mostly about Pike County AL/PA/AR or courthouse projects.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "21199",
+  "id": "584",
+  "state": "KY",
+  "county": "Pulaski County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: Amount unknown (2013) | New Jail (Pending): Amount unknown (2018)",
+  "pass1_notes": "No evidence found of a Pulaski County KY jail expansion approved around 2013. The KY facility was built in 1988 with a rated capacity of 171. A ~2023 article mentions an unrealized ~800-bed $35M expansion considered 'a few years ago'. The 2012 'Pulaski County jail expansion' coverage (KUAR, Bond Buyer, Judge Buddy Villines) is about Pulaski County, Arkansas, and Vera may have mixed up the counties. Worth checking.",
+  "pass1_urls": [
+   "https://www.yahoo.com/news/fiscal-court-considers-hard-choices-035900615.html?fr=sycsrp_catchall"
+  ]
+ },
+ {
+  "fips": "21211",
+  "id": "588",
+  "state": "KY",
+  "county": "Shelby County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $17.9M (2008)",
+  "pass1_notes": "Searches returned only recent Shelby County KY fiscal court agendas (2019-2026) and other Shelby Counties (AL, TN). No dated source for the 2008 $17.9M jail project approval.",
+  "pass1_urls": []
+ }
+]
