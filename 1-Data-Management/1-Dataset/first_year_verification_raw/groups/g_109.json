@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "21049",
+  "id": "556",
+  "state": "KY",
+  "county": "Clark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: Amount unknown (2015)"
+ },
+ {
+  "fips": "21059",
+  "id": "559",
+  "state": "KY",
+  "county": "Daviess County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $14.9M (2003)"
+ },
+ {
+  "fips": "21101",
+  "id": "565",
+  "state": "KY",
+  "county": "Henderson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $8.6M (2004)"
+ },
+ {
+  "fips": "21107",
+  "id": "566",
+  "state": "KY",
+  "county": "Hopkins County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: Amount unknown (2016)"
+ },
+ {
+  "fips": "21117",
+  "id": "570",
+  "state": "KY",
+  "county": "Kenton County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $59.0M (2010)"
+ }
+]

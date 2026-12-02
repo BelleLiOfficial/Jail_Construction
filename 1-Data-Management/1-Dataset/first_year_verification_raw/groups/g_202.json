@@ -1,0 +1,29 @@
+[
+ {
+  "fips": "33013",
+  "id": "881",
+  "state": "NH",
+  "county": "Merrimack County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005) | New Jail: $8.7M (2018)"
+ },
+ {
+  "fips": "37171",
+  "id": "992",
+  "state": "NC",
+  "county": "Surry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $47.5M (2021)"
+ },
+ {
+  "fips": "39139",
+  "id": "1053",
+  "state": "OH",
+  "county": "Richland County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: Amount unknown (2008) | Jail Expansion: Amount unknown (2019)"
+ }
+]

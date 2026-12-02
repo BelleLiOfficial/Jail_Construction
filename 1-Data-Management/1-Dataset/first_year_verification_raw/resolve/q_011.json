@@ -1,0 +1,112 @@
+{
+ "why": "proposed change rejected by judges (see judge_votes; dissent may name another year)",
+ "record": {
+  "fips": "06047",
+  "id": "112",
+  "state": "CA",
+  "county": "Merced County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: $39.2M (2016)",
+  "research_status": "corrected",
+  "approved_year": 2015,
+  "approval_event": "Board of Supervisors gave official project approval and the board chairman signed the SB 863 application for the John Latorraca Correctional Center expansion. BSCC awarded $40M in 2015.",
+  "approval_date": "2015",
+  "evidence_quote": "On their second try for state money in 2015, Merced County officials included the proper paperwork. ... A month after Merced County's board chairman signed the application in 2015",
+  "source_urls": [
+   "https://www.propublica.org/article/deadly-delays-in-jail-construction-cost-lives-and-dollars-across-california",
+   "https://cvjc.substack.com/p/construction-begins-on-merced-county",
+   "https://cglcompanies.com/projects/john-latorraca-correctional-center"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "ProPublica says the 2013 SB 1022 application was rejected, partly because officials 'did not get the board of supervisors' official project approval', so 2013 does not count. The second source (CVJC) says 'In 2015, much of project cost was expected to be covered by an allocation of $40 million' from BSCC. Vera's 2016 is probably the award or financing year. Groundbreaking was Sept 19, 2023.",
+  "verdict": "accept",
+  "verifier_final_year": 2015,
+  "verifier_reason": "ProPublica confirms that the 2013 application lacked official board project approval, so 2013 does not count. It also confirms that the 2015 application had the proper paperwork and was signed by the board chairman, and it was then awarded $40M under SB 863 for the John Latorraca expansion. That is the same project Vera lists in 2016. No source gives the text of the 2015 board resolution, so this is a formal state-financing approval plus a board-signed application rather than a documented vote. Note that the project was later re-scoped into a 256-bed, $138.5M county-funded project.",
+  "verifier_quote": "On their second try for state money in 2015, Merced County officials included the proper paperwork. ... They also did not get the board of supervisors' official project approval \u2014 a critical formality. ... A month after Merced County's board chairman signed the application in 2015",
+  "verifier_sources": [
+   "https://www.propublica.org/article/deadly-delays-in-jail-construction-cost-lives-and-dollars-across-california",
+   "https://cvjc.substack.com/p/construction-begins-on-merced-county"
+  ],
+  "final_year": 2015,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06047",
+  "county": "Merced County",
+  "outcome": "change",
+  "issue_types": [
+   "earlier_approval_exists"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2013,
+  "proposed_bound": null,
+  "evidence_quote": "ABC30 'Plans revealed for $68 million new jail in Merced County' (archive 9221427, undated): 'the board voted to move forward with Option A.' 'The board's vote authorized the county to apply for that state funding using Option A.' 'is working to secure $40 million in state funding from senate bill 10-22.' 'The application is due by October, and a final decision will be made by January.' 'some supervisors expressed concern about coming up with the other $28 million.' ProPublica (Jul 17, 2019) on the 2013 attempt: 'They also did not get the board of supervisors' official project approval \u2014 a critical formality.'",
+  "evidence_urls": [
+   "https://abc30.com/archive/9221427",
+   "https://www.propublica.org/article/deadly-delays-in-jail-construction-cost-lives-and-dollars-across-california",
+   "https://cvjc.substack.com/p/construction-begins-on-merced-county"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip. The 2013 SB 1022 application was rejected by the state (December 2013 to January 2014). That is a state funding denial, not a local defeated vote, so defeat_before_pass is unaffected.",
+  "rationale": "SOURCE: ProPublica confirms the 2015 application, which the board chairman signed with the proper paperwork, and the $40M award. The coded 2015 event is real. EARLIER: An ABC30 report shows an earlier formal board vote. Supervisors voted to adopt 'Option A', a ~$68M six-story jail on the John Latorraca Correctional Center property, and the vote authorized the county to apply for $40M in SB 1022 state construction financing, with the county responsible for the remaining ~$28M. The article is undated, but SB 1022 had a single funding round: proposals were due October 2013 and awards came in January 2014, which matches 'due by October ... decision by January'. ProPublica also places the rejected first application in 2013. The ABC30 archive ID (9221427) falls after the Feb 2013 Madera story (8986295), which is consistent. So the vote was in 2013. RULE: A board vote approving a jail option and authorizing a state construction-grant application with a county share fits the coding rule. ProPublica says the 2013 application lacked the board's 'official project approval', which I read as the BSCC-format resolution and not the absence of any vote. This is the main caveat. PROJECT: Same facility site (JLCC), and the later SB 863 project was a re-scoped, more modest version. The rule counts approved earlier versions. This is the same treatment the file gives Monterey (a board-authorized 2008 AB 900 application that the state denied, counted). Propose corrected 2013 at medium-low confidence. If the coder decides the 2013 vote lacked formal project approval (per ProPublica), 2015 stands.",
+  "judge_votes": {
+   "project": {
+    "support": false,
+    "alternative_year": 2015,
+    "reason": "I read the ABC30 piece and it is real: the board picked Option A and authorized an SB 1022 application. The October-deadline, January-decision timing fits 2013, so the date is plausible even though the article is undated. The 2013 vote still does not meet the coding rule. The rule counts a vote to apply for a state construction grant only when it comes with a county match, or a formal project approval. ProPublica, drawing on the state's review, says the 2013 application had neither: it lacked documents designating local matching funds, and it lacked \"the board of supervisors' official project ",
+    "quote_read": "ABC30 archive 9221427 (undated): \"Captain Greg Sullivan presented three different models, but the board voted to move forward with Option A.\" \"The board's vote authorized the county to apply for that state funding using Option A.\" \"But some supervisors expressed concern about coming up with the other $28 million.\" \"The application is due by October, and a final decision will be made by January.\" P"
+   },
+   "source": {
+    "support": false,
+    "alternative_year": null,
+    "reason": "The sources say what the auditor quotes them as saying. I confirmed all of the ABC30 and ProPublica wording. Dating the vote to 2013 is a reasonable inference: the article names SB 1022 and says applications were due in October with a decision in January, which matches the single SB 1022 round in 2013-14. Even so, ABC30 itself gives no date.\n\nThe reason I oppose is that the evidence does not show a formal approval under the coding rule:\n(1) ProPublica reviewed the 2013 application and says it lacked \"the board of supervisors' official project approval \u2014 a critical formality.\" That speaks direc",
+    "quote_read": "ABC30 archive 9221427 (undated; dateline \"MERCED COUNTY, Calif.\", refers to \"Tuesday's board meeting\"): \"Captain Greg Sullivan presented three different models, but the board voted to move forward with Option A.\" / \"The board's vote authorized the county to apply for that state funding using Option A.\" / \"The application is due by October, and a final decision will be made by January.\" / \"But some"
+   },
+   "rule": {
+    "support": false,
+    "alternative_year": null,
+    "reason": "I oppose; 2015 should stand. I confirmed that the ABC30 article exists and contains the quoted sentences. A board vote that chose Option A and authorized an SB 1022 application did happen, and 2013 is a reasonable inference for it (the SB 1022 round was due in October with awards in January, and ProPublica dates the attempt to 2013). The page itself has no date, though. The vote still does not meet the coding rule, for three reasons. (1) The rule counts 'a vote to apply for a state construction grant WITH A COUNTY MATCH'. The state evaluators found the 2013 application 'lacked necessary docume",
+    "quote_read": "ABC30 'Plans revealed for $68 million new jail in Merced County' (archive 9221427, no publication date on page): \"Captain Greg Sullivan presented three different models, but the board voted to move forward with Option A.\" \"The board's vote authorized the county to apply for that state funding using Option A.\" \"But some supervisors expressed concern about coming up with the other $28 million.\" \"The"
+   }
+  }
+ },
+ "judge_votes": {
+  "project": {
+   "support": false,
+   "alternative_year": 2015,
+   "reason": "I read the ABC30 piece and it is real: the board picked Option A and authorized an SB 1022 application. The October-deadline, January-decision timing fits 2013, so the date is plausible even though the article is undated. The 2013 vote still does not meet the coding rule. The rule counts a vote to apply for a state construction grant only when it comes with a county match, or a formal project approval. ProPublica, drawing on the state's review, says the 2013 application had neither: it lacked documents designating local matching funds, and it lacked \"the board of supervisors' official project ",
+   "quote_read": "ABC30 archive 9221427 (undated): \"Captain Greg Sullivan presented three different models, but the board voted to move forward with Option A.\" \"The board's vote authorized the county to apply for that state funding using Option A.\" \"But some supervisors expressed concern about coming up with the other $28 million.\" \"The application is due by October, and a final decision will be made by January.\" P"
+  },
+  "source": {
+   "support": false,
+   "alternative_year": null,
+   "reason": "The sources say what the auditor quotes them as saying. I confirmed all of the ABC30 and ProPublica wording. Dating the vote to 2013 is a reasonable inference: the article names SB 1022 and says applications were due in October with a decision in January, which matches the single SB 1022 round in 2013-14. Even so, ABC30 itself gives no date.\n\nThe reason I oppose is that the evidence does not show a formal approval under the coding rule:\n(1) ProPublica reviewed the 2013 application and says it lacked \"the board of supervisors' official project approval \u2014 a critical formality.\" That speaks direc",
+   "quote_read": "ABC30 archive 9221427 (undated; dateline \"MERCED COUNTY, Calif.\", refers to \"Tuesday's board meeting\"): \"Captain Greg Sullivan presented three different models, but the board voted to move forward with Option A.\" / \"The board's vote authorized the county to apply for that state funding using Option A.\" / \"The application is due by October, and a final decision will be made by January.\" / \"But some"
+  },
+  "rule": {
+   "support": false,
+   "alternative_year": null,
+   "reason": "I oppose; 2015 should stand. I confirmed that the ABC30 article exists and contains the quoted sentences. A board vote that chose Option A and authorized an SB 1022 application did happen, and 2013 is a reasonable inference for it (the SB 1022 round was due in October with awards in January, and ProPublica dates the attempt to 2013). The page itself has no date, though. The vote still does not meet the coding rule, for three reasons. (1) The rule counts 'a vote to apply for a state construction grant WITH A COUNTY MATCH'. The state evaluators found the 2013 application 'lacked necessary docume",
+   "quote_read": "ABC30 'Plans revealed for $68 million new jail in Merced County' (archive 9221427, no publication date on page): \"Captain Greg Sullivan presented three different models, but the board voted to move forward with Option A.\" \"The board's vote authorized the county to apply for that state funding using Option A.\" \"But some supervisors expressed concern about coming up with the other $28 million.\" \"The"
+  }
+ }
+}

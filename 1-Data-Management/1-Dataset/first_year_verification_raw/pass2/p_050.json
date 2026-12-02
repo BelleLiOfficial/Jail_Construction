@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "37037",
+  "id": "946",
+  "state": "NC",
+  "county": "Chatham County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005) | Jail Expansion: $144.4M (2014)",
+  "pass1_notes": "Used 4 searches. No source was found for a 2005 Chatham County, NC jail expansion. Most results were for Chatham County, GA (Savannah): a 2004 needs assessment, a 2005 300-bed temporary housing unit, a 2006 SPLOST vote, a $71M contract in Dec 2010, and completion in 2014. The 2014 $144.4M tooltip project, and possibly the 2005 entry, may be the GA county misattributed to NC. NC's actual new detention center is 60,000 sf and opened May 2015, according to the UNC SOG 2017 handout. Recommend checking the Vera record for a GA/NC FIPS mix-up.",
+  "pass1_urls": [
+   "https://www.sog.unc.edu/sites/www.sog.unc.edu/files/course_materials/2017%20Capital%20Budgeting%20Facilities%20Tour%20Information.pdf"
+  ]
+ },
+ {
+  "fips": "37051",
+  "id": "951",
+  "state": "NC",
+  "county": "Cumberland County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $66.8M (2002) | Jail Expansion: $19.9M (2014)",
+  "pass1_notes": "The new Detention Center at 204 Gillespie St was nearly finished in 2002, with opening delayed to at least January 2003 (WRAL), and opened in 2003 (county 2014 release). Approval was therefore almost certainly before 2002, likely 1998-2000, but no dated source for the commissioners' approval or financing was found. Cumberland's online minutes for that era were not located, and the 4 searches for this county are used up. The 2014 Jail Expansion was a separate, later project (pre-construction contract 2011, guaranteed maximum price 2012), so it does not affect first_project.",
+  "pass1_urls": [
+   "https://www.wral.com/news/local/story/101010",
+   "https://www.cumberlandcountync.gov/vd-public-information/news_releases/2014/February/Detention_Center_Expansion_Dedicated__02032014.pdf"
+  ]
+ },
+ {
+  "fips": "37057",
+  "id": "952",
+  "state": "NC",
+  "county": "Davidson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $50.4M (2019)",
+  "pass1_notes": "No dated source found for a commissioners' vote or financing approval for the Davidson County, NC jail expansion. An NC General Assembly staff summary of SB 909 (2022) says 'The Davidson County Jail Committee was established by the Davidson County Board of Commissioners in January 2020.' That suggests the project was still in planning in 2019-2020, but it is not a project approval. Most search results were about Davidson County, TN (Nashville). The county Agenda Center does not post Board of Commissioners minutes, and the-dispatch.com is blocked to the search tool. Searches for this county are used up.",
+  "pass1_urls": [
+   "https://dashboard.ncleg.gov/api/Services/BillSummary/2021/S909-SMBD-94(e3)-v-3"
+  ]
+ },
+ {
+  "fips": "37067",
+  "id": "954",
+  "state": "NC",
+  "county": "Forsyth County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: Amount unknown (2010)",
+  "pass1_notes": "Four searches turned up no dated approval of a ~2010 jail expansion in Forsyth County, NC. Most results were about Forsyth County, GA. The 2009 sheriff annual report describes only the 1995 Law Enforcement Detention Center (1,016 beds) and mentions no expansion vote.",
+  "pass1_urls": [
+   "https://www.co.forsyth.nc.us/Sheriff/Documents/annual_report09.pdf"
+  ]
+ }
+]

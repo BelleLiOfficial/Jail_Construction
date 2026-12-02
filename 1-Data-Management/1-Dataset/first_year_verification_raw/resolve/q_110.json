@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "56035",
+  "id": "1505",
+  "state": "WY",
+  "county": "Sublette County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $13.9M (2004)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://pinedaleonline.com/news/2004/03/NewSubletteCountyJai.htm",
+   "https://courthouses.co/?p=191"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Vera 2004 is the opening year. Pinedale Online (Mar 26, 2004) says the jail was part of the $8.4M Sublette County Government Facilities Project: 'The Space Needs Analysis was done in 1998 by Brad Waters of Providence Architecture, Inc.'; 'Construction for the project began in January, 2002.'; guided by 'a five-year Master Plan with four phases.' So the county approved it no later than 2001, likely around 1999-2001, but no source found gives the date of the commission vote. No bond or tax election was found; the project was probably cash-funded from mineral revenues. Used 4 searches.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "Construction for the project began in January, 2002.",
+  "verifier_sources": [
+   "https://pinedaleonline.com/news/2004/03/NewSubletteCountyJai.htm"
+  ],
+  "final_status": "bounded",
+  "final_year": 2004,
+  "pass_": 2,
+  "upper_bound": 2002,
+  "bound_event": "Construction began in January 2002 on the Sublette County Government Facilities Project (detention/justice center and county offices, $8.4M; Hogan & Associates contractor). Construction start is an upper bound on approval.",
+  "bound_quote": "Construction for the project began in January, 2002.",
+  "bound_urls": [
+   "https://pinedaleonline.com/news/2004/03/NewSubletteCountyJai.htm"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I fetched the cited Pinedale Online article (dated March 26, 2004). It contains the quote saying construction began in January 2002. The article is about the new Sublette County jail, which opened in April 2004 (Vera's year) as part of the Government Facilities Project (detention/justice center plus county offices). That makes it the same facility as Vera's 'New Jail'. The costs differ ($8.4M in the article vs Vera's $13.9M), probably because they cover different parts of the project or count costs differently. A construction start is a valid upper bound, because the county must have approved the project before building began. One search found no earlier dated approval, bond or contract. The courthouses.co summary gives 2003-2009 construction dates, but that covers the wider courthouse complex, so it does not undercut the contemporaneous 2004 article.",
+  "notes_pass2": "Pinedale Online (Mar 2004): 'The Space Needs Analysis was done in 1998 by Brad Waters of Providence Architecture, Inc.' and 'The project has been guided by a five-year Master Plan with four phases.' The jail opened in April 2004 (Vera's year). The commission vote approving the project, probably 1999-2001, was not found in pass 2 (2 searches). No bond or tax election was found; the project was probably cash-funded from county mineral revenues. The commission minutes or Pinedale Roundup archives from 1999-2001 would be needed to get the exact year.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "56035",
+  "county": "Sublette County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Pinedale Online, 'New Sublette County Jail', 'March 26, 2004': 'Cost to complete the new Sublette County Government Facilities Project is $8.4 million dollars.' 'The Space Needs Analysis was done in 1998 by Brad Waters of Providence Architecture, Inc.' 'The project has been guided by a five-year Master Plan with four phases.' 'Construction for the project began in January, 2002.' courthouses.co: 'The Sublette County Government Facility was done following a five year Master Plan with four phases' 'including reconstruction of the courthouse, new detention center, new justice center and new county offices.' ... 'In 2003 to 2009, the County Government Facility was constructed'.",
+  "evidence_urls": [
+   "https://pinedaleonline.com/news/2004/03/NewSubletteCountyJai.htm",
+   "https://courthouses.co/?p=191"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I read the Pinedale Online article (March 26, 2004) and the quote 'Construction for the project began in January, 2002.' is verbatim. The jail was to take inmates in early April 2004, which is Vera's year. The concern is that the Jan 2002 start applies to the umbrella Government Facilities Project. That project was a four-phase master plan (courthouse reconstruction, new detention center, new justice center, county offices), and the article does not say which phase began in Jan 2002. If Phase 1 was the courthouse reconstruction and the detention center was a separately authorized later phase, the jail-specific approval could fall after Jan 2002. courthouses.co (a secondary aggregator) also dates construction to '2003 to 2009', which conflicts with the contemporaneous article. I still would not change the bound. The contemporaneous article is specifically about the new jail and attributes the Jan 2002 start to 'the project'. A 48-50 bed jail opening in April 2004 is consistent with 2002-2003 construction. Even the aggregator's 2003 date stays below vera_year 2004. So the bound is plausible but rests on project-level rather than jail-specific evidence. My 2 WebSearches (2002 construction or phase details; a 2001 commission approval) found no commission vote, bond, or phase breakdown. No exact year was found. Keep bounded at 2002, with this caveat."
+ },
+ "judge_votes": {}
+}

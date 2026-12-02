@@ -1,0 +1,249 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "36045",
+   "id": "915",
+   "state": "NY",
+   "county": "Jefferson County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $0.0M (2015)",
+   "vera_year": 2015,
+   "final_year": 2015,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2014,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Buildings and Grounds employees are turning the jail's indoor gym into a dormitory, adding 36 beds. Decker described the work as \"converting an open room into a dormitory for our guests.\" ... County employees are keeping costs below $100,000 ... The project is scheduled to finish in January. (WRVO, published October 10, 2014; the fetch tool returned this as a paraphrase, not the full verbatim article)",
+   "verifier_sources": [
+    "https://www.wrvo.org/regional-coverage/2014-10-10/jefferson-county-jail-renovation-helps-with-overcrowding-but-problem-persists"
+   ],
+   "bound_event": "By October 2014, county Buildings and Grounds staff were already converting the Jefferson County (NY) jail's indoor gym into a 36-bed inmate dorm. The State Commission of Correction had asked for it in summer 2014. It cost under $100,000 using county employees and was due for completion in January 2015.",
+   "bound_quote": "Buildings and Grounds employees in Jefferson County are transforming the county jail's indoor gym into a dorm for inmates. ... The extra 36 beds help with the jail's constant overcrowding, but more beds are still needed. (WRVO, Oct 10, 2014; Decker says using county employees keeps costs 'below $100,000'; project due for completion in January)",
+   "bound_urls": [
+    "https://www.wrvo.org/regional-coverage/2014-10-10/jefferson-county-jail-renovation-helps-with-overcrowding-but-problem-persists"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The WRVO article dated Oct 10, 2014 confirms county Buildings and Grounds staff were already converting the jail's indoor gym into a 36-bed dorm. The State Commission of Correction asked for it in summer 2014, the cost was under $100K, and completion was due in January 2015. Construction under way in 2014 is a valid upper bound: the county had authorized and funded the work by 2014. The match to Vera's 'Jail Expansion: $0.0M (2015)' fits well, since a sub-$100K cost rounds to $0.0M and 2015 completion lines up, but it is not certain. No Board of Legislators resolution was found in one search, so no exact year is possible. No earlier approval was found. The 2014 jail-sharing law (S.7138) is not a construction approval.",
+   "notes": "Three searches found no record of a 2014-2015 jail expansion vote by the Jefferson County (NY) Board of Legislators. The $0.0M project may be minor. The only related item found is the 2014 state law (Ch. 346 of 2014) that restored jail-sharing with Watertown, which is not a construction approval. Watertown Daily Times archives or the 2014-2015 legislature minutes would be the next places to check.",
+   "notes_pass2": "I am assuming Vera's '$0.0M (2015)' Jail Expansion is the 36-bed gym-to-dorm conversion. It was in-house work under $100K, so it rounds to $0.0M, and it was due to finish in January 2015, which fits a 2015 Vera year. That match is likely but not certain. The project was under construction by October 2014, so it was approved and funded by 2014. No Board of Legislators resolution was found, and the conversion may have been authorized administratively after the state Commission of Correction's summer 2014 request. Wrong-county pitfalls: Jefferson County WI (Watertown Daily Times, wdtimes.com) and Jefferson County IN, MO, CO and KY are different counties. The 2014 jail-sharing law (Ch. 346) is not a construction approval.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "36083",
+   "id": "923",
+   "state": "NY",
+   "county": "Rensselaer County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $61.8M (2011)",
+   "vera_year": 2011,
+   "final_year": 2011,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2010,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.benningtonbanner.com/local-news/rensselaer-county-cuts-ribbon-on-significantly-expanded-jail/article_ece1317b-cdc4-5a5f-8ac4-f2dc1ad8daaa.html"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The phase one expansion took place over the span of two years. ... The final cost of the project came in below initial estimates of $47.5 million. ... The state Commission of Corrections had mandated the addition.",
+   "verifier_sources": [
+    "https://www.benningtonbanner.com/local-news/rensselaer-county-cuts-ribbon-on-significantly-expanded-jail/article_ece1317b-cdc4-5a5f-8ac4-f2dc1ad8daaa.html"
+   ],
+   "bound_event": "Construction of the phase one jail expansion was underway. A dated October 20, 2011 article says the work spanned two years and ended with the October 19, 2011 ribbon-cutting, so the project was approved and financed before construction started around 2009-2010.",
+   "bound_quote": "The phase one expansion took place over the span of two years ... The final cost of the project came in below initial estimates of $47.5 million. ... The state Commission of Corrections had mandated the addition.",
+   "bound_urls": [
+    "https://www.benningtonbanner.com/local-news/rensselaer-county-cuts-ribbon-on-significantly-expanded-jail/article_ece1317b-cdc4-5a5f-8ac4-f2dc1ad8daaa.html"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the cited Bennington Banner article (published October 20, 2011, dateline October 19, 2011), and it contains the quoted text. The ribbon-cutting closed out a 'phase one expansion' that 'took place over the span of two years', so construction began around late 2009 and was certainly underway in 2010. A state-mandated, bond-financed county expansion would have been approved before construction began, so 2010 is a defensible, conservative upper bound. It is the same project Vera lists: the 2011 jail expansion that took the jail from 243 to 473 cells. The article gives a $44.3M final cost and a $47.5M estimate, while Vera lists $61.8M; the gap probably reflects inflation adjustment or soft costs. One weakness: the construction start is inferred from the duration, not stated outright. Two searches found no exact legislature or bond approval date and nothing earlier that contradicts the bound.",
+   "notes": "Vera's 2011 appears to be the completion year. An October 20, 2011 ribbon-cutting article says the state Commission of Correction mandated the expansion and that the phase one expansion 'took place over the span of two years' ($44.3M final cost, below the $47.5M estimate). That puts construction start around 2009 and the approval likely in 2007-2008. However, I found no dated legislature approval or bond vote, so the row is unverified. It looks like a likely correction to an earlier year if Troy Record or Times Union archives from 2007-2008 can be found.",
+   "notes_pass2": "Vera's 2011 is the completion/ribbon-cutting year (October 19, 2011). The two-year construction span in the dated 2011 article puts the construction start around late 2009 and certainly by 2010, so approval was by 2010 at the latest (conservative bound). The exact legislature or bond approval year, likely 2007-2008, was not found. Rensselaer County Legislature packets on rensselaercounty.org go back only to recent years. The Center for Constitutional Rights report 'Impact of Jail Expansion in New York State' might list it, but it returned 403. Bound is inferred from construction duration, hence low confidence.",
+   "auto_flags": []
+  },
+  {
+   "fips": "39017",
+   "id": "1018",
+   "state": "OH",
+   "county": "Butler County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $69.7M (2002) | Jail Expansion: $7.6M (2021)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2000,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://butlersheriff.org/history"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "In 2000, the Sheriff's Office and County Commissioners began the construction of a new, Direct Supervision, Maximum Security jail at a cost of approximately 40 million dollars. ... The Butler County Operational Headquarters and Corrections Center completely opened in August of the year 2002",
+   "verifier_sources": [
+    "https://butlersheriff.org/history"
+   ],
+   "bound_event": "Construction of the new Butler County Corrections Center (Hanover Street, Hamilton) began in 2000, so the county commissioners had approved the project before or during 2000.",
+   "bound_quote": "In 2000, the Sheriff's Office and County Commissioners began the construction of a new, Direct Supervision, Maximum Security jail at a cost of approximately 40 million dollars. ... The Butler County Operational Headquarters and Corrections Center completely opened in August of the year 2002",
+   "bound_urls": [
+    "https://butlersheriff.org/history"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the official Butler County Sheriff's Office history page, and it contains the quoted text. The Sheriff's Office and County Commissioners began construction of the new direct-supervision jail in 2000, at about $40M, and the Corrections Center fully opened in August 2002. A construction start is a valid upper bound, so commissioner approval and financing came by 2000. It is the same project as Vera's 2002 New Jail: Vera lists $69.7M against the sheriff's roughly $40M, a difference likely due to inflation adjustment or a fuller scope that includes the Operational Headquarters. One search found no earlier exact approval year. The only financing hit, a 2001 Andalusia Star-News article, is about Butler County, Alabama, not Ohio.",
+   "notes": "The sheriff's history says that in 2000 the Sheriff's Office and County Commissioners 'began the construction of a new, Direct Supervision, Maximum Security jail at a cost of approximately 40 million dollars,' and that the facility opened in August 2002. The approval likely predates 2002 (around 2000 or earlier), but no dated approval vote or financing was found.",
+   "notes_pass2": "Vera's 2002 is the opening year (August 2002). The sheriff's official history dates the construction start to 2000, which bounds approval to 2000 or earlier. No exact commissioners' resolution or bond date was found; it was likely 1998-1999. Hamilton Journal-News or Cincinnati Enquirer archives from 1998-2000, or commissioners' journals, would be needed to pin it down.",
+   "auto_flags": []
+  },
+  {
+   "fips": "39139",
+   "id": "1053",
+   "state": "OH",
+   "county": "Richland County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2008) | Jail Expansion: Amount unknown (2019)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2006,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.richlandcountyoh.gov/maps/location/RichlandCountyJail",
+    "https://correctionalnews.com/2019/11/26/renovations-considered-for-ohio-sheriffs-office-and-911-operations/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "[WebSearch result text for the urbanohio repost of the Sept 2006 Mansfield News Journal article] \"Commissioner Tim Wert, the county's project manager on the new Richland County Jail, said the $21.4 million facility will do more than save taxpayers money. It also will prevent the city and county from being sued in federal court for housing prisoners in outdated and overcrowded jails\" | [richlandcountyoh.gov, read directly] \"In 2008, Richland County opened a state of the art new Jail Facility\"",
+   "verifier_sources": [
+    "https://urbanohio.com/topic/43-columbus-random-development-and-news/page/8/",
+    "https://www.richlandcountyoh.gov/maps/location/RichlandCountyJail"
+   ],
+   "bound_event": "Groundbreaking (construction start) for the $21.4M Richland County jail, reported by the Mansfield News Journal on 9/16/2006. Approval must precede this.",
+   "bound_quote": "[Search-result snippet, not seen on the page itself; the urbanohio page returned 403] A September 2006 Mansfield News Journal report on the groundbreaking says the $21.4 million facility was framed by Commissioner Tim Wert, the county's project manager, as a way to save taxpayers money ... The article is dated 9/16/06.",
+   "bound_urls": [
+    "https://urbanohio.com/topic/43-columbus-random-development-and-news/page/8/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I could not read the cited urbanohio page: it returned 403 to WebFetch and to curl with a browser user agent, and archive.org cannot be fetched. However, an independent WebSearch I ran surfaced the same reposted Mansfield News Journal article (by Jim Konkoly), which the search tool described as a September 2006 report on a 'Friday groundbreaking' for the $21.4M new Richland County Jail. The county's own site confirms the new 266-bed jail opened in 2008, which is consistent with a 2006 construction start and is the same project as Vera's 2008 'New Jail'. A groundbreaking (construction start) is a valid upper bound: approval must have come before it. No earlier dated approval (commissioners' resolution or bond notes) was found; the 2011/2013 bonds were refinancings and are later anyway. Caveat: the 2006 date rests on search-index text, not on the article page itself, so confidence is moderate. Even so, a 2006 bound is conservative given the 2008 opening.",
+   "notes": "The county site says the 266-bed jail opened in 2008. A search snippet cites a Mansfield News Journal article dated 9/16/06 on the groundbreaking of the $21.4M jail. That means the approval came before the vera_year, probably 2005-2006, but I found no dated commissioner resolution or bond approval, and the Richland County jail was financed with GO bonds. Possibly correct to about 2006 or earlier once the 2005-2006 commissioner minutes are checked. Used 4 searches.",
+   "notes_pass2": "The 266-bed jail opened in 2008 (Vera year = opening). Two independent search passes surfaced a Mansfield News Journal article dated 9/16/06 on the groundbreaking of the $21.4M jail, which supports an upper bound of 2006. The page reproducing it (urbanohio) returned 403 and could not be read directly, so the quote is a search snippet. Richland Source (Nov 20, 2019) says 'The bonds were initially sold in 2011 and 2013, related to the new county jail.' Those were likely permanent bonds replacing earlier notes, so they are not useful as a bound. No commissioners' resolution approving the jail (probably 2004-2006) was found. https://www.richlandsource.com/2019/11/20/richland-county-bond-rating-improves-expected-to-save-taxpayers-500k/",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "40031",
+   "id": "1070",
+   "state": "OK",
+   "county": "Comanche County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2003)",
+   "vera_year": 2003,
+   "final_year": 2003,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://dev.nondoc.com/?p=32968",
+    "https://www.southwestledger.news/node/15824"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "On July 1, 2001 the Authority (lessor) and the County (lessee) entered into a lease agreement and operation and maintenance contract, whereby the County leases the jail facilities from the Authority ... In July 2001 the Authority issued $8,750,000.00 in 4.15% to 5.00% sales tax bonds to fund construction of the Comanche County jail. The bonds were backed by a .25 percent countywide sales tax approved by a majority of voters in Comanche County and expired December 31, 2008.",
+   "verifier_sources": [
+    "https://www.sai.ok.gov/olps/uploads/comanche_county_facilities_authority__13_668n.pdf",
+    "https://www.sai.ok.gov/olps/uploads/ccfa63012_audit_v5k6.pdf",
+    "https://www.sai.ok.gov/olps/uploads/comanche_county_facilities_authority_0yyb.pdf"
+   ],
+   "bound_event": "The Comanche County Facilities Authority, a public trust created by the county on May 7, 2001, issued $8.75M in Series 2001 sales tax revenue bonds in July 2001 to fund construction of the county jail. The bonds were backed by a voter-approved 0.25% countywide sales tax, so the voter approval and financing came no later than 2001.",
+   "bound_quote": "In July 2001 the Authority issued $8,750,000.00 in 4.15% to 5.00% sales tax bonds to fund construction of the Comanche County jail. The bonds were backed by a .25 percent countywide sales tax approved by a majority of voters in Comanche County and expired December 31, 2008.",
+   "bound_urls": [
+    "https://www.sai.ok.gov/olps/uploads/comanche_county_facilities_authority__13_668n.pdf",
+    "https://www.sai.ok.gov/olps/uploads/ccfa63012_audit_v5k6.pdf",
+    "https://www.sai.ok.gov/olps/uploads/comanche_county_facilities_authority_0yyb.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read all three cited State Auditor audits of the Comanche County Facilities Authority (FY2011-FY2013; the PDFs were checked with pdftotext). Each contains the quoted text. It says the Authority was created May 7, 2001, that the county lease for the jail facilities starts July 1, 2001, and that $8.75M in Series 2001 sales tax bonds were issued in July 2001 'to fund construction of the Comanche County jail', backed by a 0.25% sales tax that a majority of voters approved. Bonds issued in 2001 prove that the voter approval and financing had happened by 2001, so 2001 is a valid upper bound. This is the same facility as Vera's 2003 New Jail: the Comanche County Detention Center, run by the Facilities Authority and built in 2003. The exact date of the tax election is still unknown and may be earlier than 2001.",
+   "notes": "Search snippets (NonDoc) say the Comanche County Detention Center, run by the County Facilities Authority, 'was built in 2003'. The approval was likely earlier, before 2002, but I found no dated source for the authority/commission approval or any jail tax or bond election. The sales tax votes found (June 24, 2014; March 2, 2021) are for jail operations, not construction. All 4 searches used.",
+   "notes_pass2": "The State Auditor's audits of the Comanche County Facilities Authority (FY2011-FY2013) also say: 'The Comanche County Facilities Authority is a public trust created and established by Comanche County May 7, 2001.' The exact date of the voter election on the 0.25% jail sales tax was not found; it was probably 2000-2001. The County FY2013 audit records that on Feb 5, 2008 voters amended the jail tax to 1/8% for jail capital and operations. That is a later operating tax and irrelevant here, as are the 2014 and 2021 operations taxes. Approval was no later than 2001, before vera_year 2003.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "40125",
+   "id": "1094",
+   "state": "OK",
+   "county": "Pottawatomie County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $11.6M (2005)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://newson6.com/story/5e36855a2f69d76f6209abaf/voters-being-asked-to-fix-pottawatomie-county-jail",
+    "https://www.bondbuyer.com/news/sales-tax-forever"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The voters of Pottawatomie County approved a 1% sales tax on July 1, 2003. The sales tax will end June 30, 2013. The sales tax was established to provide revenue for: 56%, maintenance, repair, and improvement of county roads and bridges; 20%, constructing, furnishing, operating, and maintaining the Pottawatomie County Public Safety Center jail facility",
+   "verifier_sources": [
+    "https://www.sai.ok.gov/Search%20Reports/database/PottCo06FINAL.pdf",
+    "https://www.bondbuyer.com/news/sales-tax-forever",
+    "https://newson6.com/story/5e36855a2f69d76f6209abaf/voters-being-asked-to-fix-pottawatomie-county-jail"
+   ],
+   "bound_event": "A voter-approved 10-year 1% county sales tax, effective July 1, 2003, earmarked 20% for building the Pottawatomie County Public Safety Center jail",
+   "bound_quote": "The voters of Pottawatomie County approved a 1% sales tax on July 1, 2003. The sales tax will end June 30, 2013. The sales tax was established to provide revenue for: 56%, maintenance, repair, and improvement of county roads and bridges; 20%, constructing, furnishing, operating, and maintaining the Pottawatomie County Public Safety Center jail facility",
+   "bound_urls": [
+    "https://www.sai.ok.gov/Search%20Reports/database/PottCo06FINAL.pdf",
+    "https://www.sai.ok.gov/Search%20Reports/database/PottCo07FINAL.pdf",
+    "https://www.sai.ok.gov/Search%20Reports/database/PottawatomieCoFin11Webfinal.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the FY2006 state audit PDF (PottCo06FINAL.pdf) in the browser and extracted its text with pdf.js. Note 9 on page 24 contains the quote exactly as claimed, including the date July 1, 2003 and 20% for 'constructing, furnishing, operating, and maintaining the Pottawatomie County Public Safety Center jail facility'. If July 1, 2003 was the vote date, the voters had approved the tax by 2003. If it was the effective date, the vote came on or before that day. Either way the approval happened by 2003, so the upper bound holds. The facility is a new jail funded for construction, which fits Vera's 'New Jail: $11.6M (2005)'. The same audit also shows a separate fund, 'Sales Tax Pottawatomie County Public Safety \u2013 accounts for sales tax revenue to build and operate the jail', with a balance of $96,570 on July 1, 2005. That suggests jail taxes may predate 2003, but it gives no date. The Bond Buyer (Sept 2, 2008) says the 1% tax 'was to have expired in January 2013'. That conflicts with the audit's June 30, 2013 end date, but it does not undercut the 2003 bound. The June 2000 vote on a one-year penny tax for a $4.5M jail has an unknown outcome and may be a different scope, so it cannot set an earlier year. No exact year could be established, so the bound stays at 2003.",
+   "notes": "An AP item dated June 12, 2000 says voters would decide on a one-year penny sales tax for a $4.5M jail complex. I could not find whether it passed, and it may be a different scope than the $11.6M 2005 project. A 1% county tax later gave 20% to the Public Safety Center jail; it was extended in 2008, but I could not find when it was first approved. The state audit PDFs (sai.ok.gov) would not load.",
+   "notes_pass2": "July 1, 2003 is almost certainly the tax's effective date, not the election date. The auditor uses the same wording for the renewal ('effective July 1, 2013'), and that renewal election was held August 26, 2006, while the Bond Buyer reported a 2008 vote. So the jail tax election was in 2003 or earlier, and approved_by_year is 2003. The FY2006 audit also shows a separate 'Sales Tax Pottawatomie County Public Safety' fund 'to build and operate the jail', but I found no date for it. A June 2000 AP item describes a proposed one-year penny tax for a $4.5M jail complex. Its outcome is unknown, and its scope may differ from the $11.6M project. Earlier auditor reports (FY2002-2005) were not found at guessed URLs.",
+   "auto_flags": []
+  }
+ ]
+}

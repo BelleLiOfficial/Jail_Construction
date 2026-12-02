@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "53035",
+  "id": "1444",
+  "state": "WA",
+  "county": "Kitsap County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $49.4M (2003)",
+  "pass1_notes": "Only found that the jail was expanded ca. 2004 to 421 inmates (Kitsap Daily News); no dated source for commissioners' approval/bond. 4 searches used.",
+  "pass1_urls": [
+   "https://www.kitsapdailynews.com/?p=16763"
+  ]
+ },
+ {
+  "fips": "53057",
+  "id": "1450",
+  "state": "WA",
+  "county": "Skagit County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $79.3M (2017)",
+  "pass1_notes": "A 2014 commissioners' minutes snippet says the jail was 'remodeled in 1991 to accommodate 154 beds, then again in 2002 to accommodate 174 beds'. No dated approval of the 2002 expansion was found. The 2017 new jail was approved later (2013-2015 agreements), so it cannot be earlier.",
+  "pass1_urls": [
+   "https://www.skagitcounty.net/CountyCommissioners/Documents/Minutes/2014/04/20140428MIN.pdf"
+  ]
+ },
+ {
+  "fips": "55017",
+  "id": "1464",
+  "state": "WI",
+  "county": "Chippewa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $18.9M (2002)",
+  "pass1_notes": "Vera's 2002 is the completion year. The county jail page says 'In 2002, a large addition was completed that raised the capacity of the jail to 199 inmates.' A Daily Reporter bid notice dated March 20, 2001 shows the 100-bed, 54,000 sq ft Law Enforcement Center addition being rebid (Venture Architects; A.P. Wisconsin). The board approval was therefore likely 2000 or earlier, but I found no dated source for the board vote or bonding.",
+  "pass1_urls": [
+   "https://www.chippewacountywi.gov/466/County-Jail",
+   "https://dailyreporter.com/?p=45000"
+  ]
+ },
+ {
+  "fips": "55039",
+  "id": "1470",
+  "state": "WI",
+  "county": "Fond du Lac County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $17.1M (2006) | Jail Expansion (Pending): Amount unknown (2022)",
+  "pass1_notes": "A Daily Reporter article dated Aug 23, 2006 describes the completed '$10.6 million Fond du Lac County jail expansion project' but does not date the board approval. I found no source on the 2003-2005 county board vote or borrowing. The pending 2022+ project (schematic design approved in 2026) is unrelated and later, so it does not affect the first project.",
+  "pass1_urls": [
+   "https://dailyreporter.com/?p=13822"
+  ]
+ }
+]

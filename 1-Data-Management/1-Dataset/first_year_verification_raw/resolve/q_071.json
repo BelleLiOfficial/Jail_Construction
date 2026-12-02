@@ -1,0 +1,76 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "31109",
+  "id": "852",
+  "state": "NE",
+  "county": "Lancaster County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "Defeated New Jail: $94.7M (2008) | New Jail: $95.0M (2009) | Jail Expansion (Pending): $78.8M (2020)",
+  "research_status": "corrected",
+  "approved_year": 2008,
+  "approval_event": "After the May 2008 primary jail bond failed, the County formed the Lancaster County Correctional Facility Joint Public Agency (JPA agreement dated Sept 9, 2008), and the JPA adopted the Bond Resolution for the Series 2009 Correctional Facility Bonds ($64.39M) on Dec 30, 2008",
+  "approval_date": "2008-12-30",
+  "evidence_quote": "Bond Resolution adopted December 30, 2008, amended January 26, 2009",
+  "source_urls": [
+   "https://app.lincoln.ne.gov/cnty/clerk/misc/jpa/current/jpabond.pdf",
+   "https://app.lincoln.ne.gov/cnty/clerk/misc/jpa/current/jpa.htm",
+   "https://app.lincoln.ne.gov/cnty/clerk/agenda/2008sm/sm080529.pdf",
+   "https://app.lincoln.ne.gov/cnty/clerk/agenda/2008sm/sm081120.pdf"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "CAVEAT: the county clerk's JPA documents (app.lincoln.ne.gov) returned HTTP 403 to WebFetch. The quote and dates come from the search engine's index of the JPA bond closing transcript: the JPA agreement is dated September 9, 2008; the Series 2009 bonds ($64,390,000) are dated Feb 12, 2009; and the Bond Resolution was adopted Dec 30, 2008. County staff minutes from 2008 (May 29 financing options; Nov 20 rating agencies to report by Dec 5) are consistent with financing being approved in late 2008. The 'Defeated New Jail (2008)' entry is the failed May 2008 primary bond vote. Vera's 2009 likely reflects the Feb 2009 bond issue. A verifier should confirm the bond resolution date from the PDF directly.",
+  "verdict": "accept",
+  "verifier_final_year": 2008,
+  "verifier_reason": "Caveat: the county clerk's PDFs (app.lincoln.ne.gov) return HTTP 403, so I could not read them directly. Several county records in the search index agree, though. The County Board authorized the JPA agreement dated Sept 9, 2008, which created the agency to finance the new correctional facility. On Oct 28, 2008 the County Board approved an interlocal agreement tied to the JPA's bonds for the new facility. The JPA bond resolution was adopted Dec 30, 2008. Financing was therefore formally approved in 2008, after the May 2008 bond referendum was defeated. Vera's 2009 reflects the Feb 2009 bond issue.",
+  "verifier_quote": "Bond Resolution adopted December 30,2008 Amendment to Bond Resolution adopted January 26,2009 (search-index text of the JPA bond transcript; the PDF itself returned 403). Also from the Oct 28, 2008 County Board minutes (index text): \"...until all of the bonds issued by the Lancaster County Correctional Facility Joint Public Agency, for the purpose of constructing, equipping and furnishing the new Lancaster County Correctional Facility, are no longer deemed to be outstanding and unpaid.\"",
+  "verifier_sources": [
+   "https://app.lincoln.ne.gov/cnty/clerk/misc/jpa/current/jpabond.pdf",
+   "https://app.lincoln.ne.gov/cnty/clerk/agenda/2008/mi081028.pdf"
+  ],
+  "final_year": 2008,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "31109",
+  "county": "Lancaster County",
+  "outcome": "concern",
+  "issue_types": [
+   "defeat_ordering"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Search-index text of county records (the PDFs themselves return HTTP 403 to both WebFetch and a direct download): Oct 28, 2008 County Board minutes: \"Term of the agreement will be from July 1, 2008, and will continue until all of the bonds issued by the Lancaster County Correctional Facility Joint Public Agency, for the purpose of constructing, equipping and furnishing the new Lancaster County Correctional Facility, are no longer deemed to be outstanding and unpaid.\" Nov 20, 2008 staff minutes: \"It is contingent upon approval of a parameters resolution by the County Board, City Council and the Lancaster County Correctional Facility Joint Public Agency (JPA).\" May 22, 2008: \"Scott Keene, Ameritas Investment Corporation, noted the jail bond issue failed in the primary election and presented a preliminary analysis of other financing options.\" Feb 28, 2008 agenda: \"Resolution Calling for a Special Election in Lancaster County on May 13, 2008 to Issue Bonds for Constructing, Equipping and Furnishing a New Correctional Facility and Related Facilities.\"",
+  "evidence_urls": [
+   "https://app.lincoln.ne.gov/cnty/clerk/agenda/2008/mi081028.pdf",
+   "https://app.lincoln.ne.gov/cnty/clerk/agenda/2008sm/sm081120.pdf",
+   "https://app.lincoln.ne.gov/cnty/clerk/agenda/2008sm/sm080522.pdf",
+   "https://app.lincoln.ne.gov/cnty/clerk/agenda/2008sm/sa080228.pdf",
+   "https://app.lincoln.ne.gov/cnty/clerk/misc/jpa/current/jpabond.pdf"
+  ],
+  "defeat_order_note": "The Defeated New Jail ($94.7M, 2008) is the bond issue at the May 13, 2008 primary election. It was called by a Feb 2008 resolution and reported failed in the May 22, 2008 minutes. The approval that counts came after it: the board's June 2008 move to pursue alternative financing, the JPA agreement dated Sept 9, 2008, the Oct 28, 2008 interlocal agreement for the JPA bonds, and the JPA bond resolution of Dec 30, 2008. The defeat therefore precedes the passed approval within the same calendar year, so defeat_before_pass should stay 1. With first_year recoded to 2008, any rule that computes defeat_before_pass as defeat_year < first_year would wrongly return 0. The variable must be kept at 1 (defeat in May 2008 before the approval in Sept-Dec 2008).",
+  "rationale": "The year 2008 is well supported. The May 2008 voter bond failed, and the County then formed the JPA and approved the interlocal agreement and bond parameters for the same new correctional facility in the second half of 2008. The Series 2009 bonds were issued Feb 2009, which is Vera's year. Under the rule, financing approval (a bond or parameters resolution) counts, and the defeated May 2008 vote and the Feb 2008 resolution calling that election do not. My searches found no earlier approval of the passed project, only 2007 motions about getting the bond onto a primary ballot. Caveats: (1) The county clerk's server blocks fetches (HTTP 403, confirmed by WebFetch and curl), so the quotes come from search-index snippets, not the documents. The exact Dec 30, 2008 bond resolution date is still unconfirmed from the PDF, but every candidate approval event falls in 2008. (2) The main concern is defeat ordering: the defeat and the approval now share the year 2008, so defeat_before_pass must not be recomputed from years alone. I propose no change to first_year."
+ },
+ "judge_votes": {}
+}

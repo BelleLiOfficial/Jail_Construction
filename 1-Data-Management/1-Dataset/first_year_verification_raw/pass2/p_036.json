@@ -1,0 +1,60 @@
+[
+ {
+  "fips": "24043",
+  "id": "638",
+  "state": "MD",
+  "county": "Washington County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Defeated Jail Expansion: $59.0M (2007) | Jail Expansion: $4.0M (2010)",
+  "pass1_notes": "Searches returned only Washington County AR/IN results. Herald-Mail archives were inaccessible. No dated approval was found for the $4.0M 2010 expansion. The defeated $59M 2007 project does not count.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "23011",
+  "id": "620",
+  "state": "ME",
+  "county": "Kennebec County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $0.0M (2017)",
+  "pass1_notes": "The project converted the indoor recreation area into a 21-24 bed pod for about $675-700K. On Feb 7, 2016, Maine Public reported that commissioners approved $35,000 for engineering plans. The coding rule excludes that as design spending without project approval. Bids came in high in Oct 2016, and on Oct 31, 2016 the contract decision was described as likely delayed. Renovations were underway by Sept 21, 2016 per the Lincoln County News. The project was substantially complete in May 2017 and opened in June 2017. Approval was very likely in 2016, possibly via capital improvement funds, but I found no dated commissioners' vote approving construction or financing. If 2016 engineering approval is accepted as project approval, the year would be 2016.",
+  "pass1_urls": [
+   "https://www.mainepublic.org/maine/2016-02-07/kennebec-county-jail-closer-to-24-bed-expansion",
+   "https://www.pressherald.com/?p=4640314",
+   "https://lcnme.com/currentnews/kennebec-county-expands-contract-two-bridges/",
+   "https://www.pressherald.com/?p=1193313",
+   "https://www.wabi.tv/content/news/Kennebec-County-Jail-Completes-Expansion-Project-430968683.html"
+  ]
+ },
+ {
+  "fips": "23019",
+  "id": "623",
+  "state": "ME",
+  "county": "Penobscot County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: Amount unknown (2022)",
+  "pass1_notes": "No formal approval of the 2022 Hammond St jail expansion found. WABI 8/16/2022 says only that the renovation 'would be supported by a bond measure' and commissioners aimed to 'present the plan early next year', so it was still a proposal. Nov 2021 BDN: commissioners announced they would add onto the existing jail, with no recorded vote. Earlier: in June 2019 commissioners voted to pay WBRC Architects about $267K to design a separate 250-bed, $45M jail on the YMCA site. That is hiring an architect and doesn't count. The planned June 2020 bond vote was postponed and that plan shelved in 2020. By 2025-26 the county was pursuing a new jail in Hampden instead, with a referendum on the site only. The expansion may never have been formally approved.",
+  "pass1_urls": [
+   "https://www.wabi.tv/2022/08/16/penobscot-county-provides-update-proposed-jail-expansion",
+   "https://www.bangordailynews.com/2021/11/03/bangor/penobscot-county-wants-to-add-100-beds-to-its-aging-overcrowded-jail-joam40zk0w/",
+   "https://observer-me.com/2020/08/12/news/after-voting-for-new-jail-key-commissioner-now-says-penobscot-county-cant-afford-one/",
+   "https://www.mainepublic.org/post/maine-county-opts-250-bed-jail-45-million"
+  ]
+ },
+ {
+  "fips": "23031",
+  "id": "626",
+  "state": "ME",
+  "county": "York County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $32.1M (2005)",
+  "pass1_notes": "No dated approval found for the 2005 $32.1M York County jail (1 Layman Way, Alfred). Lead: the 119th Legislature (1999-2000) enacted a Private and Special Law (LD 2186) letting York County commissioners hold a referendum on 'a $20,000,000 bond issue for construction of a new jail facility for York County', within 18 months after adjournment. A county vote around 2000-2001 is therefore likely, but I found no record of its result or date. Search cap reached. Next step: Portland Press Herald or Journal Tribune archives, 2000-2003.",
+  "pass1_urls": [
+   "https://lldc.mainelegislature.org/Open/LDs/119/119-LD-2186.pdf",
+   "https://legislature.maine.gov/ros/LOM/LOM119th/PandSL31-60/PandSL31-60-09.htm"
+  ]
+ }
+]

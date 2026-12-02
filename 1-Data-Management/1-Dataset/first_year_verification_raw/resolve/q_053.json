@@ -1,0 +1,73 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "26073",
+  "id": "669",
+  "state": "MI",
+  "county": "Isabella County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $46.3M (2021)",
+  "research_status": "pass2_confirmed",
+  "approved_year": 2021,
+  "approval_event": "Board of Commissioners agenda item: adopt Resolution No. 21-02-01, a Notice of Intent Bond Resolution declaring intent to issue LTGO bonds (not to exceed $41.5M) for the Sheriff's Office and Correctional Facility Construction Project. This is the first financing approval. A May 4, 2021 budget amendment also funded project expenses.",
+  "approval_date": "2021-02-02",
+  "evidence_quote": "Resolution No. 21-02-01, Notice of Intent Bond Resolution ... Move to adopt Isabella County Board of Commissioners Resolution No. 21-02-01, Notice of Intent Bond Resolution declaring official intent to issue Limited Tax General Obligation Bonds for the Isabella County Sheriff's Office and Correctional Facility Construction Project in an amount not to exceed $41,500,000. ROLL CALL",
+  "source_urls": [
+   "https://www.isabellacounty.org/wp-content/uploads/2021/02/Regular_Meeting_Agenda_02-02-21.pdf",
+   "https://www.isabellacounty.org/wp-content/uploads/2019/10/Regular_Meeting_Agenda_05-04-21.pdf",
+   "https://epicentermtpleasant.com/epicenter/features/qa-with-isabella-county-administrator-controller-nicole-frost.aspx"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Found no dated formal approval of the project itself. In 2020 commissioners voted to buy 36 acres in Union Township, but site purchase alone does not count, and the purchase agreement was ended in March 2021. Funding was a USDA loan, with no bond or millage vote. The bond/USDA loan resolutions ($41.5M LTGO) were on finance committee agendas in Oct/Nov 2022. I did not see the final vote, and that is later than vera_year anyway. A 2019 ad hoc committee did planning work. Possible approval years are 2019-2022, but none is documented.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2021,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Evidence comes from the 2/2/2021 BOC regular meeting agenda, which states the motion. I could not locate the 2/2/2021 minutes PDF to see the recorded vote. Earlier 2020 steps do not count under the coding rule: the Jan 21, 2020 agenda awarded the A&E contract to Integrated Architecture (architect hire), the Aug 18, 2020 agenda had a budget amendment 'to fund the Jail Project design costs', and the Sept 15, 2020 agenda approved a Clark Construction design-assist change order. Those are design and CM steps, not project or financing approval. The April 20, 2021 minutes show a site purchase vote, which also does not count. Later: on May 4, 2021 a budget amendment of $1,967,074.14 covered Sheriff's Office and Correctional Facility Project expenses. The USDA $41.5M loan rate was locked in March 2022, and the LTGO Jail Bonds Series 2022 resolution came in Oct/Nov 2022. If design funding in Aug 2020 were treated as approval, the year would be 2020, but under the rules it is excluded.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "26073",
+  "county": "Isabella County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Feb 2, 2021 BOC agenda: \"3. Resolution No. 21-02-01, Notice of Intent Bond Resolution  Motion: Move to adopt Isabella County Board of Commissioners Resolution No. 21-02-01, Notice of Intent Bond Resolution declaring official intent to issue Limited Tax General Obligation Bonds for the Isabella County Sheriff's Office and Correctional Facility Construction Project in an amount not to exceed $41,500,000. ROLL CALL\". Correctional News, Sept 1, 2020: \"County commissioners voted recently to purchase 36 acres of land in Union Township for a new jail and sheriff's office.\" May 4, 2021 agenda: \"Move to approve Fiscal Year 2021 Budget Amendment in the amount of $1,967,074.14 to cover additional expenses for the Isabella County Sheriff's Office and Correctional Facility Project\".",
+  "evidence_urls": [
+   "https://www.isabellacounty.org/wp-content/uploads/2021/02/Regular_Meeting_Agenda_02-02-21.pdf",
+   "https://www.isabellacounty.org/wp-content/uploads/2019/10/Regular_Meeting_Agenda_05-04-21.pdf",
+   "https://www.isabellacounty.org/wp-content/uploads/2019/10/4-20-2021boc_reg_meeting.pdf",
+   "https://www.isabellacounty.org/wp-content/uploads/2019/10/Work_Session_Agenda_9-1-20.pdf",
+   "https://correctionalnews.com/2020/09/01/michigan-county-officials-vote-to-purchase-land-for-new-jail/",
+   "https://epicentermtpleasant.com/epicenter/features/qa-with-isabella-county-administrator-controller-nicole-frost.aspx"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I confirmed the coded event word for word in the Feb 2, 2021 agenda PDF. I am not proposing a change, but three points weaken the confirmation. (1) The only document is the agenda, which shows the motion was proposed. I could not find the Feb 2, 2021 minutes (the guessed URL returned 404), so I have not seen that the resolution was adopted. (2) The wording \"declaring official intent to issue\" bonds reads like a reimbursement / notice-of-intent declaration, not a definitive financing approval. Those LTGO bonds were never issued; the project was financed by a USDA loan, with the loan resolution in Nov 2022. (3) The county was committed to the project before 2021. In Aug 2020 commissioners voted to buy 36 acres for the jail and sheriff's office (a purchase later ended). It also hired the A&E firm in Jan 2020, funded design costs in Aug 2020, and gave a project update with Integrated Architecture and Clark Construction on Sept 1, 2020. Under the coding rule these are site, design and CM steps, so they are excluded, and 2021 remains the first event that qualifies. Two searches found no 2019\u20132020 vote approving the project or its financing. The amount ($41.5M loan; about $46\u201347.5M total, against Vera's $46.3M) matches Vera's entry. Keep 2021, but it is a borderline, agenda-based confirmation."
+ },
+ "judge_votes": {}
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "fips": "08045",
+  "id": "158",
+  "state": "CO",
+  "county": "Garfield County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: $0.0M (2021)",
+  "pass1_notes": "Three WebSearch queries returned only Garfield County, OK and UT results. No Garfield County, CO jail expansion approval found. Vera lists $0.0M, which may mean a minor or placeholder project.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "08067",
+  "id": "163",
+  "state": "CO",
+  "county": "La Plata County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $23.4M (2009)",
+  "pass1_notes": "3 searches were used. They found only general coverage: a ~2019 Durango Herald piece calls the current jail 'the new jail built as an addition about 10 years ago', which fits a ~2009 addition, plus later capacity stories from 2018. I found no dated commission vote, COP/bond approval or ballot measure for the 2009 expansion. Durango Herald archives or 2006-2008 BOCC minutes would be needed.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "08069",
+  "id": "164",
+  "state": "CO",
+  "county": "Larimer County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2014,
+  "tooltip": "Defeated Jail Expansion: Amount unknown (2003) | Defeated Jail Expansion: $116.7M (2006) | Jail Expansion: Amount unknown (2014) | Jail Expansion: $98.2M (2019)",
+  "pass1_notes": "I found no 2014 construction approval. The only 2014 jail action found was Ballot Issue 1B. Commissioners certified it in Aug 2014 (BizWest, Aug 20, 2014: 'a sales and use tax funding jail operations that expires Dec. 31, 2014'). It extended the 0.15% sales tax 'previously approved for operating the addition to the Larimer County jail' for 25 years. That is an operations tax, not approval to build, and I could not confirm the result because the 2014 results PDF was unreadable. Vera's 2014 'Jail Expansion: Amount unknown' entry may be this tax extension, which would mean a possible miscoding in Vera. Other projects: the 2003 and 2006 proposals were defeated, so they do not count. The 2019 $75M/250-bed expansion was approved by commissioners in July 2019 (CPR, July 16, 2019), which matches Vera's 2019 year and is not earlier than the target.",
+  "pass1_urls": [
+   "https://bizwest.com/?p=320950"
+  ]
+ },
+ {
+  "fips": "08075",
+  "id": "165",
+  "state": "CO",
+  "county": "Logan County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $27.4M (2003)",
+  "pass1_notes": "Used 4 searches. courthouses.co says the Logan County Justice Center in Sterling was 'constructed in 2001 to 2003', which suggests approval in 2001 or earlier, so Vera's 2003 is probably the completion year. No dated ballot measure or commissioners' resolution approving the project was found.",
+  "pass1_urls": [
+   "https://courthouses.co/us-states/states-a-g/colorado-2/logan-county/"
+  ]
+ }
+]

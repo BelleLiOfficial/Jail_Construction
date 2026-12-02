@@ -1,0 +1,254 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "17183",
+   "id": "382",
+   "state": "IL",
+   "county": "Vermilion County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: Amount unknown (2022)",
+   "vera_year": 2022,
+   "final_year": 2022,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2015,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.vercounty.org/wp-content/uploads/2021/01/County-Board-02-13-18-Minutes.pdf",
+    "https://vermilioncountyfirst.com/2025/01/14/vermilion-county-board-hears-financial-update/",
+    "https://idoc.illinois.gov/content/dam/soi/en/web/idoc/aboutus/jds2017/2023-jail-inspections/Vermilion%20County.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "to expend said sales tax revenues anticipated to be received in lieu of levying a tax of slightly more than four cents per hundred for the purpose of constructing and equipping an addition to the Public Safety Building and a Juvenile Detention Center, and providing for payment of said bonds, which agreement was entered into pursuant to Section 18 of the Public Building Commission Act ... PRESENTED, APPROVED AND RESOLVED by the County Board of Vermilion County, Illinois at the February 10, 2015 A.D. Session. | Ordinance 22-0103 RE-Abating Annual Tax Levy-Jail Expansion and Juvenile Detention Center Projects-$543,443.00",
+   "verifier_sources": [
+    "https://vercounty.org/wp-content/uploads/2020/09/Resolution-15-0204-Abating-Annual-Tax-Levy-Jail-Expansion-02-02-2015.pdf",
+    "https://www.vercounty.org/county-clerk/ordinances-resolutions/county-ordinances-2022/",
+    "https://www.vercounty.org/county-clerk/ordinances-resolutions/county-resolutions-2016/"
+   ],
+   "bound_event": "Feb 10, 2015 county board resolution shows the jail expansion (addition to the Public Safety Building) had already been bonded through the Public Building Commission and was being repaid from the quarter-cent public safety sales tax",
+   "bound_quote": "for the purpose of constructing and equipping an addition to the Public Safety Building and a Juvenile Detention Center, and providing for payment of said bonds, which agreement was entered into pursuant to Section 18 of the Public Building Commission Act ... the 2014-2015 Annual Tax Levy Ordinance is hereby abated by the reduction of the $346,534 from the levy for the jail expansion and Juvenile Detention Center projects. PRESENTED, APPROVED AND RESOLVED by the County Board of Vermilion County, Illinois at the February 10, 2015 A.D. Session.",
+   "bound_urls": [
+    "https://vercounty.org/wp-content/uploads/2020/09/Resolution-15-0204-Abating-Annual-Tax-Levy-Jail-Expansion-02-02-2015.pdf",
+    "https://www.vercounty.org/county-clerk/ordinances-resolutions/county-ordinances-2022/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Downloaded the PDF and confirmed the quote (it has ellipses) and the date: the board passed the resolution on Feb 10, 2015 (21-0). It shows that bonds for 'constructing and equipping an addition to the Public Safety Building and a Juvenile Detention Center' under PBC Act s.18 were already being repaid, so the jail expansion was approved and financed by 2015. Confirmed that the only jail item in the county's 2022 ordinance list is Ordinance 22-0103, the levy abatement for the same 'Jail Expansion and Juvenile Detention Center Projects'. This supports the researcher's view that Vera's 'Amount unknown (2022)' entry comes from that abatement and therefore refers to this earlier project. The 2016 resolution list also contains no new jail project, only PBC accounts. Caveat: if Vera's 2022 entry were a genuinely new expansion, this bound would not apply, but no evidence of one was found.",
+   "notes": "Found no source on a 2022 Vermilion County (IL) jail expansion or a board vote for one. County minutes from 2018 and 2025 refer to an EARLIER 'jail expansion and juvenile detention' project, whose debt is paid with the quarter-percent public safety sales tax. Its approval year was not found, and it is unclear whether that is the same project Vera lists for 2022. The 2023 IDOC inspection lists 'Date of construction: 01/01/76' with the last-renovation date blank. Search results for 'Vermillion County' jail expansion are about Vermillion County, Indiana, not this county.",
+   "notes_pass2": "Vera's 2022 'Jail Expansion: Amount unknown' very likely comes from the county's 2022 ordinance list. The only jail item there is 'Ordinance 22-0103 RE-Abating Annual Tax Levy-Jail Expansion and Juvenile Detention Center Projects-$543,443.00', a routine yearly levy abatement for debt on an EARLIER, already-built jail expansion. Identical abatements exist for 2015, 2016 and 2026. No new 2022 expansion was found. That earlier project was bonded and in repayment by Feb 2015 (the earliest record online), so it was approved by 2015 at the latest; the real approval probably dates to around 2000. The original sales-tax referendum or bond date was not found. Results for 'Vermillion County' with two Ls are about Indiana (wrong county).",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "17197",
+   "id": "383",
+   "state": "IL",
+   "county": "Will County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $102.4M (2009)",
+   "vera_year": 2009,
+   "final_year": 2009,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2005,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.harbour-cm.com/work/will-county-adult-detention-facility/",
+    "https://willcosheriff.org/corrections/adult-detention-facility",
+    "https://willcounty.gov/will-county-refinances-bonds-to-save-taxpayers-20-million"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Start Date: 2005 ... Completion Date: Spring 2009 ... $58.6M | has completed a $70 million dollar expansion of the facility in May of 2009. The original 156,000 square foot building was expanded to 318,000 square feet, adding 10 new housing units ... increasing capacity of the jail from 322 inmates to over 1000 inmates.",
+   "verifier_sources": [
+    "https://www.harbour-cm.com/work/will-county-adult-detention-facility/",
+    "https://willcosheriff.org/corrections/adult-detention-facility"
+   ],
+   "bound_event": "Construction of the $58.6M Adult Detention Facility expansion began in 2005 (construction manager Harbour Contractors), so approval came by 2005",
+   "bound_quote": "Start Date: 2005 ... Completion Date: Spring 2009",
+   "bound_urls": [
+    "https://www.harbour-cm.com/work/will-county-adult-detention-facility/",
+    "https://www.hrgreen.com/projects/will-county-adult-detention-facility/",
+    "https://willcosheriff.org/corrections/adult-detention-facility"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Verified on the Harbour Contractors page: 'Start Date: 2005', 'Completion Date: Spring 2009', $58.6M, and a 160,000 SF addition with new general population pods. The sheriff's page confirms a $70M expansion completed in May 2009, from 156,000 to 318,000 SF and from 322 to over 1,000 inmates. This is the same project as Vera's 'Jail Expansion $102.4M (2009)'; the cost difference is probably a matter of what is counted. The engagement of a construction manager or start of construction in 2005 means the project was approved by 2005. Harbour's 'start date' may mark the CM contract rather than physical groundbreaking, but either one is a valid upper bound. The refinancing press release returns 404, and one search found no dated 2003-2004 board or bond vote.",
+   "notes": "Target is the roughly $70M expansion of the Adult Detention Facility (160,000 SF addition, capacity raised from about 322 to over 1,000). Harbour Contractors gives 'Start Date: 2005' and 'Completion Date: Spring 2009', and the sheriff says it was completed in May 2009. So Vera's 2009 is the completion year, and the approval was presumably in 2005 or earlier. No dated Will County Board approval or bond authorization was found (4 searches). Construction began by 2005, so a correction to 2005 or earlier is likely, but it could not be documented.",
+   "notes_pass2": "Target is the 600-bed addition to the Adult Detention Facility in Joliet (Harbour lists $58.6M; Vera lists $102.4M). Vera's 2009 is the completion year. A county press release says the refinanced GO bonds were used to finish the Adult Detention Facility, but the live page (willcounty.gov) did not return the article text, so the bond issue year was not obtained. Pass 2 searches for 2003-2005 county board votes or Series 2004/2005 bonds found nothing dated. The exact approval year is likely 2003-2005 but is not documented.",
+   "auto_flags": []
+  },
+  {
+   "fips": "18039",
+   "id": "399",
+   "state": "IN",
+   "county": "Elkhart County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $140.7M (2007)",
+   "vera_year": 2007,
+   "final_year": 2007,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The criminal justice facility construction fund accounts for expenditures related to the construction of the new county corrections complex facilities. Financing is provided by the issuance of the county complex bonds, series 2004. ... In 2007, the County entered into an additional capital lease for $8,565,000 to complete the correctional facility. Additionally, the County refunded $26,335,000 of the 2004 Correction Complex Bonds by the issuance of $29,840,000 Corrections Complex Refunding Bonds, Series 2007.",
+   "verifier_sources": [
+    "https://www.in.gov/sboa/WebReports/B30434.pdf",
+    "https://www.in.gov/sboa/WebReports/B32824.pdf"
+   ],
+   "bound_event": "County issued Series 2004 Corrections Complex bonds to finance construction of the new county corrections complex, so the project was formally approved and financed by 2004.",
+   "bound_quote": "The criminal justice facility construction fund accounts for expenditures related to the construction of the new county corrections complex facilities. Financing is provided by the issuance of the county complex bonds, series 2004.",
+   "bound_urls": [
+    "https://www.in.gov/sboa/WebReports/B30434.pdf",
+    "https://www.in.gov/sboa/WebReports/B32824.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded and read SBOA B30434, the 2006 Annual Financial Report for Elkhart County (filed 09/06/2007). It contains the quoted note on page 16 and lists '2004 Corrections Complex' bonds of $49,930,000 among outstanding debt. The 2007 subsequent-events note says $26,335,000 of the 2004 Correction Complex Bonds was refunded and that a further $8,565,000 lease was signed 'to complete the correctional facility'. B32824 (the 2007 report) shows 'Refunded Series 2004' plus Series 2005, 2006 and 2007 Correctional Complex lease financings. Bonds issued in 2004 for the new corrections complex prove the project was approved and financed by 2004, so this is a valid upper bound. On scope, the complex financed 2004-2007 and completed in 2007 matches Vera's 'New Jail (2007)'. Its documented financing of about $78M in principal is below Vera's $140.7M, which may include interest or other components, but it is plausibly the same facility. One search found no exact council or commissioner approval year, and nothing earlier refutes the 2004 bound.",
+   "notes": "4 searches found no dated approval or bond vote for the new Elkhart County jail (26861 County Rd 26). WSBT says the jail opened in 2007, so Vera's 2007 likely reflects the opening; the approval was probably earlier (around 2003-2005) but is undocumented. Next step: Elkhart Truth or Goshen News archives, or 2003-2005 council minutes.",
+   "notes_pass2": "Indiana State Board of Accounts 2006 Annual Financial Report for Elkhart County (B30434, filed 2007) lists '2004 Corrections Complex' revenue bonds ($49,930,000 outstanding) and capital leases with the Elkhart County Correctional Complex Building Corporation ('Correctional Complex # 1' and '# 2'). The 2007 report (B32824) dates these leases as 'Series 2005 Correctional Complex # 1', 'Series 2006 Correctional Complex # 2' and 'Series 2007 Correctional Complex # 3'. The 2006 report also says: 'In 2007, the County entered into an additional capital lease for $8,565,000 to complete the correctional facility.' Bond issuance in 2004 means approval came no later than 2004; the exact council or commissioner approval (probably 2003-2004) was not found. Spent 7 web searches; news archives (Elkhart Truth, Goshen News) turned up nothing dated. Next step: SBOA 2004 or 2005 Elkhart County reports, or the 2004 bond official statement.",
+   "auto_flags": []
+  },
+  {
+   "fips": "18073",
+   "id": "415",
+   "state": "IN",
+   "county": "Jasper County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $16.8M (2008)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.sheriffs.org/announcement/jasper-county-jail-celebrate-new-solar-array-green-ribbon-cutting-ceremony-monday-april-5/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The jail cagit fund accounts for financial resources and expenditures for the construction costs for a new jail. ... The County has entered into a capital lease with The Jasper County Building Corporation (the lessor). ... Lease payments will begin in 2008. ... Capital leases: 2007 Jail Lease $ 8,600,000",
+   "verifier_sources": [
+    "https://www.in.gov/sboa/WebReports/B32736.pdf",
+    "https://www.in.gov/sboa/WebReports/B30629.pdf"
+   ],
+   "bound_event": "County entered the '2007 Jail Lease' ($8.6M capital lease with the Jasper County Building Corporation) to finance the new jail and collected a dedicated Jail CAGIT tax for new-jail construction in 2007 (SBOA 2007 Annual Financial Report, filed 09/24/2008).",
+   "bound_quote": "The jail cagit fund accounts for financial resources and expenditures for the construction costs for a new jail. ... The County has entered into a capital lease with The Jasper County Building Corporation (the lessor)... Lease payments will begin in 2008. ... Capital leases: 2007 Jail Lease $ 8,600,000",
+   "bound_urls": [
+    "https://www.in.gov/sboa/WebReports/B32736.pdf",
+    "https://www.in.gov/sboa/WebReports/B30629.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I confirmed the 2007 SBOA Annual Financial Report text (year ended Dec 31, 2007). It shows a Jail CAGIT fund for new-jail construction that collected $1,374,341 in taxes in 2007, a capital lease with the Jasper County Building Corporation, and a '2007 Jail Lease' of $8,600,000. A dedicated tax already being collected and the lease financing already in place prove the project was formally approved and funded by 2007. The 2006 AFR's subsequent-events note covers only a 2006 engineering/design contract and planned funding of $5.25M in taxes plus $8.6M in bonds. That does not prove a 2006 approval, so 2007 remains an upper bound, not an exact year. It is the same project: about $13.85M of funding, built 2007-08, matching Vera's 'New Jail: $16.8M (2008)'. I made one search for the exact date of the CAGIT adoption or the building-corporation vote and found nothing. The county code pages return 403.",
+   "notes": "A 2021 NSA release says the Jasper County (IN) jail was 'built in 2007'. The county code mentions commissioners approving the Articles of Incorporation of the Jasper County Jail Building Corporation, but the code pages returned 403 and no adoption date was available. No dated approval found in 4 searches. The WEIU 2021-22 jail story is Jasper County, Illinois, not Indiana.",
+   "notes_pass2": "The SBOA 2006 Annual Financial Report (B30629, filed 09/28/2007), subsequent-events note: 'In 2006, the County has contracted for engineering services for the design and construction of a new jail. Construction is to begin in 2007 with funding of $5,250,000 from tax revenues and $8,600,000 in general obligation bonds to be repaid over a 13 year term.' A 2006 design contract alone does not count, so 2006 is not proven as the approval year. The actual approval (jail CAGIT adoption and/or building-corporation lease approval) was probably 2006, but no dated vote was found. Jasper County code pages (county.codes) sit behind a Cloudflare 403, and county minutes online start in 2021. The Jail CAGIT fund first appears in the 2007 AFR ($1.37M in tax receipts that year).",
+   "auto_flags": []
+  },
+  {
+   "fips": "18081",
+   "id": "418",
+   "state": "IN",
+   "county": "Johnson County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $15.0M (2002) | Defeated Jail Expansion: $33.1M (2010) | Jail Expansion: Amount unknown (2012) | Jail Expansion: $28.3M (2019)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.police1.com/archive/articles/attorneys-for-inmates-push-for-more-jailers-ind-04fWcSS4O9AwnhEy/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "In response to the suit, the county spent $10 million to expand and renovate the jail, raising capacity from 104 to 317 inmates ... A new wing is in use, but the renovated area isn't open yet. (By Jerry Graff, The Indianapolis Star, March 24, 2001)",
+   "verifier_sources": [
+    "https://www.police1.com/archive/articles/attorneys-for-inmates-push-for-more-jailers-ind-04fWcSS4O9AwnhEy/"
+   ],
+   "bound_event": "By March 2001 the county had already spent $10 million expanding and renovating the jail in response to the 1997 class action, and the new wing was in use. So the project had been approved and built before 2001.",
+   "bound_quote": "In response to the suit, the county spent $10 million to expand and renovate the jail, raising capacity from 104 to 317 inmates. ... A new wing is in use, but the renovated area isn't open yet. (The Indianapolis Star, March 24, 2001)",
+   "bound_urls": [
+    "https://www.police1.com/archive/articles/attorneys-for-inmates-push-for-more-jailers-ind-04fWcSS4O9AwnhEy/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The police1 archive copy of the Indianapolis Star article (Jerry Graff, dated March 24, 2001) contains the quote. It says the county had already spent $10M expanding and renovating the jail in response to the 1997 class action, raising capacity from 104 to 317, and that the new wing was in use. A project already funded and partly occupied by March 2001 must have been formally approved by then, so 2001 is a valid upper bound. This is the same project as Vera's 2002 'Jail Expansion' (the first expansion after the 1997 suit, ahead of the defeated 2010 and later 2012/2019 projects). The cost differs ($15.0M in Vera versus $10M reported), but the timing and scope match. One search found no earlier dated approval (1998-1999); results only covered the 2010 and 2019 projects.",
+   "notes": "The target is the roughly $10M expansion and renovation that followed the 1997 overcrowding class action, which raised capacity from 104 to 317. A March 24, 2001 Indianapolis Star article (via police1) says 'A new wing is in use, but the renovated area isn't open yet.' That puts approval before 2001, probably around 1998-1999, so Vera's 2002 most likely reflects completion. I found no dated approval vote or bond resolution, and Daily Journal archive pages returned 403. Later projects (2010 defeated, 2012, 2019) are later and do not affect first_project.",
+   "notes_pass2": "Target is the roughly $9.5-10M expansion and renovation that followed the 1997 ICLU class action (104 to about 300-317 beds). Vera's 2002 most likely reflects completion; Daily Journal retrospectives say capacity was raised 'in 2002'. Exact approval year (probably 1998-1999) not found: Daily Journal archive returns 403, and searches only surface the 2010 referendum and the 2019 $23M expansion. The bound is 2001, from the dated Indianapolis Star article.",
+   "auto_flags": [
+    "A defeated proposal in the tooltip ([2010]) is in or after the coded approval year 2002: check ordering / whether the approval is really after the defeat (affects defeat_before_pass).",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "18127",
+   "id": "433",
+   "state": "IN",
+   "county": "Porter County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $64.5M (2002) | Jail Expansion (Pending): Amount unknown (2021)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://theindianalawyer.com/?p=135113"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "the jail opened in 2002 with bunks for 449 inmates.",
+   "verifier_sources": [
+    "https://wishtv.com/?p=1189846",
+    "https://www.portercountysheriff.com/jail"
+   ],
+   "bound_event": "The new Porter County Jail (449 beds, about 126,400 sq ft) was under construction in 2001, so the project must have been formally approved and financed by then. Operations moved in October 2002, which is Vera's year.",
+   "bound_quote": "The jail was constructed in 2001. All jail operations were moved to the new facility in October 2002 from the 136-bed facility located downtown.",
+   "bound_urls": [
+    "https://www.portercountysheriff.com/jail",
+    "https://wishtv.com/?p=1189846"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The cited sheriff page is a JavaScript (Wix) page. Neither WebFetch nor curl returned its history text, and the archive.org fetch was blocked. However, a WebSearch index snippet of portercountysheriff.com/jail confirms the content: the jail was built in 2001 and operations moved in October 2002 from the 136-bed downtown facility (about 126,400 sq ft, rated for 449). WISH-TV, which I read, separately confirms the 2002 opening with 449 bunks. This is the same project as Vera's 'New Jail: $64.5M (2002)'. A 126,400 sq ft jail built during 2001 must have been formally approved and financed by 2001 at the latest, so 2001 holds as an upper bound. No exact approval year was found; it was probably 1998-2000.",
+   "notes": "I found no dated source for approval or financing of the new Porter County jail ($64.5M). Results covered only the 1871 and 1974 jails, the later buyback of the old downtown jail, and the 2023-2024 renovation bond (the pending project).",
+   "notes_pass2": "The quote is from the Porter County Sheriff's jail page as indexed by search. That page renders with JavaScript, so a WebFetch of it came back without the history text. WISH-TV separately says the jail opened in 2002 with 449 bunks. The exact year of the commissioners' or council's approval or bond resolution (probably 1998-2000) was not found. Searches for a Porter County jail building corporation or for 1999-2001 bond approvals returned only the 2019 and 2024 capital bonds. Next sources to try: nwitimes or Post-Tribune archives from 1998-2000, or EMMA for Porter County building corporation first mortgage bonds.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  }
+ ]
+}

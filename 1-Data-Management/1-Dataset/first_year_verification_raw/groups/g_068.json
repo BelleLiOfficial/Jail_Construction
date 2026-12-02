@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "46109",
+  "id": "1175",
+  "state": "SD",
+  "county": "Roberts County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $10.2M (2008)"
+ },
+ {
+  "fips": "47001",
+  "id": "1179",
+  "state": "TN",
+  "county": "Anderson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $3.6M (2008) | Jail Expansion: $34.4M (2011) | Jail Expansion: $20.2M (2012) | Jail Expansion: $13.5M (2013)"
+ },
+ {
+  "fips": "47011",
+  "id": "1184",
+  "state": "TN",
+  "county": "Bradley County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005) | Jail Expansion: $3.9M (2018)"
+ },
+ {
+  "fips": "47035",
+  "id": "1194",
+  "state": "TN",
+  "county": "Cumberland County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $59.8M (2004) | Defeated Jail Expansion: $18.4M (2010) | Jail Expansion: $20.0M (2014)"
+ },
+ {
+  "fips": "47043",
+  "id": "1198",
+  "state": "TN",
+  "county": "Dickson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $27.9M (2011) | Jail Expansion: $30.7M (2019)"
+ }
+]

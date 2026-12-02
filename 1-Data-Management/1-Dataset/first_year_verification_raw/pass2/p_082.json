@@ -1,0 +1,58 @@
+[
+ {
+  "fips": "51069",
+  "id": "1415",
+  "state": "VA",
+  "county": "Frederick County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005) | Jail Expansion: Amount unknown (2007)",
+  "pass1_notes": "Regional jail (Clarke-Fauquier-Frederick-Winchester Regional Adult Detention Center / NRADC). State budget language from 2004 exempted the regional jail from the construction moratorium 'in order to proceed in planning for an expansion project involving up to 120 beds'. Later budget language rescoped it to a ~204-bed community corrections facility plus a 120-bed jail expansion. These are state planning authorizations, not local approvals. No dated approval by the jail authority or Board of Supervisors was found. Shockey (PPEA builder) gives no dates.",
+  "pass1_urls": [
+   "https://budget.lis.virginia.gov/item/2004/1/HB29/Chapter/1/417/",
+   "https://budget.lis.virginia.gov/item/2006/1/SB29/Introduced/1/416/PDF/",
+   "https://shockeybuilds.com/sector/citycountytown/northwest-regional-adult-detention-center"
+  ]
+ },
+ {
+  "fips": "51107",
+  "id": "1418",
+  "state": "VA",
+  "county": "Loudoun County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $38.4M (2007) | Jail Expansion: $4.8M (2012)",
+  "pass1_notes": "The new Adult Detention Center on Sycolin Road opened in June 2007. By Jan 1, 2003 the project was already planned: 'The county plans to break ground on the adult detention center in spring 2003 and open the facility in 2005... The facility will cost $20.92 million to build.' That suggests approval in 2002 or earlier, but no dated Board of Supervisors vote or bond referendum was found. The 2003 and 2004 Loudoun bond referenda did not include the jail. Possible correction to 2002 or earlier, needs BOS minutes.",
+  "pass1_urls": [
+   "http://www.connectionnewspapers.com/news/2003/jan/01/loudoun-looks-forward-to-development-projects",
+   "http://www.connectionnewspapers.com/news/2007/may/29/sheriffs-office-retires-52-year-old-jail"
+  ]
+ },
+ {
+  "fips": "53009",
+  "id": "1435",
+  "state": "WA",
+  "county": "Clallam County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $5.0M (2007)",
+  "pass1_notes": "Peninsula Daily News, Jan 10, 2006: 'The county's 2006 budget includes $500,000 for remodeling the SDU', with a $70,000 study contract to be approved that day. Mar 7, 2006: a $500K Phase 1 (already funded) and a $1.7M Phase 2 were likely to go to commissioners in 2006. Feb 2007: a $3.33M remodel was going to bid. May 2007: bids came in over the $2.5M estimate. The 24-30 bed remodel was completed around 2008. The 2006 budget appropriation (likely adopted Dec 2005) may count as the first financing approval of an earlier version of the project, but its adoption date was not confirmed. No dated commissioner vote approving the expansion was found. Candidate years are 2005 or 2006.",
+  "pass1_urls": [
+   "https://www.peninsuladailynews.com/?p=127182",
+   "https://www.peninsuladailynews.com/?p=126857",
+   "https://peninsuladailynews.com/news/clallam-jail-expansion-project-set-for-spring",
+   "https://www.peninsuladailynews.com/?p=124209"
+  ]
+ },
+ {
+  "fips": "53015",
+  "id": "1438",
+  "state": "WA",
+  "county": "Cowlitz County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $20.2M (2005)",
+  "pass1_notes": "4 searches found no reliable dated source for approval of a Cowlitz County new jail ca. 2005 (only spam/scraped pages claiming a 'new facility in 2005'). The Daily News (tdn.com) archives or BOCC minutes from 2002-2005 would be needed.",
+  "pass1_urls": []
+ }
+]

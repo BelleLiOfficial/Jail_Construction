@@ -1,0 +1,53 @@
+[
+ {
+  "fips": "13013",
+  "id": "226",
+  "state": "GA",
+  "county": "Barrow County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: Amount unknown (2009) | Jail Expansion (Pending): $44.6M (2021)",
+  "pass1_notes": "Lead, not confirmed: the 2009 project is likely the new Barrow County Jail in Winder, built by Turner Construction around 2008. Search snippets of AccessWDUN pieces (June 2005) say a $69M six-year SPLOST extension went to voters on June 21, 2005, with a 'new courthouse and detention center' among its projects. A later source calls these 'SPLOST 2005 Level 1 projects'. If the June 2005 SPLOST passed, approved_year would be 2005. However, the AccessWDUN pages return 404 and the GA Historic Newspapers pages are behind an access check, so I could not read the result verbatim. A separate, earlier 275-bed, $9.2M expansion was completed in December 2004 with first-SPLOST money. That is a different, earlier project and is not in the tooltip. 3 searches used.",
+  "pass1_urls": [
+   "https://accesswdun.com/article/2005/6/132790",
+   "https://www.jmwilkerson.com/?p=1186"
+  ]
+ },
+ {
+  "fips": "13015",
+  "id": "227",
+  "state": "GA",
+  "county": "Bartow County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $41.8M (2011)",
+  "pass1_notes": "No dated source found for approval of the $41.8M jail expansion. The FY2011 to FY2014 county budgets show a '2008 SPLOST Debt Service Fund', which might mean the expansion was funded through the 2008 SPLOST. This is not tied to the jail in any source I could read. 3 searches used.",
+  "pass1_urls": [
+   "https://ted.cviog.uga.edu/financial-documents/sites/default/files//budgetdoc/budget-report/county-bartow-fy2011-budget-report.pdf"
+  ]
+ },
+ {
+  "fips": "13021",
+  "id": "229",
+  "state": "GA",
+  "county": "Bibb County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $40.2M (2005)",
+  "pass1_notes": "Searches returned only the unrelated 2025-2026 Macon-Bibb LEC expansion, which was funded by 2018/2025 SPLOST. No online source found for when the 2005 $40.2M expansion was approved. The Macon Telegraph archives from about 2001-2005 would be needed. 3 searches used.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "13039",
+  "id": "236",
+  "state": "GA",
+  "county": "Camden County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $2.6M (2015)",
+  "pass1_notes": "Lead: a Tribune & Georgian article, reposted by Correctional News on March 5, 2010, says the Woodbine lot 'is slated to be the site of a 100-bed addition to the county jail' and that residents 'asked the county Tuesday to reconsider its approval of the expansion'. So the county had approved a jail addition by early 2010, but the article gives no approval year. I also could not establish that the 2010 100-bed addition is the same project as Vera's $2.6M 2015 expansion. Not coded. 3 searches used.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2010/03/05/county-considers-long-term-jail-solution-tribune-georgian/"
+  ]
+ }
+]

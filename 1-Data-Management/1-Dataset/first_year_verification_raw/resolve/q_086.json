@@ -1,0 +1,74 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "42095",
+  "id": "1137",
+  "state": "PA",
+  "county": "Northampton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $35.8M (2006) | Defeated Jail Expansion: $57.5M (2007)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2004,
+  "approval_event": "Northampton County Council approved the $22.8M prison expansion (two direct-supervision towers, intake unit), financed in the Reibman administration's $111M bond issue; completed 2006.",
+  "approval_date": "",
+  "evidence_quote": "Wikipedia: \"In 2004, the Northampton County Council approved a $22.8 million expansion.\" \"The new expansion was completed in 2006\". Lehigh Valley Ramblings (Sep 19, 2016): \"Reibman included the cost for his expansion in a $111 million bond\".",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Northampton_County_Prison",
+   "https://lehighvalleyramblings.blogspot.com/2016/09/brief-history-of-norco-jail-expansions.html",
+   "http://articles.mcall.com/2003-11-14/news/3506402_1_courthouse-expansion-million-bond-issue-prison-officials"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Single source: Wikipedia, unreferenced inline, says council approved a $22.8M expansion in 2004, completed in 2006 (two towers, podular units, new intake). That suggests 2006 is the completion year and the approval was likely 2004. No second independent source was found, and the Lehigh Valley Ramblings history was unreachable, so this is not marked corrected. A verifier should check Morning Call or Express-Times archives or council minutes from 2004. The 2007 $57.5M expansion was defeated, so it is irrelevant.",
+  "verdict": "accept",
+  "verifier_final_year": 2004,
+  "verifier_reason": "Wikipedia does say 'In 2004, the Northampton County Council approved a $22.8 million expansion', completed in 2006 (two towers, podular units, intake). That matches Vera's 2006 jail expansion, and the 2007 entry is the defeated project. Lehigh Valley Ramblings corroborates that Reibman (county executive 2002-2005) put the '$22 million expansion' into a $111M bond, which fits a 2003-2004 approval. Confidence is low, for two reasons. The Wikipedia sentence has no inline citation. And Ramblings links to a Morning Call article dated 2003-11-14 whose slug mentions a 'million bond issue' and 'prison officials', so a council bond vote in late 2003 is possible. I could not read that article: both mcall.com and archive.org are blocked for fetching. One search found nothing earlier. I did not find a refutation, so I accept 2004, but late 2003 is a real possibility.",
+  "verifier_quote": "In 2004, the Northampton County Council approved a $22.8 million expansion. ... The new expansion was completed in 2006 and consisted of two towers with three \"podular\"/direct supervision units, a new intake unit, and connection of the buildings.",
+  "verifier_sources": [
+   "https://en.wikipedia.org/wiki/Northampton_County_Prison",
+   "https://lehighvalleyramblings.blogspot.com/2016/09/brief-history-of-norco-jail-expansions.html"
+  ],
+  "final_status": "corrected",
+  "final_year": 2004,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Vera's 2006 is the completion year. Wikipedia explicitly dates the council approval to 2004 but cites no source inline. The Lehigh Valley Ramblings history links the '$22 million expansion' to a Morning Call article dated 2003-11-14, whose slug mentions a 'million bond issue' and 'prison officials'. I could not fetch it. So the bond and approval may have been voted in late 2003, and the exact year is either 2004 (Wikipedia) or possibly late 2003. Checking the Morning Call archive for Nov 2003 to 2004 would settle it. The defeated 2007 expansion is irrelevant.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "42095",
+  "county": "Northampton County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists",
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Wikipedia (Northampton County Prison): \"In 2004, the Northampton County Council approved a $22.8 million expansion.\" \"The new expansion was completed in 2006 and consisted of two towers with three \"podular\"/direct supervision units,\" \"a new intake unit, and connection of the buildings.\" Lehigh Valley Ramblings: \"he was forced to demolish a state-of-the art archive building to make way for a $22 million expansion\" that \"added about 388 beds.\" \"Reibman included the cost for his expansion in a $111 million bond\" (the $22M expansion is linked to articles.mcall.com/2003-11-14/...courthouse-expansion-million-bond-issue-prison-officials).",
+  "evidence_urls": [
+   "https://en.wikipedia.org/wiki/Northampton_County_Prison",
+   "https://lehighvalleyramblings.blogspot.com/2016/09/brief-history-of-norco-jail-expansions.html",
+   "https://www.highlandassociates.com/northampton-county-prison"
+  ],
+  "defeat_order_note": "The Defeated $57.5M expansion is dated 2007 in Vera, after both the 2004 council approval and the 2006 completion of the passed expansion. The defeat came after the pass, so defeat_before_pass stays 0 and is unaffected.",
+  "rationale": "I read the Wikipedia sentence dating the council approval to 2004 and the 2006 completion, and both match what was coded. Wikipedia gives no inline citation for the 2004 date. Under the rule, a council approval of the expansion and its bond financing is a formal approval. Completion in 2006 explains Vera's 2006, and the scope (two towers, intake) is the same project. Two things keep this at 'concern' rather than 'ok'. (1) Lehigh Valley Ramblings ties the '$22 million expansion' to a Morning Call article dated 2003-11-14 whose slug mentions a 'million bond issue' and 'prison officials'. It also says Reibman put the expansion into a $111M bond, which leaves open a council bond or approval vote in late 2003. WebFetch is blocked for both mcall.com and web.archive.org, and two searches found no dated council vote or bond ordinance from 2003 or 2004. (2) The approved cost ($22.8M) is well below Vera's $35.8M, possibly because Vera counts total project or financing cost. The facility matches, so I see no project mismatch. I do not propose a change, because no source I read dates an approval to 2003. The approval year is 2004 or possibly 2003."
+ },
+ "judge_votes": {}
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "53077",
+  "id": "1456",
+  "state": "WA",
+  "county": "Yakima County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $35.8M (2006)"
+ },
+ {
+  "fips": "54011",
+  "id": "1457",
+  "state": "WV",
+  "county": "Cabell County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003)"
+ },
+ {
+  "fips": "54039",
+  "id": "1458",
+  "state": "WV",
+  "county": "Kanawha County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $10.9M (2015)"
+ },
+ {
+  "fips": "55009",
+  "id": "1461",
+  "state": "WI",
+  "county": "Brown County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $18.0M (2017)"
+ },
+ {
+  "fips": "55017",
+  "id": "1464",
+  "state": "WI",
+  "county": "Chippewa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $18.9M (2002)"
+ }
+]

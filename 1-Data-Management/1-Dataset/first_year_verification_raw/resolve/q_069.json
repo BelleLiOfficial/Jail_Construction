@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "37193",
+  "id": "999",
+  "state": "NC",
+  "county": "Wilkes County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "Defeated New Jail: $20.3M (2009) | Defeated New Jail: $21.6M (2010) | Defeated New Jail: $32.1M (2012) | New Jail: $16.7M (2014)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2012,
+  "approval_event": "The Board of Commissioners approved a capital project ordinance to borrow up to $11M for a 224-bed jail next to the courthouse in Wilkesboro. In the same meeting it approved a reimbursement resolution and a $760,000 A&E agreement with Hemphill-Randel. This is the jail that Vannoy built and that was dedicated Oct 2014. The LGC had given verbal clearance in May 2012.",
+  "approval_date": "2012-07-02",
+  "evidence_quote": "In what Chairman Gary D. Blevins called a historic moment, the Wilkes County commissioners this morning approved agreements for building a 224-bed jail next to the county courthouse in Wilkesboro. ... The board approved a capital project ordinance that calls for borrowing up to $11 million for the project, an agreement letting the county reimburse itself for anything spent on the project before a loan is secured and an architectural and engineering agreement with Hemphill-Randel Associates of Charlotte. [Wilkes Journal-Patriot, July 2, 2012]  Also: \"In July, commissioners unanimously agreed to borrow up to $11 million for building a new jail.\" [Journal-Patriot, Oct 3, 2012]",
+  "source_urls": [
+   "https://www.journalpatriot.com/news/plans-for-11-million-jail-advance/article_fd3c8c0e-c46f-11e1-b4be-0019bb30f31a.html",
+   "https://www.journalpatriot.com/news/vannoy-construction-seeks-new-jail-project/article_f1c3a608-0d7d-11e2-bb36-0019bb30f31a.html",
+   "https://www.journalpatriot.com/news/lgc-gives-ok-for-building-new-jail/article_594722e2-a8ec-11e1-8e90-001a4bcf6878.html",
+   "https://correctionalnews.com/2014/10/29/wilkes-county-dedicates-new-jail/"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "The new 264-bed, $12.6M jail was dedicated Oct 22, 2014 (Vannoy Construction, Hemphill-Randel architects). No dated commission approval or financing vote was found; the Journal-Patriot archive returned 429. The approval most likely came between 2012 and 2013, after the defeated 2009/2010/2012 proposals, but that is unconfirmed. Earlier tooltip projects were defeated, so they don't count.",
+  "verdict": "accept",
+  "verifier_final_year": 2012,
+  "verifier_reason": "I read the Journal-Patriot article with curl. It is dated 2012-07-02 (datePublished) and contains the quote exactly. The board approved a capital project ordinance to borrow up to $11M, a reimbursement resolution and the Hemphill-Randel A&E agreement for the 224-bed jail next to the courthouse. That is a formal financing and project approval. The Oct 3, 2012 article confirms 'In July, commissioners unanimously agreed to borrow up to $11 million.' The May 28, 2012 article covers only the LGC's verbal clearance, which is not a county approval. This is the facility built by Vannoy and dedicated in 2014, which matches Vera's 2014 'New Jail'; Vera's $16.7M figure is higher than the $11M borrowing. The 2007 ordinance for the 298-bed jail plus LEC (Cope design) was a different design. Its bids were rejected in 2009 and the ordinance was dissolved in 2012, and Vera lists the 2009, 2010 and 2012 versions as defeated. So treating 2012 as the first approval of the facility actually built is reasonable. A coder who counts it as an earlier version of the same facility would use 2007 instead.",
+  "verifier_quote": "In what Chairman Gary D. Blevins called a historic moment, the Wilkes County commissioners this morning approved agreements for building a 224-bed jail next to the county courthouse in Wilkesboro. ... The board approved a capital project ordinance that calls for borrowing up to $11 million for the project, an agreement letting the county reimburse itself for anything spent on the project before a loan is secured and an architectural and engineering agreement with Hemphill-Randel Associates of Charlotte. [Journal-Patriot, 2012-07-02]",
+  "verifier_sources": [
+   "https://www.journalpatriot.com/news/plans-for-11-million-jail-advance/article_fd3c8c0e-c46f-11e1-b4be-0019bb30f31a.html",
+   "https://www.journalpatriot.com/news/vannoy-construction-seeks-new-jail-project/article_f1c3a608-0d7d-11e2-bb36-0019bb30f31a.html"
+  ],
+  "final_status": "corrected",
+  "final_year": 2012,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Journal-Patriot pages fetched with curl; WebFetch got 429. Caveat on the earlier plan: in August 2007 the commission approved a $23.5M capital project ordinance for a different 298-bed jail plus law enforcement center by Cope Associates. Bids for it were rejected in Apr 2009, a scaled-back version was tabled in 2010, and the ordinance was dissolved in June 2012. Vera lists the 2009, 2010 and 2012 proposals as defeated. I treated it as a separate abandoned project, not an earlier version of the 2014 jail. If a coder counts it as an earlier version, the year would be 2007. The 2012 approval is the first for the facility that was actually built. The Correctional News dedication article gives the cost as $12.6M; Vera lists $16.7M.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "37193",
+  "county": "Wilkes County",
+  "outcome": "concern",
+  "issue_types": [
+   "defeat_ordering",
+   "earlier_approval_exists"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Journal-Patriot, July 2, 2012: the board approved \"a capital project ordinance that calls for borrowing up to $11 million for the project\", \"an agreement letting the county reimburse itself for anything spent on the project before a loan is secured\" and \"an architectural and engineering agreement with Hemphill-Randel Associates of Charlotte\"; commissioners \"agreed to dissolve a capital project ordinance that called for spending $23.5 million\" [for a 298-bed jail and law enforcement center]; \"This earlier plan was approved in August 2007.\" Journal-Patriot, Oct 3, 2012: \"In July, commissioners unanimously agreed to borrow up to $11 million for building a new jail.\" Journal-Patriot, May 28, 2012: costs tied to \"earlier county jail plans that were rejected.\"",
+  "evidence_urls": [
+   "https://www.journalpatriot.com/news/plans-for-11-million-jail-advance/article_fd3c8c0e-c46f-11e1-b4be-0019bb30f31a.html",
+   "https://www.journalpatriot.com/news/vannoy-construction-seeks-new-jail-project/article_f1c3a608-0d7d-11e2-bb36-0019bb30f31a.html",
+   "https://www.journalpatriot.com/news/lgc-gives-ok-for-building-new-jail/article_594722e2-a8ec-11e1-8e90-001a4bcf6878.html"
+  ],
+  "defeat_order_note": "The 2009 and 2010 Defeated entries clearly come before the July 2, 2012 approval. For the 2012 Defeated entry ($32.1M), the most likely match is the larger jail plus law enforcement center plan. The May 28, 2012 article says that plan was dropped, and the July 2 article says its $23.5M ordinance was dissolved 'last month' (June 2012). Both events are before July 2, 2012, so every defeat precedes the coded approval. defeat_before_pass = 1 either way, because the 2009 and 2010 defeats are enough. If first_year were recoded to 2007 (the August 2007 ordinance), all three defeats would come after that approval, which conflicts with Vera treating them as defeated proposals that preceded the passed 2014 jail.",
+  "rationale": "I confirmed the July 2, 2012 approval: a capital project ordinance to borrow up to $11M, a reimbursement resolution and an A&E agreement for the 224/240-bed jail next to the courthouse. This is a formal financing and project approval for the jail dedicated in 2014, which is Vera's 2014 'New Jail'. Two WebSearches found nothing earlier for this specific facility. I'm raising a concern rather than proposing a change because a formal approval of an earlier jail plan exists. In August 2007 the commissioners approved a $23.5M capital project ordinance for a 298-bed jail plus law enforcement center designed by Cope. The Oct 2012 article says the jail project had been 'in formal planning since December 2006', which points to one continuous effort. Under the rule that an approved earlier version of the same facility counts, 2007 is arguable. Against that: the design, architect, scope (no LEC) and roughly half the cost all changed; the 2007 ordinance was dissolved; and Vera itself records the 2009, 2010 and 2012 versions as Defeated. Coding 2012 is consistent with Vera's structure and with defeat_before_pass = 1, so I keep 2012 and flag 2007 as an alternative for sensitivity analysis. Small discrepancy: Vera lists $16.7M, while the borrowing was $11M and Correctional News reports $12.6M."
+ },
+ "judge_votes": {}
+}

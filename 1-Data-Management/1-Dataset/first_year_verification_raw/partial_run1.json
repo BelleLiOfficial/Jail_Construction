@@ -1,0 +1,564 @@
+{
+ "27041": {
+  "fips": "27041",
+  "id": "706",
+  "county": "Douglas County",
+  "state": "MN",
+  "vera_year": 2010,
+  "approved_year": 2009,
+  "approval_date": "2009-03",
+  "approval_event": "Douglas County Board voted 4-1 at a special meeting to accept construction bids and approve sale of $12.9M in bonds for the new jail",
+  "evidence_quote": "Douglas County commissioners voted 4-1 to sell bonds in the amount of $12.9 million (plus the cost to issue the bonds)",
+  "source_urls": [
+   "https://www.dl-online.com/news/douglas-county-locks-down-jail-bids-of-12-9-million",
+   "https://codington.sdcounty.gov/wp-content/uploads/2014/12/Douglas-County-MN-Visit-Notes-v3.pdf"
+  ],
+  "confidence": "medium",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "The article is dated March 20, 2009 and reports a vote held the Tuesday before. That vote approved the bonds and bids, so it is the earliest dated formal approval I found. An earlier board vote approving the project itself, around 2007-2008, is likely but I could not find one. The process began after DOC set a 2009 deadline in 2004. The jail was built from about 2010 to 2013."
+ },
+ "27061": {
+  "fips": "27061",
+  "id": "713",
+  "county": "Itasca County",
+  "state": "MN",
+  "vera_year": 2022,
+  "approved_year": 2020,
+  "approval_date": "2020-06",
+  "approval_event": "Itasca County Board voted 3-2 to approve and advance the plan to build a new jail/justice center next to the existing facility in downtown Grand Rapids",
+  "evidence_quote": "the board voted earlier this month to advance a plan to construct a new jail adjacent to the existing facility in downtown Grand Rapids",
+  "source_urls": [
+   "https://www.duluthnewstribune.com/news/forced-to-build-new-jail-itasca-county-navigates-economic-woes",
+   "https://old.fox21online.com/?p=183173",
+   "https://www.northernnewsnow.com/2022/10/27/itasca-county-voters-decide-how-pay-new-justice-center"
+  ],
+  "confidence": "high",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "The Duluth News Tribune article is dated June 28, 2020. Fox21 separately reports that the board approved the plan 3-2, which involved acquiring three downtown businesses. Financing came later: a 1% sales tax went to voters in November 2022, which probably explains Vera's 2022 date. The project was later re-scoped to about $75-80M."
+ },
+ "27109": {
+  "fips": "27109",
+  "id": "727",
+  "county": "Olmsted County",
+  "state": "MN",
+  "vera_year": 2003,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.olmstedcounty.gov/government/county-departments/sheriffs-office/adult-detention-center-adc/about-adult-detention-center-adc"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "The county site says the Adult Detention Center opened in 1993 with 100 beds and has since expanded to 202 beds. It gives no date for the expansion or its approval, and I found no record of the board vote."
+ },
+ "27115": {
+  "fips": "27115",
+  "id": "729",
+  "county": "Pine County",
+  "state": "MN",
+  "vera_year": 2008,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://archive.mpr.org/stories/2003/06/13/pine-county-might-become-only-county"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "In June 2003 MPR reported the board was deadlocked on a justice center site. The new courthouse/government center, which includes a 137-bed jail designed by BKV, opened on October 22, 2007 according to MN Judicial Branch search snippets. That suggests approval came around 2003-2005, but I found no dated board vote. Vera's 2008 date may be too late."
+ },
+ "27119": {
+  "fips": "27119",
+  "id": "731",
+  "county": "Polk County",
+  "state": "MN",
+  "vera_year": 2008,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.revisor.mn.gov/bills/81/2000/0/HF/2705"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "A 2000 state bond bill (HF 2705) proposed $3.25M for a Polk County regional jail in Crookston, but it is unclear whether it passed or is the same project. I found no dated county board approval of the $37.2M justice center/jail."
+ },
+ "12017": {
+  "fips": "12017",
+  "id": "182",
+  "county": "Citrus County",
+  "state": "FL",
+  "vera_year": 2005,
+  "approved_year": 2005,
+  "approval_date": "2005-09",
+  "approval_event": "Citrus County renewed its CCA management contract for the county-owned Citrus County Detention Facility, including a 360-bed expansion (construction to start Q4 2005)",
+  "evidence_quote": "Citrus County has renewed its contract for CCA's continued management of the Citrus County Detention Facility, located in Lecanto, Florida.",
+  "source_urls": [
+   "https://corecivic.gcs-web.com/news-releases/news-release-details/corrections-corporation-america-renews-corrections-management",
+   "https://thebluebook.com/iProView/28/moss-associates/general-contractors/construction-projects/citrus-county-jail-courts-expansion-2717"
+  ],
+  "confidence": "medium",
+  "status": "confirmed",
+  "first_project_should_change": false,
+  "notes": "Evidence is a Sept 2005 CCA press release (seen via search excerpt; direct fetch returned 403) saying renewed contract includes 360-bed expansion (~$18.5M) starting Q4 2005, completed Apr 2007 per contractor page. Commission vote date/minutes not found; cost differs from Vera's $30.2M (may include courts expansion)."
+ },
+ "12033": {
+  "fips": "12033",
+  "id": "187",
+  "county": "Escambia County",
+  "state": "FL",
+  "vera_year": 2021,
+  "approved_year": 2015,
+  "approval_date": "2015-11-12",
+  "approval_event": "Escambia County Board of County Commissioners voted 4-1 to build the replacement jail on the L Street site of the jail damaged in the 2014 explosion",
+  "evidence_quote": "The Commission voted 4-1 on a motion to build on the L Street site of the damaged facility",
+  "source_urls": [
+   "https://www.wuwf.org/local-news/2015-11-13/commission-votes-to-rebuild-jail-on-current-site",
+   "https://localpulse.com/2015/11/nearly-two-years-after-explosion-escambia-county-moves-forward-to-rebuild-jail/",
+   "https://weartv.com/news/local/commissioners-to-discuss-jail-construction-bids"
+  ],
+  "confidence": "high",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "Aug 2014 3-2 vote only told staff to gather information (not counted). Nov 2015 vote approved building the new jail on the current site. The July 2016 land purchase and the Aug 2017 design-build award ($128.6M base, Whitesell-Green/Caddell) came later. Vera's 2021 likely reflects construction or financing."
+ },
+ "12057": {
+  "fips": "12057",
+  "id": "193",
+  "county": "Hillsborough County",
+  "state": "FL",
+  "vera_year": 2003,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.tampabay.com/archive/2003/03/28/arresting-developments/"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "A March 2003 Tampa Bay Times article (seen via search excerpt; fetch failed) says a 512-bed Falkenburg Road Jail unit would open May 2003, with another 512 planned. The opening unit was likely approved before 2003, but no dated commission approval was found. The article says the Public Safety Committee approved a plan and the case would go to the County Commission later in spring 2003. That may be the start of the later phases, not the 2003 unit."
+ },
+ "12071": {
+  "fips": "12071",
+  "id": "196",
+  "county": "Lee County",
+  "state": "FL",
+  "vera_year": 2009,
+  "approved_year": 2004,
+  "approval_date": "2004-10-26",
+  "approval_event": "Lee County BOCC consent agenda item to establish the Ortiz Jail Expansion project ($27M, 8-story addition to Ortiz/Core facility) and amend the CIP, plus design consultant ranking",
+  "evidence_quote": "establish the project for $27,000,000.00 and amend the CIP",
+  "source_urls": [
+   "https://leegov.com/files/bocc/Old%20Agendas/2004/10-26-04/Consent/C2A.pdf",
+   "https://www.leegov.com/NSP%20Pages/NewsReleasesArchive/publicresources/news/Newsdetail_T4_R578.html",
+   "https://www.leegov.com/NSP%20Pages/NewsReleasesArchive/publicresources/news/Newsdetail_T4_R1128.html"
+  ],
+  "confidence": "medium",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "County agenda for 10/26/2004 (seen via search excerpt; direct fetch returned 401). Later steps: cost revised to $44.9M in 2005, construction manager chosen Mar 2005, bonds issued Oct 2006, groundbreaking Nov 14 2006, 768-bed $53M expansion opened Oct 2008. Assumes Vera's 2009 $81.3M entry is this Core Facility expansion (the amount differs). If Vera means a separate later project, this correction does not apply."
+ },
+ "12081": {
+  "fips": "12081",
+  "id": "200",
+  "county": "Manatee County",
+  "state": "FL",
+  "vera_year": 2022,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://nelsonworldwide.com/projects2/manatee-county-jail-medical-wing/"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "The likely project is the jail Medical/Mental Health Wing (144 beds, Gilbane design-build, project start Nov 27 2023). No dated commission approval was found."
+ },
+ "12086": {
+  "fips": "12086",
+  "id": "202",
+  "county": "Miami-Dade County",
+  "state": "FL",
+  "vera_year": 2020,
+  "approved_year": 2020,
+  "approval_date": "2020-10-06",
+  "approval_event": "Miami-Dade Board of County Commissioners unanimously backed Mayor Gimenez's recommendation to demolish the Pretrial Detention Center and build a ~$448M replacement jail",
+  "evidence_quote": "The Miami-Dade County Commission unanimously backed Mayor Carlos Gim\u00e9nez's recommendation on Oct. 6",
+  "source_urls": [
+   "https://patch.com/florida/miami/new-modern-jail-reduce-beds",
+   "https://www.miaminewtimes.com/news/miami-dade-county-proposes-building-new-jail-facility-for-393-million-11539341/"
+  ],
+  "confidence": "high",
+  "status": "confirmed",
+  "first_project_should_change": false,
+  "notes": "A Dec 2018 resolution only asked the mayor to review the need for a new jail (not an approval). The 2019 proposals and site options came before the Oct 2020 approval. The project was later split into phases."
+ },
+ "29071": {
+  "fips": "29071",
+  "id": "794",
+  "county": "Franklin County",
+  "state": "MO",
+  "vera_year": 2018,
+  "approved_year": 2018,
+  "approval_date": "2018-04",
+  "approval_event": "Franklin County voters approved Proposition P, a half-cent sales tax, half of it for constructing a new county jail and communications facilities (April 3, 2018 election)",
+  "evidence_quote": "Franklin County voters approved a half-cent sales tax, also called Prop. P ... The remainder will go toward constructing a new Franklin County jail and communication facilities.",
+  "source_urls": [
+   "https://labortribune.com/labor-endorsed-propositions-candidates-did-well-in-missouri-elections/",
+   "https://labortribune.com/franklin-county-labor-political-committee-endorses-prop-p-for-law-enforcement/"
+  ],
+  "confidence": "medium",
+  "status": "confirmed",
+  "first_project_should_change": false,
+  "notes": "Quote comes from search-result snippets of Labor Tribune pages. Direct fetches returned 403, and no official county vote count was found. Vera labels the project an 'expansion', but Prop P funded a new jail."
+ },
+ "29077": {
+  "fips": "29077",
+  "id": "795",
+  "county": "Greene County",
+  "state": "MO",
+  "vera_year": 2017,
+  "approved_year": 2017,
+  "approval_date": "2017-11",
+  "approval_event": "Commission placed a 1/2-cent sales tax for jail expansion on the ballot (Aug 2017, 2-1 vote); voters approved it on Nov 7, 2017",
+  "evidence_quote": "Preliminary results show 60 percent of voters who cast ballots Tuesday said yes to a \u00bd cent sales tax for general revenue.",
+  "source_urls": [
+   "https://www.ksmu.org/news/2017-11-08/most-tax-proposals-on-the-ballot-in-southwest-missouri-are-approved",
+   "https://www.ksmu.org/business-and-the-economy/2017-08-28/with-2-1-vote-county-places-sales-tax-measure-on-november-ballot"
+  ],
+  "confidence": "high",
+  "status": "confirmed",
+  "first_project_should_change": false,
+  "notes": "KSMU says that after the vote officials 'can move forward with plans for a jail expansion and/or renovation.' Bonds of about $69.7M were sold in Aug 2018. The 2020 expansion is a later project."
+ },
+ "29099": {
+  "fips": "29099",
+  "id": "802",
+  "county": "Jefferson County",
+  "state": "MO",
+  "vera_year": 2008,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.jcsd.org/sheriffs-office"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "The sheriff's site says only that after the Sheriff's Office moved out in 2008 the jail was renovated to add 150 beds. No dated council vote or funding approval was found. HB97 (2003) authorized a law-enforcement sales tax for the county, but local adoption was not confirmed."
+ },
+ "30013": {
+  "fips": "30013",
+  "id": "829",
+  "county": "Cascade County",
+  "state": "MT",
+  "vera_year": 2021,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://theelectricgf.com/2021/05/11/county-approves-state-exit-from-jail/",
+   "https://news.mt.gov/Department-of-Corrections/Montana-Department-of-Corrections-to-vacate-Great-Falls-Regional-Prison-at-request-of-Cascade-County-Sheriff"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "The 2021 'expansion' seems to be a reallocation, not construction. On May 11, 2021 commissioners voted unanimously to drop their lawsuit and change the agreement so the state DOC would vacate its 152-bed half of the county detention facility. That freed about 100 beds for county inmates. No construction approval was found; if Vera counts this capacity change, 2021 would match."
+ },
+ "01003": {
+  "fips": "01003",
+  "id": "1",
+  "county": "Baldwin County",
+  "state": "AL",
+  "vera_year": 2020,
+  "approved_year": 2020,
+  "approval_date": "2020",
+  "approval_event": "Baldwin County Commission financed the Corrections Center expansion (Jail Tower B) with the first of two bond issues",
+  "evidence_quote": "funded by a pair of bond issues in 2020 and 2021",
+  "source_urls": [
+   "https://www.lagniappemobile.com/news/construction-begins-on-baldwin-county-jail-addition/article_7307ce3b-f060-5296-8f4e-3117147f1cea.amp.html",
+   "https://mynbc15.com/news/local/65-million-new-corrections-center-in-bay-minette-breaks-ground",
+   "https://www.fox10tv.com/2025/10/21/ribbon-cutting-baldwin-county-jail-expansion-close-hand"
+  ],
+  "confidence": "low",
+  "status": "confirmed",
+  "first_project_should_change": false,
+  "notes": "The quote comes from a search-result summary attributed to the Lagniappe article. The Lagniappe page returned HTTP 429 and could not be fetched directly. The NBC15 article (groundbreaking Jan 2022) says only 'Bond issues will pay for the new $65 million expansion.' Coverage says the project was planned for about five years and an earlier $40M proposal existed, so a commission vote before 2020 is possible but was not found."
+ },
+ "01015": {
+  "fips": "01015",
+  "id": "4",
+  "county": "Calhoun County",
+  "state": "AL",
+  "vera_year": 2020,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.annistonstar.com/news/calhoun/commissioners-consider-cheaper-million-jail-plan/article_341d7dea-213e-11ea-807b-3f1522b9635f.html"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "An Anniston Star article (ID suggests about Dec 2019) says commissioners were presented a ~$7M jail improvement plan, but there was no vote and funding was undecided. No dated approval was found."
+ },
+ "01043": {
+  "fips": "01043",
+  "id": "8",
+  "county": "Cullman County",
+  "state": "AL",
+  "vera_year": 2022,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "No coverage of a 2021-2022 Cullman County jail expansion approval was found. Only 2019 lock upgrades turned up. Vera amount is $0.0M."
+ },
+ "01055": {
+  "fips": "01055",
+  "id": "11",
+  "county": "Etowah County",
+  "state": "AL",
+  "vera_year": 2003,
+  "approved_year": 2001,
+  "approval_date": "2001-12",
+  "approval_event": "Etowah County Commission approved a bond issue to fund a $12.3M jail expansion (to 852 beds, with a 324-bed INS section)",
+  "evidence_quote": "In 2001 the Etowah County Commission approved a bond issue to fund a $12.3 million expansion of the jail, nearly doubling its capacity to 852 beds",
+  "source_urls": [
+   "https://www.bhamwiki.com/w/Etowah_County_Jail",
+   "https://www.nbcnews.com/news/investigations/when-feds-sought-shutter-immigration-jail-politics-intervened-flna957936"
+  ],
+  "confidence": "medium",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "The quote is from the Bhamwiki page as shown in search results (direct fetch returned 403). Bhamwiki cites a Dec 2001 Gadsden Times article titled 'Etowah Commission approves bond issue for courthouse renovation', so the bond may have covered more than the jail. NBC says the feds helped pay for the 2003 expansion ($8M of $13.5M). The 2001 date rests on one wiki that cites a news article, so treat as borderline."
+ },
+ "06085": {
+  "fips": "06085",
+  "id": "130",
+  "county": "Santa Clara County",
+  "state": "CA",
+  "vera_year": 2022,
+  "approved_year": 2015,
+  "approval_date": "2015-02-10",
+  "approval_event": "Santa Clara County Board of Supervisors voted unanimously to spend $950,000 to design a new Main Jail South replacement tower and to apply for state construction funds. The project was halted in Oct 2020 and a re-scoped 500-bed jail on the same Main Jail South site was approved 3-2 in Jan 2022.",
+  "evidence_quote": "The five-member board voted unanimously to spend $950,000 toward designing the proposed new Main Jail South tower",
+  "source_urls": [
+   "https://nbcbayarea.com/news/local/santa-clara-county-supervisors-ok-plan-to-seek-state-funds-for-new-jail-tower/1992370",
+   "https://correctionalnews.com/2015/03/11/santa-clara-county-moves-forward-jail-plan/",
+   "https://padailypost.com/2022/01/26/county-considering-new-jail-though-some-want-a-facility-to-deal-with-mental-health-issues-of-arrestees/"
+  ],
+  "confidence": "medium",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "The 2022 vote (3-2, Jan 2022) approved the 500-bed maximum-security jail on the former Main Jail South site. That is the same facility the board first approved in Feb 2015 (design money plus a state funding application, reported by NBC and Correctional News). I treated 2022 as a re-scoped version of the 2015 project, which gives 2015. The board halted the project in Oct 2020 before reviving it, so if a halt counts as a break, use 2022 (confirmed)."
+ },
+ "06087": {
+  "fips": "06087",
+  "id": "131",
+  "county": "Santa Cruz County",
+  "state": "CA",
+  "vera_year": 2002,
+  "approved_year": 1999,
+  "approval_date": "1999-03-09",
+  "approval_event": "Board of Supervisors agenda item (Mar 9, 1999) to approve the Sheriff's application and resolution for a Board of Corrections VOIG Adult Local Detention Facility Construction Grant ($472,416) to reconfigure the Main Jail housing pods. This was expected to raise rated capacity by 62 (249 to 311); the project had to be finished by Sept 2002.",
+  "evidence_quote": "the current total Main Jail BOC rated capacity of 249 could be increased by 62 after BOC review ... It is therefore RECOMMENDED that your Board: Approve the grant application by the Sheriff-Coroner to the Board of Corrections",
+  "source_urls": [
+   "https://www2.santacruzcountyca.gov/bds/board/19990309/012.pdf",
+   "https://www.santacruzcountyca.gov/Portals/0/County/grandjury/GJ2004/3%20-%201%20JailOvercrowding%20final.htm"
+  ],
+  "confidence": "medium",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "The 1999 board packet is a scanned PDF that I OCR'd. It is a staff recommendation with a draft resolution, not adopted minutes. A Grand Jury report says 'A grant was obtained from federal and state funding to internally expand the main jail allowing a mandated capacity of 311 in 2002', which shows the grant was secured, so the board almost certainly adopted the resolution. Adoption in March 1999 is inferred, not directly shown in minutes. The 2018 and 2021 projects are later."
+ },
+ "06089": {
+  "fips": "06089",
+  "id": "132",
+  "county": "Shasta County",
+  "state": "CA",
+  "vera_year": 2019,
+  "approved_year": 2018,
+  "approval_date": "2018-05-22",
+  "approval_event": "Shasta County Board of Supervisors approved the sheriff's jail expansion project (64 beds, showers, exercise yard improvements; rated capacity 381 to 445) and directed Public Works to seek bids.",
+  "evidence_quote": "The Shasta County Board of Supervisors approved the sheriff's jail expansion project Tuesday.",
+  "source_urls": [
+   "https://int.krcrtv.com/news/deprecated-shasta-county/shasta-county-approves-jail-expansion-project"
+  ],
+  "confidence": "medium",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "The KRCR article is dated May 22, 2018. A 64-bed internal expansion that bid in July 2018 and finished around 2019 is very likely Vera's $2.0M 2019 project, but the cost is not confirmed. The article also says it 'already received approval from the State', so an earlier county action may exist. I could not search further because the shared web-search budget ran out."
+ },
+ "24037": {
+  "fips": "24037",
+  "id": "637",
+  "county": "St. Mary's County",
+  "state": "MD",
+  "vera_year": 2018,
+  "approved_year": 2012,
+  "approval_date": "2012-03",
+  "approval_event": "St. Mary's County Commissioners voted 4-1 to approve funding for the jail expansion and renovation project (Commissioner Cindy Jones dissenting)",
+  "evidence_quote": "The expansion and renovation of the county jail can move forward, four of the five St. Mary's County commissioners agreed Tuesday.",
+  "source_urls": [
+   "https://conduitstreet.mdcounties.org/2012/03/11/st-marys-approves-jail-expansion/",
+   "https://smnewsnet.com/?p=492388",
+   "https://smnewsnet.com/?p=445896"
+  ],
+  "confidence": "medium",
+  "status": "corrected",
+  "first_project_should_change": false,
+  "notes": "The year 2018 is when the $25.7M design-build contract was awarded to Scheibel (Dec 18, 2018). That was a re-scoped version of the same long-running expansion. At the 2021 completion, the assistant sheriff cited '17 years, three approved project designs', so an approved design before 2012 may exist but was not found. Web search budget ran out before more checks."
+ },
+ "24043": {
+  "fips": "24043",
+  "id": "638",
+  "county": "Washington County",
+  "state": "MD",
+  "vera_year": 2010,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "Searches returned only Washington County AR/IN results. Herald-Mail archives were inaccessible. No dated approval was found for the $4.0M 2010 expansion. The defeated $59M 2007 project does not count."
+ },
+ "26005": {
+  "fips": "26005",
+  "id": "647",
+  "county": "Allegan County",
+  "state": "MI",
+  "vera_year": 2015,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://correctionalnews.com/?p=37689",
+   "https://correctionalnews.com/2011/03/31/mich-jail-project-on-track/",
+   "https://fox17online.com/2014/10/04/allegan-county-inmates-moved-to-new-facility-overnight/"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "Vera's 2015 is likely too late. The $20M jail had its groundbreaking in March 2012, debuted in March 2014 and took inmates in October 2014. Voters defeated millages in August 2010 ($20M) and November 2010 ($31M). The board then went ahead in 2011 with a $19M/248-bed design paid without a millage, but no exact vote date was found. Correctional News also mentions a board 2007 decision to build at Dumont Lake, but its wording is ambiguous. The likely true approval is 2011 or earlier, but no explicitly dated approval vote was found."
+ },
+ "19061": {
+  "fips": "19061",
+  "id": "473",
+  "county": "Dubuque County",
+  "state": "IA",
+  "vera_year": 2003,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.kcrg.com/content/news/Dubuque-County-Sheriff-says-old-jail-needs-new-upgrades-411000265.html"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "Found only that the newer jail building (Law Enforcement Center, 770 Iowa St.) was built in 2004. No dated evidence of a supervisors' vote or bond referendum. Five searches turned up nothing on a 2002-2003 referendum."
+ },
+ "19163": {
+  "fips": "19163",
+  "id": "502",
+  "county": "Scott County",
+  "state": "IA",
+  "vera_year": 2004,
+  "approved_year": 2004,
+  "approval_date": "2004-11-02",
+  "approval_event": "Scott County voters passed Public Measure A, $29.7M in Scott County Public Safety Authority revenue bonds to renovate and expand the jail",
+  "evidence_quote": "In 2004 a bond referendum was passed by county voters to expand the size of the jail.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Scott_County_Jail_(Iowa)",
+   "https://correctionalnews.com/2005/12/09/jail-construction-ballot-results-2004/"
+  ],
+  "confidence": "high",
+  "status": "confirmed",
+  "first_project_should_change": false,
+  "notes": "Correctional News 2004 ballot results list Scott County, Iowa: 'Tax increase to provide $29.7 million for jail renovation and expansion.' PASSED. An earlier $48M new-jail bond was rejected in 1998 and does not count. The expansion opened in 2007. Vera's amount ($49.3M) differs from the bond amount."
+ },
+ "05097": {
+  "fips": "05097",
+  "id": "74",
+  "county": "Montgomery County",
+  "state": "AR",
+  "vera_year": 2018,
+  "approved_year": 2018,
+  "approval_date": "2018-05-22",
+  "approval_event": "Voters approved local sales and use tax and jail/law-enforcement facilities bonds at the May 22, 2018 preferential primary",
+  "evidence_quote": "Local Sales and Use Tax For 804 Against 559",
+  "source_urls": [
+   "https://www.swarkansasnews.com/tag/preferential-primary-election/",
+   "https://www.swarkansasnews.com/2018/03/guest-editorial-lets-talk-about-the-montgomery-county-jail-ad-dispatch-system/"
+  ],
+  "confidence": "high",
+  "status": "confirmed",
+  "first_project_should_change": false,
+  "notes": "A March 2018 editorial describes the proposal for two 1% sales taxes to fund the new jail. Unofficial May 22, 2018 results show the sales tax and the jail facilities bonds (868 for) passed. These results are unofficial; certified totals were not found."
+ },
+ "05119": {
+  "fips": "05119",
+  "id": "82",
+  "county": "Pulaski County",
+  "state": "AR",
+  "vera_year": 2009,
+  "approved_year": null,
+  "approval_date": "",
+  "approval_event": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.bondbuyer.com/news/judge-wants-bigger-jail",
+   "https://www.ualrpublicradio.org/post/expansion-pulaski-county-jail-complete-inmates-moving"
+  ],
+  "confidence": "low",
+  "status": "unverified",
+  "first_project_should_change": false,
+  "notes": "In July 2008 (Bond Buyer, 2008-07-15) County Judge Villines proposed a $4.5M, 240-bed addition and setting aside $1.9M of reserves for debt service in FY2009-10. That $1.9M likely matches Vera's figure. No Quorum Court vote approving the project was found. The expansion opened in Nov 2012 and was paid from the general fund. Approval was probably in 2008 or 2009, but this is unconfirmed."
+ },
+ "05131": {
+  "fips": "05131",
+  "id": "88",
+  "county": "Sebastian County",
+  "state": "AR",
+  "vera_year": 2007,
+  "approved_year": 2007,
+  "approval_date": "2007",
+  "approval_event": "County decided in 2007 to proceed with the jail expansion (90 beds, $4.14M)",
+  "evidence_quote": "In 2007 the decision was made to proceed with the expansion, due to overcrowding issues in the jail.",
+  "source_urls": [
+   "https://sebastiancountyar.gov/Sheriff/Adult-Detention-Center",
+   "https://www.arkansasonline.com/news/2016/oct/23/officials-take-stock-of-overcrowded-jai/"
+  ],
+  "confidence": "medium",
+  "status": "confirmed",
+  "first_project_should_change": false,
+  "notes": "The county sheriff page dates the decision to 2007 but does not name the body or the vote. The expansion added 90 beds for $4,142,657. Vera's $6.2M matches the original 1995 construction cost ($6,179,646), not the 2007 expansion, so Vera's amount may be mis-attributed."
+ }
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "fips": "18127",
+  "id": "433",
+  "state": "IN",
+  "county": "Porter County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $64.5M (2002) | Jail Expansion (Pending): Amount unknown (2021)",
+  "pass1_notes": "I found no dated source for approval or financing of the new Porter County jail ($64.5M). Results covered only the 1871 and 1974 jails, the later buyback of the old downtown jail, and the 2023-2024 renovation bond (the pending project).",
+  "pass1_urls": [
+   "https://theindianalawyer.com/?p=135113"
+  ]
+ },
+ {
+  "fips": "18157",
+  "id": "441",
+  "state": "IN",
+  "county": "Tippecanoe County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $17.0M (2003) | Jail Expansion: Amount unknown (2017)",
+  "pass1_notes": "4 searches found no dated source on the approval of the roughly 2003 $17M jail expansion at 2640 Duncan Rd (the jail was built in 1990 and expanded several times since). Results only covered later projects: the juvenile detention center, the sheriff's office expansion around 2022 and community corrections. Commissioner/council minutes or Journal & Courier archives from 2000-2003 would be needed. The 2017 expansion in the tooltip is later, so the first project does not change.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "18163",
+  "id": "444",
+  "state": "IN",
+  "county": "Vanderburgh County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $56.2M (2005) | Jail Expansion: $17.4M (2021)",
+  "pass1_notes": "4 searches found no dated source for when the commissioners, council or the Evansville-Vanderburgh building authority approved the new jail (a county planning doc says the existing jail opened around 2006). Results covered only the 2019-2023 expansion, which is the tooltip's 2021 project and is later. Courier & Press archives or council minutes from about 2001-2004 would be needed.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "20061",
+  "id": "526",
+  "state": "KS",
+  "county": "Geary County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $3.7M (2009)",
+  "pass1_notes": "The sheriff's jail history says: 'In October of 2006 another addition was added. This expansion was done and opened in May of 2009.' That suggests the project began in 2006, but it does not record a commission approval, so the year was not coded. K.S.A. 19-15,143 (L. 1982) exempts Geary County jail bonds from debt limits; that is enabling law, not a project approval. No dated commission vote or bond approval was found in 3 searches.",
+  "pass1_urls": [
+   "https://www.gearycountysheriff.gov/?p=46"
+  ]
+ }
+]

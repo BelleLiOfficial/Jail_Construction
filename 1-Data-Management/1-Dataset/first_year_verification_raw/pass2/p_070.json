@@ -1,0 +1,58 @@
+[
+ {
+  "fips": "42071",
+  "id": "1132",
+  "state": "PA",
+  "county": "Lancaster County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $121.2M (2020)",
+  "pass1_notes": "Pass-1 claim of 2024 was rejected or post-2022: Confirmed: the cited article (oul.uwlanc.org/?p=33574, dated Feb 7, 2024) says the commissioners unanimously approved the programming document for the planned correctional facility, with a 1,212-bed total capacity and an initial build of about 1,000 beds. I found no earlier vote that approves the project itself. The 2021 vote was a land purchase only; that article quotes it as 'voted unanimously t | Only a post-2022 approval was found; Vera lists the project as passed by 2020, so the earliest approval was not located. Nothing happened in 2020 except forming a site-search committee (Jan 2020), which is not an approval. On May 26, 2021 the commissioners voted unanimously to buy a 75-acre Lancaster Township site for $3M 'for a new county prison' (oul.uwlanc.org/?p=11226). That vote is excluded as a site purchase alone, but a verifier could argue for 2021. Before that vote Commissioner Parsons said 'this is a proposal only' (May 5, 2021). The Feb 2024 programming-document approval is the first formal vote on the project's scope that I found. The article notes the specifications are guidance only. No bond approval was found.",
+  "pass1_urls": [
+   "https://oul.uwlanc.org/?p=33574",
+   "https://oul.uwlanc.org/?p=33551",
+   "https://oul.uwlanc.org/?p=11226",
+   "https://oul.uwlanc.org/?p=10640"
+  ]
+ },
+ {
+  "fips": "42085",
+  "id": "1135",
+  "state": "PA",
+  "county": "Mercer County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $34.2M (2006)",
+  "pass1_notes": "No dated source for a Mercer County, PA jail approval. Search results were dominated by Mercer County, OHIO (Celina Daily Standard): voters passed a 0.5% sales tax for a $12-13.2M jail in Nov 2007, and it opened in 2009. That is a different county, but worth checking whether Vera's record was misattributed. Mercer County PA commissioner minutes online cover 2017+ only.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "42091",
+  "id": "1136",
+  "state": "PA",
+  "county": "Montgomery County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $37.8M (2007)",
+  "pass1_notes": "The target is likely the 512-bed minimum-security addition at the Eagleville correctional facility (about $23-25M). Correctional News (Oct 17, 2007) reports commissioners 'plan to spend' on it, but no formal vote is documented. The project was stalled by a sewer-permit dispute in June 2009, contract awards were approved in 2010, and it was dedicated about 2011. This is consistent with Vera's 2007 date, but no formal approval vote was found.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2007/10/17/county-spend-more-20-million-on-new-facility/",
+   "https://www.inquirer.com/philly/news/local/20090626_Montco_prison__sewer_authority_spar_over_expansion.html",
+   "https://correctionalnews.com/2010/05/05/montco-prison-expansion-contracts-approved-5/"
+  ]
+ },
+ {
+  "fips": "42095",
+  "id": "1137",
+  "state": "PA",
+  "county": "Northampton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $35.8M (2006) | Defeated Jail Expansion: $57.5M (2007)",
+  "pass1_notes": "Single source: Wikipedia, unreferenced inline, says council approved a $22.8M expansion in 2004, completed in 2006 (two towers, podular units, new intake). That suggests 2006 is the completion year and the approval was likely 2004. No second independent source was found, and the Lehigh Valley Ramblings history was unreachable, so this is not marked corrected. A verifier should check Morning Call or Express-Times archives or council minutes from 2004. The 2007 $57.5M expansion was defeated, so it is irrelevant.",
+  "pass1_urls": [
+   "https://en.wikipedia.org/wiki/Northampton_County_Prison",
+   "https://www.highlandassociates.com/northampton-county-prison"
+  ]
+ }
+]

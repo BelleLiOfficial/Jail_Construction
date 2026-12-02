@@ -1,0 +1,258 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "13039",
+   "id": "236",
+   "state": "GA",
+   "county": "Camden County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $2.6M (2015)",
+   "vera_year": 2015,
+   "final_year": 2015,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2010/03/05/county-considers-long-term-jail-solution-tribune-georgian/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "SPLOST #6 began receiving collections in September 2007, effective July 1, 2007, in the amount of $70 million. ... The referendum approved capital projects unique to Kingsland, St. Marys, Woodbine, and the County for buildings, roads, streets, bridges, and drainage projects. ... County Wide Jail Expansion $ 3,000,000 $ 3,000,000 $ 2,912,100 $ 105,212 $ 3,017,312 [FY2017 schedule]",
+   "verifier_sources": [
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/financial-report/county-camden-fy2012-financial-report.pdf",
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/financial-report/county-camden-fy2013-financial-report.pdf",
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/financial-report/county-camden-fy2017-financial-report.pdf"
+   ],
+   "bound_event": "Voters approved the SPLOST #6 referendum before its July 1, 2007 effective date (collections began September 2007). Its approved project list includes 'County Wide Jail Expansion' with an original budget of $3,000,000. That is the same project Vera lists, which was spent mostly in FY2014-FY2016 for about $3.0M in total.",
+   "bound_quote": "SPLOST #6 began receiving collections in September 2007, effective July 1, 2007, in the amount of $70 million. ... The referendum approved capital projects unique to Kingsland, St. Marys, Woodbine, and the County for buildings, roads, streets, bridges, and drainage projects. [Schedule of Project Expenditures, Special Local Option Sales Tax 6:] County Wide Jail Expansion $ 3,000,000 (original budget)",
+   "bound_urls": [
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/financial-report/county-camden-fy2013-financial-report.pdf",
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/financial-report/county-camden-fy2012-financial-report.pdf",
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/financial-report/county-camden-fy2017-financial-report.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the FY2012, FY2013 and FY2017 Camden CAFRs. They say the SPLOST #6 referendum 'approved capital projects', with the tax effective July 1, 2007, so the referendum passed in or before 2007. The SPLOST 6 project schedule lists 'County Wide Jail Expansion' with a $3,000,000 original budget. Spending on it was $579K before FY2013 (FY2012 includes '$600,000 ... to continue renovations for the jail expansion') and $3.02M in total by FY2017, most of it in FY2014-16. That fits Vera's $2.6M project in 2015. The referendum may have been held in late 2006, so 2007 is only an upper bound, not an exact year. My search did not find the exact referendum date.",
+   "notes": "Lead: a Tribune & Georgian article, reposted by Correctional News on March 5, 2010, says the Woodbine lot 'is slated to be the site of a 100-bed addition to the county jail' and that residents 'asked the county Tuesday to reconsider its approval of the expansion'. So the county had approved a jail addition by early 2010, but the article gives no approval year. I also could not establish that the 2010 100-bed addition is the same project as Vera's $2.6M 2015 expansion. Not coded. 3 searches used.",
+   "notes_pass2": "3 searches used. SPLOST 6 'County Wide Jail Expansion' spending: $579K before FY2013, then $2.9M cumulative by FY2016 and $3.02M by FY2017. This matches Vera's $2.6M project in 2015. Supporting evidence: a March 5, 2010 Tribune & Georgian article (via Correctional News) describes the county's earlier approval of a 100-bed jail addition on the Woodbine lot. The exact SPLOST 6 referendum date was not found; it was either 2006 or early 2007, before the July 1, 2007 effective date. The FY2018 budget notes that the county 'last used general obligation bonds to build a new jail in 1984'.",
+   "auto_flags": []
+  },
+  {
+   "fips": "13057",
+   "id": "241",
+   "state": "GA",
+   "county": "Cherokee County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $52.3M (2002) | Jail Expansion: $42.9M (2022)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2000,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://sheriff.cherokeecountyga.gov/jail/assets/docs/ACA2022.pdf",
+    "https://correctionalnews.com/2019/04/09/cherokee-county-begins-adult-detention-center-expansion/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "2000: Special Local Option Sales Tax IV $ 125,000,000 $ 130,831,000 $ 130,817,736 $ 12,520 $ 130,830,256 ... 2000 Projects: ... Jail / sewer construction 33,763,848 - 33,763,848 [and elsewhere in the same CAFR: 'The Special Purpose Local Option Sales Tax (\"SPLOST\") V Fund is used to account for proceeds of a special 1% local sales tax levy approved in 2004' while the schedule heads it '2005'; '* The increase in FY2000 is due to the issuance of $30,000,000 in bonds.']",
+   "verifier_sources": [
+    "https://www.cherokeecountyga.gov/Finance/_resources/documents/CAFR/Cherokee_County_2010_CAFR.pdf",
+    "https://correctionalnews.com/2019/04/09/cherokee-county-begins-adult-detention-center-expansion/"
+   ],
+   "bound_event": "Jail construction was a listed project of the voter-approved 1% SPLOST program that the county's 2010 CAFR labels '2000' ($125M original estimate; 'Jail / sewer construction' spent $33,763,848). A SPLOST requires a voter referendum, so the jail funding was approved no later than the 2000 program year. The same CAFR's statistical tables note that 'The increase in FY2000 is due to the issuance of $30,000,000 in bonds.'",
+   "bound_quote": "2000: Special Local Option Sales Tax IV $ 125,000,000 $ 130,831,000 ... 2000 Projects: Intergovernmental - City of Canton ... Jail / sewer construction 33,763,848",
+   "bound_urls": [
+    "https://www.cherokeecountyga.gov/Finance/_resources/documents/CAFR/Cherokee_County_2010_CAFR.pdf",
+    "https://sheriff.cherokeecountyga.gov/jail/assets/docs/ACA2022.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded the cited 2010 CAFR and read the text. Page 81, 'Schedule of Expenditures of Special Purpose Local Option Sales Tax Proceeds', has a program headed '2000:' named 'Special Local Option Sales Tax IV' ($125M original estimated cost), and its '2000 Projects' include 'Jail / sewer construction' at $33,763,848. The same schedule heads SPLOST V '2005', yet the CAFR says SPLOST V was approved by referendum in 2004. So these header years are collection-start (program) years, and the voter referendum came in or before that year. That makes 2000 a valid upper bound, not an exact year. The statistical tables also say 'The increase in FY2000 is due to the issuance of $30,000,000 in bonds.' Those GO bonds were retired by 2004, but the CAFR does not tie them to the jail. The project is the right one: Vera lists a 2002 'Jail Expansion' ($52.3M), and the ACA 2022 audit and press coverage say the current facility was completed in 2002. A SPLOST jail allocation of about $34M that started in 2000 fits a facility finished in 2002. Caveats: the 'SPLOST IV' name looks like a mislabel, since the fund description elsewhere calls SPLOST IV a $50M levy approved in 2003 for roads and community centers; the line combines jail and sewer; and the CAFR is a 2010 retrospective, not a contemporaneous record. None of these undercuts the 2000 program-year label. Two searches found no exact referendum date (likely 1999), so the claim stands as an upper bound.",
+   "notes": "Used all 3 searches. A 2022 ACA audit says the Adult Detention Center opened in 1989 and an expansion was built in 2002, so Vera's 2002 is probably the completion year. The approval was likely around 1999-2001 (SPLOST or bonds), but no dated source for it was found, and Cherokee Tribune archives from that period are not indexed. The 2022 tooltip project ($42.9M) was funded by a 2012 SPLOST jail item and completed in 2021. It came after the 2002 project, so first_project stays as is.",
+   "notes_pass2": "The 2022 ACA audit says the ADC opened in 1989 and 'an expansion of the facility was constructed in 2002', so Vera's 2002 is the completion year. Cherokee's 2010 CAFR (Schedule of Expenditures of SPLOST Proceeds, p.81) lists a '2000' SPLOST ($125M) whose projects include 'Jail / sewer construction' ($33.76M). That ties the 2002 expansion to SPLOST funding approved by referendum no later than 2000. The exact referendum date (likely 1999 or 2000) was not found. Caveats: the CAFR's year labels are inconsistent (SPLOST V is described as 'approved in 2004' but scheduled under '2005', and the fund description for 'SPLOST IV' cites a 2003 $50M levy). The '2000' label may therefore be the collection-start year, which still makes 2000 a valid upper bound. The jail line is also combined with sewer. CAFRs before 2010 at the same URL pattern return 404. The 2012-SPLOST project (2022 tooltip) is later and unrelated. 6 searches used.",
+   "auto_flags": []
+  },
+  {
+   "fips": "13113",
+   "id": "258",
+   "state": "GA",
+   "county": "Fayette County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $21.0M (2003)",
+   "vera_year": 2003,
+   "final_year": 2003,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://archive.thecitizen.com/archive/main/archive-001206/news/fp-01.html"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "the 2001 bonds that built the expansion of the county's jail and the new justice center (The Citizen, Sept 20, 2010)",
+   "verifier_sources": [
+    "https://thecitizen.com/?p=4025",
+    "https://thecitizen.com/?p=6459",
+    "https://archive.thecitizen.com/archive/main/archive-001206/news/fp-01.html"
+   ],
+   "bound_event": "Fayette County Public Facilities Authority Series 2000 revenue bonds were issued for construction of the Criminal Justice Center (the jail/justice center complex), later refunded by Series 2001 and Series 2011 bonds.",
+   "bound_quote": "The Series 2001 Revenue Bonds had been issued for the purpose of providing funds to pay or to be applied toward the cost of refunding by redemption and payment the Series 2000 Bonds that had been issued for the construction of the Criminal Justice Center.",
+   "bound_urls": [
+    "https://web.archive.org/web/2019id_/https://www.fayettecountyga.gov/finance/budget2018/2018-Budget-FINAL.pdf",
+    "https://www.fayettecountyga.gov/finance/budget2018/2018-Budget-FINAL.pdf",
+    "https://archive.thecitizen.com/archive/main/archive-001206/news/fp-01.html"
+   ],
+   "bound_verdict": "revise",
+   "bound_reason": "I could not read the cited FY2018 budget. The live URL returns 404, WebFetch cannot fetch web.archive.org, and curl to Wayback was connection-reset. So the quoted 'Series 2000 Bonds ... Criminal Justice Center' text and the 2000 date are unverified. The Dec 6, 2000 Fayette Citizen article does exist and is about a planned new county jail. It mentions saving about '$1 million a year in debt payments' via impact fees, but it names no bonds and gives no approval date, so it does not prove financing was approved by 2000. The Citizen (Sept 20, 2010) independently confirms '2001 bonds that built the expansion of the county's jail and the new justice center', and a Mar 29, 2011 article reports the refinancing of the justice center/jail bonds. That supports an upper bound of 2001, before Vera's 2003 (New Jail, $21.0M). The project is the same: the jail and justice center complex financed by the PFA bonds. The claimed 2000 may be right, but it is unverified, so I revised it to the proven bound of 2001.",
+   "notes": "A Fayette Citizen article dated Dec 6, 2000 ('Jail dispute holds impact fees hostage') discusses impact fees and debt payments for the planned new county jail. This shows the project was already committed by late 2000, likely approved in 2000 or earlier, but no source with an explicit approval date was found. Search results also mention 2002 BOC minutes on utility costs for 'the new jail and justice center'. The vandaliaradio results are about Fayette County IL and were ignored.",
+   "notes_pass2": "The FY2018 Fayette County budget's debt section describes PFA Series 2000 bonds 'issued for the construction of the Criminal Justice Center', so financing was approved by 2000 at the latest (vera_year 2003). This fits the Fayette Citizen of Dec 6, 2000, which discusses using impact fees to cover 'about $1 million a year in debt payments' on the new jail. Caveat: the bond is labelled 'Criminal Justice Center'. I took this to be the combined new jail and justice center complex, since Jan 2002 BOC minutes refer to 'the new jail and justice center'. No exact commission approval date was found, and the 1999-2000 BOC minutes were not reachable online. The live county budget URLs return 404, so I used the Wayback copy.",
+   "auto_flags": []
+  },
+  {
+   "fips": "13127",
+   "id": "264",
+   "state": "GA",
+   "county": "Glynn County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $32.1M (2014)",
+   "vera_year": 2014,
+   "final_year": 2014,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "The jail expansion was first approved through the SPLOST 5 referendum ($9M for jail expansion), in a year I could not confirm but before October 2008. In June 2011 the commissioners formally voted to build the expansion away from downtown Brunswick.",
+   "approval_date": "",
+   "evidence_quote": "The SPLOST 5 referendum included $9 million for the jail expansion project, but the price tag, with design, construction and land acquisition, has grown to over $20 million. (Brunswick News, 2008-10-06, search excerpt); 'County commissioners formally voted to expand the jail away from downtown Brunswick.' (GPB, June 3, 2011)",
+   "source_urls": [
+    "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052427/2008-10-06/ed-1/seq-1",
+    "https://www.gpb.org/node/42496",
+    "https://www.gpb.org/node/36235"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "\"SPLOST 5 \u2014 Implemented from 2007-2011 to collect $98.3 million\" (Brunswick News, Apr 16, 2016); search snippet of Oct 6, 2008 page: \"The SPLOST 5 referendum included $9 million for the jail expansion project, but the price tag, with design, construction and land acquisition, has grown to over $20 million.\"",
+   "verifier_sources": [
+    "https://thebrunswicknews.com/news/local_news/wrestling-with-splost-will-glynn-county-voters-approve-another-penny-tax-to-pay-for-projects/article_51d6292c-5e5e-5352-b9c0-9c7bd2fd5c57.html",
+    "https://www.gpb.org/node/42496",
+    "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052427/2008-10-06/ed-1/seq-1"
+   ],
+   "bound_event": "The jail expansion was funded in the voter-approved SPLOST 5 referendum, with $9M for the jail. SPLOST 5 collections began in 2007, so the referendum passed by 2007 at the latest.",
+   "bound_quote": "Brunswick News, Apr 16, 2016: \"SPLOST 5 \u2014 Implemented from 2007-2011 to collect $98.3 million.\" Oct 2008 Brunswick-area paper (text taken from search-result snippet; page itself blocked): \"the SPLOST 5 referendum included $9 million for the jail expansion project, but the price tag, with design, construction and land acquisition, has grown to over $20 million.\"",
+   "bound_urls": [
+    "https://thebrunswicknews.com/news/local_news/wrestling-with-splost-will-glynn-county-voters-approve-another-penny-tax-to-pay-for-projects/article_51d6292c-5e5e-5352-b9c0-9c7bd2fd5c57.html",
+    "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052427/2008-10-06/ed-1/seq-1",
+    "https://www.gpb.org/node/42496"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Brunswick News (Apr 16, 2016) says SPLOST 5 was implemented 2007-2011, so its referendum passed by 2007. The Oct 2008 page is still behind a browser check, but search-result text from it, matching the claim, says the SPLOST 5 referendum included $9M for the jail expansion. GPB (June 3, 2011) confirms the long site dispute and the unanimous re-siting vote, consistent with one jail-expansion project re-scoped toward Vera's $32.1M 2014 new jail. 2007 is a valid upper bound. The referendum itself was likely in 2005-2006, but no exact date was found.",
+   "notes": "Approval clearly came before 2014. The jail expansion was funded by the SPLOST 5 referendum, which was before 2008. A GPB article from Feb 2011 says the county 'embarked on jail expansion in downtown Brunswick' about three years earlier, and a June 2011 commission vote moved the site. The project's cost grew from $9M to over $20M, and probably to Vera's $32.1M. I could not find the year SPLOST 5 passed (possibly around 2004-2006). The Brunswick News returned 429 and the GA Historic Newspapers page was blocked, so the earliest approval year is undetermined. If an upper bound is acceptable, the 2011 commission vote is a dated formal approval. The 1985 SPLOST jail project is an unrelated, older facility.",
+   "notes_pass2": "The 2016 Brunswick News SPLOST history lists SPLOST 4 as 2002-2006 and SPLOST 5 as 2007-2011, so the SPLOST 5 referendum was around 2005-2006, but I found no exact vote date. GPB (June 3, 2011) calls the jail-site fight a 'five-year-old dispute', which puts it back to about 2006. On June 2011 the commission unanimously voted to expand away from downtown, and the project grew from $9M to $20M+ and then to Vera's $32.1M. I am treating it as the same jail expansion re-sited, so the earlier approval counts. The 1985 SPLOST 1 jail ($11.5M) is the old, unrelated facility. The 2008 GA Historic Newspapers page is behind a browser check, so its quote comes from search snippets.",
+   "auto_flags": []
+  },
+  {
+   "fips": "13135",
+   "id": "267",
+   "state": "GA",
+   "county": "Gwinnett County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $116.7M (2006)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2002,
+   "approved_year": null,
+   "approval_event": "Voters approved a $75 million general obligation bond for the Pre-Trial Detention Center expansion (1,440 beds). This was before the 2003 budget, so in 2002 or earlier; I could not find the exact election date. The Series 2003 bonds were issued and construction began in 2004.",
+   "approval_date": "",
+   "evidence_quote": "The voter-approved $75 million general obligation bond for the jail expansion project will increase the millage approximately .25 mills in 2003 (Gwinnett 2003 State of the County, presenting the 2003 budget proposal, written late 2002)",
+   "source_urls": [
+    "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2003_state_county-pdf",
+    "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2004_state_county-pdf",
+    "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2007_state_of_the_county-pdf",
+    "https://www.gwinnettcounty.com/government/departments/board-of-commissioners/meeting-videos/-/ecv/showInfo/85"
+   ],
+   "confidence": "medium",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "\"The voter-approved $75 million general obligation bond for the jail expansion project will increase the millage approximately .25 mills in 2003 \u2013 a $20 increase to the tax bill on a $200,000 home.\"; \"$233 million for public safety capital projects including the voter-approved $75 million jail expansion\"",
+   "verifier_sources": [
+    "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2003_state_county-pdf"
+   ],
+   "bound_event": "The County's '03' State of the County calls the $75M jail-expansion GO bond 'voter-approved' (alongside the 2003 budget proposal and September 2002 data). The PDF was created Jan 7, 2003. The bonds were issued as Series 2003.",
+   "bound_quote": "\"The voter-approved $75 million general obligation bond for the jail expansion project will increase the millage approximately .25 mills in 2003 \u2013 a $20 increase to the tax bill on a $200,000 home.\" and \"$233 million for public safety capital projects including the voter-approved $75 million jail expansion\"",
+   "bound_urls": [
+    "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2003_state_county-pdf",
+    "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2004_state_county-pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I extracted the text of the 2003 State of the County PDF myself, and it contains the claimed quote. The PDF's CreationDate is Jan 7, 2003, and it cites Sept 2002 data, a comparison with 2002 hiring, and the 2003 millage impact, so it was written in late 2002. No Georgia election falls in Jan 1-7, 2003, so the voter approval happened in 2002 or earlier. Same project: the $75M GO bond for the detention center expansion, which opened in 2006 (Vera $116.7M total). My search for the referendum date found nothing, so it stays a bound.",
+   "notes": "Vera's 2006 date is the completion and opening of the expansion. The 2007 State of the County says 'Pre-Trial Detention Center expansion opened with 1,440 beds'. The voter approval is certainly earlier: the late-2002 State of the County already calls the $75M bond 'voter-approved'. The 2004 report says 'Construction of $75 million jail expansion begins in 2004'. The bonds are 'General Obligation Bonds (Detention Center Expansion Project), Series 2003'. The referendum was probably in November 2002, but no source I found states the election date, so approved_year is left null. The upper bound is 2002, and vera_year 2006 is too late. A follow-up search of 2002 Gwinnett election results would settle it.",
+   "notes_pass2": "Vera's 2006 is the completion and opening (1,440-bed tower). The referendum is almost certainly the November 5, 2002 general election, but no source found states the election date, so approved_year stays null. Three searches for the 2002 referendum or the Series 2003 'Detention Center Expansion Project' official statement found nothing. The document text says 'will increase ... in 2003' and cites September 2002 data, which supports a 2002 bound. The Comprehensive Correctional Complex (opened 2002) is a separate corrections prison, not this jail.",
+   "auto_flags": []
+  },
+  {
+   "fips": "13153",
+   "id": "274",
+   "state": "GA",
+   "county": "Houston County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $83.7M (2002) | Jail Expansion: $10.1M (2020)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://dca.georgia.gov/document/plans/houston-county-stwp-2001/download",
+    "https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/houston-county/houston-courthouse-bowman_001/",
+    "https://splost.houstoncountyga.gov/project/jail-roof-replacement-in-houston-county/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "\"Determine new method of financing (SPLOST) and identify architects to design coristrution plans for Courthouse_and_Jail_facility. Completed\"; \"Construction of Jail and Courthouse facilities in 'rry using SPLOST funds. Underwa y\"; \"Coniplete construction of new courthouse and jail 2002 County $44 million SPLOST\" (footer: 10/29/01)",
+   "verifier_sources": [
+    "https://dca.georgia.gov/document/plans/houston-county-stwp-2001/download"
+   ],
+   "bound_event": "Houston County's Report of Accomplishments, printed 10/29/01, shows construction of the jail and courthouse in Perry with SPLOST funds already 'Underway'. It also shows the step 'Determine new method of financing (SPLOST) ... Courthouse and Jail facility' as Completed. So SPLOST financing had been approved by 2001.",
+   "bound_quote": "\"Construction of Jail and Courthouse facilities in Perry using SPLOST funds. Underway\"; \"Determine new method of financing (SPLOST) and identify architects to design construction plans for Courthouse and Jail facility. Completed\" (page footer dated 10/29/01)",
+   "bound_urls": [
+    "https://dca.georgia.gov/document/plans/houston-county-stwp-2001/download"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I extracted the text of the DCA 2001 STWP PDF myself. Its pages carry the footer date 10/29/01 and show that SPLOST financing for the courthouse and jail was completed and construction with SPLOST funds was underway. The STWP also lists 'Complete construction of new courthouse and jail' for 2002 ($44M SPLOST), matching Vera's 2002 new jail. 2001 is a valid upper bound. The exact referendum year (likely late 1990s) is not documented.",
+   "notes": "Approval was almost certainly before 2002, but no source dates it. The 2001 DCA Short Term Work Program lists 'Determine new method of financing (SPLOST) and identify architects to design construction plans for Courthouse and Jail facility' as Completed. It also lists 'Construction of Jail and Courthouse facilities in Perry using SPLOST funds' and 'Complete construction of new courthouse and jail' (2002, about $44M SPLOST). The Georgia Encyclopedia says voters approved a SPLOST for the new Perry courthouse, with construction beginning in 2000. A March 1997 newspaper (Ga. Historic Newspapers; page inaccessible) indicates the jail was still in planning in 1997. That suggests a SPLOST approval around 1997-1999, but the year is not dated. The detention center opened in 2002.",
+   "notes_pass2": "The jail was not funded by the June 2001 SPLOST. The FY2010 CAFR lists that SPLOST's projects (roads, 800 MHz radio, city shares) and the March 2006 SPLOST's projects (including a $4M jail pod), and neither includes the courthouse/jail. So an earlier SPLOST paid for it. The Georgia Encyclopedia says voters approved a SPLOST for the new Perry courthouse, with construction beginning in 2000. That suggests a referendum in roughly 1997-1999, but it gives no year. A March 1997 local paper (behind a browser check) reports a sales tax referendum just passed, while the jail was still being discussed as a possible regional jail with Dooly and Pulaski counties. So I could not tie that vote to the jail. The 2000 construction start would be a tighter bound, but the source names only the courthouse and is undated, so I used 2001.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  }
+ ]
+}

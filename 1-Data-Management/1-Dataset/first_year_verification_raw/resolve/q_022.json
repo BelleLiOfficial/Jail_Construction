@@ -1,0 +1,74 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "12033",
+  "id": "187",
+  "state": "FL",
+  "county": "Escambia County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $164.4M (2021)",
+  "research_status": "corrected",
+  "approved_year": 2015,
+  "approval_event": "Escambia County Board of County Commissioners voted 4-1 to build the replacement jail on the L Street site of the jail damaged in the 2014 explosion",
+  "approval_date": "2015-11-12",
+  "evidence_quote": "The Commission voted 4-1 on a motion to build on the L Street site of the damaged facility",
+  "source_urls": [
+   "https://www.wuwf.org/local-news/2015-11-13/commission-votes-to-rebuild-jail-on-current-site",
+   "https://localpulse.com/2015/11/nearly-two-years-after-explosion-escambia-county-moves-forward-to-rebuild-jail/",
+   "https://weartv.com/news/local/commissioners-to-discuss-jail-construction-bids"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "Aug 2014 3-2 vote only told staff to gather information (not counted). Nov 2015 vote approved building the new jail on the current site. The July 2016 land purchase and the Aug 2017 design-build award ($128.6M base, Whitesell-Green/Caddell) came later. Vera's 2021 likely reflects construction or financing.",
+  "verdict": "accept",
+  "verifier_final_year": 2015,
+  "verifier_reason": "I read WUWF (Nov 13, 2015) and LocalPulse (Nov 17, 2015). Both confirm a 4-1 BOCC vote to rebuild the jail on the L Street site, which is a formal decision to build the replacement jail Vera lists in 2021. LocalPulse says the only earlier 2015 actions were narrowing sites and rejecting the old site, which are not approvals. Neither source mentions a 2014 approval vote.",
+  "verifier_quote": "The Commission voted 4-1 on a motion to build on the L Street site of the damaged facility",
+  "verifier_sources": [
+   "https://www.wuwf.org/local-news/2015-11-13/commission-votes-to-rebuild-jail-on-current-site",
+   "https://localpulse.com/2015/11/nearly-two-years-after-explosion-escambia-county-moves-forward-to-rebuild-jail/"
+  ],
+  "final_year": 2015,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "12033",
+  "county": "Escambia County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "WUWF 2015-11-13: \"The Commission voted 4-1 on a motion to build on the L Street site of the damaged facility,\" \"while acquiring the nearby McDonald's shopping center to make it larger to replace the existing County Jail.\" \"Plans are to build a nearly 1,500 bed detention facility.\" | Correctional News 2014-07-29: \"commissioners have elected to begin construction on a new facility outside the area's flood zone\" ... \"at an estimated construction cost of nearly $77 million\" | WUWF 2014-08-12: \"Meeting in committee, the Escambia County Commission voted 3-2 Tuesday\" to instruct staff to gather information on \"awarding a contract to build a facility\" replacing \"both the Central Booking Unit and the Main Jail\"",
+  "evidence_urls": [
+   "https://www.wuwf.org/local-news/2015-11-13/commission-votes-to-rebuild-jail-on-current-site",
+   "https://localpulse.com/2015/11/nearly-two-years-after-explosion-escambia-county-moves-forward-to-rebuild-jail/",
+   "https://correctionalnews.com/2014/07/29/escambia-county-relocate-decimated-jail/",
+   "https://www.wuwf.org/local-news/2014-08-12/escambia-county-commission-considers-possibilities-for-new-jail"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "The Nov 12, 2015 4-1 vote to build the replacement jail at the L Street site is confirmed by WUWF and LocalPulse. It is a defensible go-ahead decision, and the project matches Vera's $164.4M 2021 entry: about 1,500 beds, with $160-161M estimates. The concern is that Correctional News (July 29, 2014) reports commissioners had already 'elected to begin construction on a new facility outside the area's flood zone' (the $77M Central Booking replacement, with a $161M combined option). That could be an earlier approved version of the same replacement project, later re-scoped and re-sited. However, the article gives no date or tally for a formal board vote. The only dated 2014 vote I found (Aug 2014, 3-2) was 'in committee' and only told staff to gather information, so it does not count. Without minutes showing a formal 2014 action, 2015 stands. I flag it for a check of the mid-2014 BOCC minutes. I used 2 searches."
+ },
+ "judge_votes": {}
+}

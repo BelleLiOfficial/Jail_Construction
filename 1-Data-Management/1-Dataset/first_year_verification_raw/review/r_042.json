@@ -1,0 +1,243 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "37087",
+   "id": "962",
+   "state": "NC",
+   "county": "Haywood County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $16.9M (2005) | Jail Expansion (Pending): $24.9M (2021)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.haywoodncsheriff.com/detention-center/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "the jail, built in 2004 for an operational capacity of 109",
+   "verifier_sources": [
+    "https://wlos.com/news/local/down-home-haywood-opposes-expansion-of-local-jail",
+    "https://www.haywoodncsheriff.com/detention-center/",
+    "https://courthouses.co/?p=6352"
+   ],
+   "bound_event": "WLOS (Jan 4, 2021) says the existing jail was built in 2004, so construction, and therefore approval, had occurred by 2004.",
+   "bound_quote": "the jail, built in 2004 for an operational capacity of 109, is seeing an inmate average of 117",
+   "bound_urls": [
+    "https://wlos.com/news/local/down-home-haywood-opposes-expansion-of-local-jail",
+    "https://wlos.com/news/local/leaders-discuss-expanding-haywood-county-jail"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "This is a weak bound, accepted with caveats. The WLOS article dated Jan 4, 2021 contains the quoted phrase about the jail being built in 2004 for an operational capacity of 109, and the sheriff's site confirms the 109-bed facility. The second WLOS link (Nov 2019) does not mention a build year. The source is a retrospective, not a contemporaneous financing record, and Smoky Mountain News says 2005. The UNF and courthouses.co '2005' records cover the Justice Center (courthouse, HLM Design / Heery, 1998-2005), not the jail at 1620 Brown Ave. Under either reading, a roughly $17M, 109-bed jail completed in 2004-2005 must have been under construction, and so approved, by 2004. It is the same project as Vera's 'New Jail: $16.9M (2005)'; the 2024 $28.5M LOB expansion is separate. Two searches found no commission vote or COP/installment financing record from 2001-2004, so no earlier or exact year can be given.",
+   "notes": "Found no source for the approval of the original new jail (Law Enforcement Center, 1620 Brown Ave). Search results covered only the later expansion: financing contract approved March 2024, LOBs not to exceed $28.5M (Smoky Mountain News). That expansion is later than 2005, so first_project stays.",
+   "notes_pass2": "Sources disagree on the year. Two WLOS stories say the jail was 'built in 2004'. Smoky Mountain News says 'The detention center was constructed in 2005 for about $12 million with room to add on another pod', and a UNF photo record says the Justice Center 'was built in 2005'. Both readings fit construction during 2004 and opening around 2005, so 2004 is a weak upper bound. No commission vote or financing record (COPs/installment purchase c.2002-2004) was found. The later expansion (LOBs up to $28.5M, 2024) is a separate project.",
+   "auto_flags": []
+  },
+  {
+   "fips": "37133",
+   "id": "978",
+   "state": "NC",
+   "county": "Onslow County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $76.7M (2011)",
+   "vera_year": 2011,
+   "final_year": 2011,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2008,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Series 2008 Justice Complex COPS for Jail and Sheriff Administration Building. Total issue of $57,000,000. Collateralized by the Justice Complex. Payments are due in December and June with interest at 3.50% maturing June 2028 ... On October 29, 2020, the County refinanced its 2008 Justice Complex Certificate of Participation held at PNC Bank to adjust the interest rate from 3.5% to 1.58%.",
+   "verifier_sources": [
+    "https://lgreports.nctreasurer.com/Reports/2020/County/Onslow.pdf"
+   ],
+   "bound_event": "Onslow County issued $57M Series 2008 Justice Complex Certificates of Participation for the jail and sheriff administration building (Justice Complex, which houses the jail detention center). The 20-year COPs mature June 2028.",
+   "bound_quote": "Series 2008 Justice Complex COPS for Jail and Sheriff Administration Building. Total issue of $57,000,000. Collateralized by the Justice Complex. Payments are due in December and June with interest at 3.50% maturing June 2028",
+   "bound_urls": [
+    "https://lgreports.nctreasurer.com/Reports/2020/County/Onslow.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I extracted the text of the FY2020 Onslow County audit PDF from the NC treasurer site (pdftotext) and the quoted debt-note row is there verbatim. The same audit also mentions the October 29, 2020 refinancing of the 2008 Justice Complex COP. Certificates of participation issued as 'Series 2008' to build the jail and sheriff administration building (the Justice Complex) show the county had approved financing by 2008, which makes 2008 a valid upper bound. The scope matches Vera's 2011 'New Jail' ($76.7M): a jail/justice complex that opened around 2011. The dollar gap ($57M COP vs. $76.7M) probably reflects total project cost versus the financed amount. One search found no earlier board vote, so I can't give an exact year, but I found nothing that refutes the bound.",
+   "notes": "4 searches found no source on approval, financing, or construction of the Onslow County new jail (Vera lists $76.7M, 2011). Results were only inmate-directory sites and an undated Clancy & Theys courthouse expansion page. The current jail capacity is reported as 526. Onslow BOC minutes or the Jacksonville Daily News archives from about 2007-2011 would be needed.",
+   "notes_pass2": "The FY2020 Onslow County ACFR (NC LGC) debt note shows the jail and justice complex were financed by 2008 COPs, so financing approval happened by 2008, earlier than Vera's 2011. The 2011 date likely reflects completion or opening. The same note mentions a 2020 refinancing: 'On October 29, 2020, the County refinanced its 2008 Justice Complex Certificate of Participation'. A search snippet from the county's FY2012 CAFR cover described the '$57-million Onslow County Justice Complex. The 5 (five) story building houses the Sheriff's Department, the Jail Detention Center and Magistrate's Offices'. The county site's archive PDFs were blocked by Cloudflare, so I couldn't read them. I found no exact board vote date; it was likely 2007-2008. Vera's $76.7M differs from the $57M COP issue, possibly because Vera's figure is total project cost.",
+   "auto_flags": []
+  },
+  {
+   "fips": "37147",
+   "id": "983",
+   "state": "NC",
+   "county": "Pitt County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $30.4M (2009)",
+   "vera_year": 2009,
+   "final_year": 2009,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "October ... Construct Detention Center / 19,855,000  2007  4.44%  Annual  685,000  15,490,000  addition; secured by real estate",
+   "verifier_sources": [
+    "https://www.pittcountync.gov/Archive.aspx?ADID=74"
+   ],
+   "bound_event": "Pitt County issued $19,855,000 Certificates of Participation in October 2007 to 'Construct Detention Center addition'.",
+   "bound_quote": "October ... Construct Detention Center 19,855,000 2007 4.44% Annual 685,000 15,490,000 addition; secured by real estate",
+   "bound_urls": [
+    "https://www.pittcountync.gov/Archive.aspx?ADID=74"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded the Pitt County FY2014 CAFR (Archive ADID=74, fiscal year ended June 30, 2014) and extracted its text. The Certificates of Participation table has a row for an October 2007 issue of $19,855,000 at 4.44% to 'Construct Detention Center addition; secured by real estate'. That issuance proves financing had been approved by 2007, ahead of Vera's 2009 (likely the completion year). The scope fits Vera's 'Jail Expansion' ($30.4M, 2009): a detention center addition. The cost difference may be other funding sources added to the COP amount. One search found no earlier dated approval.",
+   "notes": "Four searches found no dated source on when commissioners approved the ~$30.4M Pitt County Detention Center expansion. The results covered only later items, such as a 596-bed capacity and roof and boiler contracts. The Daily Reflector archive and BOCC minutes from 2006-2009 would be the next places to check.",
+   "notes_pass2": "Source is the FY2014 Pitt County CAFR (Archive ADID=74), Note on Certificates of Participation. The table row reads: original issue $19,855,000, date October 2007, rate 4.44%, purpose 'Construct Detention Center addition; secured by real estate'. The quote above is flattened from the table layout. The FY2020 audit also says 'On January 10, 2017, the County issued $13,515,000 Series 2017 limited obligation refunding bonds to refund Series 2007 Certificates of Participation.' Financing was therefore approved by 2007, earlier than Vera's 2009, which is likely completion. I didn't find the exact BOCC vote, probably 2006-2007. Pitt's online minutes start in 2015.",
+   "auto_flags": []
+  },
+  {
+   "fips": "37157",
+   "id": "986",
+   "state": "NC",
+   "county": "Rockingham County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2010)",
+   "vera_year": 2010,
+   "final_year": 2010,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2009,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The fifth and present courthouse (County Justice Center) was constructed in 2009 to 2011 at a cost of $39,059,000.",
+   "verifier_sources": [
+    "https://courthouses.co/?p=6473",
+    "https://correctionalnews.com/2007/04/17/law-enforcement-center-could-be-added-jail/",
+    "https://en.wikipedia.org/wiki/Rockingham_County_Courthouse_(North_Carolina)"
+   ],
+   "bound_event": "Construction of the Rockingham County Justice Center (courthouse, 300-bed-core jail and law enforcement center) in Wentworth began in 2009 and ended in 2011. Approval must precede construction.",
+   "bound_quote": "The fifth and present courthouse (County Justice Center) was constructed in 2009 to 2011 at a cost of $39,059,000.",
+   "bound_urls": [
+    "https://courthouses.co/?p=6473",
+    "https://correctionalnews.com/2007/04/17/law-enforcement-center-could-be-added-jail/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I confirmed the courthouses.co page carries the quote verbatim (\"Built: 2009 \u2013 2011\"). The page is undated, so this is weak evidence. It fits the 2007 Correctional News article, which describes a $40.3M jail and courthouse complex with groundbreaking planned for early 2008 and completion around 2010, and Wikipedia's May 2011 opening. Construction in 2009 means approval came no later than 2009. The facility (justice center with a 300-bed detention facility, about $39M) matches Vera's 'New Jail (2010)'. I found no earlier formal vote. The 2007 approval of $195K covered design of the law enforcement add-on only, which is not project approval. Searches used: 2.",
+   "notes": "Four searches found no dated evidence of the commissioners' approval. The target appears to be the Rockingham County Justice Center (Moseley Architects, Branch & Associates), which includes a 300-bed detention facility. It opened in 2011 and was LEED Gold certified in January 2012. Approval and financing dates were not found. Many search results concerned Rockingham County VA or NH instead.",
+   "notes_pass2": "The target is the Rockingham County Justice Center / Judicial Center (Moseley Architects; Branch & Associates, design-bid-build). It combines a courthouse, a 52,500 sf jail (222 beds, 300 core) and a law enforcement center, and opened in May 2011. Correctional News of Dec 30, 2006 reports the Hwy 65 site was chosen and plans were presented in Nov 2006, with bidding expected in early 2008; no vote is reported. Correctional News of Apr 17, 2007 says officials were working on 'plans for a new $40.3 million jail' and that 'Commissioners approved spending $195,000 to design the proposed center' (the $4.5M law enforcement add-on), with final approval pending bids. That is design funding, not formal project approval. I found no dated commissioners' vote, LGC approval or installment-financing approval. The 2009 upper bound comes from an undated courthouse-history page giving construction years 2009-2011, so confidence is low. Used 5 searches.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "37183",
+   "id": "996",
+   "state": "NC",
+   "county": "Wake County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $229.5M (2012)",
+   "vera_year": 2012,
+   "final_year": 2012,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2008,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.wral.com/story/10996414",
+    "https://cglcompanies.com/projects/wake-county-detention-center"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Publicerad: 16 sep. 2008 ... Skanska ska bygga en kriminalv\u00e5rdsanstalt i USA f\u00f6r omkring 900 miljoner kronor. Den ska ligga i Raleigh i delstaten North Carolina. Kund \u00e4r Wake Countys kriminalv\u00e5rdsmyndighet. Kontraktet g\u00e4ller anl\u00e4ggningen Hammond Road Detention Center som ska ut\u00f6kas med 38.000 kvadratmeter.",
+   "verifier_sources": [
+    "https://www.realtid.se/bors-finans/skanska-far-usa-order/",
+    "https://www.wral.com/story/10996414"
+   ],
+   "bound_event": "On Sept 16, 2008, Skanska USA Building was named construction manager for the Wake County Hammond Road Detention Center Phase 2 expansion (672 beds plus a parking deck), booking $146.9M. Construction started in 2008, and a construction-management award requires prior project approval.",
+   "bound_quote": "Skanska USA Building was named construction manager for the Phase 2 expansion of Wake County's Hammond Road Detention Center in Raleigh ... [Skanska] will book $146.9 million in its third-quarter orders (Skanska press release, September 16, 2008, as rendered in search results; the file itself returned HTTP 503 when fetched)",
+   "bound_urls": [
+    "https://services.files.skanska.com/file/download/c8dea459-8afa-4b67-b412-c3df523943f5.1",
+    "https://services.files.skanska.com/file/download/546bb775-c7e1-42ed-9c60-a53c963a9ddc.1",
+    "https://group.skanska.com/projects/57039/Wake-County-Detention-Center-Phase-2-Expansion"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Skanska files still return HTTP 503. However, I read an independent dated Swedish financial news article (Realtid, published 16 Sep 2008) reporting that Skanska won the contract to expand Wake County's Hammond Road Detention Center (~SEK 900M, ~38,000 sq m). A contract award in 2008 proves the project was approved and funded by 2008. Scope matches the Phase 2 expansion that WRAL reports was unveiled on April 18, 2012 ($151M), which Vera lists as 'Jail Expansion (2012)'. I found no earlier dated approval. Searches used: 2.",
+   "notes": "The target is the Wake County Detention Center Phase 2 expansion on Hammond Road, which was unveiled April 18, 2012 (WRAL), so 2012 is the completion year. A search snippet citing a Skanska release dated Sept 16, 2008 says Skanska was selected as construction manager, with a 2008 start, so approval was likely in 2008 or earlier. The release could not be fetched (HTTP 503), and no dated commissioners' vote or financing approval was found. An earlier 2000 Wake County bond referendum ($20M to expand the Hammond Road complex) relates to the earlier 248-bed expansion, not this project.",
+   "notes_pass2": "The target is the Wake County Detention Center Phase 2 expansion on Hammond Road (Little & Associates architect; CGL programming). It opened in April 2012 ($151M per WRAL; Skanska final cost $122.3M; Skanska project dates 2008-2012). The Skanska release of Sept 16, 2008 dates the CM selection. I could not retrieve the release text directly (HTTP 503 / error page), so the quote comes from search-result renderings of those Skanska files. The Nov 2000 bond referendum ($20M to expand the Hammond Road complex) funded the earlier 248-bed expansion unveiled in 2006, a distinct project, so it was not used. I found no dated commissioners' vote or financing approval (likely 2007-2008). Used 5 searches.",
+   "auto_flags": []
+  },
+  {
+   "fips": "38057",
+   "id": "1006",
+   "state": "ND",
+   "county": "Mercer County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $14.1M (2017)",
+   "vera_year": 2017,
+   "final_year": 2017,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2016,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://courthouses.co/?p=1119"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Bid Opening for Mercer County Courthouse and Jail Expansion project on January 12. [Contegrity blog, 2016/01/04]; \"In 2016 to 2018 an addition was constructed on the east side ... The 2016 to 2018 addition was constructed at a cost of $11,000,000.\" [courthouses.co]",
+   "verifier_sources": [
+    "https://www.contegritygroup.com/blog/2016/01/04/bid-opening---jan-12-for-mercer-county-courthouse-and-jail-expansion-project",
+    "https://courthouses.co/?p=1119"
+   ],
+   "bound_event": "Construction bids for the Mercer County Courthouse and Jail Expansion project were opened on January 12, 2016 (contractor Contegrity Group post dated Jan 4, 2016). The east-side addition with the jail section was built 2016-2018.",
+   "bound_quote": "BID OPENING - Jan. 12 for Mercer County Bid Opening for Mercer County Courthouse and Jail Expansion project on January 12. [Contegrity Group blog, posted 2016/01/04]; \"In 2016 to 2018 an addition was constructed on the east side, the west entrance was closed and an entrance constructed on the south side. ... The jail section extends southeast.\" [courthouses.co]",
+   "bound_urls": [
+    "https://www.contegritygroup.com/blog/2016/01/04/bid-opening---jan-12-for-mercer-county-courthouse-and-jail-expansion-project",
+    "https://courthouses.co/?p=1119"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Contegrity Group post is dated 2016/01/04 in its URL and announces the 'Bid Opening for Mercer County Courthouse and Jail Expansion project on January 12.' Contegrity is the contractor that courthouses.co names for the Stanton, ND addition. courthouses.co says the $11M east-side addition, which includes the jail section, was built 2016-2018. Opening construction bids in January 2016 and starting construction in 2016 show the county had committed to the project by 2016, so 2016 is a valid upper bound. The linked ad-for-bid PDF is dead, so I could not read it. One search found no exact 2014-2015 approval. Vera's $14.1M versus $11M construction is a plausible difference between total project cost and construction cost, and this is the only jail expansion in that period.",
+   "notes": "courthouses.co says the Stanton courthouse got an $11M east-side addition (including a jail section) built 2016-2018, with Klein McCarthy as architect and Contegrity Group as contractor. No dated commission approval or financing vote was found. Searches mostly returned Mercer County OH/PA results.",
+   "notes_pass2": "The Mercer County ND website only has commission minutes from about 2020 onward, so the 2014-2015 approval vote could not be checked. ND State Auditor report URLs return 404, and searches mostly hit Mercer County OH/PA/WV/KY. Contegrity's blog sitemap also lists a post dated 2015/05/13 titled 'mercer-county-north-dakota', which suggests the CM was engaged by May 2015, but the page shows no Mercer content, so it is not used. The upper bound of 2016 rests on the construction bid opening in Jan 2016 and construction starting in 2016. Approval probably came in 2015 or earlier, but that is unconfirmed. WebSearch budget for this county is used up (6).",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  }
+ ]
+}

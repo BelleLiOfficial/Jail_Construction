@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "48439",
+  "id": "1375",
+  "state": "TX",
+  "county": "Tarrant County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $113.7M (2012)"
+ },
+ {
+  "fips": "48451",
+  "id": "1377",
+  "state": "TX",
+  "county": "Tom Green County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $85.6M (2020)"
+ },
+ {
+  "fips": "48491",
+  "id": "1389",
+  "state": "TX",
+  "county": "Williamson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $102.3M (2003)"
+ },
+ {
+  "fips": "49001",
+  "id": "1394",
+  "state": "UT",
+  "county": "Beaver County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $11.7M (2006)"
+ },
+ {
+  "fips": "49005",
+  "id": "1396",
+  "state": "UT",
+  "county": "Cache County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $23.9M (2003)"
+ }
+]

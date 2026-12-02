@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "33013",
+  "id": "881",
+  "state": "NH",
+  "county": "Merrimack County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005) | New Jail: $8.7M (2018)",
+  "pass1_notes": "Target is the new $18M, 240-bed Merrimack County jail in Boscawen (CGL program manager page, which gives no dates). I found no dated source for the county delegation's approval or bond vote. The 2016 Concord Monitor article covers a later project: on a 22-6 delegation vote in June 2016, $6.8M went to converting the old 1983 jail into a community corrections center. It says nothing on when the new jail was approved. Used 4 searches.",
+  "pass1_urls": [
+   "https://cglcompanies.com/?p=6020",
+   "https://www.concordmonitor.com/2016/06/07/boscawen-nh-merrimack-county-old-jail-to-become-rehab-transition-center-2655838/"
+  ]
+ },
+ {
+  "fips": "33017",
+  "id": "883",
+  "state": "NH",
+  "county": "Strafford County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $21.8M (2002)",
+  "pass1_notes": "County 'Jail New Facts' page: project 'broke ground on June 11, 2002', construction started July 15, 2002, opened July 16, 2004. Groundbreaking matches vera_year 2002, but no dated delegation/bond approval was found; approval was likely in 2001 or 2002 but this is unconfirmed. Do not infer from groundbreaking.",
+  "pass1_urls": [
+   "https://co.strafford.nh.us/component/content/article?id=82:jail-new-facts",
+   "https://en.wikipedia.org/wiki/Strafford_County_Farm"
+  ]
+ },
+ {
+  "fips": "33019",
+  "id": "884",
+  "state": "NH",
+  "county": "Sullivan County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "Defeated New Jail: $67.5M (2005) | New Jail: $8.2M (2009)",
+  "pass1_notes": "Correctional News (Dec 11, 2009): officials broke ground on a $5.6M community corrections facility after dropping a ~$40M new jail plan (the defeated 2005 project). Discussions began in 2005, and Phase I 'began in June' 2009. No dated county delegation bond or appropriation vote was found, so 2008 vs 2009 could not be determined.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2009/12/11/nh-county-drops-jail-plan-community-center/"
+  ]
+ },
+ {
+  "fips": "34013",
+  "id": "888",
+  "state": "NJ",
+  "county": "Essex County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $765.5M (2004)",
+  "pass1_notes": "The new Essex County Correctional Facility on Doremus Ave, Newark, opened in 2004 (inmates moved 2004), so Vera's 2004 is likely the opening year. A 2001 Star-Ledger quote references the new jail, which suggests it was planned or under way well before 2004 (likely late-1990s approval). No dated freeholder or bond approval was found.",
+  "pass1_urls": [
+   "https://en.wikipedia.org/wiki/Essex_County_Government_Complex"
+  ]
+ }
+]

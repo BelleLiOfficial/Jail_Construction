@@ -1,0 +1,78 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "26005",
+  "id": "647",
+  "state": "MI",
+  "county": "Allegan County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $26.5M (2015)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://correctionalnews.com/?p=37689",
+   "https://correctionalnews.com/2011/03/31/mich-jail-project-on-track/",
+   "https://fox17online.com/2014/10/04/allegan-county-inmates-moved-to-new-facility-overnight/"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Vera's 2015 is likely too late. The $20M jail had its groundbreaking in March 2012, debuted in March 2014 and took inmates in October 2014. Voters defeated millages in August 2010 ($20M) and November 2010 ($31M). The board then went ahead in 2011 with a $19M/248-bed design paid without a millage, but no exact vote date was found. Correctional News also mentions a board 2007 decision to build at Dumont Lake, but its wording is ambiguous. The likely true approval is 2011 or earlier, but no explicitly dated approval vote was found.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "The purchase was made in December 2009 and a groundbreaking ceremony for the new facility was held in March 2012. (Correctional News, 'Allegan County Debuts New Jail', 2014) ... 'Discussions about the project started in 2007 when the Allegan County Board of Commissioners decided to build a jail'",
+  "verifier_sources": [
+   "https://correctionalnews.com/?p=37689",
+   "https://correctionalnews.com/2011/03/31/mich-jail-project-on-track/"
+  ],
+  "final_status": "bounded",
+  "final_year": 2015,
+  "pass_": 2,
+  "upper_bound": 2012,
+  "bound_event": "County issued $13.5M LTGO capital improvement bonds for the new Sheriff's Office and Corrections Center on Feb 15, 2012, so financing was approved by then (groundbreaking was March 2012).",
+  "bound_quote": "On February 15, 2012, Allegan County issued $13,500,000 in limited tax general obligation capital improvement bonds for the purposes of constructing, remediating, renovating, furnishing and equipping a new Sheriff's Office and Corrections Center.",
+  "bound_urls": [
+   "https://allegancounty.org/home/showpublisheddocument/10021/638043840189500000",
+   "https://allegancounty.org/home/showpublisheddocument/12897/638373633414070000",
+   "https://correctionalnews.com/?p=37689"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I could not read the cited Debt Service Reports: allegancounty.org returns 403 to both WebFetch and curl, and web.archive.org is unreachable from here. The 2012 bound still holds independently. Correctional News (Mar 11, 2014) says the groundbreaking for the same $20M Sheriff's Office and Corrections Center was in March 2012. That is a construction start, so approval came no later than 2012. This is the project Vera lists as New Jail $26.5M (2015). Vera's 2015 is likely completion or opening, since the jail debuted in March 2014. The Mar 31, 2011 Correctional News article confirms that financing was still undecided in 2011. The same 2014 article says the board 'decided to build a jail' in 2007 at Dumont Lake, an earlier version of the project, but that wording does not describe a formal vote or financing. It is not proof of approval, so the bound stays at 2012.",
+  "notes_pass2": "The quote comes from the county's 2022 and 2023 Debt Service Reports, which I read through web.archive.org because the live site returns 403. Voters defeated millages in Aug 2010 and Nov 2010, so neither counts. A Correctional News article of Mar 31, 2011 says the board was 'moving ahead with plans for a $19 million jail' but funding was undetermined. The bond authorizing resolution was most likely adopted in late 2011 or early 2012, but I found no board journal for it. The exact year is therefore unknown, bounded at 2012 or earlier.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "26005",
+  "county": "Allegan County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Correctional News (Mar 11, 2014): \"Discussions about the project started in 2007 when the Allegan County Board of Commissioners decided to build a jail\" \"and sheriff's facility at Dumont Lake in Allegan Township for $25 million.\" ... \"The purchase was made in December 2009 and a groundbreaking ceremony for the new facility was held in March 2012.\" ... \"The new $20 million Allegan County Sheriff's Office and Corrections Center debuted to the public on Saturday.\" | Correctional News (Mar 31, 2011): \"The Allegan County board is moving ahead with plans for a $19 million jail\" ... \"funding sources for the project have not been determined.\" ... \"Voters defeated a $20 million proposal in August\" ... \"a $31 million request to build a facility that would hold 356 inmates failed in November.\" | Correctional News (Apr 15, 2010): \"Earlier this month county commissioners approved a basic design for the project.\"",
+  "evidence_urls": [
+   "https://correctionalnews.com/?p=37689",
+   "https://correctionalnews.com/2011/03/31/mich-jail-project-on-track/",
+   "https://correctionalnews.com/2010/04/15/financing-new-jail/",
+   "https://correctionalnews.com/2010/07/26/allegan-county-voters-decide-on-32-million-jail-proposal/"
+  ],
+  "defeat_order_note": "The tooltip has no Defeated entries, but sources document two voter defeats of jail funding in Aug 2010 ($20M) and Nov 2010 ($31M), both before the 2011-2012 financing/construction. These defeats are not in Vera's tooltip, so defeat_before_pass will be 0 for Allegan even though the passed project was preceded by defeats.",
+  "rationale": "The 2012 bound is valid. I verified directly that groundbreaking on the $20M Sheriff's Office and Corrections Center was in March 2012; construction under way means the project was approved by 2012. The Feb 15, 2012 bond-issuance quote could not be re-checked because allegancounty.org returns 403. It is the same project as Vera's New Jail $26.5M (2015), which debuted in March 2014, so Vera's year is late. No exact approval year found: in March 2011 financing was still undecided, and the April 2010 'basic design' approval is excluded as a design approval. Two searches turned up no dated 2011 bond or construction-contract vote. Concerns: (1) The 2014 article says the board 'decided to build' a $25M jail at Dumont Lake in 2007. If that was a formal resolution, the rule would count it as an approved earlier version of the same facility, making the first approval 2007. The wording does not establish a formal vote, so I do not propose a change, but the 2007 board minutes are worth checking. (2) The two 2010 voter defeats are missing from Vera's tooltip, which affects defeat_before_pass (see note)."
+ },
+ "judge_votes": {}
+}

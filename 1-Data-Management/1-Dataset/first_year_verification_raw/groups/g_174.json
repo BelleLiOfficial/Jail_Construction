@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "56021",
+  "id": "1500",
+  "state": "WY",
+  "county": "Laramie County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $20.7M (2017)"
+ },
+ {
+  "fips": "56023",
+  "id": "1501",
+  "state": "WY",
+  "county": "Lincoln County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: Amount unknown (2021)"
+ },
+ {
+  "fips": "56025",
+  "id": "1502",
+  "state": "WY",
+  "county": "Natrona County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $6.2M (2006) | New Jail: $15.8M (2010)"
+ },
+ {
+  "fips": "56029",
+  "id": "1503",
+  "state": "WY",
+  "county": "Park County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $23.3M (2006) | Jail Expansion (Pending): Amount unknown (2018)"
+ },
+ {
+  "fips": "56033",
+  "id": "1504",
+  "state": "WY",
+  "county": "Sheridan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006)"
+ }
+]

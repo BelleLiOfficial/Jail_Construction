@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "55087",
+  "id": "1484",
+  "state": "WI",
+  "county": "Outagamie County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: $15.6M (2016)",
+  "pass1_notes": "Four searches found no dated source for county board approval of a roughly $15.6M Outagamie jail expansion. Winnebago County minutes (about 2016) say Outagamie dropped a regional jail and its sheriff saw options including adding onto the jail. That PDF returned 403. The Outagamie board minutes for 2014-2016 would need checking.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "55105",
+  "id": "1489",
+  "state": "WI",
+  "county": "Rock County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003) | Jail Expansion: $83.6M (2022)",
+  "pass1_notes": "No evidence was found of a formal approval of a jail expansion in about 2003. In the 2006-2008 Daily Reporter coverage, a $56M expansion to 1,000 beds was postponed in 2006 over cost. In July 2007 the board only funded another needs assessment and schematic design, which doesn't count as approval. A 2008 committee vote to phase the project was also only planning. The 2003 project may never have been formally approved or built. The later $96M jail and sheriff's office project (tooltip 2022) was approved by the county board in 2022. That is later than any possible 2003 approval, so no change is flagged.",
+  "pass1_urls": [
+   "https://dailyreporter.com/?p=9797"
+  ]
+ },
+ {
+  "fips": "55111",
+  "id": "1491",
+  "state": "WI",
+  "county": "Sauk County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $41.8M (2003)",
+  "pass1_notes": "The approval almost certainly came before 2003, but no dated approval source was found. In 2001 the Daily Reporter listed the Sauk County Law Enforcement Center (DLR Group, about $19M, 145,000 sq ft jail and admin addition): contractor prequalification in April 2001 and general bids due Aug 8, 2001. Jail Building Committee agendas from 2003 cite a substantial completion certificate dated 1/31/2003. These dates imply a board approval in about 1999-2001 that couldn't be confirmed, because the county's online minutes archive doesn't seem to cover 1999-2000. The board minutes and bond resolution would need checking.",
+  "pass1_urls": [
+   "https://dailyreporter.com/?p=45162",
+   "https://www.co.sauk.wi.us/sites/default/files/archives/meeting_archives/2003/jail/a_021003.htm"
+  ]
+ },
+ {
+  "fips": "55117",
+  "id": "1493",
+  "state": "WI",
+  "county": "Sheboygan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Defeated Jail Expansion: $36.6M (2009) | Jail Expansion: $37.5M (2018)",
+  "pass1_notes": "No evidence that a $37.5M jail expansion was ever formally approved. The only 2018 action found is County Board Resolution 03 (2018/19), adopted 06/19/2018. Search snippets say it backed expanded electronic monitoring and asked for a report on long-term options for detention center space. Per the same snippets it noted that in 2017 the Board put an expansion in the five-year capital plan but 'has not determined the form which such expansion would take'. That is not a project approval. The only later project found is a 2022 sheriff proposal for a $2.3M remodel and equipment replacement, which is not an expansion. Vera's 2018 entry may reflect a capital-plan item or study. The county site returned 403, so the resolution text was seen only through search snippets.",
+  "pass1_urls": [
+   "https://sheboygancounty.com/home/showpublisheddocument/11008/636650917552630000",
+   "https://whbl.com/2022/05/03/2-355m-proposal-to-upgrade-county-jail-detention-center-to-be-presented-wednesday/"
+  ]
+ }
+]

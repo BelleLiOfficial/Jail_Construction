@@ -1,0 +1,70 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "51107",
+  "id": "1418",
+  "state": "VA",
+  "county": "Loudoun County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $38.4M (2007) | Jail Expansion: $4.8M (2012)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2002,
+  "approval_event": "At its Nov. 4, 2002 meeting the Board of Supervisors voted 6-2 to fund the Adult Detention Center through lease-purchase financing ($22.6M). It directed staff to prepare the financing documents and advertise for construction bids.",
+  "approval_date": "",
+  "evidence_quote": "The Board of Supervisors voted 6-2 in favor of lease-purchasing the Adult Detention Center, with York and Delgaudio voting against and Drew Hiatt (R-Dulles) absent. ... The Board of Supervisors opted to fund the project through lease-purchase financing at a cost of $22.6 million. (Connection Newspapers, Nov. 6, 2002, 'Jail to be Financed': 'as decided at its Nov. 4 board meeting')",
+  "source_urls": [
+   "http://www.connectionnewspapers.com/news/2002/nov/06/jail-to-be-financed",
+   "http://www.connectionnewspapers.com/news/2003/jan/01/loudoun-looks-forward-to-development-projects"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The new Adult Detention Center on Sycolin Road opened in June 2007. By Jan 1, 2003 the project was already planned: 'The county plans to break ground on the adult detention center in spring 2003 and open the facility in 2005... The facility will cost $20.92 million to build.' That suggests approval in 2002 or earlier, but no dated Board of Supervisors vote or bond referendum was found. The 2003 and 2004 Loudoun bond referenda did not include the jail. Possible correction to 2002 or earlier, needs BOS minutes.",
+  "verdict": "accept",
+  "verifier_final_year": 2002,
+  "verifier_reason": "I read the cited Connection Newspapers article (Nov 6, 2002). It confirms that at its Nov. 4 meeting the Board of Supervisors voted 6-2 to lease-purchase the Adult Detention Center for $22.6M and directed staff to prepare the financing documents. That is a formal financing approval of the Sycolin Road ADC that opened in 2007, which is Vera's 'New Jail' (2007). The cost difference ($22.6M vs $38.4M) is consistent with growth before the 2007 opening. The same article mentions that the adopted FY2002-08 CIP already included $20.9M for the ADC. A CIP is a planning document, and its adoption date (probably spring 2001) is not documented, so it does not clearly beat 2002. One search found no earlier dated Board of Supervisors or Board of Corrections approval.",
+  "verifier_quote": "The Board of Supervisors voted 6-2 in favor of lease-purchasing the Adult Detention Center ... The Board of Supervisors opted to fund the project through lease-purchase financing at a cost of $22.6 million. (Wednesday, November 6, 2002; 'as decided at its Nov. 4 board meeting')",
+  "verifier_sources": [
+   "http://www.connectionnewspapers.com/news/2002/nov/06/jail-to-be-financed"
+  ],
+  "final_status": "corrected",
+  "final_year": 2002,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "The Sycolin Road ADC opened in 2007; Vera dates the project 2007. The Nov 4, 2002 financing vote is the earliest dated formal approval found. The same article says 'THE ADOPTED fiscal year 2002-08 Capital Improvements Program (CIP) includes $20.9 million ... to fund the Adult Detention Center project over five fiscal years.' That CIP was adopted around spring 2001, so an earlier approval in 2001 is possible if CIP adoption counts. The CIP adoption date was not confirmed and is a planning document, so 2002 is coded. The project was also eligible for $4.6M in state Board of Corrections reimbursement.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "51107",
+  "county": "Loudoun County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Given the county's fiscal situation, the Board of Supervisors opted to lease-purchase instead of paying cash for constructing and equipping the Adult Detention Center, as decided at its Nov. 4 board meeting. ... The project is eligible for $4.6 million in cost reimbursement from the Board of Corrections, which is required to approve the county's new funding source. ... THE ADOPTED fiscal year 2002-08 Capital Improvements Program (CIP) includes $20.9 million to fund the Adult Detention Center project over five fiscal years.",
+  "evidence_urls": [
+   "http://www.connectionnewspapers.com/news/2002/nov/06/jail-to-be-financed",
+   "https://connectionnewspapers.com/news/2003/jan/01/loudoun-looks-forward-to-development-projects"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The source checks out: on Nov 4, 2002 the Board of Supervisors chose lease-purchase financing ($22.6M) for the Adult Detention Center, which matches Vera's New Jail (2007, Sycolin Road ADC). That is a valid financing approval. However, the article frames the vote as a switch in funding method: the board 'opted to lease-purchase instead of paying cash'. The project was already funded with cash in the adopted FY2002-08 CIP and was 'scheduled to open in May 2005'. The state Board of Corrections had to approve the 'new funding source', which implies it had already approved the project under the earlier cash plan. In Virginia that normally requires a local governing-body resolution. So a formal county approval of the project (CIP appropriation and/or a reimbursement-request resolution, probably 2000-2001) very likely predates 2002, but I found no dated document; one search found nothing earlier. I keep 2002 as the earliest documented approval and flag that the true first approval is probably 1-2 years earlier."
+ },
+ "judge_votes": {}
+}

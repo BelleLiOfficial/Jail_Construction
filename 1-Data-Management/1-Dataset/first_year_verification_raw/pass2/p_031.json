@@ -1,0 +1,60 @@
+[
+ {
+  "fips": "21117",
+  "id": "570",
+  "state": "KY",
+  "county": "Kenton County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $59.0M (2010)",
+  "pass1_notes": "4 searches. Lead: a forum repost of late-2006 Kentucky Post coverage says Elsmere residents 'were caught off guard when the county voted seven years ago to build a jail there'. That implies a fiscal court vote around 1999 to build a new jail at an Elsmere site, later dropped after opposition. The repost also says that in late 2006 the fiscal court unanimously authorized up to $750,000 to buy a site for 'a county detention center/public safety complex' (a site purchase, which does not count on its own). The final site is outside Independence, and the jail opened around 2010. The urbanohio page returned 403 on fetch, and its dates are approximate, so this does not meet the bar for a correction. Original Kentucky Post or Enquirer articles from about 1999 and 2006-2008 (bond approval) are needed. If verified, the 1999 Elsmere vote could count as an earlier approved version of the same new-ja",
+  "pass1_urls": [
+   "https://urbanohio.com/topic/90-northern-kentucky-random-development-and-news/page/6/"
+  ]
+ },
+ {
+  "fips": "21125",
+  "id": "572",
+  "state": "KY",
+  "county": "Laurel County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $30.7M (2017)",
+  "pass1_notes": "No dated fiscal court vote found. Sources say the fiscal court 'committed to fund up to $34 million' but give no date. WYMT, May 8, 2017: bids came in $8M lower and construction 'is underway and has been for a few months'. That suggests approval was before 2017, likely 2016, but this is unconfirmed. Jailer said in Jan 2020 that the concept began 'about four years ago'. The Sentinel-Echo article (d764b579) returned HTTP 429 and could not be read.",
+  "pass1_urls": [
+   "https://www.wymt.com/content/news/New-Laurel-County-Detention-Center-to-cost-less-than-originally-projected-421669013.html",
+   "https://www.wymt.com/content/news/Inmates-to-soon-move-into-the-new-Laurel-County-jail-566819321.html",
+   "https://www.wymt.com/2021/07/15/officials-correctional-center-now-paying-itself"
+  ]
+ },
+ {
+  "fips": "21151",
+  "id": "576",
+  "state": "KY",
+  "county": "Madison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Defeated Jail Expansion: $46.2M (2018) | Jail Expansion: $14.8M (2021)",
+  "pass1_notes": "No approval found for the 2021 $14.8M expansion. History: a 2018 plan funded by an insurance premium tax was shelved. On Sept 10, 2019 fiscal court passed a 4-1 resolution raising property tax 11 cents per $100 for a $45M, 800+ bed jail on the existing site. A recall petition was certified and Ordinance 2019-21 repealed the rate. This is likely the 'Defeated' $46.2M project, and it does not count as an approval. In Aug 2023 legislative testimony, Judge-Executive Taylor said the county 'currently has a 180-bed facility' and asked for direction, which suggests the 2021 expansion may not have been built or approved by then.",
+  "pass1_urls": [
+   "https://www.wkyt.com/content/news/Madison-County-Fiscal-Court-votes-to-raise-property-tax-to-pay-for-new-jail-559958041.html",
+   "https://cc.madisoncountyky.us/CountyWeb/dist/saas/Ordinances/2019-21.pdf",
+   "https://www.wkyt.com/content/news/Madison-County-ices-plans-to-expand-overcrowded-jail-build-drug-treatment-center-489053051.html",
+   "https://apps.legislature.ky.gov/minutes/jail and corrections reform tf/230828OK.PDF"
+  ]
+ },
+ {
+  "fips": "21145",
+  "id": "575",
+  "state": "KY",
+  "county": "McCracken County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $5.5M (2012)",
+  "pass1_notes": "The likely target is the 130/132-bed Regional Jail annex for work-release and Class D inmates. On Oct 26, 2009 the jailer was expected to ask fiscal court for permission to begin construction, but the outcome was not found. On Jan 13, 2011 the county was 'to move ahead' after a $2.6M low bid from M.P. Lawson, with the contract to be awarded later that month. I could not confirm the 2009 vote or link the annex to Vera's $5.5M 'New Jail'. Approval was probably 2009-2011, but there is no dated approval quote.",
+  "pass1_urls": [
+   "https://www.wkms.org/news-archive/2009-10-26/mccracken-may-build-jail-annex",
+   "https://www.wkms.org/news-archive/2011-01-13/mccracken-county-to-move-ahead-with-jail-expansion"
+  ]
+ }
+]

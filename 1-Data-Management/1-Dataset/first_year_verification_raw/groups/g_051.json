@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "37151",
+  "id": "985",
+  "state": "NC",
+  "county": "Randolph County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011) | Jail Expansion: $28.2M (2019)"
+ },
+ {
+  "fips": "37157",
+  "id": "986",
+  "state": "NC",
+  "county": "Rockingham County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: Amount unknown (2010)"
+ },
+ {
+  "fips": "37159",
+  "id": "987",
+  "state": "NC",
+  "county": "Rowan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $8.2M (2012)"
+ },
+ {
+  "fips": "37161",
+  "id": "988",
+  "state": "NC",
+  "county": "Rutherford County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2016,
+  "tooltip": "Jail Expansion: Amount unknown (2016)"
+ },
+ {
+  "fips": "37171",
+  "id": "992",
+  "state": "NC",
+  "county": "Surry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $47.5M (2021)"
+ }
+]

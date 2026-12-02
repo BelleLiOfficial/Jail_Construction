@@ -1,0 +1,59 @@
+[
+ {
+  "fips": "24001",
+  "id": "627",
+  "state": "MD",
+  "county": "Allegany County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $17.0M (2002)",
+  "pass1_notes": "No county commission vote found for the 2002 $17M new jail. Related state records: 1994 Md. Laws Ch. 115 (amending Ch. 421 of the Acts of 1990) gave the Allegany County commissioners a $541,000 state grant 'for the design, construction, and equipping of the Allegany County Detention Center'. 2001 HB 974 (Ch. 695) funded converting the old jail next to the Cumberland courthouse into a courthouse annex. Together these suggest the detention center at 14300 McMullen Hwy was planned in the early-to-mid 1990s and replaced the old jail by about 2001. I couldn't confirm it is the same project as Vera's 2002 entry or find a dated county approval.",
+  "pass1_urls": [
+   "https://www.msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000773/html/am773--1385.html",
+   "https://mgaleg.maryland.gov/2001rs/billfile/hb0974.htm"
+  ]
+ },
+ {
+  "fips": "24005",
+  "id": "628",
+  "state": "MD",
+  "county": "Baltimore County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $134.3M (2002)",
+  "pass1_notes": "Vera's 2002 is the construction start: a 2004 Penn State AE thesis says 'The construction of the BCDC Expansion began in May 2002 and is to be completed in April 2005' (cost $69.9M). The addition opened May 2006. State grants to the County Executive and Council for the 'expansion and renovation of the Baltimore County Detention Center' appear in 1996 Md. Laws Ch. 125 (with a $222,000 county match) and 2002 Ch. 290. County approval (capital budget or bond authorization) almost certainly came before 2002, possibly around 1996-2001, but I found no dated county council vote or bond referendum. Search cap reached.",
+  "pass1_urls": [
+   "https://www.engr.psu.edu/ae/thesis/portfolios/2004/ems249/FinalReportOverview.pdf",
+   "https://www.msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000794/html/am794--1427.html",
+   "https://www.msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000800/html/am800--2310.html"
+  ]
+ },
+ {
+  "fips": "24025",
+  "id": "633",
+  "state": "MD",
+  "county": "Harford County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $44.6M (2011)",
+  "pass1_notes": "Vera's 2011 is the completion year. The sheriff's site says 'The latest expansion was completed in 2011, which added 288 beds' (a $32M addition designed by Crabtree, Rohrbaugh & Associates). I found no dated county council or capital budget approval; it was probably around 2007-2009 but is not verified. The 4-search limit was reached.",
+  "pass1_urls": [
+   "https://harfordsheriff.org/?p=295",
+   "https://correctionalnews.com/2015/12/02/harford-county-sheriff-seeks-staff-jail-addition/",
+   "https://www.cra-architects.com/project/harford-county-adult-detention-center"
+  ]
+ },
+ {
+  "fips": "24033",
+  "id": "635",
+  "state": "MD",
+  "county": "Prince George County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: Amount unknown (2015)",
+  "pass1_notes": "I could not identify the 2015 'Jail Expansion' project. The county's later CIP documents (FY2020+) say the Detention Center 'is operating at capacity and an expansion of the facility is required'. They list housing unit renovations, a Medical Unit Renovation and Expansion, a Central Control/Administrative Wing Expansion and a Community Corrections Complex, but I found no dated approval tied to 2015. The CIP PDFs returned 403. The 4-search limit was reached.",
+  "pass1_urls": [
+   "https://www.princegeorgescountymd.gov/sites/default/files/Department-of-Corrections.pdf"
+  ]
+ }
+]

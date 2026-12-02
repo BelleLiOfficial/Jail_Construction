@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "39029",
+  "id": "1023",
+  "state": "OH",
+  "county": "Columbiana County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: Amount unknown (2022)"
+ },
+ {
+  "fips": "39035",
+  "id": "1024",
+  "state": "OH",
+  "county": "Cuyahoga County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $15.1M (2011) | New Jail: $589.5M (2022)"
+ },
+ {
+  "fips": "39041",
+  "id": "1025",
+  "state": "OH",
+  "county": "Delaware County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $10.3M (2005)"
+ },
+ {
+  "fips": "39045",
+  "id": "1026",
+  "state": "OH",
+  "county": "Fairfield County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $44.2M (2017)"
+ },
+ {
+  "fips": "39049",
+  "id": "1028",
+  "state": "OH",
+  "county": "Franklin County",
+  "first_project": "New Jail",
+  "vera_year": 2013,
+  "tooltip": "New Jail: $235.6M (2013) | New Jail: $171.5M (2022)"
+ }
+]

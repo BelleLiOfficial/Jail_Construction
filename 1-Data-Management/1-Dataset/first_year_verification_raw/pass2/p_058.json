@@ -1,0 +1,58 @@
+[
+ {
+  "fips": "34017",
+  "id": "889",
+  "state": "NJ",
+  "county": "Hudson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $72.3M (2005)",
+  "pass1_notes": "Correctional News (Sept 12, 2006) describes the $38.2M expansion at the Kearny jail (new 512-bed housing building plus kitchen) as 'nearing completion'. No dated freeholder bond ordinance or approval was found.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2006/09/12/hudson-county-expands-kitchen-facility-housing-unit/",
+   "https://jsheld.com/case-studies/hudson-county-correctional-center"
+  ]
+ },
+ {
+  "fips": "34033",
+  "id": "892",
+  "state": "NJ",
+  "county": "Salem County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2014,
+  "tooltip": "Jail Expansion: $38.4M (2014)",
+  "pass1_notes": "Corrections1 (July 28, 2014) reports only a PROPOSAL to expand the jail from 400 to 780 beds and says nothing about a freeholder vote or bond ordinance. I found no record of a freeholder approval or bond ordinance for that expansion. The Aug 2015 freeholder agenda shows only an amendment to the 2011 general bond ordinance, not tied to the jail. Later county material describes a separate, newer plan for a joint Salem/Cumberland/Gloucester facility, to be bonded by Gloucester and Cumberland. The 2014 expansion may never have been approved.",
+  "pass1_urls": [
+   "https://www.corrections1.com/facility-design-and-operation/articles/nj-county-proposes-780-bed-expansion-for-jail-cvBrXqYhuEM0lbBL/",
+   "https://www.salemcountynj.gov/wp-content/uploads/filebase/freeholders/2015_agenda/8-5-2015%20Agenda.pdf"
+  ]
+ },
+ {
+  "fips": "34039",
+  "id": "893",
+  "state": "NJ",
+  "county": "Union County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $39.3M (2008)",
+  "pass1_notes": "I found no Union County NJ adult jail project dated around 2008. The adult jail in Elizabeth was built in the late 1980s and early 1990s. The only matching 2008 facility is the Union County Juvenile Detention Facility in Linden (owner: County of Union / UCIA). Jingoli says it 'was completed in April of 2008', and it opened in March 2008 with 76 beds. Vera's 'New Jail' entry may be this juvenile facility, which would be a possible data issue. I found no dated approval for it. Search results for a 2026 Union County jail bond referendum concern Union County, North Carolina, which is unrelated.",
+  "pass1_urls": [
+   "https://www.jingoli.com/?p=1902",
+   "https://ucnj.org/press-releases/public-info/2019/03/01/union-county-officially-closes-juvenile-detention-center-saving-24-6-million-over-next-three-years/"
+  ]
+ },
+ {
+  "fips": "35001",
+  "id": "894",
+  "state": "NM",
+  "county": "Bernalillo County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $150.0M (2002) | Jail Expansion: Amount unknown (2006)",
+  "pass1_notes": "Vera's 2002 is the opening year of the Metropolitan Detention Center: 'The new $86 million Bernalillo County Metropolitan Detention Center began taking inmates in December 2002.' Correctional News also says: 'Finally, in 2000, the city and county released bonds to initiate designs for an all-new jail.' That is one ambiguous source. A 1998 state capital outlay request already refers to 'the county jail site' on the Southwest Mesa, so a formal approval probably came in 2000 or earlier. I found no dated commission vote or bond election. A likely candidate is 2000 or earlier, but this is not established. The 2006 expansion is a later project, so first_project does not change.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2005/12/09/desert-storm/",
+   "https://nmlegis.gov/Sessions/98%20Regular/capitaloutlays/senate/SCO0441.html"
+  ]
+ }
+]

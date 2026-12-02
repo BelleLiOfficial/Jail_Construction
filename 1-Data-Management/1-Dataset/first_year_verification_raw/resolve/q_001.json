@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "01055",
+  "id": "11",
+  "state": "AL",
+  "county": "Etowah County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $23.0M (2003)",
+  "research_status": "corrected",
+  "approved_year": 2001,
+  "approval_event": "Etowah County Commission approved a bond issue to fund a $12.3M jail expansion (to 852 beds, with a 324-bed INS section)",
+  "approval_date": "2001-12",
+  "evidence_quote": "In 2001 the Etowah County Commission approved a bond issue to fund a $12.3 million expansion of the jail, nearly doubling its capacity to 852 beds",
+  "source_urls": [
+   "https://www.bhamwiki.com/w/Etowah_County_Jail",
+   "https://www.nbcnews.com/news/investigations/when-feds-sought-shutter-immigration-jail-politics-intervened-flna957936"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The quote is from the Bhamwiki page as shown in search results (direct fetch returned 403). Bhamwiki cites a Dec 2001 Gadsden Times article titled 'Etowah Commission approves bond issue for courthouse renovation', so the bond may have covered more than the jail. NBC says the feds helped pay for the 2003 expansion ($8M of $13.5M). The 2001 date rests on one wiki that cites a news article, so treat as borderline.",
+  "verdict": "accept",
+  "verifier_final_year": 2001,
+  "verifier_reason": "I read NBC News, which confirms the expansion was completed in 2003 at $13.5M with about $8M from the federal government. That matches Vera's 2003 $23.0M in inflation-adjusted dollars. The 2001 commission bond approval comes only from the Bhamwiki entry (seen in search results, fetch returned 403), which cites the Gadsden Times. No earlier approval was found. Weakly sourced but consistent.",
+  "verifier_quote": "The federal government helped pay for an expansion of the jail in 2003 ... kicking in about $8 million to help finance the $13.5 million project (NBC). Bhamwiki snippet: the county commission approved a bond issue in 2001 to pay for a $12.3 million expansion",
+  "verifier_sources": [
+   "https://www.nbcnews.com/news/investigations/when-feds-sought-shutter-immigration-jail-politics-intervened-flna957936",
+   "https://www.bhamwiki.com/w/Etowah_County_Jail"
+  ],
+  "final_year": 2001,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 1
+ },
+ "review": {
+  "fips": "01055",
+  "county": "Etowah County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "NBC News (read): \"The federal government helped pay for an expansion of the jail in 2003\" ... \"kicking in about $8 million to help finance the $13.5 million project.\" ... \"The county also was still paying off about $3 million in debt associated with the jail expansion.\"",
+  "evidence_urls": [
+   "https://www.nbcnews.com/news/investigations/when-feds-sought-shutter-immigration-jail-politics-intervened-flna957936",
+   "https://www.bhamwiki.com/w/Etowah_County_Jail"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip, so defeat_before_pass is unaffected.",
+  "rationale": "I read NBC News, which confirms that the expansion happened in 2003 at a cost of $13.5M, with about $8M from the federal government, and that the county carried debt for it. That matches Vera's 2003 $23.0M entry as the same project; $23.0M is roughly $13.5M in later-year dollars. The 2001 approval year, however, rests only on the Bhamwiki entry. I could not read it: the first fetch returned 403 and a retry was blocked by a rate-limited safety check. My two searches only returned search-engine summaries of that wiki. They say the commission approved a bond in 2001 for a $12.3M expansion to 852 beds and cite a Dec 22, 2001 article by Andy Powell. The record's own notes say that Gadsden Times piece is titled 'Etowah Commission approves bond issue for courthouse renovation'. So the 2001 bond may have been mainly for the courthouse, with the jail included. Neither the verifier nor I read the primary text that ties the 2001 commission vote to the jail. The year is plausible and consistent: $12.3M approved in 2001, $13.5M finished in 2003. The INS arrangement began in 1998, so an earlier commission commitment around 2000\u20132001 cannot be ruled out, but two searches found none. I propose no change. The record should stay medium/low confidence until the Dec 2001 Gadsden Times article is read."
+ },
+ "judge_votes": {}
+}

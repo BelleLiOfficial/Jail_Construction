@@ -1,0 +1,70 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "21125",
+  "id": "572",
+  "state": "KY",
+  "county": "Laurel County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $30.7M (2017)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://www.wymt.com/content/news/New-Laurel-County-Detention-Center-to-cost-less-than-originally-projected-421669013.html",
+   "https://www.wymt.com/content/news/Inmates-to-soon-move-into-the-new-Laurel-County-jail-566819321.html",
+   "https://www.wymt.com/2021/07/15/officials-correctional-center-now-paying-itself"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "No dated fiscal court vote found. Sources say the fiscal court 'committed to fund up to $34 million' but give no date. WYMT, May 8, 2017: bids came in $8M lower and construction 'is underway and has been for a few months'. That suggests approval was before 2017, likely 2016, but this is unconfirmed. Jailer said in Jan 2020 that the concept began 'about four years ago'. The Sentinel-Echo article (d764b579) returned HTTP 429 and could not be read.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2017,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "No dated fiscal court approval vote was found. The FY2017 KY APA audit (https://www.auditor.ky.gov/Auditreports/Laurel/2017LaurelFC-audit.pdf), Note 12 Subsequent Events: 'On July 5, 2017, the Laurel County Fiscal Court issued $24,155,000 General Obligation Bonds, Series 2017A for the purpose of financing the cost of acquisition, development, and construction of a detention facility' (plus $3.21M Series 2017B). Bond issuance in 2017 equals vera_year, so it is not a bound below 2017. Note 6F of the same audit: 'In February 2016, the Laurel County Fiscal Court entered into a $470,250 one year lease purchase agreement ... for the purchase of land upon which the new Laurel County Detention Center will be constructed.' This shows the project was planned by Feb 2016, but it is site-purchase financing only, so it does not count. The audit also shows construction-in-progress spending on the new detention center in FY2017. WYMT, May 8, 2017: construction 'is underway and has been for a few months' (start could be early 2017). The Commonwealth Journal (Sept 2023) says Jailer Mosley proposed the $34M jail 'In 2017'. Approval was likely 2016 or 2017 but cannot be proven. Fiscal court minutes for 2016-2017 or the Series 2017A official statement on EMMA would settle it.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "21125",
+  "county": "Laurel County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "KY APA FY2016 Laurel County audit, Note F: \"In February 2016, the County entered into a $470,250, 1-year lease purchase agreement with Cumberland Valley National Bank for the purpose of providing financing for the purchase of land upon which the new Laurel County Detention Center will be constructed.\" FY2016 General Fund \"Capital Projects 799,615\" (budget 799,616, not in original budget); Construction In Progress additions 799,616. WYMT May 8, 2017: \"Construction is underway and has been for a few months\". WYMT Jan 8, 2020: \"We began with the concept of actually doing in about four years ago.\"",
+  "evidence_urls": [
+   "https://www.auditor.ky.gov/Auditreports/Laurel/2016LaurelFCaudit.pdf",
+   "https://www.wymt.com/content/news/New-Laurel-County-Detention-Center-to-cost-less-than-originally-projected-421669013.html",
+   "https://www.wymt.com/content/news/Inmates-to-soon-move-into-the-new-Laurel-County-jail-566819321.html"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "I confirmed the WYMT quotes and the FY2016 audit text. Under the coding rule, site purchase alone is not approval, so pass 2 was right not to code it, and I propose no change. One point is borderline: in February 2016 the fiscal court approved dedicated financing for land explicitly 'upon which the new Laurel County Detention Center will be constructed', and unbudgeted capital-project spending of about $800K appeared in FY2016. This strongly suggests the county had decided to build by early 2016. If the project lead treats jail-specific land financing as financing approval, a bound of 2016 (or corrected 2016) would follow. The Series 2017A/B GO bonds (July 5, 2017) equal vera_year. Two WebSearches found no dated 2016 fiscal court vote. The Sentinel-Echo article returned HTTP 429 again. Remains unverified pending fiscal court minutes or the EMMA official statement."
+ },
+ "judge_votes": {}
+}

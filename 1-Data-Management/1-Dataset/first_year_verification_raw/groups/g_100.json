@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "12117",
+  "id": "217",
+  "state": "FL",
+  "county": "Seminole County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $47.5M (2010)"
+ },
+ {
+  "fips": "13015",
+  "id": "227",
+  "state": "GA",
+  "county": "Bartow County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $41.8M (2011)"
+ },
+ {
+  "fips": "13095",
+  "id": "252",
+  "state": "GA",
+  "county": "Dougherty County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002)"
+ },
+ {
+  "fips": "13097",
+  "id": "253",
+  "state": "GA",
+  "county": "Douglas County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: Amount unknown (2004) | New Jail: $159.0M (2014)"
+ },
+ {
+  "fips": "13113",
+  "id": "258",
+  "state": "GA",
+  "county": "Fayette County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $21.0M (2003)"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "33017",
+  "id": "883",
+  "state": "NH",
+  "county": "Strafford County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $21.8M (2002)"
+ },
+ {
+  "fips": "33019",
+  "id": "884",
+  "state": "NH",
+  "county": "Sullivan County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "Defeated New Jail: $67.5M (2005) | New Jail: $8.2M (2009)"
+ },
+ {
+  "fips": "34009",
+  "id": "886",
+  "state": "NJ",
+  "county": "Cape May County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $45.9M (2019)"
+ },
+ {
+  "fips": "34013",
+  "id": "888",
+  "state": "NJ",
+  "county": "Essex County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $765.5M (2004)"
+ },
+ {
+  "fips": "34017",
+  "id": "889",
+  "state": "NJ",
+  "county": "Hudson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $72.3M (2005)"
+ }
+]

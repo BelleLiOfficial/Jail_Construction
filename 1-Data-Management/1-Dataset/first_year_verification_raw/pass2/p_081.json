@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "49045",
+  "id": "1406",
+  "state": "UT",
+  "county": "Tooele County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $34.2M (2012)",
+  "pass1_notes": "County Commission agendas show the 'New Correctional Facility' was already underway by June 7, 2011 (UDOT utility license agreement and a water right deed). The Nov 1, 2011 agenda has a sewer line agreement 'for New County Detention Center'. This suggests approval came before 2012, likely before 2011, but I found no dated approval vote or bond resolution. A 2013 S.J.R. 9 notes about $25.34M of debt financed with 32-year bonds, with no date. Tooele Transcript-Bulletin coverage was not found.",
+  "pass1_urls": [
+   "https://www.utah.gov/pmn/sitemap/notice/72765.html",
+   "https://www.utah.gov/pmn/sitemap/notice/90283.html"
+  ]
+ },
+ {
+  "fips": "49047",
+  "id": "1407",
+  "state": "UT",
+  "county": "Uintah County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $62.3M (2010)",
+  "pass1_notes": "A KSL/AP article dated Dec 29, 2007 says the county had 'set aside $10 million in cash for the proposed 288-bed jail' and was asking the CIB for $20M in grants plus a $20M 35-year loan toward a $49.5M public safety complex. This suggests the county pursued the project by 2007, before Vera's 2010, but I found no dated commission vote or CIB approval. A 2010 S.J.R. 10 supported the expansion via a DOC contract. CIB minutes could not be fetched (HTTP 500).",
+  "pass1_urls": [
+   "https://www.ksl.com/article/2401706"
+  ]
+ },
+ {
+  "fips": "49049",
+  "id": "1408",
+  "state": "UT",
+  "county": "Utah County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $32.1M (2008)",
+  "pass1_notes": "Vera's 2008 matches completion: Deseret News, June 3, 2008, says the expansion was finished, cost about $22M, added 400 beds, and was originally scheduled for completion in Sept 2007. It was under construction by May 2007 (KSL), so approval was probably around 2005-2006, but I found no dated commission approval or bond vote.",
+  "pass1_urls": [
+   "https://www.deseret.com/2008/6/3/20255982/utah-county-jail-expansion-finished/",
+   "https://www.ksl.com/article/1199449"
+  ]
+ },
+ {
+  "fips": "51041",
+  "id": "1413",
+  "state": "VA",
+  "county": "Chesterfield County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $23.8M (2006) | Jail Expansion: $66.0M (2013)",
+  "pass1_notes": "No dated Board of Supervisors approval found for the new jail. The county's 2004 bond referendum covered 'Schools, public safety, library, parks, roads', but no source ties it to the jail. Moseley Architects describes a 250-bed replacement detention center on the government center campus, with no dates. No evidence that the 2013 expansion was approved before the 2006 project.",
+  "pass1_urls": [
+   "https://www.chesterfield.gov/5004/Bond-Referendums",
+   "https://www.moseleyarchitects.com/?p=2809"
+  ]
+ }
+]

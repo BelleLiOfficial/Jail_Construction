@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "04021",
+  "id": "42",
+  "state": "AZ",
+  "county": "Pinal County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $96.6M (2006)",
+  "pass1_notes": "Used 4 searches. The only dated source found is the county's history page, which a search summary quotes as saying a 1,031-bed expansion opened in July 2006. The page itself returned 403 when fetched. No Board of Supervisors vote, bond or COP approval date was found. Approval was probably in 2003-2005, but there is no evidence for it.",
+  "pass1_urls": [
+   "https://www.pinal.gov/1872/About-Us"
+  ]
+ },
+ {
+  "fips": "04025",
+  "id": "44",
+  "state": "AZ",
+  "county": "Yavapai County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $34.1M (2003) | New Jail: $73.0M (2021)",
+  "pass1_notes": "I found no dated source for the early-2000s Camp Verde jail expansion or for when voters first approved the quarter-cent Jail District sales tax; 3 searches were used. The other project, the New Jail (Prescott justice center), was approved through a property-tax increase in 2019, after voters rejected jail sales-tax increases in 2014 and later. That is later than 2003, so the first project should not change.",
+  "pass1_urls": [
+   "https://www.knau.org/knau-and-arizona-news/2019-08-07/yavapai-county-approves-new-justice-center-in-prescott"
+  ]
+ },
+ {
+  "fips": "04027",
+  "id": "45",
+  "state": "AZ",
+  "county": "Yuma County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $17.5M (2007)",
+  "pass1_notes": "I found no dated approval for the $17.5M project dated 2007. A 2011 Yuma Sun article says 'The Jail District and tax was first voted into creation in 1995' to fund jail construction and operations, but that is a general funding mechanism and not tied to this project. The Detention Annex built by Layton Construction may be the target project, but I found no approval date for it. 3 searches were used.",
+  "pass1_urls": [
+   "https://yumacountysheriff.org/PDF/articles/jail_tax_5172011.pdf"
+  ]
+ },
+ {
+  "fips": "06023",
+  "id": "103",
+  "state": "CA",
+  "county": "Humboldt County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $28.5M (2018)",
+  "pass1_notes": "Likely approval year is 2015 (SB 863 application/award), but not verified. North Coast Journal (Nov 13, 2015) says the CAO 'expects the board of supervisors to officially accept the state funding award in the coming weeks' (late 2015/early 2016), which is future tense, not a dated approval. KRCR (Mar 1, 2023) reports the board approved the ~$30M expansion (likely a construction-stage approval). A 2013 SB 1022 application (Oct 2013, 80 beds, adjacent parking lot) was not funded; no board vote was found for it. Board minutes from Aug-Dec 2015 should settle this.",
+  "pass1_urls": [
+   "https://www.northcoastjournal.com/news-2/county-nabs-20-million-for-new-transitional-jail-facility-3402092/",
+   "https://int.krcrtv.com/north-coast-news/eureka-local-news/supervisors-approve-jail-expansion-project-that-focuses-on-helping-inmates-reenter-society",
+   "https://humboldtgov.org/AgendaCenter/ViewFile/Minutes/_11162022-2200"
+  ]
+ }
+]

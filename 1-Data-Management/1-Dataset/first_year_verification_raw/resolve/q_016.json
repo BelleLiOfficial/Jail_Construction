@@ -1,0 +1,74 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "06095",
+  "id": "134",
+  "state": "CA",
+  "county": "Solano County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2014,
+  "tooltip": "Jail Expansion: $117.9M (2014)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2007,
+  "approval_event": "On July 24, 2007, the County of Solano, as CEQA lead agency, approved the Claybank Adult Detention Facility Expansion Project: Phase 1 of 512 beds on the Claybank site in Fairfield, with an EIR certified and mitigation adopted as a condition of approval. The facility Vera counts as opening in 2014 is a re-scoped version of this expansion: the 362-bed Stanton Correctional Facility, built on the same site with AB 900 Phase I funds after the 512-bed plan was dropped for financial reasons.",
+  "approval_date": "",
+  "evidence_quote": "CEQAnet NOD (SCH 2006052071, received 7/26/2007): 'Claybank Adult Detention Facility ... NOD - Notice of Determination ... The proposed project consists of a two phase expansion of the existing Claybank Adult Detention Facility in the City of Fairfield that would occur between 2008 and 2025. Phase 1 would add 512 beds ... Approving Agency: County of Solano ... Approved On: 7/24/2007 ... (3) Mitigated measures were made a condition of the approval of the project: Yes'. Correctional News (Apr 2012): 'In 2008 Solano County planned for a 512-bed jail on the same site' [the new facility] 'will share a site with the county's medium-security Clay Bank Jail.'",
+  "source_urls": [
+   "https://ceqanet.lci.ca.gov/2006052071/6",
+   "https://correctionalnews.com/2012/04/11/new-solano-county-jail-help-balance-inmate-population/"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The project is most likely the 362-bed Stanton Correctional Facility in Fairfield, funded by AB 900 Phase I. Its ribbon-cutting was June 2014 and it opened about October 2014, so Vera's 2014 is probably the completion year. Cost: about $89M ($61.5\u201365M state grant plus about $24M from a county jail fund). That is not Vera's $117.9M, so Vera's figure may include other costs. Search snippets also mention a 2008 plan for a 512-bed jail on the same site that was dropped for financial reasons, but I could not open that source to quote it. If that plan was formally approved in 2008, it would count as an earlier version and move approved_year to 2008. State legislative analyses say the AB 900 Phase I conditional awards, Solano included, were made around 2009 (one gives November 2009), but that was a state decision, not a county one. I found no dated Board of Supervisors resolution approving the project. Next step: Solano BOS minutes for 2007\u20132009 (AB 900 application resolution, 512-bed plan).",
+  "verdict": "accept",
+  "verifier_final_year": 2007,
+  "verifier_reason": "The CEQAnet NOD (SCH 2006052071) is confirmed. Approving agency: County of Solano. Approved on 7/24/2007. Project: a two-phase expansion of the Claybank Adult Detention Facility, with an EIR prepared and mitigation made a condition of approval. This is a formal county approval of the jail expansion project. The earlier SCH documents (NOPs from 2006-2007) are only notices, not approvals. On whether this is the same project: Correctional News (Apr 2012) confirms the 512-bed plan was on the same site and was cancelled for financial reasons. The SCH project list shows no new CEQA document between 2007 and 2013, which suggests the 362-bed Stanton facility built in 2012-14 went ahead under the 2007 EIR approval. The only later filing, a 2013 NOD, concerns a separate two-building project. So the Stanton facility is a re-scoped version of the 2007-approved Claybank expansion, and the earlier approval counts. One caveat: the cost does not reconcile neatly. Vera lists $117.9M; the built facility cost $89M.",
+  "verifier_quote": "CEQAnet NOD: \"NOD - Notice of Determination\" ... \"The proposed project consists of a two phase expansion of the existing Claybank Adult Detention Facility\" ... Approving Agency \"County of Solano\" ... Approved On \"7/24/2007\" ... \"Mitigated measures were made a condition of the approval of the project\": Yes. Correctional News: \"In 2008 Solano County planned for a 512-bed jail on the same site\" ... \"will share a site with the county's medium-security Clay Bank Jail\".",
+  "verifier_sources": [
+   "https://ceqanet.lci.ca.gov/2006052071/6",
+   "https://ceqanet.lci.ca.gov/Project/2006052071",
+   "https://correctionalnews.com/2012/04/11/new-solano-county-jail-help-balance-inmate-population/"
+  ],
+  "final_status": "corrected",
+  "final_year": 2007,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "The 2007 CEQA project approval (Notice of Determination) by the County of Solano is the earliest formal approval of a jail expansion at the Claybank site. Treating it as the same facility depends on reading the 362-bed Stanton facility as a re-scoped version of the canceled 512-bed plan: same site, same purpose, and Correctional News calls it the same-site successor. If a canceled 512-bed plan is instead treated as a separate project, fall back to bounded with approved_by_year 2010 (AB 900 Phase I award; pass 1 says conditional awards were made around Nov 2009). Other dates: groundbreaking Aug 28, 2012; opened 2014 (Vera's year = completion). The cost was about $89.3M ($61.5-65M state plus about $24M from the county jail fund). 2 searches used.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06095",
+  "county": "Solano County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "CEQAnet NOD (received 7/26/2007): \"The proposed project consists of a two phase expansion of the existing Claybank Adult Detention Facility\" ... \"Phase 1 would add 512 beds\"; Approving agency \"County of Solano\"; Approved on \"7/24/2007\"; \"Mitigated measures were made a condition of the approval of the project\": Yes. Solano AB 900 Phase I (2009 edition) proposal, OCR text: \"FACILITY NAME Claybank Facility II\" ... 362 maximum security beds; \"The Solano County Board of Supervisors certified the final EIR on July 24, 2007.\"; \"2006 - 512 Bed Expansion Facility APPROVED by the Board of Supervisors. Solano County accepts bids for Expansion Project\"; \"April 2008 - 512 Bed Expansion Facility placed on HOLD by the Board of Supervisors due to the economic downturn.\"; \"In December 2008, construction documents for 512 beds were approved by the Solano County Department of Resource Management, State of California Corrections Standards Authority and the State Fire Marshall ... The County intends to modify these plans to meet the 2013 need of 362 beds as mandated by AB 900.\"",
+  "evidence_urls": [
+   "https://ceqanet.lci.ca.gov/2006052071/6",
+   "https://ceqanet.lci.ca.gov/Project/2006052071",
+   "https://www.bscc.ca.gov/wp-content/uploads/Solano-AB900p1.pdf",
+   "https://correctionalnews.com/2012/04/11/new-solano-county-jail-help-balance-inmate-population/"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip.",
+  "rationale": "Source: the CEQAnet NOD is verified. The County of Solano approved the Claybank expansion project on 7/24/2007 with an EIR, findings and mitigation as conditions. A CEQA project approval counts under the rule.\n\nAuto-flag (opening): the coded event is the 2007 CEQA approval, not the 2014 opening. The opening is mentioned only to explain Vera's year.\n\nSame project, now well supported: Solano's own AB 900 proposal (OCR'd from BSCC) shows the 362-bed facility was a re-scope of the 512-bed project, not a new one. The 512-bed facility was 'placed on HOLD' in April 2008, not abandoned. Its CSA-approved construction documents were to be modified down to 362 beds. The proposal relies on the 2007 EIR, and no new CEQA document was filed for the 362-bed facility. That removes the pass-2 doubt about whether the 'cancelled' 512-bed plan is the same project.\n\nConcern: the same county document says '2006 - 512 Bed Expansion Facility APPROVED by the Board of Supervisors'. If that was a formal board vote approving the facility, approved_year should be 2006, not 2007. I did not propose the change because:\n- the bullet merges events from different years: the bids happened around 2008 per Correctional News;\n- the scope was still 224 beds in the May 2006 notice of preparation;\n- a pre-EIR 2006 action may have been only authorizing design and the EIR, which the rule excludes.\nA human should check the 2006 Solano BOS minutes.\n\nVera's $117.9M is still not reconciled with the $89.3M built cost. The separate 2013 programming-space project (NOD 9/10/2013, $23.0M SB 1022 request, 0 beds) does not change the earliest approval."
+ },
+ "judge_votes": {}
+}

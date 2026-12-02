@@ -1,0 +1,73 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "18031",
+  "id": "395",
+  "state": "IN",
+  "county": "Decatur County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $25.2M (2017)",
+  "research_status": "corrected",
+  "approved_year": 2018,
+  "approval_event": "County leaders voted in 2018 to adopt a special-purpose jail income tax to fund building the new Decatur County Detention Center (Greensburg)",
+  "approval_date": "",
+  "evidence_quote": "In 2018, county leaders voted to implement a tax to help fund the multi-million dollar construction",
+  "source_urls": [
+   "https://www.greensburgdailynews.com/news/local_news/council-reduces-special-purpose-tax/article_1c842d12-1858-11ef-8cd3-cb5f8208ab99.html",
+   "https://decaturcounty.in.gov/sheriff/history/"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Greensburg Daily News (May 23, 2024) dates the funding vote for the new detention center to 2018. The county sheriff history page (seen only as a search snippet; fetch returned 403) says 'Construction plans began in 2018', and inmates moved in March 2020. No 2017 commissioner approval was found, but an earlier 2017 project vote cannot be fully ruled out, hence medium confidence. Verifier should check 2017 commissioner minutes if possible.",
+  "verdict": "accept",
+  "verifier_final_year": 2018,
+  "verifier_reason": "Fetched the Greensburg Daily News article (May 2024). It does contain the quote and dates the county's vote to 2018. The tax was a dedicated jail tax ('funds collected by it could only be used for the jail project'), so the vote counts as formal approval of financing for the new Decatur County Detention Center on S. Franklin Street, the same facility that opened in 2020. The sheriff history page (search snippet) also says construction plans began in 2018. Indiana Code 6-3.6-7-7.5 is the state law that let the Decatur County council adopt this jail tax by ordinance. A legislature authorizing a tax is not a county approval, which may explain Vera's 2017 date. Two searches found no 2017 county commissioner or council approval; one 2017 result was for the Adams County jail in the city of Decatur, a different county. The exact ordinance date was not found, so a late-2017 adoption cannot be fully ruled out. Medium confidence.",
+  "verifier_quote": "In 2018, county leaders voted to implement a tax to help fund the multi-million dollar construction ... The tax was capped at .65 percent, and any funds collected by it could only be used for the jail project.",
+  "verifier_sources": [
+   "https://www.greensburgdailynews.com/news/local_news/council-reduces-special-purpose-tax/article_1c842d12-1858-11ef-8cd3-cb5f8208ab99.html",
+   "https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-3-6-7-7-5/"
+  ],
+  "final_year": 2018,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "18031",
+  "county": "Decatur County",
+  "outcome": "concern",
+  "issue_types": [
+   "date_error",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "(Greensburg Daily News, May 23, 2024) \"In 2018, county leaders voted to implement a tax to help fund the multi-million dollar construction\" ... \"The tax was capped at .65 percent, and any funds collected by it could only be used for the jail project.\" | (Decatur County Sheriff history page) \"Construction plans began in 2018 on a new Sheriff's Office and Detention Center complex ... Completed in early 2020\"",
+  "evidence_urls": [
+   "https://www.greensburgdailynews.com/news/local_news/council-reduces-special-purpose-tax/article_1c842d12-1858-11ef-8cd3-cb5f8208ab99.html",
+   "https://decaturcounty.in.gov/sheriff/history/",
+   "https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-3-6-7-7-5/"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "The quote exists in the May 23, 2024 Greensburg Daily News article. Adopting a dedicated jail LIT would qualify as formal approval. I also read the sheriff history page myself; it says construction plans began in 2018 and the facility was completed in early 2020. My concern is that the coded first_year (2018) is LATER than Vera's year (2017). Only 2 corrected records in the whole dataset have this inversion. If Vera is right that the project had passed by 2017, a 2018 vote cannot be the first approval, so either Vera's year is wrong or an earlier 2017 county action exists. The only basis for 2018 is a 2024 article written six years later; no ordinance number or adoption date was found. IC 6-3.6-7-7.5, a Decatur-only statute, lets the council adopt the jail tax by ordinance and says the tax may begin the year after adoption. A tax that funded a project with construction plans starting in 2018 could therefore have been adopted in late 2017, which the article may have rounded to the year collections or construction began. Two searches turned up no 2017 commissioner or council vote, and the DLGF LIT documents and a 2019 GDN budget article could not be retrieved (blocked or 429). I can't propose 2017 without evidence. Before keeping a corrected year later than Vera, I recommend checking the jail LIT ordinance's adoption date in the council minutes or the DLGF LIT rate history. If 2018 cannot be confirmed, consider reverting to unverified or keeping Vera's 2017."
+ },
+ "judge_votes": {}
+}

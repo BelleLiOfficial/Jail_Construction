@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "22095",
+  "id": "613",
+  "state": "LA",
+  "county": "St. John the Baptist Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://lobservateur.com/2006/02/02/old-st-john-jail-modernized-2",
+   "https://stjohnsheriff.org/crime-arrests/parish-prison/"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "A Feb 2, 2006 L'Observateur article describes the sheriff converting the old 60-bed jail into a maximum-security facility, finished in 2005. The work used mostly trustee labor, partly parish-funded. This may be the project Vera lists, but the article cites no council approval or vote. I found no dated governing-body approval.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "\"The parish helped us fund the project,\" ... renovation was finished last year",
+  "verifier_sources": [
+   "https://lobservateur.com/2006/02/02/old-st-john-jail-modernized-2"
+  ],
+  "final_status": "bounded",
+  "final_year": 2006,
+  "pass_": 2,
+  "upper_bound": 2005,
+  "bound_event": "Parish-funded renovation and expansion of the old 60-cell jail into a maximum-security block, completed in 2005 (reported Feb 2, 2006)",
+  "bound_quote": "ever since a much-needed renovation was finished last year to create a top notch, maximum security facility in the old jail building ... \"The parish helped us fund the project, and we used trustee labor that saved us nearly $30,000,\" Jones said.",
+  "bound_urls": [
+   "https://lobservateur.com/2006/02/02/old-st-john-jail-modernized-2"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "The L'Observateur article dated Thursday, Feb 2, 2006 confirms the renovation of the old jail into a maximum-security facility was 'finished last year' (2005), with parish funding. That proves parish funding and the project itself existed by 2005. Matching it to Vera's 'Jail Expansion: Amount unknown (2006)' is an inference: the year matches the article and nothing else turned up. One search found no other St. John jail expansion around 2006. The Sherman Walker facility opened in 1997 and is a separate project. There is no evidence of a council vote, so this stays a bound, not an exact year. Caveat: if Vera's entry is a different project, the bound does not apply.",
+  "notes_pass2": "Vera's 'Jail Expansion: Amount unknown (2006)' most likely matches this Feb 2006 L'Observateur article, but that is an inference. The article shows the renovation was finished in 2005 with parish funding, so any approval and funding happened by 2005. I found no dated Parish Council vote. The Sherman Walker Correctional Facility itself opened Feb 1997 and is a separate, earlier project. If Vera's 2006 entry is a different project, this bound does not apply.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "22095",
+  "county": "St. John the Baptist Parish",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Published 12:00 am Thursday, February 2, 2006 ... a much-needed renovation was finished last year to create a top notch, maximum security facility ... \"The parish helped us fund the project\" ... renovate it using mostly trustee labor ... dilapidated cell facility that could house up to 60 inmates",
+  "evidence_urls": [
+   "https://lobservateur.com/2006/02/02/old-st-john-jail-modernized-2",
+   "https://stjohnsheriff.org/crime-arrests/parish-prison/"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The L'Observateur article dated Feb 2, 2006 confirms that the renovation was finished 'last year' (2005) with parish funding help. If this is Vera's project, parish funding was committed by 2005, so the 2005 bound is valid but weak. It rests on completion, as the auto_flag says. Two fresh searches found no stronger bound and no parish council funding vote. The concern is project identity. Vera lists 'Jail Expansion: Amount unknown (2006)', but this source describes a mostly trustee-labor renovation that converted the old 60-cell jail into a maximum-security block. It says nothing about added capacity, and the only cost figure is about $30,000 saved by using trustee labor. The match rests mainly on the 2006 article date. The sheriff's prison page lists only the Feb 1997 opening of the 300-bed Sherman Walker facility, and I found no other St. John jail expansion around 2006. Because the amount is unknown and the project is a renovation, it is uncertain whether this is Vera's entry. If it is not, the bound does not apply and the record should be unverified. I am not proposing a change because nothing contradicts the match; this flags low confidence."
+ },
+ "judge_votes": {}
+}

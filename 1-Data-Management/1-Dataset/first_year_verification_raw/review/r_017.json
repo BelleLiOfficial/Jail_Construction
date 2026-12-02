@@ -1,0 +1,250 @@
+{
+ "status": "corrected",
+ "records": [
+  {
+   "fips": "37049",
+   "id": "950",
+   "state": "NC",
+   "county": "Craven County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $45.3M (2009)",
+   "vera_year": 2009,
+   "final_year": 2007,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2007,
+   "approval_event": "County financed the new Judicial Center (292-bed jail plus Sheriff's office and courts) through a $30 million certificates of participation (COPs) issue that closed in August 2007. Board approval of that financing must have come in 2007 or earlier. Construction contract with Devere, Inc. signed September 2007, construction began November 2007, and the jail relocated June 2010.",
+   "approval_date": "2007-08",
+   "evidence_quote": "During 2006, the County engaged a construction manager and an architect to design a new facility. The judicial center project went out to bid during fiscal 2007 ... The County borrowed $30 million in the previously mentioned COPS issue, of August 2007, to finance the judicial center.",
+   "source_urls": [
+    "https://cravencountync.gov/ArchiveCenter/ViewFile/Item/185",
+    "https://cravencountync.gov/ArchiveCenter/ViewFile/Item/186"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 2007,
+   "verifier_reason": "I OCR'd the FY2009 CAFR (Item 185) and read the FY2010 CAFR text layer (Item 186). Both confirm the facts and the quotes. The 292-bed judicial center/jail was financed by $30M of the certificates of participation issue that closed in August 2007. The Devere contract was signed in September 2007, construction began in November 2007, and the building was substantially completed in July 2009. Vera's 2009 'New Jail: $45.3M' therefore reflects completion, not the decision. Approving the COPs financing counts as a formal approval under the rule, and with the issue closing in August 2007 the Board's financing resolution was almost certainly passed in 2007. Caveats: the exact vote date is inferred, not read. A 2006 project decision is plausible, since a construction manager and architect were engaged in 2006 and site preparation was contracted in fiscal 2007. However, the county's online minutes archive has no items for this period ('Archive Contains No Items'), and one web search found no 2005-2006 approval. 2007 is the best-supported year.",
+   "verifier_quote": "During 2006, the County engaged a construction manager and an architect to design a new facility. The judicial center project went out to bid during fiscal 2007 and the low bid was $26.8 million ... A contract was signed with Devere, Inc. for this amount during September, 2007. The facility will include a 292 bed jail ... The County borrowed $30 million in the previously mentioned COPS issue, of August 2007, to finance the judicial center. [FY2009 CAFR]",
+   "verifier_sources": [
+    "https://cravencountync.gov/ArchiveCenter/ViewFile/Item/185",
+    "https://cravencountync.gov/ArchiveCenter/ViewFile/Item/186"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Sources are the FY2009 CAFR (Item 185, OCR'd) and the FY2010 CAFR (Item 186: 'The County borrowed $30 million through a certificate of participation issue in August 2007, to finance the judicial center'). Vera's 2009 matches substantial completion (July 2009), not the decision. The CAFR dates when the money was borrowed, not the board vote; the board's financing resolution must be dated 2007 or earlier. Engaging the architect and construction manager in 2006 does not count. A board vote in 2006 is possible but not found, because Craven's online minutes archive has no items for this period.",
+   "notes_pass2": "",
+   "auto_flags": [
+    "Event text mentions ['construction began']: confirm the coded year is a formal approval, not an excluded event."
+   ]
+  },
+  {
+   "fips": "37077",
+   "id": "957",
+   "state": "NC",
+   "county": "Granville County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $37.1M (2018)",
+   "vera_year": 2018,
+   "final_year": 2017,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2017,
+   "approval_event": "Board of Commissioners approved the Capital Project Ordinance for 2018 Law Enforcement Center Construction (sheriff's office and detention center) on the consent agenda, July 10, 2017",
+   "approval_date": "",
+   "evidence_quote": "Approved the Capital Project Ordinance \u2013 2018 Law Enforcement Center Construction (Granville County Board of Commissioners minutes, July 10, 2017)",
+   "source_urls": [
+    "https://granvillecounty.org/wp-content/uploads/2016/10/July-10-2017-1.pdf",
+    "https://www.granvillecounty.org/2017/07/10/possible-quorum-july-13th/",
+    "https://www.granvillecounty.org/2020/07/29/granville-county-law-enforcement-center-readies-to-open/"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 2017,
+   "verifier_reason": "The official minutes PDF and county site returned 403 to me as well. However, my own search surfaced the July 10, 2017 Granville County Board of Commissioners minutes in the index. They show the board approving, on the consent agenda, a Capital Project Ordinance titled '2018 Law Enforcement Center Construction'. It appropriated $19,321,800 for construction, $1,772,882 for design and $750,000 for land, funded by the general fund and debt. The facility may include a Sheriff's Office and Detention Center. This is a formal appropriation and approval by the governing body for the same 179-bed detention center that opened in 2020, so it is the same project Vera lists. Vera's 2018 likely reflects the financing hearing or debt. My extra search found no earlier (2016) formal approval. Caveat: the quote comes from a search index of the official minutes, not a full read of the PDF.",
+   "verifier_quote": "The minutes of the county's July 10, 2017 meeting show the board approved a capital project ordinance titled \"2018 Law Enforcement Center Construction\" as part of its consent agenda ... The center may include a Sheriff's Office, a Detention Center, an animal shelter, and/or other related public safety facilities. (search-index rendering of the official minutes; the PDF itself returned 403)",
+   "verifier_sources": [
+    "https://granvillecounty.org/wp-content/uploads/2016/10/July-10-2017-1.pdf"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "The minutes PDF returned 403 when fetched, so the quote comes from a search snippet of the official July 10, 2017 minutes. The ordinance appropriated about $19.3M for construction and $1.8M for design, funded by the general fund and debt. A second county source is a public notice of an official kick-off of the Law Enforcement Center Project on July 13, 2017. The county closed on the 35-acre site in August 2017. A financing hearing for up to about $29M followed in September 2018, which likely explains Vera's 2018. Groundbreaking was in March 2019.",
+   "notes_pass2": "",
+   "auto_flags": []
+  },
+  {
+   "fips": "37081",
+   "id": "959",
+   "state": "NC",
+   "county": "Guilford County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $149.9M (2013)",
+   "vera_year": 2013,
+   "final_year": 2008,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2008,
+   "approval_event": "Voters approved the jail bond referendum (May 2008 primary)",
+   "approval_date": "",
+   "evidence_quote": "Voters narrowly approved a bond referendum for the new jail in May 2008",
+   "source_urls": [
+    "https://www.prisonlegalnews.org/news/2013/may/15/north-carolina-county-conned-into-building-100-million-jail/",
+    "https://rhinotimes.com/?p=6867"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 2008,
+   "verifier_reason": "I fetched Prison Legal News (2013) and it explicitly dates voter approval of the jail bond referendum to May 2008. A passed bond referendum is a formal approval under the coding rule. It is the same project Vera lists: the $100M, 1,032-bed downtown Greensboro jail, which opened in 2012. Rhino Times (2018) supports a roughly 2008 decision ('decided to build ... about 10 years' before FY2017-18) but gives no date. I found no evidence of a formal project approval before 2008. The commissioners' resolution calling the referendum would most plausibly fall in early 2008 but was not verified. Only one source gives the explicit date, but it is specific and consistent.",
+   "verifier_quote": "Voters narrowly approved a bond referendum for the new jail in May 2008",
+   "verifier_sources": [
+    "https://www.prisonlegalnews.org/news/2013/may/15/north-carolina-county-conned-into-building-100-million-jail/",
+    "https://rhinotimes.com/?p=6867"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "The $100M, 1,032-bed downtown Greensboro jail opened in 2012, so Vera's 2013 likely reflects completion or funding. Prison Legal News (2013) explicitly dates the bond approval to May 2008. Rhino Times (2018) confirms the county decided to build the jail despite opposition but gives no date. Only one source states the date explicitly. The commissioners' earlier vote to place the bond on the ballot (likely 2007-08) was not verified.",
+   "notes_pass2": "",
+   "auto_flags": []
+  },
+  {
+   "fips": "37097",
+   "id": "965",
+   "state": "NC",
+   "county": "Iredell County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $31.9M (2019)",
+   "vera_year": 2019,
+   "final_year": 2016,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2016,
+   "approval_event": "Board of Commissioners unanimously voted to begin construction planning for a new jail (about 300-bed addition, estimated $18M) and selected Moseley Architects",
+   "approval_date": "January 2016",
+   "evidence_quote": "Iredell County Commissioners unanimously voted to begin construction planning for a new county jail in Statesville.",
+   "source_urls": [
+    "https://correctionalnews.com/2016/01/27/iredell-county-plans-new-jail/",
+    "https://correctionalnews.com/2017/09/06/iredell-county-detention-center-expansion-construction-start-mid-september/"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 2016,
+   "verifier_reason": "I read the Correctional News article dated Jan 27, 2016. It reports a unanimous Board of Commissioners vote to begin construction planning for a new jail in Statesville: about 300 added beds, about $18M, plus renovation of the existing jail. The same vote selected Moseley Architects. This is a board vote committing to a defined project, not just an architect hire, so it counts as formal approval. It is the same project Vera lists for 2019: the Sept 2017 article describes the same 300-bed expansion (capacity 277 to 700), bid at $25M, with substantial completion targeted for Feb 2019. Vera's 2019 therefore reflects completion. Caveat: the article refers to the 'fiscal year 2014-2015 winter retreat' and to 2014 statistics, so the vote may actually have happened in early 2015. I could not confirm that, so 2016, the article's publication date, is the earliest documented year. Neither of my two searches found an earlier formal approval.",
+   "verifier_quote": "Iredell County Commissioners unanimously voted to begin construction planning for a new county jail in Statesville ... The project is expected to cost about $18 million and add about 300 beds ... (2017 article:) the budget will be $25 million plus another $677,393 for add alternates ... The project is slated for substantial completion by February 2019.",
+   "verifier_sources": [
+    "https://correctionalnews.com/2016/01/27/iredell-county-plans-new-jail/",
+    "https://correctionalnews.com/2017/09/06/iredell-county-detention-center-expansion-construction-start-mid-september/"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Correctional News article dated Jan 27, 2016 reports a unanimous commission vote to proceed with construction planning for this jail and select an architect. It is borderline whether this counts as project approval or just an architect hire. The Sept 2017 Correctional News piece shows the project was bid with a $25M budget and construction starting Sept 2017, completion targeted Feb 2019. Either way, approval came before 2019, and Vera's 2019 is likely completion. If the 2016 vote is judged architect-only, the approval is about 2017 (bid/contract), which is not explicitly dated here.",
+   "notes_pass2": "",
+   "auto_flags": [
+    "Event text mentions ['architect']: confirm the coded year is a formal approval, not an excluded event."
+   ]
+  },
+  {
+   "fips": "37127",
+   "id": "976",
+   "state": "NC",
+   "county": "Nash County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $12.2M (2021)",
+   "vera_year": 2021,
+   "final_year": 2020,
+   "final_status": "corrected",
+   "pass_": 1,
+   "upper_bound": null,
+   "approved_year": 2020,
+   "approval_event": "Nash County Board of Commissioners approved Options 1A and 1B of the Moseley Architects needs assessment (detention facility addition, about $10M) and adopted a reimbursement resolution for financing the Detention Facility Addition construction at its March 11, 2020 recessed meeting",
+   "approval_date": "",
+   "evidence_quote": "Recessed Meeting March 11, 2020 ... On motion of Fred Belfield, Jr. seconded by Dan Cone and duly passed that the Nash County Board of Commissioners approve the following Option 1A and 1B of the Nash County Detention Center Needs Assessment Inmate Bed Projections and Engineering Report by Moseley Architects at an approximate cost of $10 million.",
+   "source_urls": [
+    "https://www.nashcountync.gov/AgendaCenter/ViewFile/Minutes/_03112020-375",
+    "https://www.wral.com/archive/19085853/",
+    "https://www.nashcountync.gov/AgendaCenter/ViewFile/Agenda/_08162021-447"
+   ],
+   "confidence": "high",
+   "verdict": "accept",
+   "verifier_final_year": 2020,
+   "verifier_reason": "I read the March 11, 2020 recessed-meeting minutes (official PDF, text extracted) and the quote is there. On a recorded motion, the board approved Moseley Options 1A/1B at about $10M. The same meeting approved a reimbursement resolution for financing the 'Detention Facility Addition Construction', which counts as formal approval plus financing. WRAL (May 5, 2020) ties this to the same '$10 million, 94-bed addition'. The Aug 2021 award of the 'Detention Facility Addition Project' is for a 94-bed one-story addition, which matches Vera's 2021 entry, so this is the same project. Nothing earlier counts. The only earlier vote I found was March 5, 2020 (WRAL), and it approved $500K for repairs only. At that point commissioners had not yet chosen an expansion option, and 2019 coverage shows only the needs assessment and statements.",
+   "verifier_quote": "Recessed Meeting March 11, 2020 ... On motion of Fred Belfield, Jr. seconded by Dan Cone and duly passed that the Nash County Board of Commissioners approve the following Option 1A and 1B of the Nash County Detention Center Needs Assessment Inmate Bed Projections and Engineering Report by Moseley Architects at an approximate cost of $10 million. Ms. Donna Wood, Finance Director presented for the Board's approval Declaration of Official Intent to Reimburse Expenditures related to Financing for the Nash County Detention Facility Addition Construction. ... On motion of J. Wayne Outlaw seconded by Mary P. Wells and duly passed that the following Reimbursement Resolution be approved.",
+   "verifier_sources": [
+    "https://www.nashcountync.gov/AgendaCenter/ViewFile/Minutes/_03112020-375",
+    "https://www.wral.com/archive/19085853/",
+    "https://www.wral.com/amp/18995976/"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "Official minutes show the board approved the expansion option on March 11, 2020. The same meeting adopted a 'Declaration of Official Intent to Reimburse Expenditures related to Financing for the Nash County Detention Facility Addition Construction' and directed staff to issue an RFQ for an architect. WRAL (May 5, 2020) reports a $792K architect contract for the '$10 million, 94-bed addition'. Construction bids came in Aug 2021, which matches Vera's 2021. The project is the same 94-bed addition (Vera lists $12.2M).",
+   "notes_pass2": "",
+   "auto_flags": [
+    "Event text mentions ['architect', 'needs assessment']: confirm the coded year is a formal approval, not an excluded event."
+   ]
+  },
+  {
+   "fips": "37129",
+   "id": "977",
+   "state": "NC",
+   "county": "New Hanover County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $85.2M (2003) | Jail Expansion: Amount unknown (2007) | Defeated Jail Expansion: $7.9M (2008)",
+   "vera_year": 2003,
+   "final_year": 1999,
+   "final_status": "corrected",
+   "pass_": 2,
+   "upper_bound": null,
+   "approved_year": 1999,
+   "approval_event": "BOCC decided to build a new jail on the county-owned Blue Clay Road site. Sept 30, 1999 capital projects work session: Board consensus to locate the new jail there and authorize preliminary site work. Oct 4, 1999: unanimous motion authorizing soil borings and survey for the jail. FY1999-2000 budget included $450,000 for jail expansion architectural fees.",
+   "approval_date": "",
+   "evidence_quote": "County Manager O'Neal asked the Board to decide if the new jail should be placed on the Blue Clay Road site and to authorize staff to proceed with soil borings and the design phase of the jail. ... Consensus: It was the consensus of the Board to locate the new jail on the Blue Clay Road site and to authorize Staff to proceed with the preliminary site work. (Minutes of Work Session on Capital Projects, September 30, 1999, Book 27 p.533) / Oct 4, 1999: 'Commissioner Howell MOVED, SECONDED Vice-Chairman Greer to authorize Staff to proceed with the soil borings and survey on the Blue Clay Road site. Upon vote, the MOTION CARRIED UNANIMOUSLY.'",
+   "source_urls": [
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41186&dbid=0&repo=NHC",
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41187&dbid=0&repo=NHC",
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41178&dbid=0&repo=NHC",
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41200&dbid=0&repo=NHC"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 1999,
+   "verifier_reason": "I pulled the cited NHC Laserfiche minutes myself through the repository's page-text service. Doc 41186 (Sep 30, 1999 work session, Book 27) contains the quoted Manager O'Neal request and the Board consensus 'to locate the new jail on the Blue Clay Road site and to authorize Staff to proceed with the preliminary site work.' Doc 41187 (Oct 4, 1999 regular meeting) contains the unanimous Howell/Greer motion authorizing soil borings and survey on the Blue Clay Road site. That item also notes '$450,000 had been budget to begin the process' and proposes a jail project oversight committee. Doc 41178 (Sep 7, 1999) records 'when the Board decided to build a new jail without using space in the existing jail'. Doc 41200 (Feb 7, 2000) has the architect award to Freeman White for the 'new Jail and Sheriff's Administration Building'. I also checked the 1998 to mid-1999 minutes for anything earlier: the Feb 1999 retreat (consensus for a $30K Phase II study), the Jun 7-8, 1999 votes (Phase II study contract plus a directive to look for land) and the Aug 23, 1999 jail work session (staff direction among options A/B/C). These are studies, site searches or informal direction, not formal project approval, so 1999 is the earliest defensible year. The remaining weakness is that the 1999 actions are a work-session consensus plus a site-work vote with design-phase funds, not a financing resolution. A strict coder could push the year to 2000, the year of the architect award and financing, but 2000 is",
+   "verifier_quote": "Sep 30, 1999 (Book 27): 'Consensus: It was the consensus of the Board to locate the new jail on the Blue Clay Road site and to authorize Staff to proceed with the preliminary site work.' Oct 4, 1999: 'He advised that $450,000 had been budget to begin the process, and he recommended appointment of an oversight committee because of the complexity of the jail project. ... Commissioner Howell MOVED, SECONDED Vice-Chairman Greer to authorize Staff to proceed with the soil borings and survey on the Blue Clay Road site. Upon vote, the MOTION CARRIED UNANIMOUSLY.' Sep 7, 1999: 'County Manager O'Neal reported when the Board decided to build a new jail without using space in the existing jail...'",
+   "verifier_sources": [
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41186&dbid=0&repo=NHC",
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41187&dbid=0&repo=NHC",
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41178&dbid=0&repo=NHC",
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41157&dbid=0&repo=NHC",
+    "https://laserfiche.nhcgov.com/WebLink/DocView.aspx?id=41200&dbid=0&repo=NHC"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "The new 648-bed Blue Clay Road detention center (about $48-50M) opened in 2004, 'two years behind schedule'. That suggests approval came well before 2003, likely in the late 1990s to 2000, but no dated approval vote or financing record was found. The 2008 $5.4M land purchase relates to the later expansion. 4 searches used. Commission minutes from about 1998-2001 (NHC Laserfiche) or StarNews archives would be needed.",
+   "notes_pass2": "Source: the full text of the 1998-2000 BOCC minutes in the NHC Laserfiche repository, read through the repository's own folder and page-text service. Timeline: Oct 15, 1998 needs-assessment work session (CGA); Feb 1999 retreat consensus for a $30K Phase II study; Jun 8, 1999 unanimous vote for the Phase II jail space study/design-concept contract and a directive to find land for a new jail (study, does not count); Aug 23, 1999 jail options/site work session; Sep 7, 1999 the manager notes 'the Board decided to build a new jail without using space in the existing jail'; Sep 30, 1999 consensus to site the new jail at Blue Clay Road; Oct 4, 1999 formal vote for site work; Feb 7, 2000 architect award; 2000 contracts and COP financing. The 1999 decision was made by work-session consensus plus a site-work vote, not a financing resolution, so confidence is medium. The upper bound of 2000 (construction start and architect award) is firm. Vera's 2003 likely reflects completion or financing.",
+   "auto_flags": [
+    "A defeated proposal in the tooltip ([2008]) is in or after the coded approval year 1999: check ordering / whether the approval is really after the defeat (affects defeat_before_pass).",
+    "Event text mentions ['architect']: confirm the coded year is a formal approval, not an excluded event.",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  }
+ ]
+}

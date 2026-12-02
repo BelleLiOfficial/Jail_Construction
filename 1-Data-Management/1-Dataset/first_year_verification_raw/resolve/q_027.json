@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "13121",
+  "id": "262",
+  "state": "GA",
+  "county": "Fulton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Defeated Jail Expansion: $28.2M (2020) | Jail Expansion: $0.0M (2022)",
+  "research_status": "confirmed",
+  "approved_year": 2022,
+  "approval_event": "In 2022 the Atlanta City Council voted 10-4 (August 2022) to lease up to 700 beds at the Atlanta City Detention Center to Fulton County, and the Fulton County Commission approved the deal 4-2. The deal was a four-year intergovernmental lease. My assumption is that this is Vera's $0.0M 'jail expansion'.",
+  "approval_date": "2022-08",
+  "evidence_quote": "In August, the City Council voted to lease up to 700 beds in the 17-story ACDC building \u2014 located Downtown \u2014 to Fulton. (Capital B Atlanta, Sept. 26, 2022)",
+  "source_urls": [
+   "https://atlanta.capitalbnews.org/?p=4344",
+   "https://roughdraftatlanta.com/2022/11/21/atlanta-set-to-move-forward-with-fulton-jail-lease/",
+   "https://11alive.com/article/news/local/fulton-county-approves-atlanta-city-council-detention-center-lease/85-26a93a23-ddaf-43ca-800f-5a896dd6fb47"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Matching the $0.0M 2022 'Jail Expansion' to the ACDC bed lease is an inference: it is the only 2022 Fulton capacity-expansion approval I found. The 11Alive report of the Fulton BOC 4-2 approval came only from a search excerpt (fetch returned 403). The 2020 expansion was defeated. Fulton's later $1.1-1.3B jail plan was approved in 2025-2026, after 2022.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2022,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "13121",
+  "county": "Fulton County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable",
+   "wrong_project",
+   "not_formal_approval"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "In August, the City Council voted to lease up to 700 beds in the 17-story ACDC building ... Ten council members voted in favor of the lease and four voted against it. ... The four-year lease, which has no option for renewal, would allow the county to house detainees at ACDC for $50 per day. (Capital B Atlanta, Sept. 26, 2022). Rough Draft Atlanta, Nov. 21, 2022: a city spokesperson said the city \"will proceed with entering into an intergovernmental agreement with Fulton County\".",
+  "evidence_urls": [
+   "https://atlanta.capitalbnews.org/?p=4344",
+   "https://roughdraftatlanta.com/2022/11/21/atlanta-set-to-move-forward-with-fulton-jail-lease/",
+   "https://11alive.com/article/news/local/fulton-county-approves-atlanta-city-council-detention-center-lease/85-26a93a23-ddaf-43ca-800f-5a896dd6fb47"
+  ],
+  "defeat_order_note": "Defeated Jail Expansion $28.2M (2020) comes before the 2022 passed entry, so defeat_before_pass=1 is consistent. I did not establish what the 2020 defeated item was.",
+  "rationale": "SOURCE: Capital B confirms the Atlanta City Council's August 2022 10-4 vote for the lease, but it says nothing about a Fulton BOC approval. The 11Alive article on the Fulton BOC 4-2 vote returned 403. I saw the 4-2 claim only in a search summary, so the Fulton BOC vote date remains unverified, though it appears to have been in 2022. Rough Draft (November 2022) shows the IGA was still being entered at that point. RULE/PROJECT: Vera's entry is 'Jail Expansion: $0.0M (2022)' with no amount, and the record matches it to a bed LEASE of an existing city jail. A lease is not approval to build a new jail or expansion, so under the coding rule this is not a construction approval. Whether Vera meant the lease is an inference. My two searches found no other 2022 Fulton jail expansion or construction approval. Fulton's renovation and new-facility votes ($300M in July 2024; $1.1-1.36B in 2025-2026) all come after 2022. Because first_year cannot be later than 2022 and the 2020 entry was defeated, the coded year of 2022 does not change in practice. However, 'confirmed' overstates certainty: the project's identity is ambiguous and the event is a lease, not a construction approval."
+ },
+ "judge_votes": {}
+}

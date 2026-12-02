@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "37037",
+  "id": "946",
+  "state": "NC",
+  "county": "Chatham County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005) | Jail Expansion: $144.4M (2014)"
+ },
+ {
+  "fips": "37045",
+  "id": "948",
+  "state": "NC",
+  "county": "Cleveland County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: Amount unknown (2008)"
+ },
+ {
+  "fips": "37047",
+  "id": "949",
+  "state": "NC",
+  "county": "Columbus County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $12.9M (2007)"
+ },
+ {
+  "fips": "37049",
+  "id": "950",
+  "state": "NC",
+  "county": "Craven County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $45.3M (2009)"
+ },
+ {
+  "fips": "37051",
+  "id": "951",
+  "state": "NC",
+  "county": "Cumberland County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $66.8M (2002) | Jail Expansion: $19.9M (2014)"
+ }
+]

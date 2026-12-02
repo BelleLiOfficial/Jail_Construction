@@ -1,0 +1,77 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "24037",
+  "id": "637",
+  "state": "MD",
+  "county": "St. Mary's County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $32.1M (2018)",
+  "research_status": "corrected",
+  "approved_year": 2012,
+  "approval_event": "St. Mary's County Commissioners voted 4-1 to approve funding for the jail expansion and renovation project (Commissioner Cindy Jones dissenting)",
+  "approval_date": "2012-03",
+  "evidence_quote": "The expansion and renovation of the county jail can move forward, four of the five St. Mary's County commissioners agreed Tuesday.",
+  "source_urls": [
+   "https://conduitstreet.mdcounties.org/2012/03/11/st-marys-approves-jail-expansion/",
+   "https://smnewsnet.com/?p=492388",
+   "https://smnewsnet.com/?p=445896"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The year 2018 is when the $25.7M design-build contract was awarded to Scheibel (Dec 18, 2018). That was a re-scoped version of the same long-running expansion. At the 2021 completion, the assistant sheriff cited '17 years, three approved project designs', so an approved design before 2012 may exist but was not found. Web search budget ran out before more checks.",
+  "verdict": "accept",
+  "verifier_final_year": 2012,
+  "verifier_reason": "I read Conduit Street (Mar 11, 2012). Commissioners voted 4-1 to approve funding for the jail expansion and renovation. The Dec 2018 $25.7M design-build contract (matching Vera's $32.1M in inflation-adjusted dollars) is a later, re-scoped version of the same long-running project, and contract award does not count when an earlier approval exists. The 2021 remark '17 years, three approved project designs' implies earlier design approvals going back to ~2004, but two searches found no dated earlier formal approval. Accept 2012, noting a possible earlier year.",
+  "verifier_quote": "The expansion and renovation of the county jail can move forward, four of the five St. Mary's County commissioners agreed Tuesday.",
+  "verifier_sources": [
+   "https://conduitstreet.mdcounties.org/2012/03/11/st-marys-approves-jail-expansion/",
+   "https://smnewsnet.com/?p=445896",
+   "https://smnewsnet.com/?p=492388"
+  ],
+  "final_year": 2012,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "24037",
+  "county": "St. Mary's County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists",
+   "wrong_project"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Conduit Street (Mar 11, 2012): commissioners \"voted this week to approve funding for a long-sought jail expansion and renovation project\"; \"The expansion and renovation of the county jail can move forward, four of the five St. Mary's County commissioners agreed Tuesday.\" SMNewsNet (Jun 16, 2021): \"After 17 years, three approved project designs, countless meetings\". FY2020 DLS analysis: \"Project design began in April 2018\"; FY2019 DLS table shows State Prior Appropriation $0.000 for the St. Mary's Upgrades, Housing, and Medical Units project.",
+  "evidence_urls": [
+   "https://conduitstreet.mdcounties.org/2012/03/11/st-marys-approves-jail-expansion/",
+   "https://smnewsnet.com/?p=492388",
+   "https://smnewsnet.com/?p=445896",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2019fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2020fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf"
+  ],
+  "defeat_order_note": "",
+  "rationale": "Conduit Street confirms the March 2012 4-1 vote approving funding for the jail expansion and renovation. That is a formal funding approval, but the article gives no dollar amount or scope. Vera's $32.1M (2018) matches the Dec 18, 2018 $25.696M Scheibel design-build contract for the 64-bed women's wing, medical unit and renovations, a contract award that is not itself an approval. The state's DLS analyses show the state-matched project starting from zero in FY2019, with design beginning April 2018. So the 2018 project was a re-scoped successor to the 2012-approved expansion of the same facility (Leonardtown ADC). The rule allows the earlier version to count, but I could not verify that the 2012 scope matched. The bigger concern is the 2021 statement '17 years, three approved project designs', which points to approved designs going back to about 2004. If any of those was a formal approval, 2012 is too late. Two searches (2008-2011 and 2005-2007) found nothing dated. I keep 2012 because it is documented, but it is best treated as an upper limit on the true first approval."
+ },
+ "judge_votes": {}
+}

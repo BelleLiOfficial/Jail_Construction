@@ -1,0 +1,245 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "08075",
+   "id": "165",
+   "state": "CO",
+   "county": "Logan County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $27.4M (2003)",
+   "vera_year": 2003,
+   "final_year": 2003,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://courthouses.co/us-states/states-a-g/colorado-2/logan-county/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "courthouses.co: \"Built: 2001 \u2013 2003\" ... \"The County Justice Center was constructed in 2001 to 2003.\" BallotReady 1E: \"THE EXISTING ONE-HALF OF ONE PERCENT (0.5%) LOGAN COUNTY SALES AND USE TAX PREVIOUSLY APPROVED FOR THE PURCHASE OF LAND AND CONSTRUCTION OF A JUSTICE CENTER THEREON\"",
+   "verifier_sources": [
+    "https://courthouses.co/us-states/states-a-g/colorado-2/logan-county/",
+    "https://www.ballotready.org/measures/logan-county-referred-ballot-issue-1e-extension-of-the-justice-center-sales-and-use-tax",
+    "https://logancounty.colorado.gov/history-logan-county"
+   ],
+   "bound_event": "Construction of the Logan County Justice Center (jail) in Sterling began in 2001. It was funded by a voter-approved 0.5% county sales and use tax 'previously approved for the purchase of land and construction of a justice center'.",
+   "bound_quote": "The County Justice Center was constructed in 2001 to 2003.",
+   "bound_urls": [
+    "https://courthouses.co/us-states/states-a-g/colorado-2/logan-county/",
+    "https://www.ballotready.org/measures/logan-county-referred-ballot-issue-1e-extension-of-the-justice-center-sales-and-use-tax"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Both cited sources were read and contain the quoted text. courthouses.co lists the Logan County Justice Center (Sterling) as 'Built: 2001 \u2013 2003' (Reily Johnson Architects, FCI Contractors). The BallotReady 2018 Ballot Issue 1E text confirms the 0.5% sales and use tax had been 'PREVIOUSLY APPROVED FOR THE PURCHASE OF LAND AND CONSTRUCTION OF A JUSTICE CENTER'. A county history page snippet, seen in search results but not fetched because of a 403, says the center was completed in September 2003, which matches Vera's 2003 'New Jail: $27.4M' as the completion year. A 2001 construction start means the voter-approved tax or financing came before it, so 2001 is a valid upper bound. The exact election year was not found: the county PDFs and resolution returned 403 or a bot challenge, and the search budget is used up. Results about a 2005 jail tax are for Logan County, OK and do not apply. One weakness: courthouses.co is a secondary, undated hobbyist site, but its dates agree with the county's Sept 2003 completion.",
+   "notes": "Used 4 searches. courthouses.co says the Logan County Justice Center in Sterling was 'constructed in 2001 to 2003', which suggests approval in 2001 or earlier, so Vera's 2003 is probably the completion year. No dated ballot measure or commissioners' resolution approving the project was found.",
+   "notes_pass2": "The 2018 Ballot Issue 1E text (BallotReady) confirms that voters had earlier approved the 0.5% sales and use tax 'PREVIOUSLY APPROVED FOR THE PURCHASE OF LAND AND CONSTRUCTION OF A JUSTICE CENTER THEREON'. The tax was set to end on payoff of financing or Dec 31, 2025. The date of that original election was not found and was probably around 2000. Construction started in 2001 (courthouses.co: 'constructed in 2001 to 2003'; architect Reily Johnson, contractor FCI), so approval came by 2001 at the latest and Vera's 2003 is the completion year. County budget PDFs and the Sept 2, 2025 Resolution 2025-15, which may recite the original election date, returned 403 errors. Pitfall: the News9 and Guthrie News Leader results about a 2005 one-cent jail tax and a 2007 opening are Logan County, OK, not CO.",
+   "auto_flags": []
+  },
+  {
+   "fips": "12015",
+   "id": "181",
+   "state": "FL",
+   "county": "Charlotte County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $64.1M (2008)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.strolloarchitects.com/?p=92",
+    "https://www.charlottecountyfl.gov/file/323/past-sales-tax-projects-list.pdf",
+    "https://www.CharlotteCountyfl.gov/core/fileparse.php/323/urlt/2014-project-jail-medical-wing.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Project Title: Jail Expansion ... FY 06 - If the long term plan recommends expansion, contract for the design of this expansion. FY 08 - Construct 528 bed facility ... Prior Actual Est FY08 ... Design/Arch/Eng 2,639 100 ... Construction 4,727 14,735 23,000 ... Total Project Cost 7,625 15,255 ... FUNDING PLAN (000'S) Ad Valorem 5,958 15,255 ... Impact Fees 1,667",
+   "verifier_sources": [
+    "https://www.charlottecountyfl.gov/core/fileparse.php/332/urlt/adopted-cip-2008-2009.pdf",
+    "https://www.strolloarchitects.com/?p=92"
+   ],
+   "bound_event": "Charlotte County's adopted FY2009 capital plan shows that design and construction spending on the jail expansion (project C230401, the 528-bed facility) had already happened before FY2008. The 'Prior Actual' column covers spending through FY2007, which ended Sept 30, 2007. So the board had approved and funded the project by 2007.",
+   "bound_quote": "Project Title: Jail Expansion ... FY 08 - Construct 528 bed facility ... Prior Actual FY08 Est ... Design/Arch/Eng 2,639 100 ... Construction 4,727 14,735 ... Total Project Cost 7,625 15,255 ... FUNDING PLAN (000'S) Ad Valorem 5,958 15,255 ... Impact Fees 1,667",
+   "bound_urls": [
+    "https://www.charlottecountyfl.gov/core/fileparse.php/332/urlt/adopted-cip-2008-2009.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded the cited adopted FY2009 CIP (FY2009-FY2013 Project Detail, page N-1, project C230401 'Jail Expansion', Sheriff's Office, Airport Road) and the quote is there. The columns run 'Prior Actual | Est FY08 | FY09...', so 'Prior Actual' is actual spending before FY08, which began Oct 1, 2007. Construction spending of $4,727K and design spending of $2,639K, paid from ad valorem taxes and impact fees, had already happened by the end of FY2007. That much construction spending means the board had already authorized and funded the project, so 2007 is a valid upper bound. It is the same project Vera lists: the CIP describes a 528-bed facility, matching the Strollo Architects page ('new 528-bed housing expansion', 124,400 sq ft, completed 2009) and Vera's 2008 'Jail Expansion'. CIP costs total about $49.8-52M plus interest, which is in line with Vera's $64.1M. I found no earlier dated approval. A search for a 2006/2007 commission vote returned nothing, and the FY06 rationale line describes only a conditional design contract, which does not count as approval.",
+   "notes": "The 528-bed housing expansion was completed in 2009 (Strollo). A 2014 county sheet calls it 'the 2008 jail expansion'. The county's list of past sales tax projects has no jail project under the 1998, 2002 or 2008 referendums (only the 1994 original jail), so the expansion wasn't approved by sales tax referendum. No dated commission approval was found.",
+   "notes_pass2": "FY2009 adopted CIP, project C230401 'Jail Expansion' (Sheriff). It shows $7.6M spent before FY08, of which $4.7M was construction, funded by ad valorem taxes and impact fees, plus $23M in later debt proceeds. The project rationale reads 'FY 06 - If the long term plan recommends expansion, contract for the design of this expansion', so design probably started in FY06 or FY07. No dated commission vote was found. Earlier adopted CIPs (FY2005-FY2008) return 404 on the county site, and the 2005/2006 annual reports are not online. The 2007 annual report has no jail mention. The Strollo page was rate-limited this pass. The project was not funded by sales tax referendum, as pass 1 found. The 2014 medical-wing sheet only refers to 'the 2008 jail expansion'.",
+   "auto_flags": []
+  },
+  {
+   "fips": "12081",
+   "id": "200",
+   "state": "FL",
+   "county": "Manatee County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $17.1M (2022)",
+   "vera_year": 2022,
+   "final_year": 2022,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2020,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://nelsonworldwide.com/projects2/manatee-county-jail-medical-wing/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "MCSO \u2013 Jail \u2013 New Medical Wing project is funded in FY21 for $1,781,544 and FY22 for $14,161,656 to accommodate additional medical bed space. ... Project #: 6005233 Status: Existing ... Design: 04/20 12/20 1,753,544 ... Construction: 06/21 07/23 14,161,656 ... Total Budgetary Cost Estimate 16,063,200 ... Expended to Date 18,958 Appropriated To Date 120,000 ... Infrastructure Sales Tax - PSCJ012 Original IST Amount - $10,303,200",
+   "verifier_sources": [
+    "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy21-25-adopted-capital-improvement-plan.pdf",
+    "https://www.yourobserver.com/news/2016/jun/15/does-sales-tax-make-cents/"
+   ],
+   "bound_event": "The BOCC-adopted FY2021-FY2025 Capital Improvement Plan (adopted for the fiscal year beginning Oct 1, 2020) programs full funding for project 6005233 'MCSO - Jail - New Medical Wing': $16,063,200 total from Infrastructure Sales Tax (IST list item PSCJ012, $10,303,200) plus impact fees ($5,640,000). It shows $120,000 already appropriated, design scheduled 04/20-12/20, and construction 06/21-07/23.",
+   "bound_quote": "MCSO \u2013 Jail \u2013 New Medical Wing project is funded in FY21 for $1,781,544 and FY22 for $14,161,656 to accommodate additional medical bed space. [Project sheet: 'Total Budgetary Cost Estimate 16,063,200 ... Appropriated To Date 120,000 ... Design: 04/20 12/20 ... Construction: 06/21 07/23 ... Infrastructure Sales Tax - PSCJ012 Original IST Amount - $10,303,200']",
+   "bound_urls": [
+    "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy21-25-adopted-capital-improvement-plan.pdf",
+    "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy22-26-adopted-capital-improvement-plan.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded the BOCC Adopted Capital Improvement Plan FY2021-2025 and extracted its text. It covers the fiscal year starting Oct 1, 2020, so it was adopted in Sept 2020. Project 6005233 'MCSO - Jail - New Medical Wing' shows $120,000 appropriated to date and $18,958 already expended, with design starting 04/20. The plan programs $1,781,544 in FY21 and $14,161,656 in FY22, $16,063,200 in total. This proves the project was funded and appropriated by 2020. The FY19-23 CIP has no medical wing; its jail IST items include PSCJ002-006, PSCJ015 and PSCJ016, but no PSCJ012. The 2016 IST list coverage I found mentions only generic 'Jail renovations', so an earlier 2016 approval of this specific project cannot be shown. The scope and cost (a medical/mental-health bed wing of about $16M) match Vera's 2022 'Jail Expansion $17.1M'. The bound stands as 2020; the exact year (possibly the FY2020 budget adopted in 2019) is unproven.",
+   "notes": "The likely project is the jail Medical/Mental Health Wing (144 beds, Gilbane design-build, project start Nov 27 2023). No dated commission approval was found.",
+   "notes_pass2": "Vera's 2022 'Jail Expansion $17.1M' matches the Jail New Medical Wing (144 beds, Gilbane design-build, construction start Nov 2023), whose CIP budget is $16.06M. The FY19-23 adopted CIP has no medical wing. The FY21-25 CIP lists it as an 'Existing' project with start year 2020 and $120,000 prior funding. So the first board funding action was probably the FY2020 budget/CIP (Sept 2019) or an FY2020 amendment. I could not retrieve the FY20-24 CIP (404) to confirm, so I set only an upper bound of 2020. 'PSCJ012' suggests the item was tied to the 2016 voter-approved half-cent Infrastructure Sales Tax list, but I could not confirm that the original 2016 list named a jail medical wing. Manatee does not use Legistar (API returned an error), and mymanatee PSCC agenda PDFs returned 404.",
+   "auto_flags": []
+  },
+  {
+   "fips": "12117",
+   "id": "217",
+   "state": "FL",
+   "county": "Seminole County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $47.5M (2010)",
+   "vera_year": 2010,
+   "final_year": 2010,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2005,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.seminolecountyfl.gov/core/fileparse.php/3364/urlt/seminolecountyannualreport2005.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The $35,365,000 Sales Tax Revenue Bonds, Series 2005A were issued for the purpose of financing all or a portion of the renovation and expansion of the County's John E. Polk Correctional Facility. [FY07 report, April 10, 2008; Table XI: 2006 $7,178,588 / 2005 $5,147,400] ... 'the John E. Polk Correctional Facility Expansion Project. With an estimated budget of $30 million, this project will include the design and construction of a new multi-story jail to be located on the east side of the existing facility.' [2005 Annual Report]",
+   "verifier_sources": [
+    "https://www.seminolecountyfl.gov/docs/default-source/pdf/fy_07_continuing_disclosure_report.pdf",
+    "https://www.seminolecountyfl.gov/docs/default-source/pdf/2013-final-continuing-disclosure-report.pdf",
+    "https://www.seminolecountyfl.gov/core/fileparse.php/3364/urlt/seminolecountyannualreport2005.pdf"
+   ],
+   "bound_event": "County issued $35,365,000 Sales Tax Revenue Bonds, Series 2005A to finance the John E. Polk Correctional Facility renovation/expansion. The 2005 Annual Report also shows the $30M expansion budgeted and in design.",
+   "bound_quote": "The $35,365,000 Sales Tax Revenue Bonds, Series 2005A were issued for the purpose of financing all or a portion of the renovation and expansion of the County's John E. Polk Correctional Facility. [Seminole County FY07 Continuing Disclosure Report, dated April 10, 2008]; 'Administrative Services has begun the design phase for the John E. Polk Correctional Facility Expansion Project. With an estimated budget of $30 million, this project will include the design and construction of a new multi-story jail to be located on the east side of the existing facility.' [Seminole County 2005 Annual Report]",
+   "bound_urls": [
+    "https://www.seminolecountyfl.gov/docs/default-source/pdf/fy_07_continuing_disclosure_report.pdf",
+    "https://www.seminolecountyfl.gov/docs/default-source/pdf/2013-final-continuing-disclosure-report.pdf",
+    "https://www.seminolecountyfl.gov/core/fileparse.php/3364/urlt/seminolecountyannualreport2005.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Verified in the FY07 Continuing Disclosure Report (dated April 10, 2008) and the 2013 report: $35,365,000 Sales Tax Revenue Bonds, Series 2005A were issued to finance the Polk Correctional Facility renovation and expansion. This is the same project as Vera's 2010 'Jail Expansion' ($47.5M), whose cost grew from the $30M 2005 estimate. The 2005 Annual Report, also verified, shows the expansion budgeted at $30M and already in design in 2005. Caveat: neither report prints an exact issue date. Table XI shows the combined maximum annual debt service jumping from $5,147,400 (FY2005) to $7,178,588 (FY2006), so the bonds were issued after Oct 1, 2005. The 2005 bound therefore rests on the 'Series 2005A' name, which normally reflects a 2005 authorization or dated date, plus the 2005 budget and design status. The strictly proven bound is FY2006, so 2006 is the fallback if the series-year inference is not accepted. I found no BOCC resolution date.",
+   "notes": "Seminole County 2005 Annual Report: 'Administrative Services has begun the design phase for the John E. Polk Correctional Facility Expansion Project. With an estimated budget of $30 million, this project will include the design and construction of a new multi-story jail.' This suggests the county took up the project by 2005, well before Vera's 2010, but no explicit dated BOCC vote or financing approval was found. Approved_year is left null; it is likely 2005 or earlier. Check BOCC minutes from 2004-2006.",
+   "notes_pass2": "The bound of 2005 rests on the 'Series 2005A' designation, the 2005 Annual Report and the FY07 debt-coverage table, whose max annual debt service rose from $5,147,400 (FY2005) to $7,178,588 (FY2006). Those point to issuance in late calendar 2005, in FY2006. The disclosure report itself does not print an exact issue date. The most conservative strictly documented bound is 2007, since the bonds were outstanding as of FY2007. I found no BOCC resolution date. Vera's 2010 is likely the completion year of the new multi-story jail.",
+   "auto_flags": []
+  },
+  {
+   "fips": "12111",
+   "id": "214",
+   "state": "FL",
+   "county": "St. Lucie County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $32.1M (2005)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/?p=2253"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The two new housing units can hold up to 576 inmates. ... SchenkelShultz Architecture worked with Centex Construction Company in a design-build effort that cost $19 million. ... Construction began in September 2004 and finished in November 2005.",
+   "verifier_sources": [
+    "https://correctionalnews.com/?p=2253"
+   ],
+   "bound_event": "Construction of the 576-bed, two-housing-unit design-build jail expansion (SchenkelShultz/Centex, $19M) began September 2004.",
+   "bound_quote": "Construction began in September 2004 and finished in November 2005. [Correctional News, 'Two New Housing Units Added to St. Lucie Jail', 2006/03/09]",
+   "bound_urls": [
+    "https://correctionalnews.com/?p=2253"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Correctional News article confirms construction of the 576-bed, two-housing-unit design-build expansion (SchenkelShultz/Centex, $19M) began in September 2004 and finished in November 2005. That matches Vera's 2005 'Jail Expansion' as the completion year; Vera's $32.1M likely counts total project cost. A construction start is a valid upper bound, so approval came by 2004. A possible earlier 2003 approval or bond could not be verified with one search; I found no source for the commission vote or financing.",
+   "notes": "Correctional News (March 2006): 576-bed, two-housing-unit design-build expansion (SchenkelShultz/Centex, $19M); 'Construction began in September 2004 and finished in November 2005.' So Vera's 2005 is likely the completion year, and the BOCC approval was probably 2003-2004. No dated approval source was found, so approved_year is left null. Check St. Lucie BOCC minutes from 2003-2004.",
+   "notes_pass2": "Vera's 2005 is the completion year. The construction start (Sept 2004) proves approval came by 2004. Search snippets of St. Lucie debt schedules mention a 2003 sales-tax revenue bond (refunding plus about $26.8M new money) and a 2005 sales-tax refunding/improvement series that lists 'jail' among capital improvements. I could not verify either because stlucieco.gov documents return 403 and the archive is unreachable. The 2003 bond may be the jail financing, which would make the approval 2003, but that is unconfirmed. Next step would be the EMMA official statement for the St. Lucie County Sales Tax Revenue Bonds, Series 2003.",
+   "auto_flags": []
+  },
+  {
+   "fips": "13021",
+   "id": "229",
+   "state": "GA",
+   "county": "Bibb County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $40.2M (2005)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2002,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Bibb County issued bonds totaling $34,895,000 (including capitalized interest) to finance the jail expansion and renovation. On June 21, 2005 a SPLOST referendum was approved ... were used to pay off the G.O. School Bonds Series 2003, Law Enforcement Center Project Bonds Series 2002 and 2005 ... Debt issuance in 2003 included bond issues of $21.9 million for law enforcement center improvements and expansion and $12.9 million for public facility improvements. Debt issuance in 2005 included an additional $13 million for law enforcement center expansion expenses.",
+   "verifier_sources": [
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/budget-report/county-bibb-fy2011-budget-report.pdf",
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/financial-report/county-bibb-fy2011-financial-report.pdf"
+   ],
+   "bound_event": "Law Enforcement Center Project Bonds, Series 2002, issued to finance the jail expansion and renovation (the CAFR says $21.9M was issued in fiscal 2003 for LEC improvements and expansion). A further $13M Series 2005 issue followed. All were paid off with the 2005 SPLOST, which voters approved on June 21, 2005.",
+   "bound_quote": "Bibb County issued bonds totaling $34,895,000 (including capitalized interest) to finance the jail expansion and renovation. On June 21, 2005 a SPLOST referendum was approved and proceeds from this SPLOST were used to satisfy both the principal and interest payments on this debt. ... proceeds were used to pay off the G.O. School Bonds Series 2003, Law Enforcement Center Project Bonds Series 2002 and 2005, and GMA lease payments. [FY2011 CAFR:] Debt issuance in 2003 included bond issues of $21.9 million for law enforcement center improvements and expansion and $12.9 million for public facility improvements. Debt issuance in 2005 included an additional $13 million for law enforcement center expansion expenses.",
+   "bound_urls": [
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/budget-report/county-bibb-fy2011-budget-report.pdf",
+    "https://ted.cviog.uga.edu/FINANCIAL-DOCUMENTS/sites/default/files//budgetdoc/financial-report/county-bibb-fy2011-financial-report.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read both the FY2011 budget report and the FY2011 CAFR, and the quotes are verbatim. The jail expansion and renovation (585 to 966 beds) was financed by bonds totaling $34,895,000. That total equals the $21.9M issued in fiscal 2003 plus the $13M issued in 2005 for 'law enforcement center improvements and expansion', so this is the same project as Vera's $40.2M 2005 expansion. The first issue is named 'Law Enforcement Center Project Bonds Series 2002', and its fund is the '2002 Law Enforcement Center Project Fund'. Bibb's FY2003 ran from July 2002 to June 2003, so a Series 2002 issue in FY2003 was almost certainly dated in the second half of 2002. The authorizing bond resolution would have to come before the issue in any case. That makes 2002 a valid upper bound. I found no exact approval date; my one search returned only the unrelated 2025 jail expansion.",
+   "notes": "Searches returned only the unrelated 2025-2026 Macon-Bibb LEC expansion, which was funded by 2018/2025 SPLOST. No online source found for when the 2005 $40.2M expansion was approved. The Macon Telegraph archives from about 2001-2005 would be needed. 3 searches used.",
+   "notes_pass2": "3 searches used. The FY2011 Bibb budget report describes the jail expansion and renovation (capacity 585 to 966, built by FPM and Dunwody-Beeland, taken over July 2007), financed by bonds totaling $34.9M. The first issue is the 'Law Enforcement Center Project Bonds Series 2002' (there is also a '2002 Law Enforcement Center Project Fund'), so financing was approved by 2002. If 'Series 2002' is read as fiscal-2003 issuance, the conservative bound is 2003. The June 21, 2005 SPLOST only repaid the existing debt, so it is not the first approval. The exact year of the bond resolution was not found; the Macon Telegraph 2001-2002 would be needed. The 'LL_BIBB' 1998 jail-debt amendment from alaleg.gov is Bibb County, Alabama, which is the wrong county.",
+   "auto_flags": []
+  }
+ ]
+}

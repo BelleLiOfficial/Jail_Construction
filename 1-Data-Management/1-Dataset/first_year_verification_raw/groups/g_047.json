@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "37057",
+  "id": "952",
+  "state": "NC",
+  "county": "Davidson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $50.4M (2019)"
+ },
+ {
+  "fips": "37067",
+  "id": "954",
+  "state": "NC",
+  "county": "Forsyth County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: Amount unknown (2010)"
+ },
+ {
+  "fips": "37069",
+  "id": "955",
+  "state": "NC",
+  "county": "Franklin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: $48.5M (2013)"
+ },
+ {
+  "fips": "37071",
+  "id": "956",
+  "state": "NC",
+  "county": "Gaston County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $13.0M (2020)"
+ },
+ {
+  "fips": "37077",
+  "id": "957",
+  "state": "NC",
+  "county": "Granville County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $37.1M (2018)"
+ }
+]

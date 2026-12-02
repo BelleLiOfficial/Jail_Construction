@@ -1,0 +1,52 @@
+[
+ {
+  "fips": "47079",
+  "id": "1214",
+  "state": "TN",
+  "county": "Henry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: Amount unknown (2008)",
+  "pass1_notes": "No source found on the 2008 jail expansion in Paris, TN or its approval. Results were mostly about Henry Counties in other states (IA, VA, AL, GA). A 2009 WKMS piece covers jail revenue only. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.wkms.org/news-archive/2009-06-12/henry-county-jail-nets-a-million"
+  ]
+ },
+ {
+  "fips": "47093",
+  "id": "1221",
+  "state": "TN",
+  "county": "Knox County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: Amount unknown (2008) | Jail Expansion: Amount unknown (2011) | Jail Expansion: Amount unknown (2017)",
+  "pass1_notes": "No dated source found for commission approval of the 2008 Roger D. Wilson Detention Facility (Maloneyville Rd) expansion. A 2019 KnoxTNToday article says only that the county 'expanded the detention center out on Maloneyville Road', with no date. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.knoxtntoday.com/knox-county-cant-shake-those-jailhouse-blues/"
+  ]
+ },
+ {
+  "fips": "47113",
+  "id": "1228",
+  "state": "TN",
+  "county": "Madison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $53.6M (2022)",
+  "pass1_notes": "No source found for approval of the 2002 expansion. An undated WBBJ story says the 1936 jail annex 'reopened in the early 2000's due to overcrowding at the CJC'. That may be the 2002 project, but no approval date was found. All other results cover the 2016-2019 new-jail project. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.wbbjtv.com/?p=157554"
+  ]
+ },
+ {
+  "fips": "47119",
+  "id": "1231",
+  "state": "TN",
+  "county": "Maury County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: Amount unknown (2009)",
+  "pass1_notes": "4 searches used. Found no dated source for a 2009-era Maury County jail expansion approval. Search results covered only the 2020s Maury County Justice Center/court annex and an evidence facility. A TDOC July 2005 jail report notes 'TCI certified 198 beds Feb. 2004' (https://www.tennessee.gov/content/dam/tn/correction/documents/JailJuly2005.pdf), but that does not date any approval.",
+  "pass1_urls": []
+ }
+]

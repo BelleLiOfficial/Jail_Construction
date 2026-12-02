@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "40079",
+  "id": "1080",
+  "state": "OK",
+  "county": "Le Flore County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $19.6M (2003)",
+  "pass1_notes": "4 searches. A 2021 Poteau Daily News article confirms that a county sales tax funds a 'jail bond' and a jail fund, but no source dated the original jail tax election or approval. The State Auditor PDFs (LeFloreFSIAR06, LeFLoreCO10) return 403 to WebFetch and may contain the election date.",
+  "pass1_urls": [
+   "https://www.poteaudailynews.com/news/county-treasurer-we-are-busy-all-the-time/article_53ea4dba-6da5-11eb-891e-c3b35d70b3df.html"
+  ]
+ },
+ {
+  "fips": "40125",
+  "id": "1094",
+  "state": "OK",
+  "county": "Pottawatomie County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $11.6M (2005)",
+  "pass1_notes": "An AP item dated June 12, 2000 says voters would decide on a one-year penny sales tax for a $4.5M jail complex. I could not find whether it passed, and it may be a different scope than the $11.6M 2005 project. A 1% county tax later gave 20% to the Public Safety Center jail; it was extended in 2008, but I could not find when it was first approved. The state audit PDFs (sai.ok.gov) would not load.",
+  "pass1_urls": [
+   "https://newson6.com/story/5e36855a2f69d76f6209abaf/voters-being-asked-to-fix-pottawatomie-county-jail",
+   "https://www.bondbuyer.com/news/sales-tax-forever"
+  ]
+ },
+ {
+  "fips": "40131",
+  "id": "1095",
+  "state": "OK",
+  "county": "Rogers County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $4.3M (2022)",
+  "pass1_notes": "News On 6 (Sept 2, 2022) says 'The expansion project was approved in 2020 and is being paid for by federal funding.' It does not name the approving body. KJRH says the ~$4M came from American Rescue Plan funds, which were not enacted until March 2021, so the article conflicts with the 2020 claim. A possible correction to 2020 rests on one vague source, so it is left unverified. Commission minutes would settle it.",
+  "pass1_urls": [
+   "https://newson6.com/story/6311e5418dbbc7072860c16b/nearly-4m-jail-expansion-project-nearing-completion-in-rogers-county",
+   "https://www.kjrh.com/news/local-news/rogers-co-jail-is-expanding-set-to-be-completed-in-february"
+  ]
+ },
+ {
+  "fips": "40141",
+  "id": "1098",
+  "state": "OK",
+  "county": "Tillman County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002)",
+  "pass1_notes": "I found no dated approval for a 2002 jail expansion. A BJA list of federal VOI/TIS prison and jail grants (Violent Offender Incarceration / Truth-in-Sentencing) shows two undated 'security upgrades' grants for the Tillman County Jail. A 1/2-cent tax for the Law Enforcement Center (effective 2011) is a later, separate project.",
+  "pass1_urls": [
+   "http://bja.ojp.gov/sites/bja/files/media/document/oklahoma.pdf",
+   "https://www.sai.ok.gov/Search%20Reports/database/TillmanCoOp16WebFinal.pdf"
+  ]
+ }
+]

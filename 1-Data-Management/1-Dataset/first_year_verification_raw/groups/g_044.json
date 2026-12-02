@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "36083",
+  "id": "923",
+  "state": "NY",
+  "county": "Rensselaer County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $61.8M (2011)"
+ },
+ {
+  "fips": "36103",
+  "id": "928",
+  "state": "NY",
+  "county": "Suffolk County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: $249.1M (2013) | Defeated Jail Expansion: $148.2M (2015)"
+ },
+ {
+  "fips": "36111",
+  "id": "931",
+  "state": "NY",
+  "county": "Ulster County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $105.9M (2007)"
+ },
+ {
+  "fips": "37001",
+  "id": "933",
+  "state": "NC",
+  "county": "Alamance County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $19.7M (2007)"
+ },
+ {
+  "fips": "37019",
+  "id": "938",
+  "state": "NC",
+  "county": "Brunswick County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $27.6M (2005)"
+ }
+]

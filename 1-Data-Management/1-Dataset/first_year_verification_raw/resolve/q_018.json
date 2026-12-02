@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "08037",
+  "id": "155",
+  "state": "CO",
+  "county": "Eagle County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $34.5M (2010)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Three WebSearch queries found no Eagle County, CO jail expansion coverage. The search engine does not index Vail Daily, Eagle Valley Enterprise or county minutes well. No dated approval evidence found.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "You can tour the new wing of the Eagle County Detention Facility on Dec. 28 from 4:30 p.m. to 7:30 p.m. ... The expansion increased the jail's capacity from 72 inmates to 126 inmates. (Vail Daily, Dec. 18, 2009); 'almost since the Eagle County Commissioners approved the project 10 years ago' (Vail Daily, Apr. 28, 2017)",
+  "verifier_sources": [
+   "https://www.vaildaily.com/news/you-can-tour-eagle-county-jail/",
+   "https://www.vaildaily.com/news/eagle-county-jail-wrestling-with-capacity-as-budget-woes-continue"
+  ],
+  "final_status": "bounded",
+  "final_year": 2010,
+  "pass_": 2,
+  "upper_bound": 2009,
+  "bound_event": "Jail addition (new wing / 40-bed direct-supervision pod at the Justice Center in Eagle) was completed and opened for public tours in December 2009, so it must have been approved earlier",
+  "bound_quote": "You can tour the new wing of the Eagle County Detention Facility on Dec. 28 from 4:30 p.m. to 7:30 p.m. ... The expansion increased the jail's capacity from 72 inmates to 126 inmates. (Vail Daily, Dec. 18, 2009)",
+  "bound_urls": [
+   "https://www.vaildaily.com/news/you-can-tour-eagle-county-jail/"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I fetched the cited Vail Daily article. It is dated December 18, 2009 and says the new wing of the Eagle County Detention Facility (a 40-bed dorm unit plus a 16-bed work-release unit) was finished and open for tours on Dec. 28, raising capacity from 72 to 126. A finished, opening facility must already have been approved, so 2009 is a valid upper bound. A Vail Daily article of April 28, 2017 backs this up: it says commissioners approved the project about 10 years earlier (roughly 2007, too vague to use as an exact year) and that the wing opened in 2009. The only Eagle County project Vera lists is 'Jail Expansion: $34.5M (2010)', which fits this expansion that opened in late 2009. One caveat: Vera's $34.5M is much higher than the roughly $5M addition named in pass-1 notes, so Vera's figure may cover more of the Justice Center. One extra search found no earlier dated approval, construction start or bond source.",
+  "notes_pass2": "A Vail Daily article of April 28, 2017 says the direct-supervision wing 'has been idle almost since the Eagle County Commissioners approved the project 10 years ago', which points to approval around 2007. That is approximate, so no exact year is coded. Source: https://www.vaildaily.com/news/eagle-county-jail-wrestling-with-capacity-as-budget-woes-continue. Vail Daily/Enterprise (March 24, 2010) calls it the '$5 million jail addition', but Vera lists $34.5M. Vera's figure may include other Justice Center work. Next step: Eagle County BOCC minutes for 2006-2008.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "08037",
+  "county": "Eagle County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable",
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": "bounded",
+  "proposed_year": null,
+  "proposed_bound": 2009,
+  "evidence_quote": "Vail Daily, Apr 28, 2017: wing idle \"almost since the Eagle County Commissioners approved the project 10 years ago\"; \"The county jail's direct supervision wing has been closed since 2009, just after it opened.\" Vail Daily, Dec 18, 2009 (fetch returned a paraphrase, not full text): the new wing was open for public tours Dec. 28, with a 40-bed dorm unit and a 16-bed work-release unit, raising capacity from 72 to 126; the wing is \"securely separated from the facility where inmates are currently housed.\"",
+  "evidence_urls": [
+   "https://www.vaildaily.com/news/you-can-tour-eagle-county-jail/",
+   "https://www.vaildaily.com/news/eagle-county-jail-wrestling-with-capacity-as-budget-woes-continue"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip.",
+  "rationale": "The auto-flag is correct: this bound rests only on completion/opening, from the Dec 18, 2009 tour notice, which I confirmed. That makes it valid but weak. The 2017 article says commissioners approved the project about 10 years earlier (around 2007), which is too vague to code. I used 2 searches looking for a 2007-2008 approval, contract or construction-start source to tighten the bound; neither turned up any Eagle County coverage. Bounded 2009 therefore stands, and I propose no change. There are two concerns. First, the bound can probably be improved, likely to 2007 or 2008, from Eagle County BOCC minutes or Eagle Valley Enterprise archives. Second, there is an unresolved project-identity problem. Pass-2 notes cite a 2010 article calling it a '$5 million jail addition' for 56 beds, while Vera lists 'Jail Expansion: $34.5M (2010)', about seven times higher. Vera's figure may include other Justice Center work or be wrong. The bound only holds if Vera's entry is this wing."
+ },
+ "judge_votes": {}
+}

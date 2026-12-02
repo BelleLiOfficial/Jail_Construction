@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "29095",
+  "id": "800",
+  "state": "MO",
+  "county": "Jackson County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $363.6M (2020)"
+ },
+ {
+  "fips": "29101",
+  "id": "803",
+  "state": "MO",
+  "county": "Johnson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $0.0M (2022)"
+ },
+ {
+  "fips": "29161",
+  "id": "811",
+  "state": "MO",
+  "county": "Phelps County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $2.6M (2019) | Jail Expansion: $13.9M (2022)"
+ },
+ {
+  "fips": "29183",
+  "id": "815",
+  "state": "MO",
+  "county": "St. Charles County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: Amount unknown (2009) | Jail Expansion (Pending): $61.4M (2022)"
+ },
+ {
+  "fips": "29213",
+  "id": "820",
+  "state": "MO",
+  "county": "Taney County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $39.3M (2008)"
+ }
+]

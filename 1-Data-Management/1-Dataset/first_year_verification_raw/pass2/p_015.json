@@ -1,0 +1,59 @@
+[
+ {
+  "fips": "13127",
+  "id": "264",
+  "state": "GA",
+  "county": "Glynn County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $32.1M (2014)",
+  "pass1_notes": "Approval clearly came before 2014. The jail expansion was funded by the SPLOST 5 referendum, which was before 2008. A GPB article from Feb 2011 says the county 'embarked on jail expansion in downtown Brunswick' about three years earlier, and a June 2011 commission vote moved the site. The project's cost grew from $9M to over $20M, and probably to Vera's $32.1M. I could not find the year SPLOST 5 passed (possibly around 2004-2006). The Brunswick News returned 429 and the GA Historic Newspapers page was blocked, so the earliest approval year is undetermined. If an upper bound is acceptable, the 2011 commission vote is a dated formal approval. The 1985 SPLOST jail project is an unrelated, older facility.",
+  "pass1_urls": [
+   "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn90052427/2008-10-06/ed-1/seq-1",
+   "https://www.gpb.org/node/42496",
+   "https://www.gpb.org/node/36235"
+  ]
+ },
+ {
+  "fips": "13135",
+  "id": "267",
+  "state": "GA",
+  "county": "Gwinnett County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $116.7M (2006)",
+  "pass1_notes": "Vera's 2006 date is the completion and opening of the expansion. The 2007 State of the County says 'Pre-Trial Detention Center expansion opened with 1,440 beds'. The voter approval is certainly earlier: the late-2002 State of the County already calls the $75M bond 'voter-approved'. The 2004 report says 'Construction of $75 million jail expansion begins in 2004'. The bonds are 'General Obligation Bonds (Detention Center Expansion Project), Series 2003'. The referendum was probably in November 2002, but no source I found states the election date, so approved_year is left null. The upper bound is 2002, and vera_year 2006 is too late. A follow-up search of 2002 Gwinnett election results would settle it.",
+  "pass1_urls": [
+   "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2003_state_county-pdf",
+   "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2004_state_county-pdf",
+   "https://www.gwinnettcounty.com/documents/d/gwinnett-county/2007_state_of_the_county-pdf",
+   "https://www.gwinnettcounty.com/government/departments/board-of-commissioners/meeting-videos/-/ecv/showInfo/85"
+  ]
+ },
+ {
+  "fips": "13151",
+  "id": "273",
+  "state": "GA",
+  "county": "Henry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: $25.0M (2007)",
+  "pass1_notes": "Used 4 searches and found no dated source for the approval of the 2002 jail expansion (amount unknown) or the 2007 $25M expansion. Online sources cover only later jail items: a SPLOST V (2019) jail pod for $10M, and 2020/2023 roof, HVAC and security contracts. Henry Herald archives and 2000-2002 BOC minutes would be needed.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "13153",
+  "id": "274",
+  "state": "GA",
+  "county": "Houston County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $83.7M (2002) | Jail Expansion: $10.1M (2020)",
+  "pass1_notes": "Approval was almost certainly before 2002, but no source dates it. The 2001 DCA Short Term Work Program lists 'Determine new method of financing (SPLOST) and identify architects to design construction plans for Courthouse and Jail facility' as Completed. It also lists 'Construction of Jail and Courthouse facilities in Perry using SPLOST funds' and 'Complete construction of new courthouse and jail' (2002, about $44M SPLOST). The Georgia Encyclopedia says voters approved a SPLOST for the new Perry courthouse, with construction beginning in 2000. A March 1997 newspaper (Ga. Historic Newspapers; page inaccessible) indicates the jail was still in planning in 1997. That suggests a SPLOST approval around 1997-1999, but the year is not dated. The detention center opened in 2002.",
+  "pass1_urls": [
+   "https://dca.georgia.gov/document/plans/houston-county-stwp-2001/download",
+   "https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/houston-county/houston-courthouse-bowman_001/",
+   "https://splost.houstoncountyga.gov/project/jail-roof-replacement-in-houston-county/"
+  ]
+ }
+]

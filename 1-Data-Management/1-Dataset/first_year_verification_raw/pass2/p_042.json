@@ -1,0 +1,60 @@
+[
+ {
+  "fips": "27139",
+  "id": "736",
+  "state": "MN",
+  "county": "Scott County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005)",
+  "pass1_notes": "The 264-bed jail inside the Law Enforcement Center 'opened in 2005', so Vera's year is the opening and approval was earlier, probably about 2002-2003. A December 2006 county letter to Pauly Jail Building Co. confirms an 'approved budget' but gives no approval date. No dated board vote or bond approval was found. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.scottcountymn.gov/1081/County-Jail",
+   "https://cdn.zephyrcms.com/25149147-a1c3-429b-954f-b473668c2453/-/inline/yes/scott-county-government-center.pdf"
+  ]
+ },
+ {
+  "fips": "27141",
+  "id": "737",
+  "state": "MN",
+  "county": "Sherburne County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $25.7M (2005) | Defeated Jail Expansion: Amount unknown (2019)",
+  "pass1_notes": "A Star News editorial says 'In 2005, another expansion was completed and the jail guaranteed 400 beds to the USM's and ICE inmates', so 2005 is the completion year. No dated county board approval was found. The defeated 2019 expansion does not count. Used 4 searches.",
+  "pass1_urls": [
+   "https://dev.hometownsource.com/elk_river_star_news/opinion/editorials/protests-have-sent-inaccurate-messages/article_e61533c2-e9e9-11e8-bf7e-a33511acd5c8.html"
+  ]
+ },
+ {
+  "fips": "27145",
+  "id": "738",
+  "state": "MN",
+  "county": "Stearns County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011) | Jail Expansion (Pending): $49.3M (2022)",
+  "pass1_notes": "Sources conflict on the year. The Star Tribune (seen only as a search snippet, page returned 403) says 'A 2011 study concluded the law enforcement center... was nearing the end of its useful life. At the time, the county board approved a partial remodel', which may support 2011. KVSC (Sep 13, 2012) says the Board reviewed the Criminal Justice Space Study 'earlier this year' and appointed a committee and directed Phase 1 work. KNSI says the county 'allocated $5 million for the Law Enforcement Center in 2012'. Bids (about $2.7M of a $5.1M remodel adding 20 cells) were approved Oct 8, 2013. The formal approval is probably 2011 or 2012, but no source clearly dates it. Used 3 searches.",
+  "pass1_urls": [
+   "https://m.startribune.com/stearns-county-weighs-options-as-jail-overflows/600049806",
+   "https://www.kvsc.org/?p=9372",
+   "https://knsiradio.com/?p=417315",
+   "https://www.kvsc.org/?p=8470"
+  ]
+ },
+ {
+  "fips": "27171",
+  "id": "745",
+  "state": "MN",
+  "county": "Wright County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: Amount unknown (2009)",
+  "pass1_notes": "No dated county board vote or bond approval found. Correctional News (July 14, 2006) reports KKE Architects 'will also design a new 260-bed jail and law enforcement center in Wright County' with construction 'expected to be complete in 2009'. That shows the project was underway by mid-2006, so approval was probably 2005-2006, earlier than vera_year 2009. Patch says the county decided to build 'in the early 2000s' but gives no year. Picking an architect does not count as approval. Board minutes from 2005-2006 or Herald Journal archives are needed.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2006/07/14/kke-architects-working-on-facilities-in-south-dakota-and-minnesota/",
+   "https://www.americancityandcounty.com/?p=13624",
+   "https://patch.com/minnesota/stmichael/inside-the-walls-of-the-wright-county-jail"
+  ]
+ }
+]

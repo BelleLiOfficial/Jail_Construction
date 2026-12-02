@@ -1,0 +1,53 @@
+[
+ {
+  "fips": "12061",
+  "id": "195",
+  "state": "FL",
+  "county": "Indian River County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $34.8M (2007)",
+  "pass1_notes": "Only jail-directory sites were found. They say the jail was expanded in 2007 (40,000 sq ft, $23M, four 64-bed dorms), so Vera's 2007 is likely the completion or opening year. No commission vote, bond or financing date was found. Used 3 searches.",
+  "pass1_urls": [
+   "https://www.jailexchange.com/city-and-county-jails/florida/indian-river-county/indian-river-county-jail"
+  ]
+ },
+ {
+  "fips": "12081",
+  "id": "200",
+  "state": "FL",
+  "county": "Manatee County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $17.1M (2022)",
+  "pass1_notes": "The likely project is the jail Medical/Mental Health Wing (144 beds, Gilbane design-build, project start Nov 27 2023). No dated commission approval was found.",
+  "pass1_urls": [
+   "https://nelsonworldwide.com/projects2/manatee-county-jail-medical-wing/"
+  ]
+ },
+ {
+  "fips": "12091",
+  "id": "205",
+  "state": "FL",
+  "county": "Okaloosa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003) | Defeated Jail Expansion: $235.6M (2007) | Defeated Jail Expansion: $26.1M (2016)",
+  "pass1_notes": "The county Corrections history page, as quoted in search results, says that in 2003 another housing area (D Pod, 120 beds) was completed, raising design capacity to 594. Vera's 2003 is therefore a completion year. No dated commission approval or financing for the D Pod was found. The direct fetch of the history page failed. The other tooltip projects (2007, 2016) were defeated. Used 3 searches.",
+  "pass1_urls": [
+   "http://co.okaloosa.fl.us/corrections/history",
+   "https://www.myokaloosa.com/sites/default/files/users/puser/RFP%2047-19%20Inmate%20medical%20services.pdf"
+  ]
+ },
+ {
+  "fips": "12095",
+  "id": "207",
+  "state": "FL",
+  "county": "Orange County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $112.0M (2006) | Jail Expansion: $165.7M (2002)",
+  "pass1_notes": "Used all 3 searches without finding a dated approval. General searches returned only Orange County CA (Musick jail) results, and orlandosentinel.com is blocked from search, so no Orlando Sentinel archive or Orange County FL BCC minutes could be reached. A guessed ocfl.net corrections history URL returned 404. The 2006 New Jail entry was not checked for an earlier approval.",
+  "pass1_urls": []
+ }
+]

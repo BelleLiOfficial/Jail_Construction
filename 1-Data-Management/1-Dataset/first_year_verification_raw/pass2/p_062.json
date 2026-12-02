@@ -1,0 +1,52 @@
+[
+ {
+  "fips": "36071",
+  "id": "921",
+  "state": "NY",
+  "county": "Orange County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $147.8M (2004)",
+  "pass1_notes": "Four searches found no dated legislature approval or bond for the Orange County (NY) jail expansion in Goshen. Results were mostly about Orange County CA and NC. One source says the Goshen jail has held ICE detainees since 2008. Times Herald-Record archives or Orange County Legislature minutes from 2002-2005 would be the next places to check.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "36083",
+  "id": "923",
+  "state": "NY",
+  "county": "Rensselaer County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $61.8M (2011)",
+  "pass1_notes": "Vera's 2011 appears to be the completion year. An October 20, 2011 ribbon-cutting article says the state Commission of Correction mandated the expansion and that the phase one expansion 'took place over the span of two years' ($44.3M final cost, below the $47.5M estimate). That puts construction start around 2009 and the approval likely in 2007-2008. However, I found no dated legislature approval or bond vote, so the row is unverified. It looks like a likely correction to an earlier year if Troy Record or Times Union archives from 2007-2008 can be found.",
+  "pass1_urls": [
+   "https://www.benningtonbanner.com/local-news/rensselaer-county-cuts-ribbon-on-significantly-expanded-jail/article_ece1317b-cdc4-5a5f-8ac4-f2dc1ad8daaa.html"
+  ]
+ },
+ {
+  "fips": "39013",
+  "id": "1019",
+  "state": "OH",
+  "county": "Belmont County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $18.9M (2008) | Jail Expansion (Pending): $25.6M (2022)",
+  "pass1_notes": "Sources show only that a new wing was built in 2008, raising capacity from 84 to 144 beds. A BJA document lists a 96-bed expansion at the Belmont County Justice Center, with no date. Four searches found no dated commission vote or financing approval.",
+  "pass1_urls": [
+   "https://wtov9.com/news/local/belmont-county-taking-steps-to-add-to-jail"
+  ]
+ },
+ {
+  "fips": "39017",
+  "id": "1018",
+  "state": "OH",
+  "county": "Butler County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $69.7M (2002) | Jail Expansion: $7.6M (2021)",
+  "pass1_notes": "The sheriff's history says that in 2000 the Sheriff's Office and County Commissioners 'began the construction of a new, Direct Supervision, Maximum Security jail at a cost of approximately 40 million dollars,' and that the facility opened in August 2002. The approval likely predates 2002 (around 2000 or earlier), but no dated approval vote or financing was found.",
+  "pass1_urls": [
+   "https://butlersheriff.org/history"
+  ]
+ }
+]

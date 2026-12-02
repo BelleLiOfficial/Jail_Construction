@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "51041",
+  "id": "1413",
+  "state": "VA",
+  "county": "Chesterfield County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $23.8M (2006) | Jail Expansion: $66.0M (2013)"
+ },
+ {
+  "fips": "51069",
+  "id": "1415",
+  "state": "VA",
+  "county": "Frederick County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005) | Jail Expansion: Amount unknown (2007)"
+ },
+ {
+  "fips": "51107",
+  "id": "1418",
+  "state": "VA",
+  "county": "Loudoun County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $38.4M (2007) | Jail Expansion: $4.8M (2012)"
+ },
+ {
+  "fips": "51153",
+  "id": "1424",
+  "state": "VA",
+  "county": "Prince William County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $77.2M (2008) | Jail Expansion: $54.0M (2019)"
+ },
+ {
+  "fips": "53003",
+  "id": "1434",
+  "state": "WA",
+  "county": "Asotin County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $40.5M (2019)"
+ }
+]

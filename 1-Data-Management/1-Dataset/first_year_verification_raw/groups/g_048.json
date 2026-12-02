@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "37081",
+  "id": "959",
+  "state": "NC",
+  "county": "Guilford County",
+  "first_project": "New Jail",
+  "vera_year": 2013,
+  "tooltip": "New Jail: $149.9M (2013)"
+ },
+ {
+  "fips": "37085",
+  "id": "961",
+  "state": "NC",
+  "county": "Harnett County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $31.3M (2008)"
+ },
+ {
+  "fips": "37087",
+  "id": "962",
+  "state": "NC",
+  "county": "Haywood County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $16.9M (2005) | Jail Expansion (Pending): $24.9M (2021)"
+ },
+ {
+  "fips": "37097",
+  "id": "965",
+  "state": "NC",
+  "county": "Iredell County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $31.9M (2019)"
+ },
+ {
+  "fips": "37101",
+  "id": "967",
+  "state": "NC",
+  "county": "Johnston County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $51.5M (2019)"
+ }
+]

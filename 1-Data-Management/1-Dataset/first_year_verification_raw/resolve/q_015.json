@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "06085",
+  "id": "130",
+  "state": "CA",
+  "county": "Santa Clara County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "New Jail: $738.5M (2022)",
+  "research_status": "corrected",
+  "approved_year": 2015,
+  "approval_event": "Santa Clara County Board of Supervisors voted unanimously to spend $950,000 to design a new Main Jail South replacement tower and to apply for state construction funds. The project was halted in Oct 2020 and a re-scoped 500-bed jail on the same Main Jail South site was approved 3-2 in Jan 2022.",
+  "approval_date": "2015-02-10",
+  "evidence_quote": "The five-member board voted unanimously to spend $950,000 toward designing the proposed new Main Jail South tower",
+  "source_urls": [
+   "https://nbcbayarea.com/news/local/santa-clara-county-supervisors-ok-plan-to-seek-state-funds-for-new-jail-tower/1992370",
+   "https://correctionalnews.com/2015/03/11/santa-clara-county-moves-forward-jail-plan/",
+   "https://padailypost.com/2022/01/26/county-considering-new-jail-though-some-want-a-facility-to-deal-with-mental-health-issues-of-arrestees/"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The 2022 vote (3-2, Jan 2022) approved the 500-bed maximum-security jail on the former Main Jail South site. That is the same facility the board first approved in Feb 2015 (design money plus a state funding application, reported by NBC and Correctional News). I treated 2022 as a re-scoped version of the 2015 project, which gives 2015. The board halted the project in Oct 2020 before reviving it, so if a halt counts as a break, use 2022 (confirmed).",
+  "verdict": "accept",
+  "verifier_final_year": 2015,
+  "verifier_reason": "I read NBC Bay Area (Feb 10, 2015). The board unanimously approved the plan to replace Main Jail South, approving $950K for design and starting the application for state construction funds. Correctional News (Mar 11, 2015) confirms the board voted to take steps toward building a new jail. The 2022 500-bed approval re-scoped the same Main Jail South replacement, so under the re-scoping rule the earlier year counts. Caveat: if the Oct 2020 halt is treated as abandonment, 2022 would stand.",
+  "verifier_quote": "voted unanimously to spend $950,000 toward designing the proposed new Main Jail South tower",
+  "verifier_sources": [
+   "https://nbcbayarea.com/news/local/santa-clara-county-supervisors-ok-plan-to-seek-state-funds-for-new-jail-tower/1992370",
+   "https://correctionalnews.com/2015/03/11/santa-clara-county-moves-forward-jail-plan/"
+  ],
+  "final_year": 2015,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06085",
+  "county": "Santa Clara County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "NBC Bay Area (Published February 10, 2015): the five-member board \"voted unanimously to spend $950,000 toward designing the proposed new Main Jail South tower\"; the board also voted \"to begin the process of applying for construction funds with the state.\" Correctional News (2015/08/26): \"The Santa Clara County Board of Supervisors adopted a resolution on Aug. 11 to apply for state funding\" ... \"The resolution will allow the county to seek SB 863 jail construction financing dollars\" ... \"to replace the outdated Main Jail South that was constructed in the 1950s.\" Palo Alto Daily Post (2022/01/26): \"And in October 2020, the board voted to halt work on the new 535-bed jail.\" ... \"approved a plan to build a 500-bed maximum-security jail in San Jose.\" ... \"The new jail would be built at the former site of the Main Jail South.\" Local News Matters (Nov 20, 2020): \"unanimously voted Tuesday to reinforce its commitment to build a new mental health facility instead of a new jail\".",
+  "evidence_urls": [
+   "https://nbcbayarea.com/news/local/santa-clara-county-supervisors-ok-plan-to-seek-state-funds-for-new-jail-tower/1992370",
+   "https://correctionalnews.com/2015/03/11/santa-clara-county-moves-forward-jail-plan/",
+   "https://correctionalnews.com/2015/08/26/santa-clara-county-seek-funding-new-jail/",
+   "https://padailypost.com/2022/01/26/county-considering-new-jail-though-some-want-a-facility-to-deal-with-mental-health-issues-of-arrestees/",
+   "https://localnewsmatters.org/2020/11/20/santa-clara-supervisors-try-to-reimagine-new-jail-to-accommodate-mental-health-services/"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip, so defeat_before_pass is unaffected.",
+  "rationale": "Source: the NBC Feb 10, 2015 quote and the Correctional News Mar 2015 article both check out. I also found a stronger 2015 approval that the record does not cite: on Aug 11, 2015 the board adopted a resolution to apply for SB 863 lease-revenue financing (about $80M state, about $243M total, county to pay the rest). That is a grant-application vote with a county match, so it counts under the rule. Under the re-scoping rule, 2015 is therefore well supported. Santa Clara is not on the BSCC lists of AB 900 Phase I/II or SB 1022 applicants, and my search found no approval before 2015.\n\nConcern, with no change proposed: this is more than a re-scope. In Oct 2020 the board voted to halt the 535-bed (about $390M) jail. In Nov 2020 it voted to build a mental health facility \"instead of a new jail\". In Jan 2022 a new 500-bed jail was approved 3-2 on the same Main Jail South site. Vera's $738.5M (2022) reflects the revived project. Same site and purpose support continuity, and Main Jail South had already been demolished under the 2015 project. But an explicit abandonment vote followed by revival is a judgment call the coding rule does not address. If abandonment breaks continuity, first_year should be 2022 (confirmed). A human should decide this consistently across counties with halted and revived projects."
+ },
+ "judge_votes": {}
+}

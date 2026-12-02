@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "18057",
+  "id": "407",
+  "state": "IN",
+  "county": "Hamilton County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $43.1M (2007) | Jail Expansion: $16.9M (2018)"
+ },
+ {
+  "fips": "18061",
+  "id": "409",
+  "state": "IN",
+  "county": "Harrison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: Amount unknown (2012) | Jail Expansion: Amount unknown (2020)"
+ },
+ {
+  "fips": "18063",
+  "id": "410",
+  "state": "IN",
+  "county": "Hendricks County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "New Jail: $85.7M (2022)"
+ },
+ {
+  "fips": "18071",
+  "id": "414",
+  "state": "IN",
+  "county": "Jackson County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $12.9M (2019)"
+ },
+ {
+  "fips": "18073",
+  "id": "415",
+  "state": "IN",
+  "county": "Jasper County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $16.8M (2008)"
+ }
+]

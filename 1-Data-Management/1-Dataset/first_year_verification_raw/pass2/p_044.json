@@ -1,0 +1,50 @@
+[
+ {
+  "fips": "29161",
+  "id": "811",
+  "state": "MO",
+  "county": "Phelps County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $2.6M (2019) | Jail Expansion: $13.9M (2022)",
+  "pass1_notes": "Sources from 2025 mention a $21M expansion that doubled the jail to 400 beds, but no source dated a commission vote, financing approval or ballot measure. The Nov 2019 Phelps County use-tax ballot measure was not jail-related, per STLPR.",
+  "pass1_urls": [
+   "https://www.visaverge.com/news/phelps-county-jail-reverses-course-resumes-ice-detainees/"
+  ]
+ },
+ {
+  "fips": "29183",
+  "id": "815",
+  "state": "MO",
+  "county": "St. Charles County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: Amount unknown (2009) | Jail Expansion (Pending): $61.4M (2022)",
+  "pass1_notes": "No source found for the 2009 jail expansion or its approval. The results covered only the 2024-2026 ~$50M renovation, funded by ARPA and Prop K capital sales tax bonds (the Prop K renewal passed in 2024; the tax was first passed in 1991). That is the later pending project, not the target.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "29213",
+  "id": "820",
+  "state": "MO",
+  "county": "Taney County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $39.3M (2008)",
+  "pass1_notes": "4 searches found no dated approval (ballot measure, bond or COPs, or commission vote) for the Taney County Justice Center/jail in Forsyth, a 116,750 sq ft facility designed by Shive-Hattery. The results covered only the 2020 3/8-cent law enforcement sales tax, which is unrelated to construction approval. The next places to check are the Missouri Auditor bond repository and Taney County Times archives.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "28017",
+  "id": "748",
+  "state": "MS",
+  "county": "Chickasaw County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $11.2M (2007)",
+  "pass1_notes": "No dated approval found for the 2007 $11.2M new jail in Houston, MS (the Chickasaw County Regional Correctional Facility, 120 Lancaster Circle). Searches mostly returned Chickasaw County, Iowa. The Mississippi bills of 1999-2005 on a Chickasaw regional facility were state legislation, not county approvals.",
+  "pass1_urls": [
+   "https://www.mdoc.ms.gov/node/1128"
+  ]
+ }
+]

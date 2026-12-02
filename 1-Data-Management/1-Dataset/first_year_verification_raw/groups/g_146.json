@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "39057",
+  "id": "1031",
+  "state": "OH",
+  "county": "Greene County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "Defeated New Jail: $61.4M (2021) | New Jail: $80.4M (2022)"
+ },
+ {
+  "fips": "39113",
+  "id": "1046",
+  "state": "OH",
+  "county": "Montgomery County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $19.4M (2008) | Jail Expansion (Pending): $216.5M (2022)"
+ },
+ {
+  "fips": "39119",
+  "id": "1047",
+  "state": "OH",
+  "county": "Muskingum County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $54.4M (2021) | Defeated New Jail: $44.8M (2017)"
+ },
+ {
+  "fips": "39133",
+  "id": "1051",
+  "state": "OH",
+  "county": "Portage County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $25.5M (2020)"
+ },
+ {
+  "fips": "39139",
+  "id": "1053",
+  "state": "OH",
+  "county": "Richland County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: Amount unknown (2008) | Jail Expansion: Amount unknown (2019)"
+ }
+]

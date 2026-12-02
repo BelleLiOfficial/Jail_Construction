@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "20169",
+  "id": "542",
+  "state": "KS",
+  "county": "Saline County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $103.0M (2021)",
+  "research_status": "corrected",
+  "approved_year": 2020,
+  "approval_event": "Voters approved up to $89.655M in jail bonds and a special 1/2-cent sales tax at the November 2020 general election",
+  "approval_date": "2020-11",
+  "evidence_quote": "While voters authorized up to $89.655 million in bonds at the election last November ... the special \u00bd-cent sales tax also approved by voters in November 2020",
+  "source_urls": [
+   "https://salinapost.com/posts/6e0c7ff1-2606-4420-94e5-c8e1f7d3cd01"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "Salina Post (Jul 11, 2021) explicitly dates voter approval to Nov 2020; Vera's 2021 matches the first bond sale (~$74.9M sold Aug 2021). An earlier 2014 $46.5M jail bond/sales tax proposal was put on the ballot (KMUW 2014-07-18) but was apparently a different proposal and was not counted (no evidence it passed).",
+  "verdict": "accept",
+  "verifier_final_year": 2020,
+  "verifier_reason": "The Salina Post article (Jul 11, 2021) says voters approved the jail bonds (up to $89.655M) and the special 1/2-cent sales tax in November 2020. A bond/sales-tax referendum passing is a formal approval, and it matches Vera's New Jail ($103.0M) listed for 2021, which is when the bonds were sold. The 2014 ballot proposal was a separate, earlier proposal with no evidence that it passed, so it does not count. I found no earlier formal approval.",
+  "verifier_quote": "While voters authorized up to $89.655 million in bonds at the election last November ... special \u00bd-cent sales tax also approved by voters in November 2020",
+  "verifier_sources": [
+   "https://salinapost.com/posts/6e0c7ff1-2606-4420-94e5-c8e1f7d3cd01"
+  ],
+  "final_year": 2020,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "20169",
+  "county": "Saline County",
+  "outcome": "concern",
+  "issue_types": [
+   "defeat_ordering",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Salina Post (Jul 11, 2021): \"voters authorized up to $89.655 million in bonds at the election last November\" ... \"the special \u00bd-cent sales tax also approved by voters in November 2020\" ... \"the bond sale for the first $75 million would occur on August 5.\" KSAL (Nov 4, 2014) election results: \"Jail Question: Shall A $46.5 Million Criminal Justice Complex Be Built Funded Through A 1/2 Cent Tax\" \"No 6,369\" \"Yes 5,487\".",
+  "evidence_urls": [
+   "https://salinapost.com/posts/6e0c7ff1-2606-4420-94e5-c8e1f7d3cd01",
+   "https://www.ksal.com/?p=11117",
+   "https://salinapost.com/posts/760ceae0-4302-4733-badd-da904b325423"
+  ],
+  "defeat_order_note": "Vera's tooltip lists no Defeated entry, but KSAL's final results show the Nov 4, 2014 county jail referendum ($46.5M criminal justice complex, 1/2-cent tax) was DEFEATED 6,369-5,487, six years before the Nov 2020 approval. If defeat_before_pass is meant to capture real prior defeats, this county would be 1, not 0 from the tooltip.",
+  "rationale": "First_year is correct. The Salina Post (Jul 11, 2021) confirms voters approved up to $89.655M in bonds plus a 1/2-cent sales tax in Nov 2020. That is a referendum approval of the same new jail (392 beds) Vera lists at $103.0M for 2021, the year of the first bond sale (Aug 2021). The Aug 2020 commission resolution only put the question on the ballot (headline: 'Half-cent sales tax question on Nov. 3 ballot for jail project'), so it is not an earlier approval, and it falls in 2020 anyway. The noteworthy issue is that the notes say the 2014 proposal had 'no evidence it passed'. In fact, KSAL's official results show it was voted down. Vera's tooltip omits this defeated referendum, so defeat_before_pass is probably understated for Saline. First_year needs no change."
+ },
+ "judge_votes": {}
+}

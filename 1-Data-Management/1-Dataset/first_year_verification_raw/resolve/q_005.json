@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "05131",
+  "id": "88",
+  "state": "AR",
+  "county": "Sebastian County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $6.2M (2007) | Jail Expansion (Pending): Amount unknown (2019)",
+  "research_status": "confirmed",
+  "approved_year": 2007,
+  "approval_event": "County decided in 2007 to proceed with the jail expansion (90 beds, $4.14M)",
+  "approval_date": "2007",
+  "evidence_quote": "In 2007 the decision was made to proceed with the expansion, due to overcrowding issues in the jail.",
+  "source_urls": [
+   "https://sebastiancountyar.gov/Sheriff/Adult-Detention-Center",
+   "https://www.arkansasonline.com/news/2016/oct/23/officials-take-stock-of-overcrowded-jai/"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The county sheriff page dates the decision to 2007 but does not name the body or the vote. The expansion added 90 beds for $4,142,657. Vera's $6.2M matches the original 1995 construction cost ($6,179,646), not the 2007 expansion, so Vera's amount may be mis-attributed.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2007,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "05131",
+  "county": "Sebastian County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "County page: \"In 2007 the decision was made to proceed with the expansion, due to overcrowding issues in the jail.\" \"The expansion cost for adding an addition 90 inmate beds was $4,142,657.\" \"originally constructed in 1995 ... at a cost of $6,179,646\". ADG Oct 23, 2016: \"The jail was built in 1995 to hold 266 prisoners\"; capacity raised to 356 in the \"2007 expansion\".",
+  "evidence_urls": [
+   "https://sebastiancountyar.gov/Sheriff/Adult-Detention-Center",
+   "https://www.arkansasonline.com/news/2016/oct/23/officials-take-stock-of-overcrowded-jai/"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "The quote is verified. The auto-flag and the pass-1 note claim Vera's $6.2M is mis-attributed to the 1995 construction cost ($6.18M). That is probably a coincidence. Vera's amounts appear inflation-adjusted by about 1.5x for 2007, matching Craighead's $1.8M to $2.7M, and $4.14M x 1.5 is about $6.2M. So Vera's entry does match the 2007 90-bed expansion. The remaining concern is the approval event itself. The county page says only that 'the decision was made' in 2007; it names no body or vote. The ADG (2016) and a 2021 ADG report, seen only as a search summary, describe capacity as raised to 356 'in 2007'. That suggests the beds may have been in place by 2007, which would put the formal decision earlier (2005-06). My two searches found no dated Quorum Court vote. first_year 2007 is not contradicted, but the confirmation should carry no more than medium confidence."
+ },
+ "judge_votes": {}
+}

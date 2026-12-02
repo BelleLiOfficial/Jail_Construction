@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "49011",
+  "id": "1397",
+  "state": "UT",
+  "county": "Davis County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $39.8M (2005) | Jail Expansion: $10.7M (2019)"
+ },
+ {
+  "fips": "49037",
+  "id": "1404",
+  "state": "UT",
+  "county": "San Juan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $13.9M (2011)"
+ },
+ {
+  "fips": "49045",
+  "id": "1406",
+  "state": "UT",
+  "county": "Tooele County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $34.2M (2012)"
+ },
+ {
+  "fips": "49047",
+  "id": "1407",
+  "state": "UT",
+  "county": "Uintah County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $62.3M (2010)"
+ },
+ {
+  "fips": "49049",
+  "id": "1408",
+  "state": "UT",
+  "county": "Utah County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $32.1M (2008)"
+ }
+]

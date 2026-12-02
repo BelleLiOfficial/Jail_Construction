@@ -1,0 +1,60 @@
+[
+ {
+  "fips": "17163",
+  "id": "380",
+  "state": "IL",
+  "county": "St. Clair County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Defeated Jail Expansion: $49.0M (2014) | Jail Expansion: $64.0M (2017)",
+  "pass1_notes": "Confirmed March 2014 quarter-cent sales tax referendum for a $37M jail expansion was defeated (68% no) - does not count. 2009 AP noted recession delayed expansion plans. No source found dating a board approval of the 2017 $64M expansion. 4 searches used.",
+  "pass1_urls": [
+   "https://www.corrections1.com/corrections/articles/ill-sales-tax-to-fund-jail-expansion-is-rejected-wzk5VatUffx8V3CO/"
+  ]
+ },
+ {
+  "fips": "17179",
+  "id": "381",
+  "state": "IL",
+  "county": "Tazewell County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $28.1M (2003)",
+  "pass1_notes": "Target is the $16.5M Tazewell County Justice Center in Pekin (196-bed jail, designed by Dewberry, built as a joint city/county public safety complex). Sources date only occupancy, not approval: Pekin Public Library says 'In 2003 the jail and sheriff's department moved to the current $16.5 million Tazewell County Justice Center', and JailExchange says 'built and first occupied in 2002'. So Vera's 2003 is probably the opening year, and the actual approval was likely around 1999-2001. No dated county board vote or bond authorization was found (4 searches). The 2024-25 Justice Center Annex is a separate, later project.",
+  "pass1_urls": [
+   "https://pekinpubliclibrary.org/the-tazewell-county-jail-of-1892/",
+   "https://www.jailexchange.com/city-and-county-jails/illinois/tazewell-county/tazewell-county-jail",
+   "https://www.dewberry.com/projects/tazewell-county-justice-complex"
+  ]
+ },
+ {
+  "fips": "17183",
+  "id": "382",
+  "state": "IL",
+  "county": "Vermilion County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: Amount unknown (2022)",
+  "pass1_notes": "Found no source on a 2022 Vermilion County (IL) jail expansion or a board vote for one. County minutes from 2018 and 2025 refer to an EARLIER 'jail expansion and juvenile detention' project, whose debt is paid with the quarter-percent public safety sales tax. Its approval year was not found, and it is unclear whether that is the same project Vera lists for 2022. The 2023 IDOC inspection lists 'Date of construction: 01/01/76' with the last-renovation date blank. Search results for 'Vermillion County' jail expansion are about Vermillion County, Indiana, not this county.",
+  "pass1_urls": [
+   "https://www.vercounty.org/wp-content/uploads/2021/01/County-Board-02-13-18-Minutes.pdf",
+   "https://vermilioncountyfirst.com/2025/01/14/vermilion-county-board-hears-financial-update/",
+   "https://idoc.illinois.gov/content/dam/soi/en/web/idoc/aboutus/jds2017/2023-jail-inspections/Vermilion%20County.pdf"
+  ]
+ },
+ {
+  "fips": "17197",
+  "id": "383",
+  "state": "IL",
+  "county": "Will County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $102.4M (2009)",
+  "pass1_notes": "Target is the roughly $70M expansion of the Adult Detention Facility (160,000 SF addition, capacity raised from about 322 to over 1,000). Harbour Contractors gives 'Start Date: 2005' and 'Completion Date: Spring 2009', and the sheriff says it was completed in May 2009. So Vera's 2009 is the completion year, and the approval was presumably in 2005 or earlier. No dated Will County Board approval or bond authorization was found (4 searches). Construction began by 2005, so a correction to 2005 or earlier is likely, but it could not be documented.",
+  "pass1_urls": [
+   "https://www.harbour-cm.com/work/will-county-adult-detention-facility/",
+   "https://willcosheriff.org/corrections/adult-detention-facility",
+   "https://willcounty.gov/will-county-refinances-bonds-to-save-taxpayers-20-million"
+  ]
+ }
+]

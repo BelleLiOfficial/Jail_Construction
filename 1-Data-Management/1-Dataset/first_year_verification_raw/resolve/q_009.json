@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "06023",
+  "id": "103",
+  "state": "CA",
+  "county": "Humboldt County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $28.5M (2018)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2015,
+  "approval_event": "On August 25, 2015 the Humboldt County Board of Supervisors adopted Resolution No. 15-89. It authorized the Sheriff's Office to apply to the BSCC for SB 863 jail construction funding for the jail expansion / Community Corrections Reentry Resource Center and committed county matching funds, as the BSCC's readiness-to-proceed requirement demanded. BSCC made a $20M conditional award in November 2015.",
+  "approval_date": "",
+  "evidence_quote": "BOARD OF SUPERVISORS, COUNTY OF HUMBOLDT, STATE OF CALIFORNIA Certified copy of portion of proceedings, Meeting of August 25, 2015 RESOLUTION NO. 15-89 RESOLUTION AUTHORIZING THE HUMBOLDT COUNTY SHERIFF'S OFFICE TO SUBMIT AN APPLICATION AND PROPOSAL FOR SB 863 CONSTRUCTION OF ADULT LOCAL CRIMINAL JUSTICE FACILITIES ... WHEREAS, the County of Humboldt has a critical need to expand its jail and other criminal justice facilities and is ready to seek competitive bidding",
+  "source_urls": [
+   "https://www.aclunc.org/docs/bscc/humboldt_county.pdf",
+   "https://www.northcoastjournal.com/news-2/county-nabs-20-million-for-new-transitional-jail-facility-3402092/"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "Likely approval year is 2015 (SB 863 application/award), but not verified. North Coast Journal (Nov 13, 2015) says the CAO 'expects the board of supervisors to officially accept the state funding award in the coming weeks' (late 2015/early 2016), which is future tense, not a dated approval. KRCR (Mar 1, 2023) reports the board approved the ~$30M expansion (likely a construction-stage approval). A 2013 SB 1022 application (Oct 2013, 80 beds, adjacent parking lot) was not funded; no board vote was found for it. Board minutes from Aug-Dec 2015 should settle this.",
+  "verdict": "accept",
+  "verifier_final_year": 2015,
+  "verifier_reason": "I OCR'd the ACLU NorCal-hosted SB 863 packet. Page 1 is the certified Board of Supervisors Resolution No. 15-89 from the August 25, 2015 meeting. It authorizes the Sheriff to apply for SB 863 construction financing for the Humboldt Community Corrections Reentry Resource Center at HCCF, and the proposal attests that the resolution identifies and authorizes the county's matching funds. That is a vote to apply for a state construction grant with a county match, so it counts. The $20M request and 44 beds match Vera's $28.5M 'Jail Expansion' (2018). The earlier October 2013 SB 1022 proposal was a different 80-bed minimum-security housing building on the parking lot between Fourth and Fifth streets (Corrections1, Oct 25, 2013). It was not funded, and I found no Board approval of it, so it does not move the year earlier.",
+  "verifier_quote": "BOARD OF SUPERVISORS, COUNTY OF HUMBOLDT, STATE OF CALIFORNIA Certified copy of portion of proceedings, Meeting of August 25, 2015 RESOLUTION NO. 15-89 RESOLUTION AUTHORIZING THE HUMBOLDT COUNTY SHERIFF'S OFFICE TO SUBMIT AN APPLICATION AND PROPOSAL FOR SB 863 CONSTRUCTION OF ADULT LOCAL CRIMINAL JUSTICE FACILITIES ... WHEREAS, the County of Humboldt has a critical need to expand its jail and other criminal justice facilities and is ready to seek competitive bidding ... the County included a Board of Supervisors' resolution doing the following: 1) identifying and authorizing an adequate amount of available matching funds to satisfy the counties' contribution",
+  "verifier_sources": [
+   "https://www.aclunc.org/docs/bscc/humboldt_county.pdf",
+   "https://www.corrections1.com/products/corrections/articles/calif-county-asks-for-state-funds-to-expand-jail-lHS9O43ouCk4IKDA/"
+  ],
+  "final_status": "corrected",
+  "final_year": 2015,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "The source is the county's SB 863 proposal packet hosted by ACLU NorCal; I OCR'd it from a scan, so the quote has been lightly normalized. Page 1 is the certified copy of Resolution 15-89. The proposal also attests to a Board resolution identifying and authorizing matching funds. On Aug 19, 2015 the CCP Executive Committee voted $500,000 in one-time cash match. BSCC made a $20M conditional award in Nov 2015 (North Coast Journal, Nov 13, 2015), and a Nov 2022 CCP record says HCSO was granted the award in 2016. The Board approved the construction stage around 2022-2023 (KRCR). An earlier SB 1022 application in Oct 2013 (80 beds, different site) was not funded, and I found no Board approval for it, so it is not counted.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06023",
+  "county": "Humboldt County",
+  "outcome": "concern",
+  "issue_types": [
+   "earlier_approval_exists",
+   "wrong_project"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Packet p.1 (freshly OCR'd): \"BOARD OF SUPERVISORS, COUNTY OF HUMBOLDT, STATE OF CALIFORNIA Certified copy of portion of proceedings, Meeting of August 25, 2015 RESOLUTION NO. 15-89 RESOLUTION AUTHORIZING THE HUMBOLDT COUNTY SHERIFF'S OFFICE TO SUBMIT AN APPLICATION AND PROPOSAL FOR SB 863 CONSTRUCTION OF ADULT LOCAL CRIMINAL JUSTICE FACILITIES ... WHEREAS, the County of Humboldt has a critical need to expand its jail and other criminal justice facilities and is ready to seek competitive bidding\"; proposal: \"the county included a Board of Supervisors' resolution doing the following: 1) identifying and authorizing an adequate amount of available matching funds\"; scope: \"construct a new, stand-alone Community Corrections Resource Center at the North end of HCCF ... a new 38-bed community transitional reentry inmate housing unit ... dedicated six-bed mental health treatment housing unit ... for a 44-bed total\". Corrections1 (Oct 25, 2013) on the SB 1022 proposal: a multi-story, minimum-security housing facility in \"the lot between Fourth and Fifth streets\" adding 80 new beds, expanding program space, and housing the community corrections resource center; up to \"$19 million in financing\".",
+  "evidence_urls": [
+   "https://www.aclunc.org/docs/bscc/humboldt_county.pdf",
+   "https://www.corrections1.com/products/corrections/articles/calif-county-asks-for-state-funds-to-expand-jail-lHS9O43ouCk4IKDA/"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I re-downloaded the ACLU-hosted SB 863 packet (it now redirects to aclunorcal.org) and OCR'd it. Resolution 15-89 (Aug 25, 2015) and the proposal's statement that a Board resolution authorizes matching funds are both confirmed. That is a vote to apply for a state construction grant with a county match, so it counts. The $20M request plus county cash (total $21.5M) and the 44-bed Reentry Resource Center are consistent with Vera's $28.5M (2018) Jail Expansion, so 2015 is well supported as a formal approval. Concern: the verifier dismissed the Oct 2013 SB 1022 proposal as a 'different' building, but Corrections1 (Oct 25, 2013) says it would also house the community corrections resource center and add reentry/minimum-security beds and program space next to the jail. It looks like an earlier, larger version of the same CCRC/reentry concept (80 beds, then re-scoped to 44 beds at the north end of HCCF). SB 1022 proposals ordinarily required a Board resolution. If the Board adopted one in Oct 2013, the rule's 'approved earlier version of the same facility' clause would move first_year to 2013. Two searches found no 2013 Board vote or resolution, and the article does not mention one, so I am not proposing a change. Humboldt Board minutes from Oct 2013 should be checked."
+ },
+ "judge_votes": {}
+}

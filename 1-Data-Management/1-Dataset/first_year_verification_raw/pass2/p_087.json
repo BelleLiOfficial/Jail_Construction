@@ -1,0 +1,30 @@
+[
+ {
+  "fips": "56035",
+  "id": "1505",
+  "state": "WY",
+  "county": "Sublette County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $13.9M (2004)",
+  "pass1_notes": "Vera 2004 is the opening year. Pinedale Online (Mar 26, 2004) says the jail was part of the $8.4M Sublette County Government Facilities Project: 'The Space Needs Analysis was done in 1998 by Brad Waters of Providence Architecture, Inc.'; 'Construction for the project began in January, 2002.'; guided by 'a five-year Master Plan with four phases.' So the county approved it no later than 2001, likely around 1999-2001, but no source found gives the date of the commission vote. No bond or tax election was found; the project was probably cash-funded from mineral revenues. Used 4 searches.",
+  "pass1_urls": [
+   "https://pinedaleonline.com/news/2004/03/NewSubletteCountyJai.htm",
+   "https://courthouses.co/?p=191"
+  ]
+ },
+ {
+  "fips": "56037",
+  "id": "1506",
+  "state": "WY",
+  "county": "Sweetwater County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $20.2M (2005)",
+  "pass1_notes": "Sources confirm only that the Rock Springs detention center 'was built in 2005', which is construction or opening and not approval. No source found for a commission vote, bond, or specific-purpose (sixth-penny) tax election funding the jail in about 2001-2004. The 2002 general election results on the WY SOS site list candidate races only. Likely sources: Rocket-Miner archives or county commission minutes from 2001-2004. Used 4 searches.",
+  "pass1_urls": [
+   "https://www.wyocourts.gov/app/uploads/2025/05/sweetwater-county-celebrates-the-completion-of-the-new-justice-center.html-charsetutf-8",
+   "https://www.sweetwaternow.com/justice-center-groundbreaking-opens-new-era/"
+  ]
+ }
+]

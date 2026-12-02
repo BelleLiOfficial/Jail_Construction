@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "30105",
+  "id": "839",
+  "state": "MT",
+  "county": "Valley County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $4.9M (2011)",
+  "pass1_notes": "The Glasgow Courier indicates the new Valley County detention center was completed in FY2010-11; a March 2014 article says it was 'finished three years ago'. Vera 2011 likely reflects completion. No dated commission vote, bond election or financing approval was found. Used 3 searches; the first attempt returned a usage-limit error.",
+  "pass1_urls": [
+   "https://glasgowcourier.com/section/news/2878"
+  ]
+ },
+ {
+  "fips": "37001",
+  "id": "933",
+  "state": "NC",
+  "county": "Alamance County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $19.7M (2007)",
+  "pass1_notes": "The Sheriff's Office says the new Detention Center was built in 2006 and opened in 2007 with 240 beds. LocalWiki says it was commissioned by the Board of Commissioners at an estimated $9M. No dated commission vote or financing approval was found after 4 searches.",
+  "pass1_urls": [
+   "https://sheriff.alamancecountync.gov/divisions/detention-center/",
+   "https://localwiki.org/alamance/Alamance_County_Jail"
+  ]
+ },
+ {
+  "fips": "37019",
+  "id": "938",
+  "state": "NC",
+  "county": "Brunswick County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $27.6M (2005)",
+  "pass1_notes": "The Sheriff's Office says the detention center was built in 2005 and operations moved in June 2005 (196 beds), with Phase 2 added in 2008. Vera's 2005 is therefore likely the completion year, and approval was probably earlier (around 2002-2003). No dated commissioners' approval or financing record was found after 4 searches.",
+  "pass1_urls": [
+   "https://www.brunswicksheriff.com/detention-center"
+  ]
+ },
+ {
+  "fips": "37021",
+  "id": "939",
+  "state": "NC",
+  "county": "Buncombe County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $37.1M (2007) | Jail Expansion: Amount unknown (2008)",
+  "pass1_notes": "Likely 2004, but not confirmed. Search snippets of an undated Mountain Xpress article (mountainx.com/?p=11806, which returned 403) report a Dec. 7 meeting where commissioners 'unanimously approved all three bond issues' including 'up to $15.5 million to build an addition to the county jail' and a contract with Ray Bell Construction for the jail annex. The mention of a newly elected commissioner and Dec 7, 2004 falling on a Tuesday suggest December 2004. Asheville approved the annex-site land swap on Aug. 26, 2003, and the 248-bed annex was finished around 2008. A verbatim dated source could not be retrieved, so the record is left unverified. The 2008 Vera expansion is the same or a later project, so no change to first_project.",
+  "pass1_urls": [
+   "https://mountainx.com/?p=11806",
+   "https://mountainx.com/?p=11697",
+   "https://mountainx.com/?p=18533"
+  ]
+ }
+]

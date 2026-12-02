@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "42027",
+  "id": "1121",
+  "state": "PA",
+  "county": "Centre County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $41.8M (2005)"
+ },
+ {
+  "fips": "42029",
+  "id": "1122",
+  "state": "PA",
+  "county": "Chester County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $91.8M (2006)"
+ },
+ {
+  "fips": "42041",
+  "id": "1125",
+  "state": "PA",
+  "county": "Cumberland County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: $40.4M (2013)"
+ },
+ {
+  "fips": "42045",
+  "id": "1126",
+  "state": "PA",
+  "county": "Delaware County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $13.6M (2003)"
+ },
+ {
+  "fips": "42051",
+  "id": "1128",
+  "state": "PA",
+  "county": "Fayette County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $0.0M (2021)"
+ }
+]

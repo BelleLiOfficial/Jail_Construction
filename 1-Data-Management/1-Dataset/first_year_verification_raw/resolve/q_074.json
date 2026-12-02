@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "35005",
+  "id": "895",
+  "state": "NM",
+  "county": "Chaves County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $20.0M (2015)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://chavescounty.gov/home/showpublisheddocument/234/637991876171230000"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "A search snippet of a 2015 Chaves County commission packet mentions ordinances re-dedicating the hold-harmless GRT to 'Chaves County Detention Center construction and operations ... reimbursement of depleted funds used to construct Detention Center, and securing revenue bonds'. It also mentions Ordinance O-094, which pledges revenues to the Series 2007 GRT revenue bonds. The county PDFs returned 403, so I could not read them or confirm which year the expansion was approved. I found no dated commission or voter approval of the roughly $20M expansion.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2015,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2: Chaves County PDFs (chavescounty.gov showpublisheddocument 234, 246) return 403 Access Denied (Akamai) to both WebFetch and curl. Search snippets of the county's agenda packets show: a Dec 9, 2014 special meeting considering Ordinance O-092 authorizing a GRT revenue promissory note of up to $4,000,000 'to fund construction of a county correctional facility' (staff recommended approval; adoption not seen); Resolution R-15-012 (early 2015) and a March 23, 2015 hearing on Ordinance O-094 pledging hold-harmless GRT to the Series 2007 bonds, a loan agreement dated June 13, 2013, and a promissory note dated January 13, 2015; amended dedication to 'reimbursement of depleted funds used to construct Detention Center'. This suggests the expansion financing was approved around late 2014 to Jan 2015 (or a 2013 loan), but the purpose of the 2013 loan and the adoption of O-092 could not be verified, and $4M does not match Vera's $20M. A bid listing for 'Chaves County Adult and Juvenile Detention Center Renovations/Additions' (~$5M, undated) was also seen. Searches of Roswell Daily Record/KRQE found nothing dated. Next step: obtain Chaves County commission minutes for Dec 2014 and June 2013 (O-092 and the 2013 NMFA loan).",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "35005",
+  "county": "Chaves County",
+  "outcome": "concern",
+  "issue_types": [
+   "missed_evidence",
+   "bound_improvable"
+  ],
+  "source_check": "unreadable",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Bid listing (bidbanana): contract title \"Chaves County Adult and Juvenile Detention Center Renovations/Additions\"; \"Chaves County is seeking formal, sealed proposals for general construction services for renovation work and additions\"; solicitation number \"RFP-13-2\"; value \"$5,000,000\" (page also says \"The contract value is not explicitly stated\"); key dates blank.",
+  "evidence_urls": [
+   "https://bidbanana.thebidlab.com/contract/8TRkyWd6ticS55MT2jpl",
+   "https://chavescounty.gov/home/showpublisheddocument/234/637991876171230000",
+   "https://chavescounty.gov/home/showpublisheddocument/256/637991876234930000"
+  ],
+  "defeat_order_note": "",
+  "rationale": "MISSED EVIDENCE / LEAD: The cited county PDF (doc 234) still returns 403 to both WebFetch and curl, so the collected snippets (O-092 Dec 2014 $4M note, the June 13, 2013 loan, O-094) remain unverified. A new lead turned up. One search result summary (not text I read directly; county doc 256 returns 403) says a May 14, 2015 county budget workshop agenda lists 'Change Order #3 to Chaves County Agreement A-13-028 with Bradbury Stamm for the Chaves County Adult and Juvenile Detention Center Renovation and Addition project'. That fits the bid listing I did read (RFP-13-2, 'Adult and Juvenile Detention Center Renovations/Additions'). If Agreement A-13-028 is a 2013 construction contract award, it would give a valid upper bound of 2013, consistent with the June 13, 2013 loan agreement. The construction contract might even have been executed in 2013 after a commission approval. I cannot read a dated document confirming this, so I propose no change. Bradbury Stamm's project pages do not list the job. PROJECT IDENTITY: the renovation/addition looks like Vera's 2015 'Jail Expansion', with 2015 likely a completion or change-order year. The ~$5M (bid) or $4M (note) figures do not match Vera's $20.0M, though, so the match is uncertain. Next step: Chaves County commission minutes from 2013 (award of A-13-028, the NMFA loan) and Dec 2014 (adoption of O-092)."
+ },
+ "judge_votes": {}
+}

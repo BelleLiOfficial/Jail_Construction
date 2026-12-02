@@ -1,0 +1,76 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "12081",
+  "id": "200",
+  "state": "FL",
+  "county": "Manatee County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $17.1M (2022)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://nelsonworldwide.com/projects2/manatee-county-jail-medical-wing/"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "The likely project is the jail Medical/Mental Health Wing (144 beds, Gilbane design-build, project start Nov 27 2023). No dated commission approval was found.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "MCSO \u2013 Jail \u2013 New Medical Wing project is funded in FY21 for $1,781,544 and FY22 for $14,161,656 to accommodate additional medical bed space. ... Project #: 6005233 Status: Existing ... Design: 04/20 12/20 1,753,544 ... Construction: 06/21 07/23 14,161,656 ... Total Budgetary Cost Estimate 16,063,200 ... Expended to Date 18,958 Appropriated To Date 120,000 ... Infrastructure Sales Tax - PSCJ012 Original IST Amount - $10,303,200",
+  "verifier_sources": [
+   "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy21-25-adopted-capital-improvement-plan.pdf",
+   "https://www.yourobserver.com/news/2016/jun/15/does-sales-tax-make-cents/"
+  ],
+  "final_status": "bounded",
+  "final_year": 2022,
+  "pass_": 2,
+  "upper_bound": 2020,
+  "bound_event": "The BOCC-adopted FY2021-FY2025 Capital Improvement Plan (adopted for the fiscal year beginning Oct 1, 2020) programs full funding for project 6005233 'MCSO - Jail - New Medical Wing': $16,063,200 total from Infrastructure Sales Tax (IST list item PSCJ012, $10,303,200) plus impact fees ($5,640,000). It shows $120,000 already appropriated, design scheduled 04/20-12/20, and construction 06/21-07/23.",
+  "bound_quote": "MCSO \u2013 Jail \u2013 New Medical Wing project is funded in FY21 for $1,781,544 and FY22 for $14,161,656 to accommodate additional medical bed space. [Project sheet: 'Total Budgetary Cost Estimate 16,063,200 ... Appropriated To Date 120,000 ... Design: 04/20 12/20 ... Construction: 06/21 07/23 ... Infrastructure Sales Tax - PSCJ012 Original IST Amount - $10,303,200']",
+  "bound_urls": [
+   "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy21-25-adopted-capital-improvement-plan.pdf",
+   "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy22-26-adopted-capital-improvement-plan.pdf"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I downloaded the BOCC Adopted Capital Improvement Plan FY2021-2025 and extracted its text. It covers the fiscal year starting Oct 1, 2020, so it was adopted in Sept 2020. Project 6005233 'MCSO - Jail - New Medical Wing' shows $120,000 appropriated to date and $18,958 already expended, with design starting 04/20. The plan programs $1,781,544 in FY21 and $14,161,656 in FY22, $16,063,200 in total. This proves the project was funded and appropriated by 2020. The FY19-23 CIP has no medical wing; its jail IST items include PSCJ002-006, PSCJ015 and PSCJ016, but no PSCJ012. The 2016 IST list coverage I found mentions only generic 'Jail renovations', so an earlier 2016 approval of this specific project cannot be shown. The scope and cost (a medical/mental-health bed wing of about $16M) match Vera's 2022 'Jail Expansion $17.1M'. The bound stands as 2020; the exact year (possibly the FY2020 budget adopted in 2019) is unproven.",
+  "notes_pass2": "Vera's 2022 'Jail Expansion $17.1M' matches the Jail New Medical Wing (144 beds, Gilbane design-build, construction start Nov 2023), whose CIP budget is $16.06M. The FY19-23 adopted CIP has no medical wing. The FY21-25 CIP lists it as an 'Existing' project with start year 2020 and $120,000 prior funding. So the first board funding action was probably the FY2020 budget/CIP (Sept 2019) or an FY2020 amendment. I could not retrieve the FY20-24 CIP (404) to confirm, so I set only an upper bound of 2020. 'PSCJ012' suggests the item was tied to the 2016 voter-approved half-cent Infrastructure Sales Tax list, but I could not confirm that the original 2016 list named a jail medical wing. Manatee does not use Legistar (API returned an error), and mymanatee PSCC agenda PDFs returned 404.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "12081",
+  "county": "Manatee County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable",
+   "missed_evidence"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "FY21-25 adopted CIP: \"MCSO \u2013 Jail \u2013 New Medical Wing project is funded in FY21 for $1,781,544 and FY22 for $14,161,656 to accommodate additional medical bed space.\" ... \"Project #: 6005233 Status: Existing\" ... \"Infrastructure Sales Tax - PSCJ012\" \"Original IST Amount - $10,303,200\" ... \"Design: 04/20 12/20 1,753,544\" ... \"Total Budgetary Cost Estimate 16,063,200\" ... Expended to Date 18,958, Appropriated To Date 120,000. FY19-23 Adopted CIP Volume II (IST Projects): \"Project Title: MCSO - Jail - New Medical Wing ... Project #: GG01663 Status: Requested\" ... \"Infrastructure Sales Tax - PSCJ012\" \"Original IST Amount - $10,303,200\" ... Total Budgetary Cost Estimate 16,063,200, programmed FY2021 2,608,544 and FY2022 13,454,656. FY20-24 Adopted CIP Volume III: \"Project #: GG01663 Status: Existing\" ... \"The Medical Wing at the Jail is scheduled for funding in FY21 of $1.7M and FY22 of $8.6M with a project total within the FY20-24 CIP of $10.3M\" (no amount appropriated yet).",
+  "evidence_urls": [
+   "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy21-25-adopted-capital-improvement-plan.pdf",
+   "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy19-23-adopted-cip-volume-ii-(infrastructure-sales-tax-projects).pdf",
+   "https://www.mymanatee.org/media/docs/default-source/financial-management-department-documents/cip/prior-years'-cip-budget-info/fy20-24-adopted-cip-volume-iii-(infrastructure-sales-tax-projects).pdf",
+   "https://www.yourobserver.com/news/2016/jun/15/does-sales-tax-make-cents/"
+  ],
+  "defeat_order_note": "",
+  "rationale": "The 2020 bound checks out. The FY21-25 CIP (adopted Sept 2020) shows $120,000 appropriated and $18,958 spent on project 6005233, with design starting 04/20, so the first appropriation was made during FY2020 (Oct 2019-Sep 2020). The pass-2 claim that 'the FY19-23 CIP has no medical wing' is wrong. They apparently read Volume III. The IST Volume II of the BOCC-adopted FY19-23 CIP (adopted 2018) already lists 'MCSO - Jail - New Medical Wing' (GG01663, 'Requested', $16,063,200, IST PSCJ012). The FY20-24 CIP (adopted 2019) lists it as 'Existing', with funding programmed but nothing appropriated. The label 'Original IST Amount - $10,303,200' on IST reference PSCJ012 means the item was on the IST project list set up by Resolution R-16-128 (2016) before the Nov 8, 2016 referendum approving the half-cent tax. If PSCJ012 on that list was this medical wing, the true first approval could be 2016. However, the only 2016 description I found (Observer) lists just generic 'Jail renovations', so I could not confirm it. Including a project in a CIP without appropriating money is not formal approval under the rule, so I do not propose moving the bound to 2018/2019. The next step would be the text of R-16-128 or the 2016 IST list item for PSCJ012. The scope and cost (about $16.06M) match Vera's 2022 'Jail Expansion $17.1M'."
+ },
+ "judge_votes": {}
+}

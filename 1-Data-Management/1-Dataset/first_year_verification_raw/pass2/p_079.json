@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "48121",
+  "id": "1301",
+  "state": "TX",
+  "county": "Denton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $22.5M (2003) | Jail Expansion: $43.7M (2008)",
+  "pass1_notes": "I found no dated source for approval of the ~2003 $22.5M expansion. Sources mention a 1996 384-bed expansion and a Pre-Trial building built in 2000; the 2003 project may relate to one of these, but I could not confirm. The later expansion (Vera 2008, $43.7M) was reportedly approved in a 2008 bond election ('the project was approved in a bond election that was held in 2008'). That is later than 2003, so the first project does not change.",
+  "pass1_urls": [
+   "https://www.ntdaily.com/news/denton-county-jail-expansion-still-underway/article_a9b780eb-5d61-5125-8ce3-2360e33de4c5.html",
+   "https://correctionalnews.com/2014/02/05/denton-county-jail-expansion-in-progress/"
+  ]
+ },
+ {
+  "fips": "48167",
+  "id": "1314",
+  "state": "TX",
+  "county": "Galveston County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $143.2M (2006)",
+  "pass1_notes": "A Galveston County Daily News item from Nov 30, 2006 (reprinted by UTMB) shows the new jail was already open by late 2006. So Vera's 2006 is likely the opening/completion year, and the approval probably came earlier. Four searches found no dated commissioners court vote or financing approval, so it stays unverified.",
+  "pass1_urls": [
+   "https://rehabcenter.utmb.edu/newsroom/article1239.aspx"
+  ]
+ },
+ {
+  "fips": "48181",
+  "id": "1318",
+  "state": "TX",
+  "county": "Grayson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $8.2M (2012) | Jail Expansion (Pending): $36.4M (2022)",
+  "pass1_notes": "TDLR project EABPRJB1805604 is the 'Grayson County Jail Addition' ($5.4M est., design firm Wiginton Hooker Jeffry). It was registered 1/6/2011, started 2/1/2011 and completed 5/1/2012, so Vera's 2012 is probably the completion year. In Jan 2010, Hale-Mills presented jail improvement options to the Commissioners Court (Herald Democrat via Correctional News), but no vote was found. The approval was likely in 2010, but no dated source was found, so it stays unverified. The pending 2022 expansion was first approved by commissioners in Dec 2021 (KXII), which does not affect the first project.",
+  "pass1_urls": [
+   "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB1805604",
+   "https://correctionalnews.com/2010/01/26/upgrading-existing-grayson-county-jail-could-cost-192-million-the-herald-democrat/"
+  ]
+ },
+ {
+  "fips": "48183",
+  "id": "1319",
+  "state": "TX",
+  "county": "Gregg County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006) | Jail Expansion: Amount unknown (2007)",
+  "pass1_notes": "Four searches (Longview News-Journal, KLTV, TDLR) found no dated commissioners court approval for the 2006 or 2007 Gregg County jail expansions. The only expansion date found is a 1982 jail expansion mentioned in an SAH Archipedia entry, which is unrelated.",
+  "pass1_urls": []
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "36013",
+  "id": "906",
+  "state": "NY",
+  "county": "Chautauqua County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $26.6M (2004)"
+ },
+ {
+  "fips": "36027",
+  "id": "911",
+  "state": "NY",
+  "county": "Dutchess County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Defeated Jail Expansion: $116.2M (2004) | Defeated Jail Expansion: $269.3M (2013) | Jail Expansion: $6.5M (2015) | New Jail: $261.4M (2016)"
+ },
+ {
+  "fips": "36045",
+  "id": "915",
+  "state": "NY",
+  "county": "Jefferson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $0.0M (2015)"
+ },
+ {
+  "fips": "36069",
+  "id": "920",
+  "state": "NY",
+  "county": "Ontario County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $50.1M (2002)"
+ },
+ {
+  "fips": "36071",
+  "id": "921",
+  "state": "NY",
+  "county": "Orange County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $147.8M (2004)"
+ }
+]

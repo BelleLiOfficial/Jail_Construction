@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "01015",
+  "id": "4",
+  "state": "AL",
+  "county": "Calhoun County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $7.3M (2020)",
+  "pass1_notes": "An Anniston Star article (ID suggests about Dec 2019) says commissioners were presented a ~$7M jail improvement plan, but there was no vote and funding was undecided. No dated approval was found.",
+  "pass1_urls": [
+   "https://www.annistonstar.com/news/calhoun/commissioners-consider-cheaper-million-jail-plan/article_341d7dea-213e-11ea-807b-3f1522b9635f.html"
+  ]
+ },
+ {
+  "fips": "01043",
+  "id": "8",
+  "state": "AL",
+  "county": "Cullman County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $0.0M (2022)",
+  "pass1_notes": "No coverage of a 2021-2022 Cullman County jail expansion approval was found. Only 2019 lock upgrades turned up. Vera amount is $0.0M.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "01083",
+  "id": "18",
+  "state": "AL",
+  "county": "Limestone County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $6.3M (2004) | Jail Expansion: $4.4M (2015)",
+  "pass1_notes": "3 searches used. No dated source found for the commission's approval of the new jail (101 W. Elm St., Athens). A 2026 WAFF report says only that the jail was 'built more than 20 years ago', and search snippets suggest it opened around 2004. Opening and construction dates cannot be used. The 2015 expansion is later, so the first project is not in question. Next step: News Courier (enewscourier.com) archives for 2000-2003, or the commission minutes.",
+  "pass1_urls": [
+   "https://www.waff.com/2026/02/20/limestone-county-commissioners-discuss-jail-capacity-expansion-plans/",
+   "https://enewscourier.com/?p=312710"
+  ]
+ },
+ {
+  "fips": "01097",
+  "id": "21",
+  "state": "AL",
+  "county": "Mobile County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $4.6M (2002)",
+  "pass1_notes": "3 searches used. No source was found for the 2001-2002 commission approval of the $4.6M Metro Jail expansion. Results cover only recent expansions (the $15M earmark and an architect selection) and the jail's original 1991 construction. Next step: Press-Register or Mobile County Commission minutes for 2000-2002.",
+  "pass1_urls": [
+   "https://digital-release.wkrg.com/?p=85797",
+   "https://www.lagniappemobile.com/news/local/15-million-mobile-metro-jail-upgrade-may-resolve-doj-concerns/article_75602b87-d1f6-5721-9208-5da30464c39c.html"
+  ]
+ }
+]

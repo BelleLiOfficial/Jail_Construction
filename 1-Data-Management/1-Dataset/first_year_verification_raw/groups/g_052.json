@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "37183",
+  "id": "996",
+  "state": "NC",
+  "county": "Wake County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $229.5M (2012)"
+ },
+ {
+  "fips": "37191",
+  "id": "998",
+  "state": "NC",
+  "county": "Wayne County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $12.6M (2014)"
+ },
+ {
+  "fips": "37193",
+  "id": "999",
+  "state": "NC",
+  "county": "Wilkes County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "Defeated New Jail: $20.3M (2009) | Defeated New Jail: $21.6M (2010) | Defeated New Jail: $32.1M (2012) | New Jail: $16.7M (2014)"
+ },
+ {
+  "fips": "38003",
+  "id": "1001",
+  "state": "ND",
+  "county": "Barnes County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "New Jail: $16.0M (2021)"
+ },
+ {
+  "fips": "38017",
+  "id": "1003",
+  "state": "ND",
+  "county": "Cass County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $41.8M (2002) | Jail Expansion: $6.7M (2007) | Jail Expansion: $5.4M (2021)"
+ }
+]

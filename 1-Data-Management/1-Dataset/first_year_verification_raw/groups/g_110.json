@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "21125",
+  "id": "572",
+  "state": "KY",
+  "county": "Laurel County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $30.7M (2017)"
+ },
+ {
+  "fips": "21145",
+  "id": "575",
+  "state": "KY",
+  "county": "McCracken County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $5.5M (2012)"
+ },
+ {
+  "fips": "21151",
+  "id": "576",
+  "state": "KY",
+  "county": "Madison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Defeated Jail Expansion: $46.2M (2018) | Jail Expansion: $14.8M (2021)"
+ },
+ {
+  "fips": "21179",
+  "id": "579",
+  "state": "KY",
+  "county": "Nelson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011)"
+ },
+ {
+  "fips": "21185",
+  "id": "581",
+  "state": "KY",
+  "county": "Oldham County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $28.7M (2018)"
+ }
+]

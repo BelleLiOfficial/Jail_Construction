@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "19153",
+  "id": "498",
+  "state": "IA",
+  "county": "Polk County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $99.1M (2008)"
+ },
+ {
+  "fips": "19183",
+  "id": "507",
+  "state": "IA",
+  "county": "Washington County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "Defeated New Jail: $7.5M (2004) | New Jail: Amount unknown (2006)"
+ },
+ {
+  "fips": "19193",
+  "id": "511",
+  "state": "IA",
+  "county": "Woodbury County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $79.9M (2021)"
+ },
+ {
+  "fips": "20061",
+  "id": "526",
+  "state": "KS",
+  "county": "Geary County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $3.7M (2009)"
+ },
+ {
+  "fips": "20091",
+  "id": "529",
+  "state": "KS",
+  "county": "Johnson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $87.9M (2008)"
+ }
+]

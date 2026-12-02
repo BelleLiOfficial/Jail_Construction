@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "24015",
+  "id": "631",
+  "state": "MD",
+  "county": "Cecil County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $42.4M (2012)"
+ },
+ {
+  "fips": "24025",
+  "id": "633",
+  "state": "MD",
+  "county": "Harford County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $44.6M (2011)"
+ },
+ {
+  "fips": "24033",
+  "id": "635",
+  "state": "MD",
+  "county": "Prince George County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: Amount unknown (2015)"
+ },
+ {
+  "fips": "24035",
+  "id": "636",
+  "state": "MD",
+  "county": "Queen Anne's County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: Amount unknown (2022)"
+ },
+ {
+  "fips": "25001",
+  "id": "640",
+  "state": "MA",
+  "county": "Barnstable County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $66.4M (2004)"
+ }
+]

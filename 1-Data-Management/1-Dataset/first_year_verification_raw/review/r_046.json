@@ -1,0 +1,254 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "47043",
+   "id": "1198",
+   "state": "TN",
+   "county": "Dickson County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $27.9M (2011) | Jail Expansion: $30.7M (2019)",
+   "vera_year": 2011,
+   "final_year": 2011,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2008,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/?p=2938",
+    "https://www.woldae.com/portfolio/dickson-county-justice-center",
+    "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The County Commission has authorized capital outlay notes ($18,000,000) to apply toward the jail project; however, as of June 30, 2009, only $6,330,002 has been issued. ... County Jail (1) 2.95 12-30-08 12-1-09 ... (1) Total amount approved was $4,250,000, of which $1,084,999 remains available for draws as of June 30, 2009.",
+   "verifier_sources": [
+    "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2009/county/FY09Dickson.pdf",
+    "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2010/county/FY10Dickson.pdf",
+    "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2008/county/FY08Dickson.pdf"
+   ],
+   "bound_event": "The County Commission authorized $18M in capital outlay notes for the jail project. Two $4,250,000 'County Jail' notes were issued on 12-30-08, so the jail expansion had been approved and financed by December 2008.",
+   "bound_quote": "The County Commission has authorized capital outlay notes ($18,000,000) to apply toward the jail project; however, as of June 30, 2009, only $6,330,002 has been issued. ... County Jail (1) 2.95 12-30-08 12-1-09 ... (1) Total amount approved was $4,250,000",
+   "bound_urls": [
+    "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2009/county/FY09Dickson.pdf",
+    "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2010/county/FY10Dickson.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the FY09 Dickson Comptroller audit. It contains the quoted note-deficit text, and Exhibit J lists two 'County Jail' notes dated 12-30-08, each with 'Total amount approved was $4,250,000'. It also records $7,348,804 in uncompleted jail expansion construction contracts at 6/30/09. The FY10 audit shows those notes in a Jail Construction Fund, refinanced by an $18M County Jail note dated 11-17-09, plus a $1.2M note dated 10-22-09. That scale and timing fit Vera's $27.9M 2011 jail expansion. The FY08 audit (subsequent events through Oct 2008) has no jail commitments, and the 2006 OREA survey lists Dickson as planning nothing, so the approval most likely came in late 2008. A 2008 upper bound is proven by the financing dated 12-30-08.",
+   "notes": "Correctional News (Oct 24, 2006) reported that a 'proposed $14.7 million renovation plan for the jail has been delayed while new committee members familiarize themselves with the proposal'. The plan was for a new facility next to the jail, raising capacity from 211 to 385. That shows planning back to 2006, but I found no dated commission approval. Wold architects later did the jail renovation and additions (267 beds), with no date given. The 2010 vote mentioned by Mayor Rial was for the Justice Center (courts), which is a different project. Dickson County minutes are online only from 2018.",
+   "notes_pass2": "Source is the Tennessee Comptroller's FY2009 Dickson County audit. Two 'County Jail' notes of $4.25M each were dated 12-30-08. By June 30, 2009 there were $7.35M in jail expansion construction contracts. The $18M jail note followed on 11-17-09 and a $1.2M note on 10-22-09. These total about $27.7M, which matches Vera's $27.9M for 2011. The FY2008 audit, with subsequent events through Oct 2008, shows no jail authorization, so the commission's approval most likely came in Nov-Dec 2008. That is not proven, so the row is bounded. The 2006 Correctional News $14.7M plan was a proposal only.",
+   "auto_flags": []
+  },
+  {
+   "fips": "47059",
+   "id": "1206",
+   "state": "TN",
+   "county": "Greene County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: Amount unknown (2014)",
+   "vera_year": 2002,
+   "final_year": 2002,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://penmateapp.com/guides/facility/greene-county-detention-tn/articles/understanding-countys-two-sites-jail",
+    "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The variance between 2000 and 2001 was primarily the result of encumbrances related to the courthouse annex renovations and the construction of the workhouse.",
+   "verifier_sources": [
+    "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2008/county/FY08Greene.pdf",
+    "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf"
+   ],
+   "bound_event": "Construction contracts for the new workhouse were encumbered by the end of FY2001 (June 30, 2001), so the project was approved by 2001.",
+   "bound_quote": "The variance between 2000 and 2001 was primarily the result of encumbrances related to the courthouse annex renovations and the construction of the workhouse.",
+   "bound_urls": [
+    "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2008/county/FY08Greene.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read FY08Greene.pdf, Table 4, note 2. It confirms that the jump in reserved fund balance at FYE 2001 (June 30, 2001), from $742,889 to $1,324,297, came from encumbrances for building the workhouse. Encumbered construction contracts mean the project was approved and contracted by mid-2001. The same audit's staffing table shows workhouse staff appearing in FY2001-2003 and a Workhouse building in the capital-asset table. The July 2005 OREA survey lists Greene with no jail construction completed in the prior three years, which fits a workhouse finished around 2002. Treating the workhouse as Vera's 2002 'Jail Expansion' (amount unknown) is an inference, but it is the only jail-related construction found for that period.",
+   "notes": "The 2002 project is likely the Workhouse annex on West Summer Street (capacity 273, built circa 2002, per a third-party guide). The 2006 OREA report lists Greene among counties with no jail construction completed since July 2002, which suggests the work finished before mid-2002. I found no dated commission or bond approval, and approval was probably around 2000-2001. The Greeneville Sun article on the detention center and workhouse returned HTTP 429.",
+   "notes_pass2": "Source is the Comptroller FY2008 Greene County audit, Table 4 footnote 2: reserved fund balance rose from $742,889 (FY2000) to $1,324,297 (FY2001). The FY2006 audit's staffing table shows workhouse deputies going 0 to 4 in FY2001 and 21 by FY2003. That fits the West Summer St workhouse opening around 2002, the Vera 2002 project. Treating the workhouse as the target is an inference. No commission vote date was found. Comptroller audits before FY2006 are not online.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "47093",
+   "id": "1221",
+   "state": "TN",
+   "county": "Knox County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: Amount unknown (2008) | Jail Expansion: Amount unknown (2011) | Jail Expansion: Amount unknown (2017)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2006,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.knoxtntoday.com/knox-county-cant-shake-those-jailhouse-blues/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Total Building Renovations section, FY2006 CAFR: \"Detention Facility Expansion 2006                  14,400,000                 -            4,253,945      4,253,945           10,146,055\"; FY2007 CAFR: \"Detention Facility Expansion 2006                  14,400,000           4,253,945         9,209,777       13,463,722             936,278\"; FY2005 CAFR CIP: \"It does not represent appropriations and is subject to annual revisions or modifications.\"",
+   "verifier_sources": [
+    "https://www.knoxcounty.org/finance/pdfs/cafr/2006cafr.pdf",
+    "https://www.knoxcounty.org/finance/pdfs/cafr/2005cafr.pdf",
+    "https://www.knoxcounty.org/finance/pdfs/cafr/2007cafr.pdf"
+   ],
+   "bound_event": "Knox County FY2006 CAFR (year ended June 30, 2006) lists the capital project 'Detention Facility Expansion 2006' with a $14.4M project budget, of which $4,253,945 had been spent in FY2006. The project was therefore funded/appropriated by FY2006. The FY2005 CAFR's commission-adopted 5-year Capital Improvement Plan (FY2006-FY2009) already listed 'Jail Expansion' at $15,000,000, but the plan is explicitly not an appropriation.",
+   "bound_quote": "Public Improvement Capital Projects Fund (Major) Schedule of Construction Project Expenditures- Budget And Actual For the year ended June 30, 2006 ... Project Budget / Prior Years / Current / Total / Available ... Detention Facility Expansion 2006  14,400,000  -  4,253,945  4,253,945  10,146,055",
+   "bound_urls": [
+    "https://www.knoxcounty.org/finance/pdfs/cafr/2006cafr.pdf",
+    "https://www.knoxcounty.org/finance/pdfs/cafr/2005cafr.pdf",
+    "https://www.knoxcounty.org/finance/pdfs/cafr/2007cafr.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded the Knox County FY2006 CAFR (year ended June 30, 2006) and confirmed it. The Public Improvement Capital Projects Fund schedule lists 'Detention Facility Expansion 2006' with a $14,400,000 project budget, $0 in prior years and $4,253,945 spent in the current year. A project with a budget and actual spending by June 30, 2006 had to be funded and appropriated by the commission by then, so 2006 is a valid upper bound. The FY2005 CAFR lists 'Jail Expansion' at $15,000,000 in the 5-year Capital Improvement Plan. That CIP says outright that it 'does not represent appropriations', so it is not a formal approval. The FY2007 CAFR lists 'expansion of the Detention Facility' among major capital asset spending, with cumulative spending of $13.46M against the $14.4M budget. That is consistent with Vera's 2008 'Jail Expansion' as the same project (the Maloneyville Rd facility). Spending in FY2006 could have begun in late calendar 2005, but no source proves a 2005 approval, so 2005 cannot be claimed. The one search I ran found no commission vote date.",
+   "notes": "No dated source found for commission approval of the 2008 Roger D. Wilson Detention Facility (Maloneyville Rd) expansion. A 2019 KnoxTNToday article says only that the county 'expanded the detention center out on Maloneyville Road', with no date. Used 4 searches.",
+   "notes_pass2": "The FY2005 CAFR CIP table (July 1, 2005-June 30, 2009) lists 'Jail Expansion  -  -  15,000,000' and says 'the County Commission adopted the Knox County Capital Improvement Plan... It does not represent appropriations.' That adoption is not counted as formal project approval. FY2007 CAFR: 'Spending for major capital asset events during the current fiscal year included... expansion of the Detention Facility'. By June 30, 2008, $13.79M of the $14.4M had been spent, which is consistent with Vera's 2008 date (completion). The exact commission vote/appropriation date was not found. It was likely in the FY2006 budget or a FY2006 amendment, adopted in 2005 or 2006.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "48167",
+   "id": "1314",
+   "state": "TX",
+   "county": "Galveston County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $143.2M (2006)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://rehabcenter.utmb.edu/newsroom/article1239.aspx"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The County Justice Center was constructed in 2005 to 2006 at a cost of $92,000,000.",
+   "verifier_sources": [
+    "https://courthouses.co/?p=13794",
+    "https://en.wikipedia.org/wiki/Galveston_County_Courthouse"
+   ],
+   "bound_event": "Galveston County issued General Obligation 'Justice Center and Public Safety Building Bonds' (Series 2001, dated 03/01/01). The new jail is part of the Justice Center criminal-justice complex; county agendas call it the 'Justice Center Jail'. Texas GO bonds require prior voter authorization, so the project was approved by 2001 at the latest.",
+   "bound_quote": "Series 2001 dated 03/01/01 ... General Obligation Justice Center and Public Safety Building Bonds",
+   "bound_urls": [
+    "https://galvestoncountytx.gov/home/showpublisheddocument/23140/638555324212530000",
+    "https://courthouses.co/?p=13794",
+    "https://rehabcenter.utmb.edu/newsroom/article1239.aspx"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Accepted with moderate confidence. The cited debt-profile PDF returns 403 to both WebFetch and curl, and the Wayback copy could not be retrieved, so I could not read the quoted line myself. An independent search-engine extract of the same county document shows a 2001 general obligation 'Justice Center and Public Safety Building' series (original par about $34.8M, final maturity 2/1/2026), which supports the claim that the series exists. courthouses.co confirms the Justice Center was built 2005-06, and Wikipedia says it was dedicated in 2006. That fits Vera's 2006 date being the completion year. A Texas county GO bond needs prior voter authorization, so a 2001 issue is a valid upper bound. The remaining risk is that the 2001 bonds funded only the courts/office building and the jail was financed separately. Vera's $143.2M is much larger than the $34.8M series. I could not confirm the 'Justice Center Jail' link because the UTMB article now returns 404. No earlier approval year was found.",
+   "notes": "A Galveston County Daily News item from Nov 30, 2006 (reprinted by UTMB) shows the new jail was already open by late 2006. So Vera's 2006 is likely the opening/completion year, and the approval probably came earlier. Four searches found no dated commissioners court vote or financing approval, so it stays unverified.",
+   "notes_pass2": "The quote comes from the county debt-profile PDF as shown in search-engine extracts. Direct fetch of the PDF returned 403 (Akamai), so the wording could not be checked against the document and should be verified by hand. courthouses.co: 'The County Justice Center was constructed in 2005 to 2006 at a cost of $92,000,000' (Bay Architects; Kelso/Gilbane). UTMB/GCDN 2006 says the new jail was built as part of a ~$99M criminal justice complex. The bond election that authorized the 2001 GO bonds (probably 1999 or 2000) was not found. The Aug 2008 Bond Buyer article is about a later roads/facilities package. The 2017 and later bond elections are unrelated.",
+   "auto_flags": []
+  },
+  {
+   "fips": "48181",
+   "id": "1318",
+   "state": "TX",
+   "county": "Grayson County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $8.2M (2012) | Jail Expansion (Pending): $36.4M (2022)",
+   "vera_year": 2012,
+   "final_year": 2012,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2011,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB1805604",
+    "https://correctionalnews.com/2010/01/26/upgrading-existing-grayson-county-jail-could-cost-192-million-the-herald-democrat/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "GRAYSON COUNTY JAIL ADDITION ... GRAYSON COUNTY TEXAS ... $5,400,000 ... Registration date 1/6/2011 ... Start date 2/1/2011 ... Completion date 5/1/2012 ... addition to detention facility",
+   "verifier_sources": [
+    "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB1805604",
+    "https://correctionalnews.com/2010/01/26/upgrading-existing-grayson-county-jail-could-cost-192-million-the-herald-democrat/"
+   ],
+   "bound_event": "The TDLR registration for the 'Grayson County Jail Addition' (owner Grayson County, $5.4M est., Wiginton Hooker Jeffry) shows a registration date of 1/6/2011 and a construction start of 2/1/2011, so approval had happened by 2011.",
+   "bound_quote": "GRAYSON COUNTY JAIL ADDITION ... 200 S. CROCKETT STREET Sherman, TX 75090 ... GRAYSON COUNTY TEXAS ... $5,400,000 ... Additions to Existing Building ... Registration date 1/6/2011 ... Start date 2/1/2011 ... Completion date 5/1/2012",
+   "bound_urls": [
+    "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB1805604"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The TDLR record checks out: 'GRAYSON COUNTY JAIL ADDITION', owner Grayson County, $5.4M, registered 1/6/2011, started 2/1/2011, completed 5/1/2012. The 2012 completion matches Vera's 2012 Jail Expansion ($8.2M; the TDLR figure is only an estimate). A construction start in Feb 2011 proves approval by 2011. In Jan 2010 the options were still undecided (Correctional News), and no dated 2010 vote was found, so the year cannot be narrowed to an exact one. The 2021-24 expansion is a separate project.",
+   "notes": "TDLR project EABPRJB1805604 is the 'Grayson County Jail Addition' ($5.4M est., design firm Wiginton Hooker Jeffry). It was registered 1/6/2011, started 2/1/2011 and completed 5/1/2012, so Vera's 2012 is probably the completion year. In Jan 2010, Hale-Mills presented jail improvement options to the Commissioners Court (Herald Democrat via Correctional News), but no vote was found. The approval was likely in 2010, but no dated source was found, so it stays unverified. The pending 2022 expansion was first approved by commissioners in Dec 2021 (KXII), which does not affect the first project.",
+   "notes_pass2": "A Jan 26, 2010 Herald Democrat item (via Correctional News) shows that options were still undecided then: 'Grayson County's Commissioner's Court must decide what it wants to do with the structure.' The FY2011 Adopted Budget, passed by Commissioners Court on Sept 7, 2010, puts $8,030,000 under 'BUILDINGS' in the Permanent Improvement Fund, funded by an $8,000,000 transfer in. This is close to Vera's $8.2M and suggests cash funding was approved in Sept 2010. However, the budget does not label the line as the jail, so 2010 is not recorded as an exact year. The 2003 GO refunding bonds in that budget relate to an older jail addition. The 2021-24 expansion is a separate later project.",
+   "auto_flags": []
+  },
+  {
+   "fips": "48491",
+   "id": "1389",
+   "state": "TX",
+   "county": "Williamson County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $102.3M (2003)",
+   "vera_year": 2003,
+   "final_year": 2003,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2001,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.wilcosun.com/node/7778",
+    "https://www.wilcotx.gov/1801/Justice-Complex-Strategic-Planning"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "10/30/2001 Page 136 ... JAIL ALTERNATE 10/25/01 The following alternates are presented for review and approval by the owner and each represents a change in scope to the Landmark fixed price proposal as documented in the Owner/Design-Build Agreement executed on July 9, 2001.",
+   "verifier_sources": [
+    "https://public.destinyhosted.com/wilcomindocs/2001/SPEC/20011030/CCT1942%5F040%2EPDF"
+   ],
+   "bound_event": "The county executed an Owner/Design-Build Agreement for the Justice Center jail addition on July 9, 2001. On Oct 30, 2001 the Commissioners Court (Agenda Item 29, jail/courthouse annex expansion) received the construction cost recommendation: $32.68M 'approved total' for a 4-story, 1,240-bed jail shell with a 472-bed finish-out, renovation of 438 existing beds, and a parking garage.",
+   "bound_quote": "10/30/2001 ... AGENDA ITEM 29 Discuss and take any appropriate action on jail/courthouse annex expansion. ... Williamson County Justice Center Jail Addition, Utility Relocation & Parking Garage Construction Cost Recommendation ... APPROVED TOTAL $32,680,662.00 ... The following alternates are presented for review and approval by the owner and each represents a change in scope to the landmark fixed price proposal as documented in the Owner/Design-Build Agreement executed on July 9/ 2001.",
+   "bound_urls": [
+    "https://public.destinyhosted.com/wilcomindocs/2001/SPEC/20011030/CCT1942%5F040%2EPDF"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded and OCR'd the cited minutes PDF (Oct 30, 2001, Agenda Item 29, pp. 133-136). It contains the 'APPROVED TOTAL $32,680,662.00' cost recommendation for the Justice Center Jail Addition (1,240-bed jail shell, 472-bed finish-out, 438-bed renovation). It also says the alternates change the scope of the 'Owner/Design-Build Agreement executed on July 9, 2001'. A design-build contract executed in 2001 proves the county had approved the project by 2001. This is the same jail expansion Vera dates to 2003 (the 1990 jail expanded in 2003-04; the tooltip lists only 'Jail Expansion: $102.3M (2003)'). Vera's larger cost likely includes later items. One search found no earlier (2000) authorizing vote, so 2001 stands as the upper bound.",
+   "notes": "Sources confirm the jail (built 1990) was expanded in 2003/2004 to 1,104 beds, but no dated commissioners court approval or financing vote was found. Williamson County's 2000 bond election was for roads/parks only. Used 4 searches.",
+   "notes_pass2": "This is the same project Vera dates to 2003: the 1990 jail was expanded in 2003-04 to 1,104 beds. The design-build agreement was executed July 9, 2001, so the county had approved the project by 2001 at the latest. The authorizing vote may have come in 2000 or 2001; the minutes archive (public.destinyhosted.com/wilcomindocs) is not browsable and the July 2001 minutes were not found. Outstanding debt listed in 2009 includes Certificates of Obligation Series 2000 and 2000A ($8.1M), but no source states their purpose. Vera's $102.3M probably also covers the courthouse annex ($18.2M) and later costs. Used 6 searches.",
+   "auto_flags": []
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "21015",
+  "id": "548",
+  "state": "KY",
+  "county": "Boone County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $34.9M (2002)"
+ },
+ {
+  "fips": "21019",
+  "id": "550",
+  "state": "KY",
+  "county": "Boyd County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $5.4M (2006) | Defeated New Jail: Amount unknown (2012) | Defeated Jail Expansion: $0.0M (2015)"
+ },
+ {
+  "fips": "21029",
+  "id": "552",
+  "state": "KY",
+  "county": "Bullitt County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $7.9M (2017)"
+ },
+ {
+  "fips": "21037",
+  "id": "553",
+  "state": "KY",
+  "county": "Campbell County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $21.1M (2005) | Jail Expansion: $9.8M (2016)"
+ },
+ {
+  "fips": "21041",
+  "id": "554",
+  "state": "KY",
+  "county": "Carroll County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $1.8M (2002)"
+ }
+]

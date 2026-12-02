@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "37119",
+  "id": "973",
+  "state": "NC",
+  "county": "Mecklenburg County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $24.8M (2008)"
+ },
+ {
+  "fips": "37125",
+  "id": "975",
+  "state": "NC",
+  "county": "Moore County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: $48.3M (2009)"
+ },
+ {
+  "fips": "37127",
+  "id": "976",
+  "state": "NC",
+  "county": "Nash County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: $12.2M (2021)"
+ },
+ {
+  "fips": "37129",
+  "id": "977",
+  "state": "NC",
+  "county": "New Hanover County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $85.2M (2003) | Jail Expansion: Amount unknown (2007) | Defeated Jail Expansion: $7.9M (2008)"
+ },
+ {
+  "fips": "37133",
+  "id": "978",
+  "state": "NC",
+  "county": "Onslow County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $76.7M (2011)"
+ }
+]

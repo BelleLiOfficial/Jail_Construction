@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "08001",
+  "id": "144",
+  "state": "CO",
+  "county": "Adams County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $4.1M (2017)",
+  "pass1_notes": "No source found for a $4.1M 2017 expansion of the Adams County Detention Facility in Brighton, CO. County pages mention 'numerous expansions' but give no dates. Search results for Adams County IL/PA were not relevant. Used 2 of 3 searches.",
+  "pass1_urls": [
+   "https://adcogov.org/node/29190",
+   "https://adcogov.clearpointstrategy.com/safe-reliable-infrastructure/detention-center-options/"
+  ]
+ },
+ {
+  "fips": "08003",
+  "id": "145",
+  "state": "CO",
+  "county": "Alamosa County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $2.1M (2002) | Jail Expansion: $33.2M (2018)",
+  "pass1_notes": "A May 2002 Colorado Central Magazine brief (seen only in a search summary; the site's pages would not load) says the county 'may go ahead with the jail expansion'. Commissioners had almost rejected an INS funding offer, more money was still needed, and voters might have to decide. That suggests the decision was in 2002 or later, but no formal vote or referendum date was found. The second project, a $33.2M expansion in 2018, was funded by a 1-cent sales tax voters passed in 2015, which is later than the target, so first_project should not change.",
+  "pass1_urls": [
+   "https://www.coloradocentralmagazine.com/?p=5272",
+   "https://correctionalnews.com/2018/11/16/alamosa-county-celebrates-new-justice-center-with-ribbon-cutting/"
+  ]
+ },
+ {
+  "fips": "08037",
+  "id": "155",
+  "state": "CO",
+  "county": "Eagle County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2010,
+  "tooltip": "Jail Expansion: $34.5M (2010)",
+  "pass1_notes": "Three WebSearch queries found no Eagle County, CO jail expansion coverage. The search engine does not index Vail Daily, Eagle Valley Enterprise or county minutes well. No dated approval evidence found.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "08041",
+  "id": "156",
+  "state": "CO",
+  "county": "El Paso County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $88.3M (2005)",
+  "pass1_notes": "An AP article dated April 25, 2005 (Police1) says the Criminal Justice Center 'is being expanded by 864 beds that are expected to be ready by March' (i.e. 2006), so construction was underway in 2005. The commissioners' approval or financing action for the 864-bed expansion (likely 2002-2004) was not found. The 2008 rejected 1% sales tax for a $75.5M addition (Gazette, 2009) is a later, defeated project and does not count. The CGL 'El Paso County Jail' page is about Texas, not Colorado.",
+  "pass1_urls": [
+   "https://www.police1.com/archive/articles/safety-concerns-prompt-colo-sheriff-to-propose-jail-closure-5jPGjSMQVxoUMNlD/",
+   "https://gazette.com/?p=496269"
+  ]
+ }
+]

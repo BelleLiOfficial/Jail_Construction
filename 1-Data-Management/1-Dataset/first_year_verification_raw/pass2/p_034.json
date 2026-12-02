@@ -1,0 +1,60 @@
+[
+ {
+  "fips": "22075",
+  "id": "611",
+  "state": "LA",
+  "county": "Plaquemines Parish",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $165.6M (2014)",
+  "pass1_notes": "This is the post-Katrina FEMA-funded Davant detention center. Ground was broken in Aug 2011 and the jail was completed around late 2014. The sheriff's office hired an A&E firm in May 2007. FEMA obligated PW 14223 funds for a temporary facility on June 2, 2009, and later approved a single permanent facility. These are FEMA and sheriff actions, not approvals by the parish council or voters. I found no dated parish council vote or financing approval.",
+  "pass1_urls": [
+   "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Hingletestimony.pdf",
+   "https://correctionalnews.com/2010/09/15/kimball-drives-replacement-katrina-ravaged-jail/",
+   "https://lemoinecompany.com/plaquemines-parish-fema-officials-break-ground-on-89-million-jail/"
+  ]
+ },
+ {
+  "fips": "22079",
+  "id": "612",
+  "state": "LA",
+  "county": "Rapides Parish",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $7.0M (2007)",
+  "pass1_notes": "I found no source on a $7.0M Rapides new jail approved around 2007. Under RS 13:5912 the Law Enforcement District can issue GO bonds for a jail, which requires a voter election. However, I found no record of a jail bond election, Police Jury vote, or sheriff's district resolution. The Town Talk archives were not accessible through search.",
+  "pass1_urls": [
+   "https://www.legis.la.gov/legis/LawPrint.aspx?d=763563",
+   "https://doc.la.gov/location/rapides-parish"
+  ]
+ },
+ {
+  "fips": "22095",
+  "id": "613",
+  "state": "LA",
+  "county": "St. John the Baptist Parish",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006)",
+  "pass1_notes": "A Feb 2, 2006 L'Observateur article describes the sheriff converting the old 60-bed jail into a maximum-security facility, finished in 2005. The work used mostly trustee labor, partly parish-funded. This may be the project Vera lists, but the article cites no council approval or vote. I found no dated governing-body approval.",
+  "pass1_urls": [
+   "https://lobservateur.com/2006/02/02/old-st-john-jail-modernized-2",
+   "https://stjohnsheriff.org/crime-arrests/parish-prison/"
+  ]
+ },
+ {
+  "fips": "25001",
+  "id": "640",
+  "state": "MA",
+  "county": "Barnstable County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $66.4M (2004)",
+  "pass1_notes": "Vera's 2004 is the opening/completion year. Sources say the new Bourne facility was built 2002-2004 and 'completed in Bourne in 2004', with the last prisoners transferred October 2004. Approval most likely came via state legislation/funding in the late 1990s, but I found no dated authorization. The 4-search limit was reached.",
+  "pass1_urls": [
+   "https://bsheriff.net/159/History",
+   "https://en.wikipedia.org/wiki/Barnstable_County_Jail_and_House_of_Correction",
+   "https://en.wikipedia.org/wiki/Barnstable_County_Correctional_Facility"
+  ]
+ }
+]

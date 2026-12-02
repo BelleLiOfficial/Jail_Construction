@@ -1,0 +1,260 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "26159",
+   "id": "693",
+   "state": "MI",
+   "county": "Van Buren County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $6.6M (2018)",
+   "vera_year": 2018,
+   "final_year": 2018,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2017,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://vanburencountymi.gov/?p=13437"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The Building Authority issued bonds worth $5,150,000, with additional funding from Van Buren County, to expand and renovate the County Jail in downtown Paw Paw. ... Construction began in March 2017.",
+   "verifier_sources": [
+    "https://vanburencountymi.gov/?p=13437"
+   ],
+   "bound_event": "Construction began in March 2017 on the jail addition and renovation, financed by $5.15M in Building Authority bonds. The project must have been approved before this.",
+   "bound_quote": "The Building Authority issued bonds worth $5,150,000, with additional funding from Van Buren County, to expand and renovate the County Jail in downtown Paw Paw. ... Construction began in March 2017.",
+   "bound_urls": [
+    "https://vanburencountymi.gov/?p=13437"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I fetched the county project page and it contains the quote: $5.15M in Building Authority bonds plus county funds to expand and renovate the jail, with construction starting March 2017. Vera lists a $6.6M expansion in 2018, which fits $5.15M in bonds plus county money, so this is the same project. A construction start is a valid upper bound. One search found no dated 2016 approval, so 2017 stands as a bound only.",
+   "notes": "The county project page says 'The Building Authority issued bonds worth $5,150,000, with additional funding from Van Buren County, to expand and renovate the County Jail in downtown Paw Paw' and 'Construction began in March 2017.' That suggests approval came before 2018, probably 2016, but no dated board or building-authority approval was found after 4 searches.",
+   "notes_pass2": "Ran 4 searches but found no dated commission or Building Authority resolution; the vote was probably in 2016. The county project page gives the construction start (March 2017) but no bond sale date. The Tennessee and Arkansas Van Buren results belong to other places.",
+   "auto_flags": []
+  },
+  {
+   "fips": "27035",
+   "id": "705",
+   "state": "MN",
+   "county": "Crow Wing County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $27.4M (2007)",
+   "vera_year": 2007,
+   "final_year": 2007,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://crowwing.gov/730/History-Facts",
+    "https://www.brainerddispatch.com/news/local/cass-county-expected-to-terminate-jail-contract-with-crow-wing-county"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "2004B G.O. County Jail Bonds 2025 $1,310,000 5.00 18,110,000 18,110,000 ... This decrease is due to the spending down of proceeds related to bonds issued during 2004 in the combined amount of $50,970,000.",
+   "verifier_sources": [
+    "https://www.auditor.state.mn.us/media/bukgkjmy/crowwingcountyfsml_05_report.pdf"
+   ],
+   "bound_event": "The county issued $18,110,000 in Series 2004B General Obligation County Jail Bonds in 2004 to fund the new jail, which opened in 2007. The jail must have been approved before these bonds were issued.",
+   "bound_quote": "2004B G.O. County Jail Bonds 2025 ... 18,110,000 18,110,000\" and \"This decrease is due to the spending down of proceeds related to bonds issued during 2004 in the combined amount of $50,970,000.",
+   "bound_urls": [
+    "https://www.auditor.state.mn.us/media/bukgkjmy/crowwingcountyfsml_05_report.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded the FY2005 State Auditor report and extracted its text. The long-term debt note lists the 2004B G.O. County Jail Bonds with an original issue of $18,110,000. The MD&A refers to bonds issued during 2004 totalling $50,970,000. Issuing bonds for the jail in 2004 proves approval by 2004. This is the same project as the new jail Vera lists as opening in 2007 (Vera's $27.4M figure is jail-only; the jail bonds were $18.1M plus the $2M from Cass County, plus other funds). One search found no earlier dated approval.",
+   "notes": "The jail opened in 2007; the county says 'The County campus expanded during the period of 2004 - 2007 with the addition of a new Jail, Judicial Center and Community Services buildings.' That suggests approval came before 2007, likely 2004-2005, but no dated board approval or bond authorization was found after 3 searches.",
+   "notes_pass2": "Source is the State Auditor's audit of Crow Wing County for FY2005. Its long-term debt note lists the 2004B G.O. County Jail Bonds ($18.11M) and the 2004A G.O. Capital Improvement Plan Bonds ($32.86M), which together make the $50.97M issued in 2004. The board's bond or jail-approval resolution was most likely in 2004 or earlier, but its exact date was not found. Cass County contributed $2M.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year."
+   ]
+  },
+  {
+   "fips": "27115",
+   "id": "729",
+   "state": "MN",
+   "county": "Pine County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2008)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2007,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://archive.mpr.org/stories/2003/06/13/pine-county-might-become-only-county"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "courthouses.co: 'The third and present courthouse was constructed in 2007 to 2008.' BKV: 'a 137-bed direct supervision and flexible custody podular jail.' Search-result text (mncourts): 'Pine County District Court started using its newest courthouse on Oct. 22, 2007.'",
+   "verifier_sources": [
+    "https://courthouses.co/?p=2468",
+    "https://bkvgroup.com/?p=3669",
+    "https://archive.mpr.org/stories/2003/09/15/pine-county-court"
+   ],
+   "bound_event": "The new Pine County government center opened in 2007. It holds the district court, county offices and a 137-bed jail designed by BKV. An opening in October 2007 proves the project was approved before then.",
+   "bound_quote": "Pine County District Court started using its newest courthouse on Oct. 22, 2007. (MN Judicial Branch courthouse history). BKV: 'BKV Group assisted Pine County in the implementation of a new government center' that includes a district court, county offices and a '137-bed direct supervision and flexible custody podular jail.'",
+   "bound_urls": [
+    "https://mncourts.gov/find-courts/pine/courthousehistory",
+    "https://bkvgroup.com/?p=3669",
+    "https://courthouses.co/?p=2468"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read courthouses.co directly: the present Pine County courthouse was 'constructed in 2007 to 2008', so construction was underway in 2007 and the project must have been approved by then. Search-result text from mncourts gives the court's move-in date as Oct 22, 2007 (a direct fetch returns 403). BKV confirms the new government center includes a 137-bed jail. Jail-directory search results put the jail at 635 Northridge Dr NW, the same address as the courthouse, so this is the Vera 'New Jail' project (amount unknown, 2008). The 2003 MPR stories show the board was still split on a site then, so the exact approval year lies somewhere in 2003-2007. I found no dated board vote or bond sale, so 2007 stands as an upper bound.",
+   "notes": "In June 2003 MPR reported the board was deadlocked on a justice center site. The new courthouse/government center, which includes a 137-bed jail designed by BKV, opened on October 22, 2007 according to MN Judicial Branch search snippets. That suggests approval came around 2003-2005, but I found no dated board vote. Vera's 2008 date may be too late.",
+   "notes_pass2": "MPR on Sept 15, 2003 said 'The county board is split over where to build a new courthouse', so the project was not yet approved in fall 2003. Approval therefore falls between late 2003 and 2006. courthouses.co says the building was 'constructed in 2007 to 2008'. The mncourts page (403 to direct fetch; the quote comes from search-result text) says the court began using the building Oct. 22, 2007. That gives an upper bound of 2007, one year before Vera's 2008. The BKV page is mislabeled 'Pennington County Justice Center' but describes Pine County. I found no dated board vote or bond sale. Used 5 searches.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year.",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "27119",
+   "id": "731",
+   "state": "MN",
+   "county": "Polk County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $37.2M (2008)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2005,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.revisor.mn.gov/bills/81/2000/0/HF/2705"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Search-result text (mncourts): 'construction of the fourth and current courthouse began in September of 2005 with a formal groundbreaking event ... estimated cost to construct this new facility was $23.7 million'. courthouses.co: 'The fourth and present courthouse known as the County Justice Center was constructed in 2006 to 2008 at a cost of $25,000,000.' Global Detention Project: '816 Marin Ave #110, Crookston, MN 56716'.",
+   "verifier_sources": [
+    "https://courthouses.co/?p=2472",
+    "https://globaldetentionproject.org/countries/americas/united-states/detention-centres/2266/northwest-regional-corrections-center-polk-county-jail",
+    "https://mncourts.gov/find-courts/polk/courthousehistory"
+   ],
+   "bound_event": "Groundbreaking and construction start for the Polk County Justice Center in Crookston, September 2005. The building houses the courts and the Northwest Regional Corrections Center jail at 816 Marin Ave. It was dedicated in February 2008.",
+   "bound_quote": "construction of the fourth and current courthouse began in September of 2005 with a formal groundbreaking event ... The estimated cost to construct this new facility was $23.7 million ... the formal opening and dedication ceremony was held on February 16 & 17, 2008.",
+   "bound_urls": [
+    "https://mncourts.gov/find-courts/polk/courthousehistory",
+    "https://courthouses.co/?p=2472",
+    "https://globaldetentionproject.org/countries/americas/united-states/detention-centres/2266/northwest-regional-corrections-center-polk-county-jail"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Search-result text from the mncourts Polk County courthouse history (a direct fetch returns 403) says construction began in September 2005 with a formal groundbreaking. I read courthouses.co directly: it lists the Justice Center at 816 Marin Avenue, 'constructed in 2006 to 2008 at a cost of $25,000,000'. Global Detention Project puts the Northwest Regional Corrections Center (Polk County Jail) at 816 Marin Ave #110, the same address, so this is the 2008 Vera 'New Jail' project. Vera's $37.2M versus the $23.7-25M court figures is plausibly a scope or financing difference. A construction start in Sept 2005 is a valid upper bound. If only directly fetched text counts, the bound would weaken to 2006.",
+   "notes": "A 2000 state bond bill (HF 2705) proposed $3.25M for a Polk County regional jail in Crookston, but it is unclear whether it passed or is the same project. I found no dated county board approval of the $37.2M justice center/jail.",
+   "notes_pass2": "The jail (Northwest Regional Corrections Center, run by Tri-County Community Corrections for Polk, Norman and Red Lake counties) is at '816 Marin Ave #110, Crookston', the same address as the Justice Center (courthouses.co: '816 Marin Avenue', 'constructed in 2006 to 2008 at a cost of $25,000,000'). So the 2008 Vera project is the Justice Center, and the September 2005 groundbreaking caps approval at 2005 or earlier. A March 2005 MPR search snippet said a new Crookston jail was 'in the planning stages' at 'at least $17 million', which suggests approval came in 2005. The MPR page fetch was rate-limited, so this is unconfirmed. The 2000 state bill HF 2705 ($3.25M for a regional jail) was only referred to committee, never enacted, so it is not an approval. The mncourts quote comes from search-result text because direct fetch returns 403. The $37.2M Vera amount differs from the $23.7M/$25M court figures; it may include the jail portion. Used 6 searches.",
+   "auto_flags": []
+  },
+  {
+   "fips": "27139",
+   "id": "736",
+   "state": "MN",
+   "county": "Scott County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: Amount unknown (2005)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.scottcountymn.gov/1081/County-Jail",
+    "https://cdn.zephyrcms.com/25149147-a1c3-429b-954f-b473668c2453/-/inline/yes/scott-county-government-center.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "When this $34.5 million, multifunctional and expandable law enforcement center officially opens in the fall of 2005, it will feature: \u2022 A 264 bed jail, with expansion room for up to a total 444 beds ... In early August 2004, the tunnel and utility construction and excavation phase of the new Jail and Law Enforcement Center project will begin",
+   "verifier_sources": [
+    "https://web.archive.org/web/2008/http://www.co.scott.mn.us:80/wps/portal/!ut/p/_s.7_0_A/7_0_3AP/.cmd/ad/.ar/sa.ViewContent/.c/6_0_1V4/.ce/7_0_3C8/.p/5_0_268/_th/J_0_9D/_s.7_0_A/7_0_3AP/_me/7_0_2I5-7_0_2ID-7_0_A-7_0_3B1?PC_7_0_3C8_DCTTL=Scott+County+Jail+Construction+Notice&PC_7_0_3C8_DCTPL=Word+to+HTML&PC_7_0_3C8_DID=009920"
+   ],
+   "bound_event": "County notice of the jail project's construction: a $34.5M, 264-bed Jail/LEC with tunnel and utility construction starting in early August 2004. Separately, Wright County board minutes of Jan 11, 2005 describe the Scott County jail as 'currently under construction'.",
+   "bound_quote": "The New Scott County Jail and Law Enforcement Center When this $34.5 million, multifunctional and expandable law enforcement center officially opens in the fall of 2005, it will feature: \u2022 A 264 bed jail, with expansion room for up to a total 444 beds ... In early August 2004, the tunnel and utility construction and excavation phase of the new Jail and Law Enforcement Center project will begin",
+   "bound_urls": [
+    "https://web.archive.org/web/2008/http://www.co.scott.mn.us:80/wps/portal/!ut/p/_s.7_0_A/7_0_3AP/.cmd/ad/.ar/sa.ViewContent/.c/6_0_1V4/.ce/7_0_3C8/.p/5_0_268/_th/J_0_9D/_s.7_0_A/7_0_3AP/_me/7_0_2I5-7_0_2ID-7_0_A-7_0_3B1?PC_7_0_3C8_DCTTL=Scott+County+Jail+Construction+Notice&PC_7_0_3C8_DCTPL=Word+to+HTML&PC_7_0_3C8_DID=009920",
+    "https://web.archive.org/web/2007/http://www.herald-journal.com/government/wright/2005/wr011105.html"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded the archived Scott County 'Jail Project Construction Notice' with curl and it contains the quote. It describes the $34.5M Jail/LEC with a 264-bed jail and says the tunnel, utility and excavation phase begins in early August 2004. Construction starting on a funded, budgeted project proves approval by 2004. The scope matches Vera's 'New Jail' (2005), which is the year it opened. One WebSearch for a 2002-2003 bond or board approval found nothing, so no exact year can be set. I did not find the 'currently under construction' phrase in the archived Wright County 1/11/05 page, but the county notice is enough on its own. The 2001 resolution accepting the study committee report is not a project approval, so the claim was right not to code it.",
+   "notes": "The 264-bed jail inside the Law Enforcement Center 'opened in 2005', so Vera's year is the opening and approval was earlier, probably about 2002-2003. A December 2006 county letter to Pauly Jail Building Co. confirms an 'approved budget' but gives no approval date. No dated board vote or bond approval was found. Used 4 searches.",
+   "notes_pass2": "The jail opened in Dec 2005 (archived county 'About the Jail' page: 'initial occupancy occurred in December of 2005'), so Vera's 2005 is the opening year. Construction of the funded $34.5M project began in Aug 2004, which proves approval by 2004. A possible earlier exact year: archived board minutes of May 8, 2001 show the board unanimously adopted 'Resolution No. 2001-039; Accepting the Jail Study Committee Report and adopt its recommendations', after officials urged support for 'a new jail facility and law enforcement center'. On Jul 3, 2001 the board also authorized a Jail Planner/Project Manager. I did not code 2001 because the resolution accepts a study's recommendations and does not approve a sized or costed project. The caller may choose to treat 2001 as the first approval. Archived minutes only go through 2001, so the 2002-2004 financing and approval votes were not found. Wrong-county pitfall: the semissourian.com 1995 sales-tax item is Scott County, Missouri. Used 6 WebSearches plus Wayback archive fetches.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "27145",
+   "id": "738",
+   "state": "MN",
+   "county": "Stearns County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: Amount unknown (2011) | Jail Expansion (Pending): $49.3M (2022)",
+   "vera_year": 2011,
+   "final_year": 2011,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2010,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://m.startribune.com/stearns-county-weighs-options-as-jail-overflows/600049806",
+    "https://www.kvsc.org/?p=9372",
+    "https://knsiradio.com/?p=417315",
+    "https://www.kvsc.org/?p=8470"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Bond 2 - LEC (2009) ... LEC Spaceplanning $100,000 ... Jail Space Remodel $2,000,000 $2,000,000 $4,000,000 Total Bond 2 Project Cost ... $10,603,025 ... Bond Issue $10,211,025; 2008 CIP (B2 for $10.6MM issued in 1/2010)",
+   "verifier_sources": [
+    "https://web.archive.org/web/2012/http://co.stearns.mn.us/Portals/0/docs/BudgetFinance/2010_CIP_Bond.pdf",
+    "https://web.archive.org/web/2018/https://co.stearns.mn.us/Portals/0/docs/Department%20Files/CountyAdmin/2017%20Proposed%20Budget%20Book%20-%20Commissioners.pdf",
+    "https://www.kvsc.org/?p=8470",
+    "https://www.kvsc.org/?p=9372"
+   ],
+   "bound_event": "The county's capital improvement bond schedule 'Bond 2 - LEC (2009)' includes a $4,000,000 'Jail Space Remodel' (2011-2012) funded by a $10.2M bond issue. The county's 2017 budget book says this '2008 CIP (B2 for $10.6MM)' bond was issued in January 2010.",
+   "bound_quote": "Bond 2 - LEC (2009) ... Jail Space Remodel $2,000,000 $2,000,000 $4,000,000 Total Bond 2 Project Cost ... $10,603,025 ... Bond Issue $10,211,025 [CIP schedule]; '2008 CIP (B2 for $10.6MM issued in 1/2010)' [2017 Proposed Budget Book debt service schedule]",
+   "bound_urls": [
+    "https://web.archive.org/web/2012/http://co.stearns.mn.us/Portals/0/docs/BudgetFinance/2010_CIP_Bond.pdf",
+    "https://web.archive.org/web/2018/https://co.stearns.mn.us/Portals/0/docs/Department%20Files/CountyAdmin/2017%20Proposed%20Budget%20Book%20-%20Commissioners.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded and checked both documents. The 2010 CIP bond schedule (Bond 2 - LEC (2009)) lists a $4,000,000 'Jail Space Remodel' spread over 2011-2012, funded by a $10,211,025 bond issue. The 2017 budget book confirms '2008 CIP (B2 for $10.6MM issued in 1/2010)'. Bond financing for a jail space remodel at the LEC, issued Jan 2010, proves a financed approval by 2010. Same project: KVSC (Oct 9, 2013) describes the $5.1M LEC jail remodel adding 20 cells, and the CIP's 2010 'LEC Spaceplanning' line plus the 2011-2012 remodel line fit the space study followed by that remodel. Low-confidence caveat: no source explicitly says the 2010 bond proceeds paid for the 2013-15 remodel. KVSC (Sep 13, 2012) says the board only directed 'preliminary work on a Phase 1 short-term solution' in 2012 after the space study. If the CIP line is not accepted as the same project, the direct evidence points to 2011-2012.",
+   "notes": "Sources conflict on the year. The Star Tribune (seen only as a search snippet, page returned 403) says 'A 2011 study concluded the law enforcement center... was nearing the end of its useful life. At the time, the county board approved a partial remodel', which may support 2011. KVSC (Sep 13, 2012) says the Board reviewed the Criminal Justice Space Study 'earlier this year' and appointed a committee and directed Phase 1 work. KNSI says the county 'allocated $5 million for the Law Enforcement Center in 2012'. Bids (about $2.7M of a $5.1M remodel adding 20 cells) were approved Oct 8, 2013. The formal approval is probably 2011 or 2012, but no source clearly dates it. Used 3 searches.",
+   "notes_pass2": "Vera's 2011 project is the LEC jail remodel and expansion that added 20 cells. KVSC Oct 9, 2013: commissioners approved $2.7M in bids for a $5.1M remodel. Phase 1 was done by Jul 2014 and the work was completed in 2015. Other sources: the Star Tribune (search snippet only; the page returns 403/429) says 'A 2011 study ... At the time, the county board approved a partial remodel'. KVSC Sep 13, 2012 says the Board reviewed the Criminal Justice Space Study 'earlier this year' and directed Phase 1 work. KNSI (2023) says the county 'allocated $5 million for the Law Enforcement Center in 2012'. Correctional News 2025 dates the Wold study to 2010. The bound to 2010 assumes the 2008-CIP 'Jail Space Remodel' line item, financed by bonds issued Jan 2010, is an earlier version of this remodel. That link is my inference, hence low confidence. If it is not accepted, the earliest direct approval evidence is 2012 (the Phase 1 direction and the $5M allocation). That is later than Vera's 2011, and the Star Tribune's '2011' leaves it ambiguous. No exact approval year was established. Archived board minutes for 2011-2012 were not retrievable. Used 3 WebSearches plus archive fetches.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  }
+ ]
+}

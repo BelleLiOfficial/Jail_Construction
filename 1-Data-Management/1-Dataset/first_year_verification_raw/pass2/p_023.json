@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "18001",
+  "id": "386",
+  "state": "IN",
+  "county": "Adams County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $25.4M (2015)",
+  "pass1_notes": "Kane Innovations: 'construction finally kicked off on a new 57,000 square foot building in the summer of 2015', and the jail was 'fully operational in February 2017' (189 beds, Elevatus design). So Vera's 2015 is the construction-start year. Adams County's resident local income tax rose from .01124 (2014) to .01624 (2015), according to Indiana DOR rate tables. That may mean a jail income tax was adopted in 2014, but this is only inference: no source links the increase to the jail or dates a commissioners/council approval. Leaving the row unverified (4 searches used).",
+  "pass1_urls": [
+   "https://kaneinnovations.com/projects/adams-county-jail/",
+   "https://www.wane.com/top-stories/new-allen-county-jail-mirrored-start-of-adams-county-jail-will-it-have-the-same-outcome/amp",
+   "https://www.in.gov/dor/files/2015-county-tax-rates-and-codes.pdf"
+  ]
+ },
+ {
+  "fips": "18003",
+  "id": "387",
+  "state": "IN",
+  "county": "Allen County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $38.4M (2002) | New Jail (Pending): $246.5M (2022)",
+  "pass1_notes": "No dated approval found. The sources give only completion dates. A county commissioners' letter says 'additions and expansions completed in 1994, 1998, and 2004', and FW Business says 'Jail overcrowding prompted the 2004 opening of a $20 million, 280-bed addition.' A Journal Gazette history (not read; HTTP 429) reportedly ties the Bud Meeks Justice Center to 2001. Vera's 2002 project is probably the 2004 addition, which was likely approved around 2000-2002, but nothing found dates the council or commissioners vote. The 2022 new jail clearly comes later, so first_project should not change.",
+  "pass1_urls": [
+   "https://www.fwbusiness.com/fwbusiness/article_d73adef6-7693-5664-aca8-e74b96566458.html",
+   "https://In.gov/dlgf/files/Allen-County-Commissioners-Letter-to-DLGF.pdf"
+  ]
+ },
+ {
+  "fips": "18017",
+  "id": "391",
+  "state": "IN",
+  "county": "Cass County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Jail Expansion: $28.8M (2019)",
+  "pass1_notes": "No dated approval vote found. A Feb 21, 2020 council agenda lists 'Res. 20-01 - Authorizing Transfer of Funds to Jail Expansion Fund', and change orders appear on commissioners' agendas from mid-2020, so the project was approved and funded before 2020. That is consistent with the 2019 Vera year, but nothing gives the date. The Pharos-Tribune articles (URL suggests about Nov 2019) on the Elevatus/Baker Tilly public meeting could not be read (HTTP 429).",
+  "pass1_urls": [
+   "https://www.in.gov/counties/cass/files/COUNCIL-agenda-022120.pdf",
+   "https://secure.in.gov/counties/cass/files/COMMISSIONERS-agenda-070620.pdf"
+  ]
+ },
+ {
+  "fips": "18019",
+  "id": "392",
+  "state": "IN",
+  "county": "Clark County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $29.6M (2006)",
+  "pass1_notes": "4 searches found no dated approval (council or commissioner vote or bond) for the Clark County, IN (Jeffersonville) jail expansion. An unreliable aggregator page says the 2007 renovations brought capacity to 446 beds; it gives no approval date. Most results were about Clark County, WA or Clay County, IN.",
+  "pass1_urls": []
+ }
+]

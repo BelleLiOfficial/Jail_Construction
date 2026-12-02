@@ -1,0 +1,52 @@
+[
+ {
+  "fips": "18039",
+  "id": "399",
+  "state": "IN",
+  "county": "Elkhart County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $140.7M (2007)",
+  "pass1_notes": "4 searches found no dated approval or bond vote for the new Elkhart County jail (26861 County Rd 26). WSBT says the jail opened in 2007, so Vera's 2007 likely reflects the opening; the approval was probably earlier (around 2003-2005) but is undocumented. Next step: Elkhart Truth or Goshen News archives, or 2003-2005 council minutes.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "18055",
+  "id": "406",
+  "state": "IN",
+  "county": "Greene County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2018,
+  "tooltip": "Jail Expansion: $18.5M (2018)",
+  "pass1_notes": "WTWO/WAWV (posted Sept 26, 2019) reports Greene County approved a jail income tax increase 'last July' (i.e., July 2019) to repay bonds for 'the county's $15 million jail project'. That is a 2019 financing approval, but no source was found on whether commissioners or council formally approved the project in 2018 or earlier, so the earliest approval year cannot be fixed. If no earlier approval exists, the approval year may be 2019.",
+  "pass1_urls": [
+   "https://digital-release.mywabashvalley.com/?p=167758"
+  ]
+ },
+ {
+  "fips": "18057",
+  "id": "407",
+  "state": "IN",
+  "county": "Hamilton County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $43.1M (2007) | Jail Expansion: $16.9M (2018)",
+  "pass1_notes": "Correctional News (Feb 27, 2008) describes the $43M Hamilton County Corrections Center makeover: a $17M community corrections building, a $16M jail renovation and a $7M EMA/911 addition, with phased completion Oct 2008 to Oct 2009. It gives no council or commissioner approval date or bond vote. The Structurepoint project page returned 404. No dated approval found in 4 searches. The 2018 expansion was approved in late 2017, after this target project, so first_project_should_change stays false.",
+  "pass1_urls": [
+   "https://correctionalnews.com/?p=2487"
+  ]
+ },
+ {
+  "fips": "18061",
+  "id": "409",
+  "state": "IN",
+  "county": "Harrison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: Amount unknown (2012) | Jail Expansion: Amount unknown (2020)",
+  "pass1_notes": "No source found on a 2011-2012 Harrison County jail expansion approval. The sheriff's jail page mentions only bunks added in 2020 (rated capacity 175 to 213). County agendas show a 2025-26 Jail MEP renovation, which is unrelated. 3 searches used.",
+  "pass1_urls": [
+   "https://www.in.gov/sheriffs/harrison/corrections/jail-information/"
+  ]
+ }
+]

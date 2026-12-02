@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "55133",
+  "id": "1497",
+  "state": "WI",
+  "county": "Waukesha County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $56.5M (2004)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://dailyreporter.com/?p=25548",
+   "https://dailyreporter.com/?p=46733",
+   "https://dailyreporter.com/?p=50923"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "The project existed well before 2004. Per a search snippet of a March 2002 Daily Reporter story, officials cut $10M from a proposed $60M jail expansion, reducing new beds from 362 to 170; the rest, valued at $48M, was 'going ahead as planned'. A May 2003 bid notice gives a $28M estimate for the Justice Center renovation and expansion. A March 11, 2004 article says 'Waukesha County taxpayers also are paying $34 million for a jail expansion'. This suggests approval in 2002 or earlier, possibly in a capital plan or budget, but no dated board vote or bond approval was found. The 2002 article timed out or returned a 502 error on direct fetch.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2004,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "Pass 2 ran 4 searches. Both Daily Reporter articles (p=46733, Mar. 2002; p=50923, May 2003) timed out or were blocked by Cloudflare, so the quotes come from search-result snippets. The March 11, 2004 article (p=25548) confirms 'taxpayers also are paying $34 million for a jail expansion' but gives no approval date. No county board vote, capital-budget line or bond ordinance was found. The capital budget most likely approved it in 2001 or 2002, and that budget would need checking in the county's adopted budget books or EMMA GO note official statements from 2002-2003. The bound is the 2003 bid solicitation, not a contract award, hence low confidence.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "55133",
+  "county": "Waukesha County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Daily Reporter, Jul 7, 2003 (?p=27438): \"The $28 million jail expansion project is the largest-ever public-works project in Waukesha County.\" \"so the county plans to rebid three trades to hit the $28 million construction budget, a target Finley said won't budge.\" \"The contract for excavation and earthwork, for which Edgerton Contractors Inc., Oak Creek, submitted the low proposal,\" ... \"That will allow the county to stick to its preferred time line and start the project by the end of the month\". Daily Reporter, Mar 11, 2004 (?p=25548): \"Waukesha County taxpayers also are paying $34 million for a jail expansion to relieve overcrowding.\"",
+  "evidence_urls": [
+   "https://dailyreporter.com/?p=27438",
+   "https://dailyreporter.com/?p=46733",
+   "https://dailyreporter.com/?p=50923",
+   "https://dailyreporter.com/?p=25548"
+  ],
+  "defeat_order_note": "",
+  "rationale": "All three cited Daily Reporter pages were readable this time. Mar 13, 2002: the planned $60M expansion was cut by $10M and the remaining $48M project was moving ahead. May 13, 2003: bid listing at $28M. Mar 11, 2004: the 'taxpayers also are paying $34 million' quote is confirmed. None of them gives a board vote, capital-budget adoption or bond date. A new find, the Jul 7, 2003 article, describes a fixed $28M county 'construction budget', bids already opened (a low proposal for excavation), and a planned start in late July 2003. That strongly suggests the project was funded and approved by mid-2003, but the article shows no contract award or work actually under way. Under the strict rule, 2003 is a likely but unproven bound. A 2003 bound would only be one year below vera_year 2004 in any case. Vera's $56.5M is close to the original ~$60M plan from 2001-02, which suggests that version was approved in the 2001 or 2002 capital budget. The county's adopted budget books or the 2002-03 GO note official statements would settle it. Leaving the record unverified is defensible. Like Walworth, notes_pass2 refers to 'the bound' even though no bound is coded, so the notes should be made consistent."
+ },
+ "judge_votes": {}
+}

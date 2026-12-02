@@ -1,0 +1,74 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "06055",
+  "id": "116",
+  "state": "CA",
+  "county": "Napa County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $28.4M (2020) | New Jail (Pending): $142.9M (2022)",
+  "research_status": "corrected",
+  "approved_year": 2014,
+  "approval_event": "Napa County (lead agency / Board of Supervisors) certified the County Jail Project FEIR and approved the Napa County Jail Project at 2300 Napa-Vallejo Hwy (Hwy 221, Syar site): a new jail plus a staff-secure facility",
+  "approval_date": "2014-04-08 (CEQA NOD 'Approved On'); FEIR certified/findings resolution Jan 2014",
+  "evidence_quote": "CEQAnet NOD SCH 2013012072, Napa County Jail Project: 'Approved On 4/8/2014'. LAFCO 6/29/2015 resolution: 'environmental impact report (EIR) prepared and certified for this project by County of Napa acting as lead agency (County Jail Project, Final Environmental Impact Report, January 2014), as well as the findings adopted by the County as set forth in its resolution in January 2014'",
+  "source_urls": [
+   "https://ceqanet.lci.ca.gov/2013012072/3",
+   "https://napalafco.specialdistrict.org/files/f3ec6e04b/6-29-15_6b_CountyJail_NSD-SOI.pdf",
+   "https://www.napa.courts.ca.gov/system/files/gj-17-18-new-napa-county-jail-whos-paying-all-i.pdf"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "It is unclear which project Vera's 'New Jail $28.4M (2020)' is. The 2014 approval is the main new jail at the Hwy 221 site, which Vera also lists as 'New Jail (Pending) $142.9M (2022)', so it is probably the same facility. The approved 2014 project also included the staff-secure re-entry facility. If Vera's 2020 entry is actually the re-entry facility, note that the BOS passed Resolution 2013-124 in Oct 2013 authorizing the SB 1022 application for it. Later steps: Resolution 2015-105 (Aug 2015) authorized the SB 863 application. Measure Y sales tax was defeated in June 2016 and does not count. The BOS approved the $128M financing plan on May 22, 2018. The jail was first discussed by the BOS in 2007 (master plan only).",
+  "verdict": "accept",
+  "verifier_final_year": 2014,
+  "verifier_reason": "The CEQAnet NOD confirms that Napa County, as lead agency, approved the Napa County Jail Project at 2300 Napa-Vallejo Hwy on 4/8/2014. The approval covers a new jail plus a staff-secure facility and is a formal project approval. Vera's 2022 'New Jail (Pending) $142.9M' entry is clearly this jail, which was later financed by the BOS on May 22, 2018. The '$28.4M (2020)' entry likely matches the roughly $28M loan/debt tranche in the jail financing plan; Napa Valley Register search results mention a '$28-million loan'. No earlier formal jail approval exists. The 2007 Master Plan was a plan only, and Measure Y in 2016 was defeated. Caveat: if Vera's 2020 entry is actually the ~$17M staff-secure re-entry facility, BOS Resolution 2013-124 (Oct 2013, authorizing the SB 1022 application) would be the earlier approval. The cost ($17M vs $28.4M) does not match that facility, so 2014 stands.",
+  "verifier_quote": "NOD - Notice of Determination ... Napa County Jail Project ... construction of a new jail including ancillary facilities ... It also includes construction of a staff faculty that would house 50-100 additional inmates. ... Approved On 4/8/2014",
+  "verifier_sources": [
+   "https://ceqanet.lci.ca.gov/2013012072/3",
+   "https://www.napa.courts.ca.gov/system/files/gj-17-18-new-napa-county-jail-whos-paying-all-i.pdf"
+  ],
+  "final_year": 2014,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06055",
+  "county": "Napa County",
+  "outcome": "concern",
+  "issue_types": [
+   "wrong_project",
+   "earlier_approval_exists"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "CEQAnet NOD SCH 2013012072: 'Napa County Jail Project' ... 'construction of a new jail including ancillary facilities' ... 'It also includes construction of a staff faculty that would house 50-100 additional inmates.' Approved On '4/8/2014'. BSCC SB 1022 proposal, Resolution No. 2013-124: 'RESOLUTION OF THE BOARD OF SUPERVISORS OF NAPA COUNTY, STATE OF CALIFORNIA, AUTHORIZING APPLICATION FOR SB 1022 FUNDING TO BUILD A STAFF SECURE CRIMINAL JUSTICE FACILITY' ... 'pursuant to the SB 1022 Financing Program, Napa County is required to pay a portion of the costs of the Project' ... 'ADOPTED ... at a regular meeting of the Board held on the 15 day of October, 2013, by the following vote: AYES: SUPERVISORS DILLON, CALDWELL, LUCE and DODD NOES: SUPERVISORS NONE'.",
+  "evidence_urls": [
+   "https://ceqanet.lci.ca.gov/2013012072/3",
+   "https://www.bscc.ca.gov/wp-content/uploads/SB1022-Proposal-Napa.pdf",
+   "https://www.napa.courts.ca.gov/system/files/gj-17-18-new-napa-county-jail-whos-paying-all-i.pdf"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip. Measure Y (a jail sales tax) was defeated in June 2016, after the 2013 and 2014 approvals, and Vera does not list it. The tooltip's second entry is Pending (2022), not Defeated.",
+  "rationale": "SOURCE: The CEQAnet NOD confirms that Napa County approved the Napa County Jail Project (new jail plus staff-secure facility) on 4/8/2014. That is a valid CEQA project approval. The grand jury report confirms the jail plan history: a 2007 master plan (a plan only), the Nov 2012 preferred site (siting only), the Sept 2013 land purchase, Res. 2013-124 in Oct 2013, Res. 2015-105 in Aug 2015, the Measure Y defeat in June 2016, and the May 22, 2018 financing approval. PROJECT AMBIGUITY: Vera lists two 'New Jail' entries. The main replacement jail was still 'Pending' in 2022 at $142.9M, so the passed '$28.4M (2020)' entry may be a different project. The only Napa detention facility completed around 2019-2020 was the 72-bed Staff Secure Re-entry Facility. Its cost, about $16-17M ($13.5-14M SB 1022 plus about $3M county), does not match $28.4M, so the identity is unresolved. EARLIER: If Vera's 2020 entry is the re-entry facility, the earliest formal approval is the Board's unanimous Oct 15, 2013 Resolution 2013-124 authorizing the SB 1022 application with a county cash contribution. That would make first_year 2013, not 2014. If it is the main jail, 2014 (CEQA approval; FEIR findings resolution January 2014) stands. I do not propose a change because the $28.4M figure matches neither facility clearly. The coder should decide the project identity, and if it is the re-entry facility, recode to 2013."
+ },
+ "judge_votes": {}
+}

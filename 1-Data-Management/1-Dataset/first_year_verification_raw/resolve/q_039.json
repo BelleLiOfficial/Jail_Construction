@@ -1,0 +1,76 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "20173",
+  "id": "543",
+  "state": "KS",
+  "county": "Sedgwick County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2019,
+  "tooltip": "Defeated Jail Expansion: $69.9M (2008) | Jail Expansion: $8.3M (2019)",
+  "research_status": "corrected",
+  "approved_year": 2018,
+  "approval_event": "County Commission adopted 2019 budget including 2019 Capital Improvement Plan funding for renovation and expansion of the Adult Detention Facility",
+  "approval_date": "2018-08-15",
+  "evidence_quote": "Wednesday, August 15, 2018 ... [the 2019 Capital Improvement Plan funds] renovation and expansion of the Adult Detention Facility for the Sheriff",
+  "source_urls": [
+   "https://www.sedgwick.gov/communications/news-releases/county-s-2019-budget-adopted-enhances-public-safety-and-human-services/",
+   "https://digital-release.ksn.com/news/local/6-8-million-construction-project-continues-at-sedgwick-county-jail",
+   "https://digital-release.ksn.com/?p=210688"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Official county release dated Aug 15, 2018 reports the Commission adopted the 2019 budget whose CIP funds the Adult Detention Facility renovation/expansion (financing approval). Construction was underway by Aug 2019 (KSN, $6.8M renovation and expansion, +63 beds), work began May 2019 per county budget doc. Could not locate a separate commission project-approval vote; if the project was also in an earlier CIP, approval might be even earlier. 2008 expansion was defeated and not counted.",
+  "verdict": "accept",
+  "verifier_final_year": 2018,
+  "verifier_reason": "The official county release dated Aug 15, 2018 confirms that commissioners adopted the 2019 budget, and that its 2019 CIP funds 'renovation and expansion of the Adult Detention Facility for the Sheriff'. That counts as approval of financing. Construction began in May 2019 (2020 adopted budget). KSN (Oct 2019) says 63 beds will be added after the remodel, which fits Vera's 'Jail Expansion: $8.3M (2019)'. Caveats: (1) the county also finished converting the former Work Release Facility into a 180-bed ADF Annex in Jan 2019, so Vera's 2019 entry could refer to that project instead, and its approval would also be 2018 or earlier; (2) I could not rule out that the ADF renovation appeared in an earlier CIP. No earlier formal approval was found, so 2018 stands as the best-supported year. The 2008 expansion was defeated and correctly excluded.",
+  "verifier_quote": "Wednesday, August 15, 2018 ... The 2019 Capital Improvement Plan totals $25,872,231 ... renovation and expansion of the Adult Detention Facility for the Sheriff",
+  "verifier_sources": [
+   "https://www.sedgwick.gov/communications/news-releases/county-s-2019-budget-adopted-enhances-public-safety-and-human-services/",
+   "https://digital-release.ksn.com/?p=210688",
+   "https://www.sedgwickcounty.org/media/56316/sheriffs-office.pdf"
+  ],
+  "final_year": 2018,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "20173",
+  "county": "Sedgwick County",
+  "outcome": "concern",
+  "issue_types": [
+   "wrong_project",
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "County release (Wednesday, August 15, 2018): \"Today, Commissioners adopted the 2019 Sedgwick County Budget\" ... \"The 2019 Capital Improvement Plan totals $25,872,231 which funds a number of projects such as renovations in the main courthouse to accommodate the District Attorney and renovation and expansion of the Adult Detention Facility for the Sheriff.\" 2020 Adopted Budget, Sheriff's Office: \"An extensive remodel and expansion of the Sheriff's Administrative Offices began in May 2019\" ... \"In January 2019, the Adult Detention Facility Annex was completed. The 180 bed facility significantly reduced the number of Sedgwick County inmates housed out of county.\" KSN (Oct 16, 2019): \"After the remodel is finished, an additional 63 beds will be added.\"",
+  "evidence_urls": [
+   "https://www.sedgwick.gov/communications/news-releases/county-s-2019-budget-adopted-enhances-public-safety-and-human-services/",
+   "https://www.sedgwickcounty.org/media/56316/sheriffs-office.pdf",
+   "https://digital-release.ksn.com/?p=210688",
+   "https://digital-release.ksn.com/news/local/6-8-million-construction-project-continues-at-sedgwick-county-jail"
+  ],
+  "defeat_order_note": "The Defeated 2008 entry (the $69.9M expansion; the county's 2007-era CIP sheet shows a 384-bed 'Remodel & Expand Adult Detention Facility' project at about $47.5M) is a different, earlier project. It precedes the 2018 approval of the 2019 project, so the order is defeat, then pass; that is not affected by the coded year.",
+  "rationale": "The Aug 15, 2018 release is verified: the commission adopted the 2019 budget/CIP funding 'renovation and expansion of the Adult Detention Facility'. As a CIP financing approval, it is acceptable under the rule. However, the 2020 adopted budget describes this project as a 'remodel and expansion of the Sheriff's Administrative Offices', which consolidates investigations, the crime lab and administration and began in May 2019. A search snippet also gives the CIP line as 'ADF 1st Floor Remodel & Addition & Courthouse Space', about $5.5M in 2019. So it is mainly an office and lobby project, although KSN says 63 beds would be added after the remodel. Separately, a 180-bed ADF Annex (former Work Release facility conversion) was completed in Jan 2019. That annex is at least as plausible a match for Vera's 'Jail Expansion: $8.3M (2019)', and its approval would likely date to 2017 or 2018, which I could not verify. The coded event is also a generic annual budget adoption rather than a project-specific vote. 2018 remains the best-supported year for the remodel project, but which project Vera means is uncertain, and if it is the Annex an earlier (2017) approval is possible. No change is proposed without dated evidence."
+ },
+ "judge_votes": {}
+}

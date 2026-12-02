@@ -1,0 +1,2056 @@
+{
+  "summary": "Classify whether each coded first_year rests on evidence an agent actually read or only on search-engine snippets",
+  "agentCount": 8,
+  "logs": [],
+  "result": {
+    "results": [
+      {
+        "rows": [
+          {
+            "fips": "01003",
+            "readability": "read",
+            "basis": "The quote 'pair of bond issues in 2020 and 2021' was only ever a snippet, because Lagniappe returned 429. The resolver then read official Baldwin County Commission Legistar records showing the Feb 18, 2020 'Approved / Pass' vote on Resolutions 2020-059/065 for the Series 2020 jail warrants, which supports 2020 directly."
+          },
+          {
+            "fips": "01015",
+            "readability": "read",
+            "basis": "The audit says 'I extracted text from all three 2020 minutes PDFs, and the quotes appear as stated'. That includes the Nov 12, 2020 bond resolution."
+          },
+          {
+            "fips": "01089",
+            "readability": "read",
+            "basis": "The verifier says 'Both cited APR/AP sources load and match the quotes', and the audit and resolver re-read them. The 2007 AP report states the July 2002 city-county vote, and that event is the coded 2002 year; whether it counts as an approval is a rule question, not a readability one."
+          },
+          {
+            "fips": "01103",
+            "readability": "read",
+            "basis": "For the 2003 upper bound, the audit says 'I fetched the Decatur Daily article myself', and the article states the bond issues were 'obtained in 2003 to finance the county jail'."
+          },
+          {
+            "fips": "01117",
+            "readability": "read",
+            "basis": "Pass 1 and the audit got only 403s. The resolver then fetched the canonical article URLs, read the full text dated July 24, 2002, and confirmed the commission's bid award on that date."
+          },
+          {
+            "fips": "01125",
+            "readability": "read",
+            "basis": "The verifier 'read both cited sources', and the resolver 're-read the full Tuscaloosa Thread article and confirmed its date as Nov 11, 2021' for the unanimous commission vote."
+          },
+          {
+            "fips": "05031",
+            "readability": "read",
+            "basis": "The audit marked the source verified and says 'The sheriff's office page states the Quorum Court approval in 2007'. That page is the only source, and nobody reports trouble reading it."
+          },
+          {
+            "fips": "05051",
+            "readability": "read",
+            "basis": "The audit marked the source verified: 'The quote and date are confirmed by Bond Buyer, and KATV confirms the Oct 11, 2011 election date'. There is no mention of a paywall or snippet-only access."
+          },
+          {
+            "fips": "05069",
+            "readability": "read",
+            "basis": "The audit says 'I confirmed the quote in the Pine Bluff Commercial article, a Dec 3, 2011 retrospective', which dates the voter approval to August 2003."
+          },
+          {
+            "fips": "05081",
+            "readability": "read",
+            "basis": "The verifier says 'I read the UACES fact sheet PDF', and the audit 'read the fact sheet PDF (text extracted) and the KSLA article'. Together they confirm the Sept 10, 2019 election passed."
+          },
+          {
+            "fips": "05097",
+            "readability": "read",
+            "basis": "The audit marked the source verified and 'checked that the results are for Montgomery County: the headline names it'. The May 22, 2018 results page was read, though the bond 'Against' count is cut off in the excerpt."
+          },
+          {
+            "fips": "05125",
+            "readability": "read",
+            "basis": "The verifier 'downloaded the cited Arkansas Legislative Audit reports and read them', and the audit 'extracted the FY2003, FY2004 and FY2007 ... PDFs myself'. The quote dating Ordinance 2004-44 to Aug 24, 2004 is verbatim."
+          },
+          {
+            "fips": "05131",
+            "readability": "read",
+            "basis": "The audit says 'The quote is verified', citing the county page that dates the decision to 2007, and the resolver 're-read both sources'."
+          },
+          {
+            "fips": "05143",
+            "readability": "read",
+            "basis": "The audit says 'Both cited sources are confirmed. The Democrat-Gazette carries the verbatim quote' about the March 2002 bond election, and Bond Buyer is dated Mar 5, 2002."
+          },
+          {
+            "fips": "04009",
+            "readability": "read",
+            "basis": "The audit says 'I confirmed the Correctional News article ... and its verbatim quote' that voters passed the half-cent tax in November 2014."
+          },
+          {
+            "fips": "04013",
+            "readability": "read",
+            "basis": "The audit 'confirmed the MCSO ITR page quote' that the Board approved the plan in 2015, adding that 'two sources I read agree' (MCSO and KJZZ)."
+          },
+          {
+            "fips": "04015",
+            "readability": "read",
+            "basis": "For the 2008 upper bound, pass 2, the bound reviewer and the audit all OCR'd the FY2008 AFR, which confirms the $46M Series 2008 BICs and the $72.978M contractor commitment at June 30, 2008."
+          },
+          {
+            "fips": "04019",
+            "readability": "read",
+            "basis": "The verifier 'read both documents', and the audit 'extracted both PDFs myself'. The 1997 Question 2 text is verbatim and the election was in May 1997."
+          },
+          {
+            "fips": "04021",
+            "readability": "read",
+            "basis": "For the 2004 upper bound, the audit says 'I extracted the FY2004 CAFR text myself. The Note 12 quote is word for word', with the transmittal dated Dec 14, 2004. The Bond Buyer COP item was a snippet only, but the CAFR read supports the 2004 bound on its own."
+          },
+          {
+            "fips": "04023",
+            "readability": "read",
+            "basis": "The audit marked the source verified: 'Bond Buyer confirms' the tax was approved by voters in November 2005. There is no paywall or snippet caveat, although the verifier's county-report corroboration came from search results."
+          },
+          {
+            "fips": "04025",
+            "readability": "read",
+            "basis": "The audit 'downloaded the FY2003 CAFR and extracted its text; the quote is there word for word', and the quote dates the jail-district tax vote to November 1999."
+          },
+          {
+            "fips": "04027",
+            "readability": "read",
+            "basis": "For the 2006 upper bound, the audit and resolver 'downloaded and text-extracted the FY2005, FY2006 and FY2007 Yuma County CAFRs' and confirmed the $13M Sheriff Detention Additions commitment at June 30, 2006 verbatim."
+          },
+          {
+            "fips": "06007",
+            "readability": "read",
+            "basis": "The resolver changed the year to 2013 after it 'downloaded the county's own 522-page SB 863 packet and read it, using text extraction and OCR'. The packet's native-text resolution states the Board authorized the jail-match loan on October 8, 2013."
+          },
+          {
+            "fips": "06013",
+            "readability": "read",
+            "basis": "The audit 'read both 2013 sources' (the Oct 2013 'green light'), and the resolver cites the certified Resolution No. 2013/406, adopted 10/15/2013 by a 5-0 vote, from the county's BSCC-posted SB 1022 proposal. Both support 2013."
+          },
+          {
+            "fips": "06017",
+            "readability": "read",
+            "basis": "The audit marked the source verified: 'Both CEQAnet pages confirm' that the Board of Supervisors is the approving agency, with the NOD received 2/8/2017 and the review window placing the approval in 2017. Only the BSCC page, which is not needed for the year, could not be read."
+          },
+          {
+            "fips": "06023",
+            "readability": "read",
+            "basis": "The resolver OCR'd the BSCC-hosted Humboldt SB 1022 proposal (73 scanned pages) and quotes Resolution No. 13-75, adopted Oct 22, 2013, which supports the changed 2013 year."
+          },
+          {
+            "fips": "06025",
+            "readability": "read",
+            "basis": "For the 2012 upper bound, the bound reviewer and the audit 'confirmed that the CSA awarded AB 900 Phase II funds on March 8, 2012 and that Imperial is among the recipients' (Correctional News, Mar 14, 2012). Only the Jan 2012 application due date came from a search summary."
+          },
+          {
+            "fips": "06029",
+            "readability": "read",
+            "basis": "The resolver says it found the earlier approval 'in readable primary sources'. It quotes the Kern BOS Summary of Proceedings for March 11, 2008, which adopted Resolution 2008-044, plus the BSCC AB 900 proposal forms."
+          },
+          {
+            "fips": "06031",
+            "readability": "read",
+            "basis": "For the 2005 upper bound, the audit marked the source verified: 'Source confirmed: Vera's own story dates lease revenue bonds to 2005'. Only the Kings County PDF returned 403, and it was not needed for the bound."
+          },
+          {
+            "fips": "06039",
+            "readability": "mixed",
+            "basis": "The audit says the explicit '2008' sentence in the Madera PDF 'returns 403 ... I saw the same sentence only as a search-result excerpt'. The readable ABC30 article confirms the board vote but is undated. The audit infers 2008 from the AB 900 timeline it read in other counties' documents."
+          },
+          {
+            "fips": "06047",
+            "readability": "read",
+            "basis": "The audit marked the source verified: 'ProPublica confirms the 2015 application, which the board chairman signed'. The resolver also cites ProPublica's 2015 text while keeping 2015."
+          },
+          {
+            "fips": "06053",
+            "readability": "read",
+            "basis": "The verifier 'read the 2008-09 Monterey Civil Grand Jury report directly', and the audit 'downloaded the grand jury PDF and extracted its text'. The Board-authorized application of March 18, 2008 is verbatim."
+          },
+          {
+            "fips": "06055",
+            "readability": "read",
+            "basis": "The verifier and audit say 'The CEQAnet NOD confirms that Napa County approved the Napa County Jail Project ... on 4/8/2014', and the audit marked the source verified."
+          },
+          {
+            "fips": "06059",
+            "readability": "read",
+            "basis": "The verifier says the 2012 CEQAnet SIR 'says verbatim' that the expansion was 'approved in 1996', and the audit says 'Both CEQAnet pages confirm the quotes'."
+          },
+          {
+            "fips": "06061",
+            "readability": "read",
+            "basis": "The verifier 'read the BOS memo and resolution PDF (text extracted)' for the March 11, 2008 resolution. The audit also read the Oct 2013 Sheriff memo stating construction was authorized Jan 22, 2008."
+          },
+          {
+            "fips": "06065",
+            "readability": "read",
+            "basis": "The audit marked the source verified: 'The quote is verified. The March 2012 article dates the BOS authorization to October 2011' (Corrections1/Press-Enterprise)."
+          },
+          {
+            "fips": "06071",
+            "readability": "read",
+            "basis": "The audit says 'The quote and the March 2008 date are verified in the SBC Sentinel', which the verifier also confirmed."
+          },
+          {
+            "fips": "06073",
+            "readability": "read",
+            "basis": "Pass 1 saw the March 2008 date only in search summaries. The verifier then confirmed it in the County News Center article ('County News Center (Sept 2011) confirms ... in March 2008'), and the audit marked the source verified."
+          },
+          {
+            "fips": "06079",
+            "readability": "read",
+            "basis": "The audit marked the source verified: 'The CEQA record shows BOS approval on 1/29/2008', from the CEQAnet NOD with approving agency Board of Supervisors."
+          },
+          {
+            "fips": "06081",
+            "readability": "read",
+            "basis": "The audit changed the year to 2008 using text inside the Corrections1/Inside Bay Area article: 'a bill signed last May' and the footer 'Copyright 2008 MediaNews Group'. The source was read, but 2008 is inferred from those clues rather than stated as a date."
+          },
+          {
+            "fips": "06083",
+            "readability": "read",
+            "basis": "The resolver says 'I read the county's official Legistar API records directly'. Matter 08-00131 shows Resolution 08-073 passed on March 11, 2008."
+          },
+          {
+            "fips": "06085",
+            "readability": "read",
+            "basis": "The verifier says 'I read NBC Bay Area (Feb 10, 2015)' for the unanimous $950K design vote, and the audit says the quote 'check[s] out'."
+          },
+          {
+            "fips": "06087",
+            "readability": "read",
+            "basis": "The verifier 'extracted the text of the Mar 9, 1999 agenda PDF', and the audit 'read the text layer' plus a June 2000 county letter confirming the grant was awarded May 21, 1999."
+          },
+          {
+            "fips": "06089",
+            "readability": "read",
+            "basis": "The verifier says 'I read KRCR (May 22, 2018)', and the audit says 'the KRCR May 22, 2018 text is verbatim'."
+          },
+          {
+            "fips": "06095",
+            "readability": "read",
+            "basis": "The resolver changed the year to 2006 after it OCR'd the Dec 11, 2007 Board agenda submittal and 'checked the key page image'. The submittal states the Board authorized the 512-bed project on September 12, 2006."
+          },
+          {
+            "fips": "06107",
+            "readability": "read",
+            "basis": "The audit says 'the Correctional News 2016 and 2014 quotes are verified', and Tulare's own BSCC Phase II application gives the board resolution date as Dec 13, 2011."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "06111",
+            "readability": "read",
+            "basis": "The audit OCR'd Ventura's 2013 SB 1022 proposal to BSCC and viewed the timetable page image directly; it shows the Board approving the project on 7/16/2013, which supports the corrected 2013."
+          },
+          {
+            "fips": "06113",
+            "readability": "read",
+            "basis": "The verifier and audit both 'confirmed' the Oct 23, 2013 board grant application in The Aggie, and the resolver calls it the county's 'earliest readable formal jail approval'. The 403 and search-summary sources concern only the alternative 2008/2012 lineage."
+          },
+          {
+            "fips": "08013",
+            "readability": "read",
+            "basis": "The verifier says 'the county page confirms that voters approved the 0.05% sales tax for the jail expansion in 2003', and the audit says 'the quote and year check out'. Only a separate history-page cost figure was 'seen only in a search snippet'."
+          },
+          {
+            "fips": "08037",
+            "readability": "read",
+            "basis": "The resolver says 'I read Eagle County's audited financial reports (the 2015 Audit and the 2022 ACFR, extracted with pdftotext)'. They show the September 2008 COPs that financed the Justice Center additions, which supports the 2008 upper bound."
+          },
+          {
+            "fips": "08043",
+            "readability": "read",
+            "basis": "The verifier and audit say 'The quotes are confirmed' from the county posts (Aug 2012 post naming the 'series of 2003 certificates' for the jail expansion), and the resolver checked the county archive; the 2003 bound rests on that read post."
+          },
+          {
+            "fips": "08051",
+            "readability": "read",
+            "basis": "The audit verified the Crested Butte News coverage, quoting the May 26, 2010 article and the Aug 2010 COP sale, which supports the 2010 approval year. No snippet-only or fetch-failure signals appear for these sources."
+          },
+          {
+            "fips": "08067",
+            "readability": "read",
+            "basis": "The audit says 'I OCR'd them locally' for the FY2006/FY2007 CAFRs, which state that the BOCC authorized the 84-bed expansion in early 2007. The FY2008 CAFR text layer records the Jan 24, 2007 construction contract, which supports the corrected 2007."
+          },
+          {
+            "fips": "08069",
+            "readability": "read",
+            "basis": "The audit extracted the 2014 ballot PDF with pdftotext. The resolver says 'readable dated sources' (BizWest July 29, 2011) show the voter-approved jail taxes were already paying for completed construction by 2011, which supports the 2011 bound. Only the ~1997 lead was snippet-only."
+          },
+          {
+            "fips": "08075",
+            "readability": "read",
+            "basis": "The bound reviewer says 'Both cited sources were read and contain the quoted text', and the audit 're-read both cited sources'. courthouses.co gives the 2001 construction start that supports the 2001 upper bound."
+          },
+          {
+            "fips": "12001",
+            "readability": "read",
+            "basis": "The verifier says 'I pulled the raw JSON of both county media releases from the SharePoint REST API, and the quotes and dates are verbatim'. Item 396 dates the Commission's bond and project-list approval to 2006-08-08."
+          },
+          {
+            "fips": "12009",
+            "readability": "read",
+            "basis": "The Sheriff PDF quote came from a search snippet (now 404). However, the audit says the Sprung page it checked 'confirms' that Parker proposed the plan in 2005 and the Board 'quickly approved' it, which supports 2005."
+          },
+          {
+            "fips": "12015",
+            "readability": "read",
+            "basis": "The bound reviewer says 'I downloaded the cited adopted FY2009 CIP', and the audit 'extracted the text'. Its 'Prior Actual' column shows construction spending by Sept 30, 2007, which supports the 2007 bound."
+          },
+          {
+            "fips": "12017",
+            "readability": "read",
+            "basis": "The CCA press release was snippet-only (403), but the resolver says 'I read the same facts in CCA's SEC filings' (Q3 2005 8-K, 10-Q, FY2005 10-K). These show the Sept 15, 2005 contract renewal that includes the 360-bed expansion."
+          },
+          {
+            "fips": "12033",
+            "readability": "read",
+            "basis": "The verifier says 'I read WUWF (Nov 13, 2015) and LocalPulse (Nov 17, 2015)', which confirm the 4-1 vote to build the replacement jail. The resolver also read the 2014 COW packet PDF text, which rules out a 2014 approval."
+          },
+          {
+            "fips": "12061",
+            "readability": "read",
+            "basis": "The verifier read the BCC minutes through the Laserfiche page-text API, and the resolver read all 241 pages of the July 2, 2002 minutes, which show Ordinance 2002-021 committing surtax proceeds to jail expansion. This supports 2002."
+          },
+          {
+            "fips": "12071",
+            "readability": "mixed",
+            "basis": "The Oct 26, 2004 consent agenda (C2A) returned 401 and was seen 'only in a search-engine excerpt' by both the verifier and the audit. The audit read only the later 2005/2006/2008 county releases, so the 2004 date itself rests on snippets."
+          },
+          {
+            "fips": "12081",
+            "readability": "read",
+            "basis": "The resolver quotes Resolution R-18-130 (adopted Aug 7, 2018) Sec. 3 and the Exhibit B line 'PSCJ012 GG01663 MCSO - Medical Wing at Jail' verbatim from the county PDF, along with the FY19 budget and CIP. This supports the 2018 upper bound."
+          },
+          {
+            "fips": "12083",
+            "readability": "read",
+            "basis": "The audit says 'I read the Ocala-News article myself, and the coded quote is there verbatim' (2002 one-cent tax funding the jail expansion). It also downloaded the 2005 LGFIH PDF, which corroborates the 2002 surtax referendum."
+          },
+          {
+            "fips": "12086",
+            "readability": "read",
+            "basis": "The audit says the Patch article confirms the commission's unanimous Oct 6, 2020 vote backing the $448M replacement jail. Only the Miami New Times source returned 403."
+          },
+          {
+            "fips": "12099",
+            "readability": "read",
+            "basis": "The resolver says the BCC agenda summaries (Oct 2006 and Jan 2007) 'I downloaded and read from pbcgov.com' state that on April 25, 2006 the Board 'approved proceeding with Jail Expansion Program 2'. The audit also extracted the CIP PDF text."
+          },
+          {
+            "fips": "12117",
+            "readability": "read",
+            "basis": "The audit says 'I downloaded all three PDFs; the quotes are verbatim'. The FY07 disclosure report shows the Series 2005A bonds that financed the Polk jail expansion, which is what the 2005 bound rests on."
+          },
+          {
+            "fips": "12111",
+            "readability": "read",
+            "basis": "The bound reviewer and audit say the Correctional News article 'confirms the quote' that construction began in September 2004, which supports the 2004 upper bound. The search-snippet 2003 bond lead was not used."
+          },
+          {
+            "fips": "12127",
+            "readability": "read",
+            "basis": "The audit says 'I extracted the Feb 15, 2022 action list PDF and the quote and 7-0 vote are there verbatim', which supports the 2022 approval."
+          },
+          {
+            "fips": "13013",
+            "readability": "read",
+            "basis": "The verifier says 'I downloaded and read the FY2015 Barrow budget PDF, and the quote is there verbatim'. It documents the June 2005 voter approval of $58M in GO bonds for the criminal justice facility."
+          },
+          {
+            "fips": "13021",
+            "readability": "read",
+            "basis": "The bound reviewer says 'I read both the FY2011 budget report and the FY2011 CAFR, and the quotes are verbatim'. These show the Law Enforcement Center Project Bonds Series 2002 that financed the jail expansion, which supports the 2002 bound."
+          },
+          {
+            "fips": "13039",
+            "readability": "read",
+            "basis": "The bound reviewer read, and the audit 'downloaded and extracted', the FY2012/2013/2017 CAFRs. They show the SPLOST #6 referendum (effective July 1, 2007) and its 'County Wide Jail Expansion' line, which supports the 2007 bound."
+          },
+          {
+            "fips": "13051",
+            "readability": "read",
+            "basis": "The verifier says 'I extracted the text of the Sheriff's 2011 groundbreaking newsletter PDF myself and the quote is there' (SPLOST approved by voters in 2006), and the audit confirms it verbatim."
+          },
+          {
+            "fips": "13057",
+            "readability": "read",
+            "basis": "The bound reviewer and audit both say they 'downloaded and read the 2010 CAFR'. Its p.81 SPLOST schedule shows the '2000' program with the 'Jail / sewer construction' line, which supports the 2000 bound."
+          },
+          {
+            "fips": "13067",
+            "readability": "read",
+            "basis": "The audit says 'I read the Corrections1/AJC article dated June 11, 2009, and the quote is there', and it read the MDJ timeline via its AMP version, which dates the 2005 SPLOST vote."
+          },
+          {
+            "fips": "13097",
+            "readability": "read",
+            "basis": "The audit says the FY2004 CAFR ('I extracted the PDF text') shows the jail annex financed by $6.785M ACCG COPs issued in April 2003, which supports the 2003 upper bound."
+          },
+          {
+            "fips": "13113",
+            "readability": "read",
+            "basis": "The audit 'downloaded the Wayback copy of the FY2018 budget PDF directly', which contains verbatim that the Series 2000 Bonds were issued for the Criminal Justice Center. It also read the 2010 Citizen article tying the bonds to the jail, which supports the 2000 bound."
+          },
+          {
+            "fips": "13115",
+            "readability": "read",
+            "basis": "The earlier jail-SPLOST link was snippet-only, but the resolver says 'I downloaded and read Floyd County's official annual SPLOST reports', which list the 2013 SPLOST 'Jail Medical/Mental Health Facility Expansion'. The verifier fetched the county page with the Nov 2013 vote result."
+          },
+          {
+            "fips": "13121",
+            "readability": "read",
+            "basis": "The resolver says the 2022 approval 'rests on sources I read myself': Rough Draft (Aug 15, 2022) and Capital B on the August 2022 city council lease vote, with the county set to vote Aug 18. Only the Fulton BOC 4-2 tally is snippet-only."
+          },
+          {
+            "fips": "13127",
+            "readability": "mixed",
+            "basis": "The audit read the Brunswick News 2016 article (SPLOST 5 implemented 2007-2011) and the GPB articles. However, the key fact that SPLOST 5 included $9M for the jail expansion 'comes only from search-result text', because the Oct 2008 page was blocked."
+          },
+          {
+            "fips": "13135",
+            "readability": "read",
+            "basis": "The bound reviewer and audit say they extracted the 2003 State of the County PDF text themselves and the quotes are verbatim ('voter-approved $75 million' jail bond, PDF created Jan 7, 2003). This supports the 2002 bound."
+          },
+          {
+            "fips": "13139",
+            "readability": "read",
+            "basis": "The audit read the GHCC page, which dates the SPLOST V referendum to March 2, 2004, and the Gainesville Times, which says SPLOST V money built the new jail. Only the >70% margin and the named-project detail from AccessWDUN were search summaries."
+          },
+          {
+            "fips": "13151",
+            "readability": "read",
+            "basis": "The verifier and audit say they extracted the FY2006 CAFR text, which shows the '1996 ISSUE' SPLOST 'Jail pod' line. The audit also 'confirmed henryga.news', which says the first SPLOST passed in September 1996."
+          },
+          {
+            "fips": "13153",
+            "readability": "read",
+            "basis": "The bound reviewer, audit and resolver each say they extracted the DCA 2001 STWP PDF text and confirmed the 10/29/01 footers, with SPLOST financing for the jail 'Completed' and construction 'Underway'. This supports the 2001 bound."
+          },
+          {
+            "fips": "13217",
+            "readability": "snippet_only",
+            "basis": "The verifier says the claim 'relies on search excerpts only', and the audit says 'I could not read any cited page' (403/429/404) and 'No pass has read the verbatim page text', so the 2000 SPLOST date rests only on snippets."
+          },
+          {
+            "fips": "13247",
+            "readability": "read",
+            "basis": "The covnews URLs were unreadable (429), but the audit's new evidence quotes Rockdale's FY2012 CAFR Note 8 verbatim, with capital-asset figures by year: COPs under a master lease dated Nov 1, 1999 funded 'an expansion to the County's jail'. This supports the 1999 bound."
+          },
+          {
+            "fips": "13297",
+            "readability": "read",
+            "basis": "The audit quotes Walton's FY2010/FY2012 CAFRs verbatim: the '2001 Issue' SPLOST schedule with its 'Jail addition' line, and the text 'In 2001 the County implemented' the voter-approved tax. The Tribune article was 'decoded, read via WebFetch'. This supports the 2001 bound."
+          },
+          {
+            "fips": "19021",
+            "readability": "read",
+            "basis": "The audit says 'I confirmed the quote and the November 2005 date in the Sioux City Journal article of Jul 21, 2009', and the verifier likewise cites the article directly. No fetch-failure or snippet signals appear."
+          },
+          {
+            "fips": "19153",
+            "readability": "read",
+            "basis": "The bound reviewer calls the Correctional News facility profile 'readable', and the audit 're-fetched' it (construction start May 2006), which supports the 2006 bound. Only the S&P page was snippet-only, and the bound does not depend on it."
+          },
+          {
+            "fips": "19163",
+            "readability": "read",
+            "basis": "The audit says 'Both sources confirm a voter-approved referendum in November 2004' (Wikipedia and the Correctional News 2004 ballot results), with no snippet or fetch-failure signals. This supports 2004."
+          },
+          {
+            "fips": "31157",
+            "readability": "read",
+            "basis": "The bound reviewer and audit say they extracted the 2010 board minutes PDF text themselves, and all quoted passages on the 'Series 2006 Jail Bonds' are there. This supports the 2006 bound."
+          },
+          {
+            "fips": "19183",
+            "readability": "read",
+            "basis": "The audit used the Washington Evening Journal's own site search and 'read the stories directly'. They show the Nov 8, 2005 bond referendum ('The 2005 measure...') that was 'approved last November by a 71 percent voter margin'."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "19193",
+            "readability": "read",
+            "basis": "Pass 2 crawled the county board minutes directly, and the verifier and audit verified the 2/14/2006 contract award and $800K note in those minutes; the resolver says 'I re-read the 2002-2005 minutes myself'."
+          },
+          {
+            "fips": "16001",
+            "readability": "read",
+            "basis": "The bound_reason says 'I fetched the IBR article dated March 17, 2003', which reports the 2003 groundbreaking and committed construction fund that support the 2003 bound."
+          },
+          {
+            "fips": "16027",
+            "readability": "read",
+            "basis": "The verifier says 'I fetched the Idaho Press article dated Aug. 27, 2018' reporting the 2-1 lease/contract approval, and the audit confirmed it."
+          },
+          {
+            "fips": "16055",
+            "readability": "read",
+            "basis": "The audit says 'I read both Spokesman-Review articles myself', and the May 23, 2000 voter approval and June 2000 ordinance appear verbatim."
+          },
+          {
+            "fips": "16069",
+            "readability": "snippet_only",
+            "basis": "Every Lewiston Tribune page returned 403; the verifier and audit confirmed the 2004 sales-tax vote 'only through search-result content, not the full article text', and the audit says 'no one has read the article text'."
+          },
+          {
+            "fips": "17001",
+            "readability": "read",
+            "basis": "The audit says 'I read both quotes myself': the FindLaw statute text dating the referendum to April 7, 2015 and the Muddy River News tie to the jail bonds."
+          },
+          {
+            "fips": "17007",
+            "readability": "read",
+            "basis": "The audit changed the coding to 1999 using the record's own cited Correctional News article (source check 'verified', a 'dated verbatim' quote: 'taxpayers approved a 0.5-cent sales tax increase in April 1999'), though it never says 'I read' in so many words."
+          },
+          {
+            "fips": "17019",
+            "readability": "read",
+            "basis": "The audit says 'I read both sources' (News-Gazette and WCIA) confirming the Nov 18, 2021 board vote and financing."
+          },
+          {
+            "fips": "17037",
+            "readability": "read",
+            "basis": "The resolver says it pulled the dekalbcounty.org minutes 'and read the PDFs', which show R2012-66 adopted Sept 19, 2012."
+          },
+          {
+            "fips": "17089",
+            "readability": "read",
+            "basis": "The verifier read Kane's FY2007 budget, and the audit 'downloaded the FY2007 budget PDF and extracted its text', which shows the Series 2005 certificates issued Dec 12, 2005 for the jail."
+          },
+          {
+            "fips": "17093",
+            "readability": "read",
+            "basis": "The resolver says 'I read the Wayback capture' of the 2002 ordinance index showing #02-18 approved 8/29/2002 for jail-expansion bonds, and read the full archived sheriff page linking it to the wing."
+          },
+          {
+            "fips": "17111",
+            "readability": "mixed",
+            "basis": "Only the sheriff page (2006 completion) and an empty Daily Herald fetch are described as fetched; the 2003 date comes from Scripps News and Shaw Local with no statement that they were read, and the audit says 'I read no county board vote'."
+          },
+          {
+            "fips": "17113",
+            "readability": "read",
+            "basis": "The audit says 'I read the WGLT article' reporting the September 2015 County Board resolution."
+          },
+          {
+            "fips": "17141",
+            "readability": "read",
+            "basis": "The audit 'downloaded the county jail page and confirmed the timeline word for word', including the July 2018 schematic design approval."
+          },
+          {
+            "fips": "17179",
+            "readability": "mixed",
+            "basis": "The bound sources (2002-2003 construction) were verified, but the 2000 sales-tax approval comes from a Bond Buyer article that 'a new search found', with no statement that anyone fetched or read it."
+          },
+          {
+            "fips": "17183",
+            "readability": "read",
+            "basis": "The resolver OCR'd the 2022 ordinance and quoted specific FY2003-2004 line items and the levy ordinance from the archived 2005-2006 budget PDF, so its content was read; that budget supports the 2004 bound."
+          },
+          {
+            "fips": "17197",
+            "readability": "read",
+            "basis": "The resolver says 'I downloaded and read Will County's FY2009 ACFR', which shows the March 2005 Series 2005 bonds for the ADF; the audit also re-read the Harbour 'Start Date: 2005' page."
+          },
+          {
+            "fips": "17201",
+            "readability": "read",
+            "basis": "The audit 'extracted it with pdftotext': the auditor's PDF contains the Nov 5, 2002 referendum and Ordinance 2002-CO-64, and the verifier also says 'which I read'."
+          },
+          {
+            "fips": "18011",
+            "readability": "read",
+            "basis": "The audit source check is 'verified' and says IBJ (July 1, 2022) confirms the council's June 14, 2022 4-3 approval and tax; no snippet or access caveat is noted."
+          },
+          {
+            "fips": "18017",
+            "readability": "read",
+            "basis": "The audit and resolver say they 'OCR'd the scanned PDFs and read them'; Ord. 2019-10 states Ord. 2018-09 was adopted Oct 29, 2018."
+          },
+          {
+            "fips": "18019",
+            "readability": "read",
+            "basis": "The audit says 'the SBOA PDFs were read in full' and the Gateway file was downloaded, showing the 2004 jail lease and lease-rental bonds that support the 2004 bound."
+          },
+          {
+            "fips": "18029",
+            "readability": "read",
+            "basis": "The verifier and the audit (source check verified) confirm both Eagle Country articles, dated Nov 3 and Nov 23, 2011, reporting the commissioner and council votes."
+          },
+          {
+            "fips": "18031",
+            "readability": "read",
+            "basis": "The resolver says 'I read the unpaywalled lead of each article and took publication dates from the page metadata'; the 2017-10-19 GDN lead reports the unanimous jail-tax enactment."
+          },
+          {
+            "fips": "18035",
+            "readability": "read",
+            "basis": "The audit says 'All three sources are confirmed' (source check verified), including Correctional News on the Jan 2, 2018 preliminary plan approval."
+          },
+          {
+            "fips": "18039",
+            "readability": "read",
+            "basis": "The bound_reason says 'I downloaded and read SBOA B30434', which contains the Series 2004 corrections complex bond note; the audit re-confirmed it."
+          },
+          {
+            "fips": "18055",
+            "readability": "read",
+            "basis": "The audit confirmed the WTWO article and quotes specific SBOA audit lease schedules (Lease Rental Revenue Bonds of 2017 dated 10/04/2017) and fund debt-service lines that support the 2017 bound."
+          },
+          {
+            "fips": "18057",
+            "readability": "read",
+            "basis": "The verifier and audit downloaded and OCR'd the FY2006 CAFR (B30413); the quote dating the governmental approvals to 2006 is verbatim."
+          },
+          {
+            "fips": "18059",
+            "readability": "read",
+            "basis": "The resolver says 'I read all four sources in this session'; the WRTV article dated July 12, 2019 reports the jail income tax approval."
+          },
+          {
+            "fips": "18063",
+            "readability": "read",
+            "basis": "The verifier and audit 'downloaded and OCR'd' the county minutes showing the Aug 28, 2019 Ordinance 2019-30 jail LIT adoption."
+          },
+          {
+            "fips": "18073",
+            "readability": "read",
+            "basis": "The audit 'downloaded B32736 (2007 AFR) and confirmed' the Jail CAGIT fund and the 2007 Jail Lease that support the 2007 bound."
+          },
+          {
+            "fips": "18081",
+            "readability": "read",
+            "basis": "The audit says 'I re-read the police1 copy of the Indianapolis Star article, dated March 24, 2001', which supports the 2001 bound."
+          },
+          {
+            "fips": "18091",
+            "readability": "read",
+            "basis": "The audit quotes the SBOA audit debt schedules verbatim ('2000 Jail construction bonds $15,575,000'), which support the 2000 bound."
+          },
+          {
+            "fips": "18127",
+            "readability": "read",
+            "basis": "The bound was first seen only as a snippet, but the audit fetched the Wix content file via a Wayback lead and confirmed verbatim 'The jail was constructed in 2001'."
+          },
+          {
+            "fips": "18163",
+            "readability": "read",
+            "basis": "The bound_reason and the audit both downloaded SBOA B33649 and extracted its text with pdftotext, confirming the 2003-series jail funds."
+          },
+          {
+            "fips": "18167",
+            "readability": "read",
+            "basis": "The verifier confirms the IPM article (Aug 15, 2018) on the 5-2 LIT vote, and the audit marks it 'Source verified' with no access caveat."
+          },
+          {
+            "fips": "18169",
+            "readability": "read",
+            "basis": "The verifier 'extracted the text' of the June 15, 2020 minutes, and the audit 'downloaded both PDFs and extracted their text' confirming the USDA financing votes."
+          },
+          {
+            "fips": "20061",
+            "readability": "read",
+            "basis": "The audit says 'I re-fetched the sheriff's official jail-history page and confirmed the quotes word for word' ('In October of 2006 another addition was added')."
+          },
+          {
+            "fips": "20091",
+            "readability": "read",
+            "basis": "The verifier says 'I read all four cited sources and the quotes check out', including KCUR Aug 17, 2007 on the budget adoption."
+          },
+          {
+            "fips": "20169",
+            "readability": "read",
+            "basis": "The resolver says 'I read the Salina Post article dated Jul 11, 2021' dating the voter approval to Nov 2020."
+          },
+          {
+            "fips": "20173",
+            "readability": "read",
+            "basis": "The verifier and audit verified the official Aug 15, 2018 county release on the 2019 budget/CIP adoption, and the resolver tied the CIP line to the May 2019 bid award."
+          },
+          {
+            "fips": "21009",
+            "readability": "read",
+            "basis": "The bound_reason says 'I read the KY Auditor FY2009 Barren County audit PDF', and the audit extracted the FY2009/FY2010 audits; both date the bonds March 18, 2010."
+          },
+          {
+            "fips": "21019",
+            "readability": "read",
+            "basis": "The bound_reason says 'I read the KY Auditor FY2006 Boyd County audit PDF', and the audit OCR'd the FY2004 audit; both date the KADD agreements to May/June 2002."
+          },
+          {
+            "fips": "21059",
+            "readability": "read",
+            "basis": "The bound_reason and audit say they extracted the FY1999 audit text themselves, confirming the 1999 roofing bid award and the Dec 7, 1999 financing ordinance reading."
+          },
+          {
+            "fips": "21101",
+            "readability": "read",
+            "basis": "The bound_reason says 'I read Note 12... extracted from the PDF myself', and the audit extracted the FY2003/FY2004 audits confirming the Aug 1, 2003 bonds."
+          },
+          {
+            "fips": "21117",
+            "readability": "read",
+            "basis": "The bound_reason says 'I extracted the text of the KY APA FY2017 Kenton County audit PDF', and the audit confirmed the May 1, 2009 bonds via the FY2008 audit as well."
+          },
+          {
+            "fips": "21145",
+            "readability": "read",
+            "basis": "The audit 'downloaded the FY2012 KY APA audit, ran pdftotext on it, and found the Note 5F quote verbatim' dating the jail financing to Dec 20, 2010."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "21185",
+            "readability": "read",
+            "basis": "Verifier and audit worked from the Corrections1 republication dated Jan 23, 2013, which says the resolution passed 'last month' (Dec 2012); the audit calls this primary source verified and says only the WDRB pages could not be read."
+          },
+          {
+            "fips": "21195",
+            "readability": "read",
+            "basis": "Audit 'extracted text from both audit PDFs' and the resolver 'downloaded and read' the FY2003-FY2006 State Auditor audits; the quotes on the Feb/Mar 2005 approvals are verbatim."
+          },
+          {
+            "fips": "21205",
+            "readability": "read",
+            "basis": "Audit says 'The quotes and dates are verified', and the resolver describes what the March 7, 2014 article contains and says that article and the Correctional News pieces both put the KLCFCA approval in 2014."
+          },
+          {
+            "fips": "21211",
+            "readability": "read",
+            "basis": "Verifier 'downloaded the FY2004 ... audit' and audit 'extracted its text and read Note 8B', which has the verbatim Nov 29, 2004 Fiscal Court vote."
+          },
+          {
+            "fips": "22005",
+            "readability": "read",
+            "basis": "Verifier read the Dec 2019 Advocate ('financed its construction in 2007'), audit WebFetched it, and the resolver read the parish's audited statements, which show 2007 debt approval and Nov 20, 2007 bonds."
+          },
+          {
+            "fips": "22015",
+            "readability": "read",
+            "basis": "Bound reviewer says the Correctional News Facility of the Month article 'confirms the quote', and the audit says the page 'has the quotes', including the May 2003 construction start that supports the 2003 bound."
+          },
+          {
+            "fips": "22057",
+            "readability": "read",
+            "basis": "The AP/Washington Times page returned 403, but the audit 'read the Houma Times article (May 8, 2014) directly', which confirms the May 3, 2014 passage of the jail sales tax."
+          },
+          {
+            "fips": "22063",
+            "readability": "read",
+            "basis": "Verifier and audit downloaded the LLA FY2020 audit PDF and read Note 13, which has the verbatim January 21, 2006 rededication election."
+          },
+          {
+            "fips": "22075",
+            "readability": "read",
+            "basis": "Bound reviewer says the Lemoine repost dated Aug 18, 2011 'does contain the groundbreaking quote', and the audit confirms it, supporting the 2011 bound."
+          },
+          {
+            "fips": "22095",
+            "readability": "read",
+            "basis": "Resolver says 'I re-read the Feb 2, 2006 L'Observateur article', which says the parish-funded renovation was finished 'last year' (2005), supporting the 2005 bound."
+          },
+          {
+            "fips": "25001",
+            "readability": "read",
+            "basis": "Bound reviewer and audit both extracted the PREA audit PDF text (pdftotext) and found the September 2002 groundbreaking quote verbatim."
+          },
+          {
+            "fips": "24005",
+            "readability": "read",
+            "basis": "Verifier confirmed the quote in the raw HTML of the Oct 21, 2006 Washington Examiner article, and the audit downloaded the HTML and found it verbatim; it dates the jail bond referendum to 2000."
+          },
+          {
+            "fips": "24015",
+            "readability": "read",
+            "basis": "Verifier says 'I read the HB 915 (2007 session) fiscal note myself', which has the Jail Renovation $2,000,000 line; audit and resolver read it and the other fiscal notes too."
+          },
+          {
+            "fips": "24025",
+            "readability": "read",
+            "basis": "Bound reviewer and audit 'downloaded ADID=339 and extracted its text', the FY2007-2008 Approved Capital Budget dated July 2007 that shows the funded detention center expansion."
+          },
+          {
+            "fips": "24035",
+            "readability": "read",
+            "basis": "Verifier read the FY2020 DLS capital analysis, and the audit and resolver 'downloaded and extracted the DLS PDFs' that show the 2019-session $678K authorization."
+          },
+          {
+            "fips": "24037",
+            "readability": "read",
+            "basis": "The audit changed the coding to 2007, and the resolver says 'I read the county's own minutes and budget books', quoting the June 26, 2007 BOCC minutes and the May 29, 2007 CIP ordinance."
+          },
+          {
+            "fips": "23011",
+            "readability": "read",
+            "basis": "Bound reviewer says 'I read all four cited sources and the dates and quotes check out', including the Oct 31, 2016 Press Herald report of capital-fund financing and bids; the audit re-read them."
+          },
+          {
+            "fips": "23025",
+            "readability": "mixed",
+            "basis": "The 2014 commissioners' letter was read (PDF extracted) but 'gives no year for the vote'; the Nov 8, 2005 date comes only from BDN search snippets/summaries (expired cert, network block), and the audit says it was 'not read directly from a dated page'."
+          },
+          {
+            "fips": "26005",
+            "readability": "read",
+            "basis": "The Debt Service Reports returned 403, but the audit 'verified directly' the March 2012 groundbreaking, and the resolver says it is 'readable in Correctional News', supporting the 2012 bound."
+          },
+          {
+            "fips": "26007",
+            "readability": "read",
+            "basis": "Audit says 'The quote is verified on the county website', which states that voters approved the new jail on November 7, 2017."
+          },
+          {
+            "fips": "26047",
+            "readability": "read",
+            "basis": "Bound reviewer 'confirmed that courthouses.co contains the quote' about the 2005 wing, and the resolver cites archived Board minutes showing construction under way by April 2005."
+          },
+          {
+            "fips": "26065",
+            "readability": "read",
+            "basis": "Audit says 'All three cited sources were read', including the Yahoo/LSJ article on the 2018 millage approval and East Lansing Info dating the ballot to Aug 7, 2018."
+          },
+          {
+            "fips": "26073",
+            "readability": "read",
+            "basis": "Audit confirmed the Feb 2, 2021 agenda PDF word for word, and the resolver 'found and read the final Feb 2, 2021 minutes' recording Resolution 21-02-01 adopted 6-0."
+          },
+          {
+            "fips": "26077",
+            "readability": "read",
+            "basis": "Bound reviewer says 'Verified' and quotes Correctional News and Miller Davis on the fall 2011 construction start, and the audit says 'All three sources are verified'."
+          },
+          {
+            "fips": "26081",
+            "readability": "read",
+            "basis": "Audit says 'I read both sources. Fox17 explicitly says the project was funded by the millage taxpayers approved in 2008', and Spectrum agrees."
+          },
+          {
+            "fips": "26121",
+            "readability": "read",
+            "basis": "Bound reviewer 'confirmed the Correctional News article (Feb. 5, 2014)', which reports the Dec 3 (2013) JTC groundbreaking under the $39M bond, and the audit 'verified the quote and date'."
+          },
+          {
+            "fips": "26139",
+            "readability": "read",
+            "basis": "Verifier 'extracted the text of the official 12/10/2002 Board minutes PDF myself', and the audit downloaded and extracted them; they show B/C 02-253."
+          },
+          {
+            "fips": "26145",
+            "readability": "read",
+            "basis": "Pass-1 reports the Nov 16, 2017 Correctional News article's details, and the verifier and audit say it 'confirms' the Oct 17, 2017 bond-authorization resolution."
+          },
+          {
+            "fips": "26147",
+            "readability": "read",
+            "basis": "Bound reviewer 'confirmed the Michigan Building Trades page, posted April 30, 2004', which dates groundbreaking to summer 2003, and the resolver 're-read the article'."
+          },
+          {
+            "fips": "26159",
+            "readability": "read",
+            "basis": "Bound reviewer and audit each 'fetched the county project page and it contains the quote' that construction began in March 2017."
+          },
+          {
+            "fips": "26161",
+            "readability": "read",
+            "basis": "Audit says 'I read all the cited sources', and the resolver 're-read the WEMU ... and Ann Arbor Chronicle' sources confirming the August 2005 board bond approval."
+          },
+          {
+            "fips": "26163",
+            "readability": "read",
+            "basis": "Verifier says the Michigan Public June 7, 2018 article confirms the 14-1 vote, and the audit 'confirmed the June 7, 2018 commission vote'."
+          },
+          {
+            "fips": "27035",
+            "readability": "read",
+            "basis": "Bound reviewer and audit 'downloaded the FY2005 State Auditor report and extracted its text', which lists the 2004B G.O. County Jail Bonds issued in 2004."
+          },
+          {
+            "fips": "27041",
+            "readability": "read",
+            "basis": "Verifier and audit both say 'I read the DL-Online article (Mar 20, 2009)' reporting the 4-1 vote to sell $12.9M in bonds."
+          },
+          {
+            "fips": "27061",
+            "readability": "read",
+            "basis": "Verifier and audit 'read the June 28, 2020 Duluth News Tribune article', which confirms the board vote in 2020 to advance the plan; only the 3-2 count is snippet-only."
+          },
+          {
+            "fips": "27067",
+            "readability": "read",
+            "basis": "Verifier says the Aug 8, 2021 WCT article confirms the May 2020 design approval and the July 2020 contract, and the audit says 'All three WCT articles confirm the facts'."
+          },
+          {
+            "fips": "27115",
+            "readability": "read",
+            "basis": "The audit changed the bound to 2005 from the FY2006 State Auditor Pine County audit ('downloaded, text extracted'), which lists the 2005 G.O. Jail Bonds."
+          },
+          {
+            "fips": "27119",
+            "readability": "read",
+            "basis": "The mncourts groundbreaking date was snippet-only, but the audit 'read the State Auditor's FY2005 Polk County audit', which lists the 2005 G.O. Jail Bonds and confirms the 2005 bound."
+          },
+          {
+            "fips": "27139",
+            "readability": "read",
+            "basis": "Bound reviewer 'downloaded the archived Scott County Jail Project Construction Notice with curl and it contains the quote' on the August 2004 construction start, and the audit confirmed it word for word."
+          },
+          {
+            "fips": "27141",
+            "readability": "read",
+            "basis": "Verifier 'downloaded the archived official board minutes for July 8, 2003 and read them myself', which show Resolution #070803-AD-819; the audit also read them."
+          },
+          {
+            "fips": "27145",
+            "readability": "read",
+            "basis": "Bound reviewer and audit 'downloaded and read' the 2010 CIP bond schedule and the 2017 budget book line 'B2 for $10.6MM issued in 1/2010', which support the 2010 bound; project identity is inferred."
+          },
+          {
+            "fips": "27171",
+            "readability": "read",
+            "basis": "Verifier and audit downloaded the archived Herald Journal minutes with curl and read them; the 3/15/05, 4/26/05 and 9/20/05 quotes appear verbatim."
+          },
+          {
+            "fips": "29037",
+            "readability": "read",
+            "basis": "Audit says 'WebFetch of courthouses.co confirms Built: 2001 – 2003', and the resolver 're-read courthouses.co', supporting the 2001 bound; the 1996 tax is snippet-only and not coded."
+          },
+          {
+            "fips": "29071",
+            "readability": "read",
+            "basis": "Pass-1 had only snippets (403), but the audit says 'Both Labor Tribune pages were fetched directly this time' and they confirm Prop P passed April 3, 2018."
+          },
+          {
+            "fips": "29077",
+            "readability": "read",
+            "basis": "Audit says 'Both KSMU sources were read', confirming the Aug 2017 ballot placement and the Nov 7, 2017 voter approval."
+          },
+          {
+            "fips": "29099",
+            "readability": "read",
+            "basis": "Audit WebFetched the 2012 Missouri Lawyers Media article, which confirms that the 2007 Series COPs funded the jail renovation, and also read county bid documents."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "28033",
+            "readability": "read",
+            "basis": "The audit marked the source 'Verified' and says the June 21, 2011 Correctional News article confirms the supervisors chose Flintco's $13.8M bid after bids opened May 12, 2011, which supports the 2011 upper bound; the trail has no snippet or 403 caveat."
+          },
+          {
+            "fips": "28045",
+            "readability": "read",
+            "basis": "The audit marked it 'SOURCE: Verified' and says the Dec 24, 2008 Picayune Item 'has the $37.5M jail/justice-court quote', so the 2008 state funding award behind the bound was checked against the page."
+          },
+          {
+            "fips": "28059",
+            "readability": "read",
+            "basis": "The bound reviewer says 'I checked the FY2015 OSA audit PDF myself', and the audit says 'I downloaded the FY2015 audit PDF and confirmed the debt table and COP note verbatim' (COP Series 2013), which supports the 2013 bound."
+          },
+          {
+            "fips": "28071",
+            "readability": "read",
+            "basis": "The audit says 'Both cited sources were read and confirm the quotes and dates' (Hotty Toddy, Feb 3, 2021 approval), and the resolver adds a readable Dec 2021 Oxford Eagle article placing every approval in 2021."
+          },
+          {
+            "fips": "28121",
+            "readability": "read",
+            "basis": "The bound reviewer and the audit both say 'I extracted the text of the MS State Bond Attorney 2017 report PDF myself' and confirmed item 18 (the $25M Series 2017 GO bond, opinion dated Feb 17, 2017), which supports the 2017 bound."
+          },
+          {
+            "fips": "30029",
+            "readability": "read",
+            "basis": "The audit says 'The Correctional News text is confirmed and dates the commissioners' formal approval to late July 2016'; only the Flathead Beacon pages were rate-limited, and they are not needed for the 2016 year."
+          },
+          {
+            "fips": "30031",
+            "readability": "read",
+            "basis": "The verifier fetched the Bozeman Daily Chronicle 'six months later' article, and the resolver says 'I read the Chronicle Worth the cost article... the fetch succeeded', which shows voters approved the $32M bond in 2008; only the exact Nov 4 date rests on a 1library page that returned 403."
+          },
+          {
+            "fips": "30049",
+            "readability": "read",
+            "basis": "The audit's source check is 'Verified', with KTVH confirming that voters approved the $6.5M jail bond in November 2016; the trail has no snippet or blocked-page caveat."
+          },
+          {
+            "fips": "30111",
+            "readability": "read",
+            "basis": "The audit says 'Both cited sources are readable and match the coding' (Correctional News, Mar 2017, on the June 2016 voter approval)."
+          },
+          {
+            "fips": "37001",
+            "readability": "read",
+            "basis": "The audit's corrected coding quotes at length, verbatim, the Wayback-archived county minutes of Apr 10, 2001 (the 4-1 vote for the 240-bed jail project) and marks the source verified, so the minutes supporting 2001 were read."
+          },
+          {
+            "fips": "37019",
+            "readability": "read",
+            "basis": "The audit quotes the FY2004 CAFR, 'scanned and OCR'd by me', which shows the detention-center COPs were issued by June 30, 2004, supporting the 2004 upper bound."
+          },
+          {
+            "fips": "37021",
+            "readability": "read",
+            "basis": "The verifier says 'I read the cited Mountain Xpress article through its Wayback copy', and the audit says it 'downloaded the Wayback copy with curl and read it'; the <time> element shows Dec 15, 2004, and the article covers the Dec 7 bond and contract approval."
+          },
+          {
+            "fips": "37023",
+            "readability": "read",
+            "basis": "The audit says the full 2013-2014 minutes are on burkenc.org and 'I read them', and the resolver 'downloaded the official burkenc.org minutes PDFs (Sept 16, 2014...) and read the extracted text myself'; together they support the 2014 vote."
+          },
+          {
+            "fips": "37025",
+            "readability": "read",
+            "basis": "The verifier, audit and resolver each say they 'read the WebLink page text myself through the PageTextData endpoint', confirming the 2006 agenda item on FY2004-budget COP approval and the 2003 minutes."
+          },
+          {
+            "fips": "37035",
+            "readability": "read",
+            "basis": "The verifier 'downloaded the archived FY2004/05 budget message... and extracted their text myself', and the audit says the quotes are verbatim; they date the jail-designated tax increase to June 2003."
+          },
+          {
+            "fips": "37045",
+            "readability": "read",
+            "basis": "The audit says 'All three sets of minutes were extracted and read', and the Oct 21, 2008 minutes record the Jan 22, 2008 $6M commitment."
+          },
+          {
+            "fips": "37047",
+            "readability": "read",
+            "basis": "The audit, which changed the year to 1999, says 'I read all of the county's posted minutes for 1998-2005' and quotes the Feb 15, 1999 and Jul 6, 1999 jail financing votes verbatim."
+          },
+          {
+            "fips": "37049",
+            "readability": "read",
+            "basis": "The verifier and audit OCR'd the FY2009 CAFR and read the FY2010 CAFR text layer, and both CAFRs date the $30M COP issue to August 2007; the board's resolution date itself is inferred."
+          },
+          {
+            "fips": "37051",
+            "readability": "snippet_only",
+            "basis": "Every cumberlandcountync.gov PDF returned HTTP 500, so the audit says the 1999 bound 'rests on search-engine extracts' and rates it partially_verified; WRAL, read directly, confirms only that the jail was nearly finished in 2002."
+          },
+          {
+            "fips": "37071",
+            "readability": "read",
+            "basis": "The audit quotes verbatim, with a page cite (p.34), the debt summary in the county's FY2024 Adopted Budget PDF showing jail expansion financed by the April 2019 LOBs, and marks the source verified, which supports the 2019 bound."
+          },
+          {
+            "fips": "37077",
+            "readability": "snippet_only",
+            "basis": "Every granvillecounty.org URL returned 403 or a Cloudflare block for all agents; the resolver says 'no one has read the minutes. The 2017 year rests only on search-index summaries' and found no readable corroboration."
+          },
+          {
+            "fips": "37081",
+            "readability": "read",
+            "basis": "The verifier says 'I fetched Prison Legal News (2013) and it explicitly dates voter approval... to May 2008', and the audit fetched a John Locke Foundation piece giving the same date."
+          },
+          {
+            "fips": "37085",
+            "readability": "read",
+            "basis": "The bound reviewer and the audit both 'downloaded the FY2013 ACFR' and confirmed verbatim the COPS 2007 / May 2007 / 53% Jail Facility debt-table entry, which supports the 2007 bound."
+          },
+          {
+            "fips": "37087",
+            "readability": "read",
+            "basis": "The bound reviewer says the WLOS article dated Jan 4, 2021 'contains the quoted phrase' (jail 'built in 2004'), and the audit 'confirmed the WLOS quote and its Jan 4, 2021 date'; this is a weak but read source for the 2004 bound."
+          },
+          {
+            "fips": "37097",
+            "readability": "read",
+            "basis": "The audit, which changed the year to 2015, says 'I downloaded the official 2013-2016 BOC minutes from the county's CivicWeb archive', and those minutes recount the Oct 23, 2015 Fall Retreat motion to move forward with the jail."
+          },
+          {
+            "fips": "37125",
+            "readability": "read",
+            "basis": "The audit and resolver both say 'I OCR'd the scanned FY2009 CAFR myself'; its subsequent-events note records the schematic approval between Jul 1 and Oct 13, 2009."
+          },
+          {
+            "fips": "37127",
+            "readability": "read",
+            "basis": "The verifier read the March 11, 2020 minutes PDF ('text extracted'), and the audit 'downloaded the official March 11, 2020 minutes PDF, and the quoted motions are there word for word'."
+          },
+          {
+            "fips": "37129",
+            "readability": "read",
+            "basis": "The verifier and audit 'read the full text of the cited NHC Laserfiche minutes myself through the repository's page-text service', confirming the Sep 30 and Oct 4, 1999 actions."
+          },
+          {
+            "fips": "37133",
+            "readability": "read",
+            "basis": "The bound reviewer extracted the FY2020 Onslow audit PDF with pdftotext, and the audit 'downloaded the FY2020 Onslow audit myself'; both found the Series 2008 Justice Complex COPs row verbatim, which supports the 2008 bound."
+          },
+          {
+            "fips": "37139",
+            "readability": "read",
+            "basis": "The audit says 'The quote is on the county page', and the resolver says two readable official sources (the county page and the jail commission history) state 2006 and that 'the date rests on readable official text, not snippets'."
+          },
+          {
+            "fips": "37147",
+            "readability": "read",
+            "basis": "The bound reviewer and the audit both downloaded the FY2014 CAFR (the audit by curl) and extracted it; its COP table shows the October 2007 $19,855,000 issue for the detention center addition, which supports the 2007 bound."
+          },
+          {
+            "fips": "37149",
+            "readability": "read",
+            "basis": "The audit 'confirmed that the Oct 3, 2016 financing approval was reported on Oct 5, 2016' in the cited Tryon Daily Bulletin article, with no snippet or blocked-page caveat; all the qualifying actions it lists fall in 2016."
+          },
+          {
+            "fips": "37157",
+            "readability": "read",
+            "basis": "The audit, which changed the year to 2006, says Rockingham's own audits, 'which I downloaded and extracted', show the dedicated 5-cent jail and courthouse tax enacted in FY2006-07; the calendar year 2006 is inferred from the budget-adoption timing."
+          },
+          {
+            "fips": "37159",
+            "readability": "read",
+            "basis": "The verifier says the Salisbury Post article dated Dec 1, 2009 confirms the Nov 2009 sales-tax referendum earmarked for the jail annex, and the audit says 'Both cited Salisbury Post articles say what the record claims'."
+          },
+          {
+            "fips": "37183",
+            "readability": "read",
+            "basis": "The Skanska files returned 503, but the bound reviewer says 'I read an independent dated Swedish financial news article (Realtid, published 16 Sep 2008)' on the contract award, and the resolver confirms 'Realtid (16 Sep 2008), which I read'."
+          },
+          {
+            "fips": "37191",
+            "readability": "read",
+            "basis": "The audit says 'I read both sets of minutes, and both quotes and dates are verbatim' (the May 6, 2014 $5M fund-balance resolution and the Nov 18, 2014 schematic approval)."
+          },
+          {
+            "fips": "37193",
+            "readability": "read",
+            "basis": "The verifier says 'I read the Journal-Patriot article with curl. It is dated 2012-07-02', and the resolver 'read all three Journal-Patriot articles this session', confirming the July 2012 capital project ordinance."
+          },
+          {
+            "fips": "38003",
+            "readability": "read",
+            "basis": "The verifier 'read the July 7, 2020 Barnes County Commission minutes PDF directly (pdftotext)', and the audit 'extracted the minutes PDF myself, and the July 7, 2020 motion appears word for word'."
+          },
+          {
+            "fips": "38017",
+            "readability": "mixed",
+            "basis": "County documents failed with DNS or 403 errors, so the April 1999 referendum and the Oct 1999 start of the tax come only from search snippets; the 2005 ND legislative minutes the audit read confirm only the facility and its half-cent sales-tax funding."
+          },
+          {
+            "fips": "38035",
+            "readability": "mixed",
+            "basis": "The gfcounty.nd.gov minutes returned 403, so the April 19, 2005 bond resolution comes only from search snippets; the audit's dated September 2005 state document confirms only that construction ran from June 2005."
+          },
+          {
+            "fips": "38053",
+            "readability": "read",
+            "basis": "The resolver says the county's 2014 and 2015 minutes compilations were 'downloaded and read', and they show the Jan 20, 2015 unanimous motion to proceed with the LEC project; the AP article was also confirmed."
+          },
+          {
+            "fips": "38057",
+            "readability": "read",
+            "basis": "The audit 'confirmed both quotes': the Contegrity post announcing the Jan 12, 2016 bid opening (date taken from the URL path) and courthouses.co's 2016-2018 construction, which supports the 2016 bound."
+          },
+          {
+            "fips": "38061",
+            "readability": "read",
+            "basis": "The verifier 'read the May 5, 2015 minutes PDF', and the audit 'downloaded the May 5, 2015 minutes PDF, extracted the text, and confirmed the motion verbatim'."
+          },
+          {
+            "fips": "38079",
+            "readability": "read",
+            "basis": "The verifier 'confirmed Bond Buyer states the county sold $9.2M of lease COPs in 2016', and the audit says the quote is confirmed, citing a second Bond Buyer listing that dates the sale to Aug 22, 2016; there is no paywall or snippet caveat."
+          },
+          {
+            "fips": "38101",
+            "readability": "read",
+            "basis": "The verifier says 'Both cited sources were read' (the Grand Forks Herald and Correctional News on the 2012 voter bond authorization), and the audit adds Kenmare News dating it to the November 2012 election."
+          },
+          {
+            "fips": "38105",
+            "readability": "read",
+            "basis": "The verifier 'read the scanned PDF of Chairman Dan Kalil's testimony', and the audit 'extracted the PDF's text layer and confirmed the quote' dating the voter approval to 2006."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "31001",
+            "readability": "read",
+            "basis": "Audit 'Confirmed: the Fox Nebraska results page dated Nov 3, 2020 shows the bond passing 52-48', and the verifier states the page 'shows' the result, so a read page supports 2020."
+          },
+          {
+            "fips": "31019",
+            "readability": "read",
+            "basis": "Audit: 'I extracted the PDF text myself. The jail bonds passed on Mar 11, 2008', which supports 2008."
+          },
+          {
+            "fips": "31109",
+            "readability": "read",
+            "basis": "Earlier agents saw the Dec 30, 2008 bond resolution only in snippets (403), but the resolver read the JPA's audited financial statements, which show the Sept 9, 2008 JPA agreement and the 2008 levy assignment. That supports 2008."
+          },
+          {
+            "fips": "31153",
+            "readability": "read",
+            "basis": "Audit: 'I read its HTML metadata: datePublished is 2019-10-23'. That dates the KMTV report of the unanimous vote to Oct 22, 2019, which matches the county timeline."
+          },
+          {
+            "fips": "31155",
+            "readability": "read",
+            "basis": "Verifier and audit both extracted the text of the county's official canvass PDF, which shows the bond passing at the Sep 12, 2006 special election."
+          },
+          {
+            "fips": "33001",
+            "readability": "read",
+            "basis": "Verifier: 'I read the Laconia Daily Sun article of Feb 11, 2017', which says the delegation passed the $8M bond in 2015. Audit: 'I read all three Laconia Daily Sun articles and confirmed the quotes and dates'."
+          },
+          {
+            "fips": "33005",
+            "readability": "read",
+            "basis": "bound_reason 'I read the Keene Sentinel article of Oct 30, 2008' and audit 're-read' it. It confirms the $37M bond was obtained in Sept 2007, which supports the 2007 bound."
+          },
+          {
+            "fips": "33009",
+            "readability": "read",
+            "basis": "Audit: 'I read the article and confirmed the quotes'. The Dartmouth article records the Feb 11, 2008 delegation bond vote."
+          },
+          {
+            "fips": "33013",
+            "readability": "read",
+            "basis": "Verifier read the archive.org OCR, and the audit 'downloaded both archive.org OCR texts and confirmed the quotes' of the Jan 25, 2002 bond resolution."
+          },
+          {
+            "fips": "33015",
+            "readability": "read",
+            "basis": "Audit: 'I read both cited sources'. NHBR confirms the 2021 bond approval, and the county site confirms the Sept 27, 2021 convention vote."
+          },
+          {
+            "fips": "33017",
+            "readability": "read",
+            "basis": "Verifier read the archive.org OCR of the 2000 Annual Report, and the audit 'downloaded both OCR texts and confirmed' the Nov 29, 2000 appropriation and borrowing vote."
+          },
+          {
+            "fips": "34009",
+            "readability": "read",
+            "basis": "Audit changed the coding to bounded 2016 after stating 'I read all three sources, and they support the facts and the 2016 date' (the mid-April 2016 contract award)."
+          },
+          {
+            "fips": "34013",
+            "readability": "read",
+            "basis": "Audit 'downloaded and OCR'd' the scanned Supplemental Order stamped FILED MAY 11 1999, which shows construction commenced and supports the 1999 bound."
+          },
+          {
+            "fips": "34029",
+            "readability": "read",
+            "basis": "Verifier says the SecurityInfoWatch item 'confirms the quote' and the audit says 'The quote checks out', describing further page content such as the 2006 architect hire and the posting date. That supports the 2007 ordinance."
+          },
+          {
+            "fips": "34039",
+            "readability": "read",
+            "basis": "Resolver: 'I re-read Correctional News myself'. Its project data give a January 2006 construction start, which supports the 2006 bound."
+          },
+          {
+            "fips": "35001",
+            "readability": "read",
+            "basis": "bound_reason says the Correctional News article 'contains the quoted sentence' on bonds released in 2000, and the resolver calls it 'a readable trade-press source'."
+          },
+          {
+            "fips": "35005",
+            "readability": "read",
+            "basis": "After an audit change, the resolver OCR'd the readable NMFA board minutes and checked the page image. They show the Feb 2013 approval of Chaves County's detention-center PPRF loan, which supports the 2013 bound. The county PDFs themselves returned 403."
+          },
+          {
+            "fips": "35017",
+            "readability": "read",
+            "basis": "Audit-changed coding: 'the quotes come from my own OCR of the county PDFs' (R-05-44, which records the Aug 23, 2005 GO bond election)."
+          },
+          {
+            "fips": "35025",
+            "readability": "snippet_only",
+            "basis": "The Tradeline page 'still returns 403' at every stage, and the 2003 contract award rests on 'search-result text'. The audit marked it partially_verified."
+          },
+          {
+            "fips": "32001",
+            "readability": "read",
+            "basis": "bound_reason: 'KUNR's June 29, 2016 article was read, and it contains the claimed quote' that construction was under way with loan financing."
+          },
+          {
+            "fips": "32003",
+            "readability": "snippet_only",
+            "basis": "All Las Vegas Sun pages returned HTTP 402 (paywall). Verifier and audit both say the 1996 bond evidence comes from search-result text and snippets of paywalled pages."
+          },
+          {
+            "fips": "32007",
+            "readability": "read",
+            "basis": "Verifier and audit: 'I read the Correctional News article of June 10, 2014', which confirms the April 2014 vote allocating $3.6M. Only the AP/Washington Times corroboration was snippet-only."
+          },
+          {
+            "fips": "32023",
+            "readability": "read",
+            "basis": "Verifier: 'I read both Correctional News articles'. Audit: 'I read all three sources'. They confirm the June 2010 GO bond resolution."
+          },
+          {
+            "fips": "32031",
+            "readability": "read",
+            "basis": "Verifier read the Nov 18, 2003 minutes (p. 432-433), the audit extracted the minutes' text, and the resolver says 'I read the Nov 18, 2003 minutes myself'."
+          },
+          {
+            "fips": "32033",
+            "readability": "read",
+            "basis": "Pass-2 saw only a summary, but the audit states 'The quote in the June 16, 2017 Ely Times article is real' and describes the unanimous vote. The resolver also read the Jan 2017 article. This is a weaker case, resting on the audit's quote confirmation."
+          },
+          {
+            "fips": "36007",
+            "readability": "read",
+            "basis": "Audit-changed coding to 2013. The adoption text of Resolution 2013-428 (Nov 7, 2013) 'comes from OCR of the scanned CIP' that the audit pulled."
+          },
+          {
+            "fips": "36013",
+            "readability": "read",
+            "basis": "Resolver: 'I read the Larson commentary myself. It says outright that the Legislature approved of the last Jail project in 2004 and 2005', which supports 2004."
+          },
+          {
+            "fips": "36027",
+            "readability": "read",
+            "basis": "Audit: 'I read both county releases'. The 5/13/2014 release reports the $6.5M bond resolution approval."
+          },
+          {
+            "fips": "36045",
+            "readability": "read",
+            "basis": "Audit: 'I re-read the WRVO article', dated Oct 10, 2014. It shows the gym-to-dorm conversion under way, which supports the 2014 bound."
+          },
+          {
+            "fips": "36083",
+            "readability": "read",
+            "basis": "bound_reason 'I read the cited Bennington Banner article' and audit 're-read'. Its two-year construction span ending Oct 2011 supports the inferred 2010 bound."
+          },
+          {
+            "fips": "36103",
+            "readability": "read",
+            "basis": "Verifier and audit both extracted the PDF text. Audit: 'the quote is there word for word', recording Resolution 2391 adopted 12/23/2005."
+          },
+          {
+            "fips": "36111",
+            "readability": "read",
+            "basis": "Verifier and audit extracted the text of Resolution No. 151. Audit: 'the recital is there word for word', citing the April 13, 2000 bond resolution."
+          },
+          {
+            "fips": "39013",
+            "readability": "read",
+            "basis": "Audit-changed coding: 'I extracted the PDF text myself' from the FY2006 county CAFR, which shows the Mar 15, 2006 jail-expansion GO bond tranche. That supports the 2006 bound."
+          },
+          {
+            "fips": "39017",
+            "readability": "read",
+            "basis": "bound_reason 'I read the official Butler County Sheriff's Office history page' and audit 're-read'. It dates the construction start to 2000."
+          },
+          {
+            "fips": "39025",
+            "readability": "read",
+            "basis": "Audit-changed coding: the county CAFRs were 'extracted from the Auditor of State single audits'. The FY2001 CAFR says 'In 2001, renovation began in the jail', which supports the 2001 bound."
+          },
+          {
+            "fips": "39041",
+            "readability": "read",
+            "basis": "Audit-changed coding: 'I extracted its text myself' from the FY2004 Delaware County, Ohio audit, which shows the 2004 jail bonds and construction start."
+          },
+          {
+            "fips": "39045",
+            "readability": "mixed",
+            "basis": "The read WOSU article only reports a vote scheduled for 'next month' (Sept 2015). The county press release and agenda returned 410, so the actual Sept 8, 2015 GMP approval comes from a search snippet. No agent says it read the Correctional News confirmation."
+          },
+          {
+            "fips": "39049",
+            "readability": "read",
+            "basis": "Resolver: 'I read all three articles myself'. WCBE confirms the Sept 24, 2013 sales tax vote for the new jail."
+          },
+          {
+            "fips": "39057",
+            "readability": "read",
+            "basis": "Audit: 'I verified both sources'. The YS News article states the $30M jail bonds were sold in April 2022. Only the county project page returned 403."
+          },
+          {
+            "fips": "39133",
+            "readability": "mixed",
+            "basis": "The read News5 articles show only a scheduled 2015 vote and a five-year tax in force later. The actual 2015 passage comes from a WKSU snippet (the page redirects), and the audit says 'I could not read the actual passage of the 2015 vote'."
+          },
+          {
+            "fips": "39139",
+            "readability": "read",
+            "basis": "Audit: 'The urbanohio page loaded for me via WebFetch' and reproduces the 9/16/06 groundbreaking articles. 'The source is now verified directly rather than through a snippet.'"
+          },
+          {
+            "fips": "39147",
+            "readability": "read",
+            "basis": "Audit-changed coding rests on the county's FY2006/FY2007 Auditor of State reports, quoted in detail (Jail Expansion Fund balance carried from 2005), which supports the 2005 bound."
+          },
+          {
+            "fips": "39151",
+            "readability": "read",
+            "basis": "Audit-changed coding quotes the FY2004 audited report directly: 'In 2004, bids were awarded and ground was broken'. That supports the 2004 bound."
+          },
+          {
+            "fips": "39173",
+            "readability": "read",
+            "basis": "Verifier read the 2014 Annual Report, and the audit 'extracted both annual-report PDFs myself'. The approval quote is there word for word."
+          },
+          {
+            "fips": "40005",
+            "readability": "read",
+            "basis": "Verifier and audit read the full text of a locally downloaded copy of the FY2007 SAI audit. Its sales-tax note contains the Aug 27, 2002 vote quote word for word."
+          },
+          {
+            "fips": "40013",
+            "readability": "read",
+            "basis": "Earlier agents saw the Nov 2, 2010 vote only in search-index text, but the audit read the Wayback copies of the FY2017/FY2018 audits: 'now read directly'."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "40015",
+            "readability": "read",
+            "basis": "The resolver says it downloaded and read the OSU sales-tax PDF (0.75 cent, effective 1/1/2010, New Jail). It also read Ballotpedia, which dates the voter approval to Aug 11, 2009 ('Both gaps are now closed with sources I read'). This overrides pass-1's 403 snippet."
+          },
+          {
+            "fips": "40031",
+            "readability": "read",
+            "basis": "bound_reason says the agent read all three SAI audits with pdftotext, and the audit extracted the FY2013 PDF text itself. Both found the quote that $8.75M Series 2001 jail bonds were issued in July 2001, which supports the 2001 bound."
+          },
+          {
+            "fips": "40051",
+            "readability": "read",
+            "basis": "The verifier read the OSAI special audit and found the Nov 1, 1999 GCIA jail agreement word for word. The audit confirmed the same quote verbatim in a byte-identical Wayback copy."
+          },
+          {
+            "fips": "40065",
+            "readability": "read",
+            "basis": "Pass-1 and the verifier saw only search excerpts. The audit then read Wayback copies of the FY2015 and FY2014 SAI audits, which contain the Nov 9, 1999 election passage word for word."
+          },
+          {
+            "fips": "40079",
+            "readability": "read",
+            "basis": "Pass-2 downloaded the FY2006 SAI PDF with curl. The audit ran pdftotext on a local copy and found the Aug 12, 2003 voter-approval quote word for word in Note 9."
+          },
+          {
+            "fips": "40083",
+            "readability": "read",
+            "basis": "Pass-1 and the verifier relied on search excerpts. The audit read Wayback copies of the FY2014/FY2015 SAI audits, and both state the March 1, 2005 referendum date."
+          },
+          {
+            "fips": "40091",
+            "readability": "read",
+            "basis": "The cited letter now returns 404 and was first seen through excerpts. The audit read a Wayback capture of the clerk's Aug 24, 2023 letter, which contains the May 9, 2006 vote quote word for word."
+          },
+          {
+            "fips": "40109",
+            "readability": "read",
+            "basis": "No agent says 'I read', but the audit's source check is 'verified' and it states that the June 28, 2022 vote is confirmed from News9 ($260M, 59.3%). Only the NonDoc 2021 article is flagged as 403/unread."
+          },
+          {
+            "fips": "40119",
+            "readability": "read",
+            "basis": "Pass-1 and the verifier read the scanned Resolution 2005-30 (adopted Sept 6, 2005). The audit rendered it itself and also read the Nov 2019 BOCC minutes confirming the tax was in place."
+          },
+          {
+            "fips": "40125",
+            "readability": "read",
+            "basis": "bound_reason extracted the FY2006 audit text with pdf.js. The audit ran pdftotext on the FY06/07/08/11 PDFs. All carry the Note 9 wording that a jail-earmarked 1% tax was approved on July 1, 2003, which supports the 2003 bound."
+          },
+          {
+            "fips": "40131",
+            "readability": "read",
+            "basis": "The audit set the 2021 bound, with source check 'verified', from the dated News On 6 article (timestamp Sept 2, 2022). It quotes 'approved in 2020' and 'started last year' verbatim; only a Claremore notice is flagged as 403. No explicit 'I read' appears, so this rests on the verified source check."
+          },
+          {
+            "fips": "40143",
+            "readability": "read",
+            "basis": "The audit's source check is 'verified' and it states 'The quote is verified'. It also cites Public Radio Tulsa (Apr 2, 2014) on the April 1, 2014 ballot, and no snippet or 403 caveat is noted."
+          },
+          {
+            "fips": "40147",
+            "readability": "read",
+            "basis": "The verifier and the resolver each say they read News On 6 (June 9, 2009 results: 3939 to 1854) and the AP/Public Radio Tulsa June 10, 2009 story. Both report the passing jail-tax vote."
+          },
+          {
+            "fips": "40153",
+            "readability": "snippet_only",
+            "basis": "Every agent says the SAI PDFs reset the connection and that the Aug 11, 2009 date comes from search-engine extracts. The audit marks the check partially_verified because 'the verification rests on search extracts, not a direct read of the PDF'."
+          },
+          {
+            "fips": "41017",
+            "readability": "read",
+            "basis": "The audit's source check is 'verified' and it states that both KTVZ and the Bend Bulletin confirm the unanimous Jan 30, 2013 commission vote. No snippet or 403 caveat is attached to these sources."
+          },
+          {
+            "fips": "41051",
+            "readability": "read",
+            "basis": "The verifier extracted the OLIS measure-analysis PDF text itself, and the audit did the same. Both confirmed the May 21, 1996 voter approval of the Wapato bond."
+          },
+          {
+            "fips": "42017",
+            "readability": "read",
+            "basis": "The resolver changed the coding to 2018. It says it OCR'd image-only Ordinance 156 itself, which authorizes the 2018 Project, including expansion of the Correctional Facility, and $35M in GO notes."
+          },
+          {
+            "fips": "42019",
+            "readability": "read",
+            "basis": "The audit's source check is 'verified' and it states that 'Both cited Butler Eagle pages say what is quoted'. That includes the retrospective attributing the official decision to build to 2002. Snippets were used only for side context."
+          },
+          {
+            "fips": "42029",
+            "readability": "read",
+            "basis": "bound_reason read the chesco.org FY2006 report with pdftotext, and the audit downloaded and extracted it. Both found word for word that construction of the 512-bed addition started in October 2004."
+          },
+          {
+            "fips": "42041",
+            "readability": "read",
+            "basis": "The audit set the 2008 bound with source check 'verified'. It quotes the county's 2008 CAFR (DID=5763) verbatim on the $18.5M Series 2008 GO bonds for prison renovation and expansion."
+          },
+          {
+            "fips": "42051",
+            "readability": "read",
+            "basis": "The audit lowered the bound to 2019. It says the UMWA release had given the earlier verifier a 403, but 'I read it this session': dated Dec 23, 2019, it says commissioners included new-prison funding in the 2020 budget."
+          },
+          {
+            "fips": "42055",
+            "readability": "read",
+            "basis": "bound_reason read the CGL case study PDF, and the audit extracted its text. It gives the January 2007 completion that supports the 2006 bound."
+          },
+          {
+            "fips": "42085",
+            "readability": "read",
+            "basis": "bound_reason and the audit both say they fetched the Sharon Herald article of Jul 12, 2007. It confirms that work on the jail started before Beader took office in January 2004."
+          },
+          {
+            "fips": "42091",
+            "readability": "read",
+            "basis": "The resolver states that both Correctional News sources are readable and that 'I read them in this session'. They are the Oct 2007 plan and the Oct 2010 report that the money was 'already borrowed in 2007'."
+          },
+          {
+            "fips": "42095",
+            "readability": "read",
+            "basis": "The audit states 'I read the Wikipedia sentence dating the council approval to 2004', which supports the final 2004 coding. The resolver read sources pointing to a 2001 bond, but the coding stayed corrected 2004."
+          },
+          {
+            "fips": "45019",
+            "readability": "read",
+            "basis": "The audit's source check is 'verified' and it states that 'Both sources say what was coded'. The official county page dates the council approval to Nov 20, 2007, and no snippet or 403 caveat is noted."
+          },
+          {
+            "fips": "45023",
+            "readability": "read",
+            "basis": "The audit says it extracted text from both county CPST brochures, one of which dates the voter approval to 2008. Only the June 2008 minutes were 403/snippet."
+          },
+          {
+            "fips": "45035",
+            "readability": "mixed",
+            "basis": "The audit read the Patch article confirming that Series 2012 GO bonds were sold in 2012. But Ordinance 12-01 and the 15-13 text tying those bonds to the jail were seen only as search excerpts (403, Wayback blocked), and the check is partially_verified."
+          },
+          {
+            "fips": "45045",
+            "readability": "read",
+            "basis": "The verifier downloaded and read the budget PDF, and the audit extracted it. Both found verbatim the FY04/FY05 APPROVED Detention Center Addition funding and the May-June 2003 council adoption calendar."
+          },
+          {
+            "fips": "45057",
+            "readability": "read",
+            "basis": "The audit's source check is 'verified' and it states 'I confirmed all three sources'. These include the county CPST page and the BallotReady ballot text for the November 2020 jail funding vote."
+          },
+          {
+            "fips": "45073",
+            "readability": "read",
+            "basis": "The resolver changed the coding to 2010. It says it downloaded and read the Oconee council minutes and backup PDFs showing Ordinance 2010-36 ($17M detention-center GO bonds), adopted on third reading Dec 7, 2010."
+          },
+          {
+            "fips": "45075",
+            "readability": "read",
+            "basis": "bound_reason says 'I fetched the CBS article', dated May 21, 2018, which says officials had already approved the jail. The audit verified both sources and their dates."
+          },
+          {
+            "fips": "45077",
+            "readability": "read",
+            "basis": "The resolver cites 'Two 2016 events I read myself': the Aug 2016 council resolution authorizing the design, bid and build process, and the Dec 5, 2016 $7.8M jail bond (WSPA)."
+          },
+          {
+            "fips": "46011",
+            "readability": "snippet_only",
+            "basis": "All Brookings Register URLs returned 404. Pass-1, the verifier and the audit (partially_verified) say the spring 2017 approval was seen only through search-result snippets."
+          },
+          {
+            "fips": "46049",
+            "readability": "read",
+            "basis": "The audit's source check is 'verified' and it states 'The quote is verified'. It checks the December 2015 557-169 vote against Dakota News Now's 77%, and no snippet or 403 caveat is noted."
+          },
+          {
+            "fips": "47011",
+            "readability": "read",
+            "basis": "The resolver says it found and read the FY2005 audited CAFR on the Comptroller site. Its debt schedule shows the $10M School and Justice Center loan issued 6-1-01, which supports the 2001 bound."
+          },
+          {
+            "fips": "47043",
+            "readability": "read",
+            "basis": "bound_reason read the FY09 Comptroller audit, and the audit extracted its text. Both confirm the two 'County Jail' notes dated 12-30-08."
+          },
+          {
+            "fips": "47059",
+            "readability": "read",
+            "basis": "bound_reason read FY08Greene.pdf Table 4 note 2, and the audit extracted it. Both confirm workhouse construction encumbrances at June 30, 2001."
+          },
+          {
+            "fips": "47063",
+            "readability": "read",
+            "basis": "The resolver read archived TDOC Jail Summary PDFs as text, showing 'TCI certified 187 beds on 11/17/2004'. The audit read the full Moseley PDF via pdftotext, with its memo that the annex opened in 2004."
+          },
+          {
+            "fips": "47065",
+            "readability": "read",
+            "basis": "The audit OCR'd the scanned Resolution 502-48 and confirmed the May 30, 2002 CAP 128-bed expansion authorization word for word."
+          },
+          {
+            "fips": "47079",
+            "readability": "read",
+            "basis": "The resolver says it downloaded and read the FY07-FY10 Henry County audits. The FY07 subsequent-events note dates the $300,000 jail renovation note to Nov 26, 2007."
+          },
+          {
+            "fips": "47093",
+            "readability": "read",
+            "basis": "bound_reason downloaded the FY2006 CAFR, and the audit confirmed the lines in the extracted text: 'Detention Facility Expansion 2006', with a $14.4M budget and $4.25M spent by June 30, 2006."
+          },
+          {
+            "fips": "47119",
+            "readability": "read",
+            "basis": "The resolver read the 2005-2009 Maury County committee minutes. These include the Sept 12, 2006 'New Jail' approval and the Nov 2006 note resolution, with the notes issued Dec 19, 2006."
+          },
+          {
+            "fips": "47165",
+            "readability": "read",
+            "basis": "The audit set the 2002 bound with source check 'verified'. It quotes the FY06 Comptroller AFR Exhibit L-1 rows verbatim, including the 'Jail 10,500,000 Variable 7-2-02' note."
+          },
+          {
+            "fips": "48027",
+            "readability": "read",
+            "basis": "The verifier fetched the KDH articles with curl and found the quote word for word. The audit read the Aug 2, 2006 article via WebFetch, which dates the commissioners' approval to spring 2006."
+          },
+          {
+            "fips": "48029",
+            "readability": "read",
+            "basis": "The verifier read the Bexar County press release PDF, and the audit read it with curl. Both confirm the unanimous Nov 17, 2015 Commissioners Court approval of the $32M plan with the 512-bed unit."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "48041",
+            "readability": "read",
+            "basis": "The verifier says 'I confirmed the Bond Buyer article, published May 9, 2008', and the audit marked the source verified; the article's 'In November' wording supports the Nov 2007 bond vote."
+          },
+          {
+            "fips": "48113",
+            "readability": "read",
+            "basis": "The audit says the Bond Buyer article 'is dated March 10, 2006 and contains the coded quote' about the $62.5M CO sale going to the court on March 21, 2006."
+          },
+          {
+            "fips": "48135",
+            "readability": "read",
+            "basis": "The verifier and audit both confirm that Correctional News (June 6, 2017) reports the unanimous May 22, 2017 vote approving $25M of debt; only the secondary oaoa.com source returned 403."
+          },
+          {
+            "fips": "48141",
+            "readability": "read",
+            "basis": "The audit says 'I read both sources', which confirm the May 2012 notice of intent and the July 2012 certificates for the Jail Annex."
+          },
+          {
+            "fips": "48157",
+            "readability": "read",
+            "basis": "The audit 'extracted the county's 2013 Capital Improvement PDF', which shows Prop 1 passing in May 2006, and the resolver says 'I read both sources myself'."
+          },
+          {
+            "fips": "48167",
+            "readability": "read",
+            "basis": "The debt-profile PDF was 403, but the resolver read the Texas Bond Review Board dataset via API/WebFetch, which lists the Justice Center & Pub Safety Bldg Bonds Ser 2001 closing 2001-03-22 with purpose PrisonsDetention; that supports the 2001 bound."
+          },
+          {
+            "fips": "48181",
+            "readability": "read",
+            "basis": "The audit says 'I read the TDLR record (via curl...)', which shows registration on 1/6/2011 and a 2/1/2011 start, supporting the 2011 bound."
+          },
+          {
+            "fips": "48183",
+            "readability": "read",
+            "basis": "The verifier 'extracted both budget PDFs and confirmed the quotes'; the audit found the FY06 cover reading 'Adopted on August 30, 2005' and the quote verbatim on p.151."
+          },
+          {
+            "fips": "48201",
+            "readability": "read",
+            "basis": "The verifier and audit (source check verified) confirm that Correctional News (Nov 13, 2013) reports the March 2013 plan approval and the Nov 2013 bond passing with 50.1%."
+          },
+          {
+            "fips": "48209",
+            "readability": "read",
+            "basis": "The verifier and audit confirm that Community Impact (Nov 22, 2016) reports Prop 1 passing on Nov 8, 2016 with 51.15%; only an unrelated 2014 link was a dead 404."
+          },
+          {
+            "fips": "48215",
+            "readability": "read",
+            "basis": "The verifier and audit 'extracted the text of the May 7, 1999 minutes PDF', and the quoted motion is there word for word; the resolver read five sets of minutes in full."
+          },
+          {
+            "fips": "48303",
+            "readability": "read",
+            "basis": "The audit changed the coding to 2002, and the resolver says 'I read this in the OCR text of three Lubbock newspapers' (University Daily and El Editor, Nov 7, 2002), which report the jail bond passing on Nov 5, 2002."
+          },
+          {
+            "fips": "48423",
+            "readability": "read",
+            "basis": "The audit says 'The quote is verified', citing Correctional News's 'Voters originally approved the project in May 2011', and a second source gives the May 14, 2011 election date and totals."
+          },
+          {
+            "fips": "48439",
+            "readability": "read",
+            "basis": "The verifier cites the county's official debt page, which confirms the May 13, 2006 election with a $108M Jail Facilities category, and NBC DFW ties the jail to it; the audit marked the sources verified."
+          },
+          {
+            "fips": "48451",
+            "readability": "read",
+            "basis": "The verifier and audit confirmed the Oct 13, 2015 SanAngeloLive article and 'extracted the FY2018 budget text' (pdftotext), which shows the Series 2015 COs for the jail."
+          },
+          {
+            "fips": "48491",
+            "readability": "read",
+            "basis": "The bound verifier 'downloaded and OCR'd the cited minutes PDF', and the audit 'read the PDF's text layer'; it shows the design-build agreement executed July 9, 2001."
+          },
+          {
+            "fips": "49005",
+            "readability": "read",
+            "basis": "The verifier 'read the March 12, 2002 Cache County Council minutes (PDF text extracted)', and the audit confirmed the unanimous bonding vote."
+          },
+          {
+            "fips": "49011",
+            "readability": "read",
+            "basis": "The audit 'confirmed the Correctional News listing' showing the Davis County $24.8M jail bond passing in Nov 2004; only the KSL and legislature corroborating sources were unreadable or seen as snippets."
+          },
+          {
+            "fips": "49045",
+            "readability": "read",
+            "basis": "The verifier and audit 'downloaded the archived Resolution 2010-13 PDF with curl and OCR'd it'; it confirms the Dec 14, 2010 resolution and the Sept 21, 2010 parameters resolution."
+          },
+          {
+            "fips": "49049",
+            "readability": "read",
+            "basis": "The audit says 'I read the KSL article of May 9, 2007 myself', which confirms the expansion was funded and under construction, supporting the 2007 bound."
+          },
+          {
+            "fips": "51107",
+            "readability": "read",
+            "basis": "The audit changed the coding to 1999, and the resolver 'downloaded and OCR'd' the county's BOS Action Report books, quoting the Dec 1, 1999 BA #20474 that transferred $13.99M to finance the ADC."
+          },
+          {
+            "fips": "51153",
+            "readability": "read",
+            "basis": "The verifier and audit say all sources 'check out': the Examiner (May 17, 2006) preview, plus the county FY2011 budget, which confirms $33.5M of notes issued in Aug 2006 for the ADC addition."
+          },
+          {
+            "fips": "53003",
+            "readability": "read",
+            "basis": "The audit says 'I verified the quote' from the Lewiston Tribune/Yahoo article, and a second Tribune article confirms voter approval in 2019."
+          },
+          {
+            "fips": "53009",
+            "readability": "read",
+            "basis": "The bound verifier 'read the PDN article of Jan 10, 2006', and the audit says 'I read the cited PDN articles and the quotes are verbatim'; they show the 2006 budget appropriation."
+          },
+          {
+            "fips": "53021",
+            "readability": "read",
+            "basis": "The verifier and audit say both sources check out: Correctional News, and the WA SOS 11/8/2011 results showing Prop 1 passing 7,798 to 4,902."
+          },
+          {
+            "fips": "53033",
+            "readability": "read",
+            "basis": "The verifier and audit confirm that Correctional News and the Kent Reporter both report the Aug 2012 levy lid lift passing with 55%."
+          },
+          {
+            "fips": "53041",
+            "readability": "read",
+            "basis": "The audit confirms that 'The Wikipedia text is as quoted', and the resolver calls it a readable dated source saying the county approved the $36.7M plan in Sept 1999; the underlying Chronicle articles could not be read (403/blocked)."
+          },
+          {
+            "fips": "53053",
+            "readability": "read",
+            "basis": "The verifier and audit say 'I read the forum repost of the Jan 30, 2003 article, and the quote and year are as coded' (voters passed the tax in 1996); only the exact March 26 date comes from a search snippet."
+          },
+          {
+            "fips": "53061",
+            "readability": "read",
+            "basis": "The verifier and audit 'confirmed the June 20, 2001 Herald article' on the county approving the $165M GO bond sale; only the Oct 15, 2001 item was snippet-only, and it is the same year."
+          },
+          {
+            "fips": "53073",
+            "readability": "read",
+            "basis": "The audit says 'The Whatcom Watch timeline confirms' the July 13, 2004 ballot placement and the Nov 2, 2004 passage; only the getanchor page failed (DNS error)."
+          },
+          {
+            "fips": "53077",
+            "readability": "read",
+            "basis": "The verifier and audit report that both Prison Legal News articles say the bond 'from 2002' built the jail (source check verified), and the audit adds Correctional News, 'which I read', on debt expiring in 2022; only the Seattle bill was behind a captcha."
+          },
+          {
+            "fips": "55009",
+            "readability": "read",
+            "basis": "The audit says 'I verified the May 17, 2017 board vote (23-3)' on the sales tax with $20M earmarked for the jail and mental health, from WBAY/Fox 11."
+          },
+          {
+            "fips": "55017",
+            "readability": "read",
+            "basis": "Earlier passes had only search-result text, but the audit says 'This time the direct fetch worked, and I read the March 20, 2001 notice myself', supporting the 2001 bound."
+          },
+          {
+            "fips": "55039",
+            "readability": "read",
+            "basis": "Earlier passes were blocked by Cloudflare, but the audit says 'Both Daily Reporter pages fetched directly this time, and I read them myself', confirming the Sept 23, 2004 bid notice."
+          },
+          {
+            "fips": "55063",
+            "readability": "read",
+            "basis": "The audit says the Aug 27, 2008 Daily Reporter article, 'which I confirmed', says the board approved the project 'in October' (i.e., 2007), and the resolver adds an Oct 10, 2008 article ('approved ... last year'); only the board minutes were 403."
+          },
+          {
+            "fips": "55101",
+            "readability": "read",
+            "basis": "The verifier and audit confirm the July 17, 2006 SecurityInfoWatch article saying the board gave final approval 'in November' (2005); the county Resolution 2005-58 PDF was 403 and seen only as a snippet."
+          },
+          {
+            "fips": "55111",
+            "readability": "read",
+            "basis": "Earlier passes had only search extracts, but the audit says 'This time both fetched directly' and locates the 'previously let' sentence in ?p=45162, dated April 24, 2001."
+          },
+          {
+            "fips": "55127",
+            "readability": "read",
+            "basis": "The audit changed the coding to bounded 2002; the resolver cites 'new readable evidence', the Aug 20, 2002 Daily Reporter 'Recent Projects' contract listing, quoted from the WebFetch-rendered page (curl was blocked), plus the county Corrections page."
+          },
+          {
+            "fips": "55141",
+            "readability": "read",
+            "basis": "The audit says 'I confirmed both WSAW articles' on the June 15, 2021 board resolutions and the Aug 2021 borrowing; only the hubcitytimes article was 403."
+          },
+          {
+            "fips": "56009",
+            "readability": "read",
+            "basis": "The final year stays 2016; the verifier and audit extracted the May 3, 2016 minutes PDF text recording the MOU motion. The resolver also read pdftotext minutes pointing to Sept 1, 2015, but that change was not applied to the final coding."
+          },
+          {
+            "fips": "56021",
+            "readability": "read",
+            "basis": "The audit says 'I confirmed both quotes' (Wyoming Public Media, May 5, 2017, and WTE), which tie the jail expansion to the 2017 sixth-penny vote."
+          },
+          {
+            "fips": "56029",
+            "readability": "read",
+            "basis": "WebFetch got a 403, but the verifier and audit 'fetched both Powell Tribune pages directly with curl'; both quotes are verbatim and say the 2002 tax funded the jail/LEC."
+          },
+          {
+            "fips": "56033",
+            "readability": "read",
+            "basis": "The audit changed the coding to 2003, saying 'I checked the text against the downloaded page' of the Sheridan Media jail history, which ties the jail to the Aug 2003 cap tax; the county cap-tax confirmation was snippet-only."
+          },
+          {
+            "fips": "56035",
+            "readability": "read",
+            "basis": "The bound verifier fetched the Pinedale Online article, the audit says 'I read the Pinedale Online article ... quote verbatim', and the resolver read the full text showing construction began Jan 2002."
+          }
+        ]
+      }
+    ]
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Classify"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "classify:e_00",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a1a82da77f286abba",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791833210484,
+      "queuedAt": 1791833210468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/evidence_check/e_00.json (a list of coded county records from a research project dating jail-project approvals; each has the final coding, the evidence quote/URLs used, and the full text trail from research agents, verifiers, audit reviewer and resolver).\n\nFor EACH r…",
+      "promptFramed": true,
+      "lastProgressAt": 1791833357415,
+      "tokens": 131818,
+      "toolCalls": 15,
+      "durationMs": 146930,
+      "resultPreview": "{\"rows\":[{\"fips\":\"01003\",\"readability\":\"read\",\"basis\":\"The quote 'pair of bond issues in 2020 and 2021' was only ever a snippet, because Lagniappe returned 429. The resolver then read official Baldwin County Commission Legistar records showing the Feb 18, 2020 'Approved / Pass' vote on Resolutions 2020-059/065 for the Series 2020 jail warrants, which supports 2020 directly.\"},{\"fips\":\"01015\",\"read…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "classify:e_01",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "aa10ee9426fa3e646",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791833210484,
+      "queuedAt": 1791833210468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/evidence_check/e_01.json (a list of coded county records from a research project dating jail-project approvals; each has the final coding, the evidence quote/URLs used, and the full text trail from research agents, verifiers, audit reviewer and resolver).\n\nFor EACH r…",
+      "promptFramed": true,
+      "lastProgressAt": 1791833358040,
+      "tokens": 134759,
+      "toolCalls": 17,
+      "durationMs": 146444,
+      "resultPreview": "{\"rows\":[{\"fips\":\"06111\",\"readability\":\"read\",\"basis\":\"The audit OCR'd Ventura's 2013 SB 1022 proposal to BSCC and viewed the timetable page image directly; it shows the Board approving the project on 7/16/2013, which supports the corrected 2013.\"},{\"fips\":\"06113\",\"readability\":\"read\",\"basis\":\"The verifier and audit both 'confirmed' the Oct 23, 2013 board grant application in The Aggie, and the re…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "classify:e_02",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "ab10976e8dcaadcb0",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791833210485,
+      "queuedAt": 1791833210468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/evidence_check/e_02.json (a list of coded county records from a research project dating jail-project approvals; each has the final coding, the evidence quote/URLs used, and the full text trail from research agents, verifiers, audit reviewer and resolver).\n\nFor EACH r…",
+      "promptFramed": true,
+      "lastProgressAt": 1791833327979,
+      "tokens": 121407,
+      "toolCalls": 16,
+      "durationMs": 116383,
+      "resultPreview": "{\"rows\":[{\"fips\":\"19193\",\"readability\":\"read\",\"basis\":\"Pass 2 crawled the county board minutes directly, and the verifier and audit verified the 2/14/2006 contract award and $800K note in those minutes; the resolver says 'I re-read the 2002-2005 minutes myself'.\"},{\"fips\":\"16001\",\"readability\":\"read\",\"basis\":\"The bound_reason says 'I fetched the IBR article dated March 17, 2003', which reports the…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "classify:e_03",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a145f45cc61f57f4e",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791833210485,
+      "queuedAt": 1791833210468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/evidence_check/e_03.json (a list of coded county records from a research project dating jail-project approvals; each has the final coding, the evidence quote/URLs used, and the full text trail from research agents, verifiers, audit reviewer and resolver).\n\nFor EACH r…",
+      "promptFramed": true,
+      "lastProgressAt": 1791833322443,
+      "tokens": 119389,
+      "toolCalls": 14,
+      "durationMs": 110846,
+      "resultPreview": "{\"rows\":[{\"fips\":\"21185\",\"readability\":\"read\",\"basis\":\"Verifier and audit worked from the Corrections1 republication dated Jan 23, 2013, which says the resolution passed 'last month' (Dec 2012); the audit calls this primary source verified and says only the WDRB pages could not be read.\"},{\"fips\":\"21195\",\"readability\":\"read\",\"basis\":\"Audit 'extracted text from both audit PDFs' and the resolver 'do…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "classify:e_04",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "aaaf7c143f2d83166",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791833210485,
+      "queuedAt": 1791833210468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/evidence_check/e_04.json (a list of coded county records from a research project dating jail-project approvals; each has the final coding, the evidence quote/URLs used, and the full text trail from research agents, verifiers, audit reviewer and resolver).\n\nFor EACH r…",
+      "promptFramed": true,
+      "lastProgressAt": 1791833339231,
+      "tokens": 118545,
+      "toolCalls": 15,
+      "durationMs": 127634,
+      "resultPreview": "{\"rows\":[{\"fips\":\"28033\",\"readability\":\"read\",\"basis\":\"The audit marked the source 'Verified' and says the June 21, 2011 Correctional News article confirms the supervisors chose Flintco's $13.8M bid after bids opened May 12, 2011, which supports the 2011 upper bound; the trail has no snippet or 403 caveat.\"},{\"fips\":\"28045\",\"readability\":\"read\",\"basis\":\"The audit marked it 'SOURCE: Verified' and s…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "classify:e_05",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a4b134a4538b532cf",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791833210485,
+      "queuedAt": 1791833210468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/evidence_check/e_05.json (a list of coded county records from a research project dating jail-project approvals; each has the final coding, the evidence quote/URLs used, and the full text trail from research agents, verifiers, audit reviewer and resolver).\n\nFor EACH r…",
+      "promptFramed": true,
+      "lastProgressAt": 1791833313118,
+      "tokens": 124375,
+      "toolCalls": 14,
+      "durationMs": 101521,
+      "resultPreview": "{\"rows\":[{\"fips\":\"31001\",\"readability\":\"read\",\"basis\":\"Audit 'Confirmed: the Fox Nebraska results page dated Nov 3, 2020 shows the bond passing 52-48', and the verifier states the page 'shows' the result, so a read page supports 2020.\"},{\"fips\":\"31019\",\"readability\":\"read\",\"basis\":\"Audit: 'I extracted the PDF text myself. The jail bonds passed on Mar 11, 2008', which supports 2008.\"},{\"fips\":\"3110…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "classify:e_06",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a232b7a5af157eb55",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791833210485,
+      "queuedAt": 1791833210468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/evidence_check/e_06.json (a list of coded county records from a research project dating jail-project approvals; each has the final coding, the evidence quote/URLs used, and the full text trail from research agents, verifiers, audit reviewer and resolver).\n\nFor EACH r…",
+      "promptFramed": true,
+      "lastProgressAt": 1791833358351,
+      "tokens": 122709,
+      "toolCalls": 16,
+      "durationMs": 146754,
+      "resultPreview": "{\"rows\":[{\"fips\":\"40015\",\"readability\":\"read\",\"basis\":\"The resolver says it downloaded and read the OSU sales-tax PDF (0.75 cent, effective 1/1/2010, New Jail). It also read Ballotpedia, which dates the voter approval to Aug 11, 2009 ('Both gaps are now closed with sources I read'). This overrides pass-1's 403 snippet.\"},{\"fips\":\"40031\",\"readability\":\"read\",\"basis\":\"bound_reason says the agent rea…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "classify:e_07",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a7b296d8880139cd9",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791833210485,
+      "queuedAt": 1791833210468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Read /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/evidence_check/e_07.json (a list of coded county records from a research project dating jail-project approvals; each has the final coding, the evidence quote/URLs used, and the full text trail from research agents, verifiers, audit reviewer and resolver).\n\nFor EACH r…",
+      "promptFramed": true,
+      "lastProgressAt": 1791833304720,
+      "tokens": 111601,
+      "toolCalls": 9,
+      "durationMs": 93123,
+      "resultPreview": "{\"rows\":[{\"fips\":\"48041\",\"readability\":\"read\",\"basis\":\"The verifier says 'I confirmed the Bond Buyer article, published May 9, 2008', and the audit marked the source verified; the article's 'In November' wording supports the Nov 2007 bond vote.\"},{\"fips\":\"48113\",\"readability\":\"read\",\"basis\":\"The audit says the Bond Buyer article 'is dated March 10, 2006 and contains the coded quote' about the $62.…"
+    }
+  ],
+  "totalTokens": 984603,
+  "totalToolCalls": 116
+}

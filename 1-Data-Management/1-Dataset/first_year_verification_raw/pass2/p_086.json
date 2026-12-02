@@ -1,0 +1,48 @@
+[
+ {
+  "fips": "56023",
+  "id": "1501",
+  "state": "WY",
+  "county": "Lincoln County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: Amount unknown (2021)",
+  "pass1_notes": "Four searches turned up only other Lincoln Counties (NE, OK, SD, MT); none covered a Wyoming jail project. No dated approval found.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "56025",
+  "id": "1502",
+  "state": "WY",
+  "county": "Natrona County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $6.2M (2006) | New Jail: $15.8M (2010)",
+  "pass1_notes": "The county history page (seen only in search snippets; fetching it returned 403) says that in 2006 the Detention Center 'completed renovations and added four new housing pods', bringing it to 476 beds. 2006 is therefore probably the completion year, and approval was likely earlier, but no dated commission vote or financing approval was found. The 2010 New Jail is later, so the first project does not change.",
+  "pass1_urls": [
+   "https://www.natronacounty-wy.gov/192/History-of-the-Detention-Center"
+  ]
+ },
+ {
+  "fips": "56029",
+  "id": "1503",
+  "state": "WY",
+  "county": "Park County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $23.3M (2006) | Jail Expansion (Pending): Amount unknown (2018)",
+  "pass1_notes": "No dated source on how the Park County Law Enforcement Center/jail in Cody was approved or financed. A Powell Tribune editorial mentions a 2006 1-cent capital facilities tax, but its listed projects (pools, library) do not include the jail.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "56033",
+  "id": "1504",
+  "state": "WY",
+  "county": "Sheridan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006)",
+  "pass1_notes": "Sheridan County capital facilities tax approvals (1989, 1998, 2003, 2009, 2013) were found, but no source ties any of them to the jail expansion. The project-list site (sheridancountycaptax.com) did not load (HTTP 522). The 2003 cap tax is a lead worth checking. No dated approval found.",
+  "pass1_urls": []
+ }
+]

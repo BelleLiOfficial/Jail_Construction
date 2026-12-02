@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "08101",
+  "id": "170",
+  "state": "CO",
+  "county": "Pueblo County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $12.1M (2006) | Jail Expansion: $104.2M (2021)",
+  "pass1_notes": "Vera's story says the county built a new wing in 2006 that added 320 beds (likely the open-dormitory unit), but no dated commission approval or financing for that wing turned up in 3 searches. Pueblo Chieftain archives or 2003-2005 BOCC minutes would be needed. The other passed project ($104.2M, 2021) was approved by commissioners' resolution in April 2021 (KRDO, Apr 13, 2021), after sales-tax measures failed starting in 2015. That is later than the target, so no change.",
+  "pass1_urls": [
+   "https://vera.org/in-our-backyards-stories/life-and-jail-in-southern-colorado"
+  ]
+ },
+ {
+  "fips": "08123",
+  "id": "174",
+  "state": "CO",
+  "county": "Weld County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $85.2M (2003) | Jail Expansion: $75.6M (2007) | Jail Expansion: $37.5M (2018)",
+  "pass1_notes": "Searches show only that the jail was built in 1997 with additions in 2003, 2008 and 2021, according to an American Jails profile seen in search results. A 2018 ColoradoBiz article calls Jail 2 West the fourth phase and says Roche built all earlier phases. No dated commission resolution or approval for the 2003 addition was found. Weld County minutes (minutes.weld.gov) for 2000-2003 would be the place to check.",
+  "pass1_urls": [
+   "https://coloradobiz.com/roche-awarded-weld-county-jail-expansion/"
+  ]
+ },
+ {
+  "fips": "12001",
+  "id": "176",
+  "state": "FL",
+  "county": "Alachua County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $0.0M (2007)",
+  "pass1_notes": "Strollo Architects' undated project page says the housing unit 'was originally approved by the County Commissioners as a 168-bed Dormitory Unit' and later re-scoped, but it gives no year. A 2011 commission agenda mentions a '2007 Public Improvement Bond project list' that may have included jail work. Neither source dates an approval. Vera's $0.0M amount is suspicious.",
+  "pass1_urls": [
+   "https://www.strolloarchitects.com/?p=674",
+   "https://alachuaclerk.org/archive/clerk/ModCommission/CM20110329ML.pdf"
+  ]
+ },
+ {
+  "fips": "12011",
+  "id": "180",
+  "state": "FL",
+  "county": "Broward County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $60.8M (2004) | Defeated New Jail: $95.6M (2012)",
+  "pass1_notes": "No source was found for a 2003-2004 Broward jail expansion approval. The only related item is a 1991 Tampa Bay Times article: commissioners bought land for a 4,000-bed West Broward jail to be built in stages over 10-15 years. That was a site purchase for a broader plan and isn't clearly the same project, so it doesn't count. Sun-Sentinel archives were not reachable through search.",
+  "pass1_urls": [
+   "https://www.tampabay.com/archive/1991/07/11/broward-county-plans-4000-bed-jail"
+  ]
+ }
+]

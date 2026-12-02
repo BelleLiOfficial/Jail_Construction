@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "13115",
+  "id": "259",
+  "state": "GA",
+  "county": "Floyd County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $6.4M (2022)"
+ },
+ {
+  "fips": "13117",
+  "id": "260",
+  "state": "GA",
+  "county": "Forsyth County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Defeated New Jail: $130.8M (2002) | Defeated New Jail: $107.9M (2004) | Defeated New Jail: $109.3M (2008) | Jail Expansion: Amount unknown (2009) | New Jail: $55.9M (2013)"
+ },
+ {
+  "fips": "13121",
+  "id": "262",
+  "state": "GA",
+  "county": "Fulton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Defeated Jail Expansion: $28.2M (2020) | Jail Expansion: $0.0M (2022)"
+ },
+ {
+  "fips": "13127",
+  "id": "264",
+  "state": "GA",
+  "county": "Glynn County",
+  "first_project": "New Jail",
+  "vera_year": 2014,
+  "tooltip": "New Jail: $32.1M (2014)"
+ },
+ {
+  "fips": "13135",
+  "id": "267",
+  "state": "GA",
+  "county": "Gwinnett County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $116.7M (2006)"
+ }
+]

@@ -1,0 +1,79 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "24035",
+  "id": "636",
+  "state": "MD",
+  "county": "Queen Anne's County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: Amount unknown (2022)",
+  "research_status": "corrected",
+  "approved_year": 2019,
+  "approval_event": "State FY2020 capital budget authorized $678,000 GO bonds (local-match program) to begin design of Queen Anne's County Detention Center Additions and Renovations",
+  "approval_date": "2019 session (State FY2020 capital budget; design began Nov 2019)",
+  "evidence_quote": "Overall, $678,000 is added to the fiscal 2020 budget to begin the design process for construction of additional detainee housing units",
+  "source_urls": [
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2020fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2021fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2022fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://conduitstreet.mdcounties.org/2023/05/04/queen-annes-detention-center-renovation-included-in-proposed-fy2024-budget/",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2025fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The FY2020 DLS analysis (2019 session) recommends the $678K design authorization. The FY2021 analysis confirms 'Design began in November 2019' and recommends a further $4.852M. The FY2022 analysis says the project 'has received prior State funding of $5.5 million', which is consistent with $678K + $4.852M being enacted. The scope was later reduced after a cost overrun, and the 2022 Vera year likely reflects the re-scoped version or the county's FY2023/FY2024 budget ($34M over three years, proposed in 2023). Caveat: the 2019 approval is the State capital budget (a state-local matching grant). I found no county commissioners' vote minutes. IMPORTANT: the project was never built. The FY2025 analysis reports the county 'no longer supported the project' and the State deauthorized the entire $16.2M, and the county now plans a regional jail with Caroline and Kent counties. Confidence is medium.",
+  "verdict": "accept",
+  "verifier_final_year": 2019,
+  "verifier_reason": "I read the FY2020 DLS capital analysis (2019 session). It recommends approving $678,000 in GO bonds for the Queen Anne's County Detention Center Additions and Renovations, to begin design of a 148-to-215-bed expansion. This is a formal financing approval for a state-local matching project, and the FY2021 analysis confirms 'Design began in November 2019'. It is the same facility project that Vera lists in 2022 as 'Jail Expansion: Amount unknown'. The project was later re-scoped, so the earlier approved version counts under the coding rule. Caveats: the approving body is the State legislature, not the county commissioners (although the county co-funds the project and owns the site), and the project was later cancelled and deauthorized. The search found no earlier (2018) county approval.",
+  "verifier_quote": "Approve $678,000 in general obligation bonds for the Queen Anne's County Detention Center additions and renovations. ... Overall, $678,000 is added to the fiscal 2020 budget to begin the design process for construction of additional detainee housing units, support space, and building systems in July 2019 through May 2020.",
+  "verifier_sources": [
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2020fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2021fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf"
+  ],
+  "final_year": 2019,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "24035",
+  "county": "Queen Anne's County",
+  "outcome": "concern",
+  "issue_types": [
+   "not_formal_approval",
+   "earlier_approval_exists",
+   "vera_entry_questionable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "FY2020 DLS analysis (2019): \"Approve $678,000 in general obligation bonds for the Queen Anne's County Detention Center additions and renovations.\" ... \"Overall, $678,000 is added to the fiscal 2020 budget to begin the design process for construction of additional detainee housing units, support space, and building systems in July 2019 through May 2020. In total, this project will increase facility capacity from 148 to 215 beds.\" FY2021 analysis: \"Design began in November 2019\". FY2022 analysis: \"This facility expansion and improvements project has received prior State funding of $5.5 million for planning and construction.\" FY2025 analysis: \"deauthorizing the entire $16.2 million of prior State authorizations ... after the county notified the State that it no longer supported the project.\"",
+  "evidence_urls": [
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2020fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2021fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2022fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2025fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf",
+   "https://mgaleg.maryland.gov/pubs/budgetfiscal/2019fy-budget-docs-capital-ZB02-Local-Jails-and-Detention-Centers.pdf"
+  ],
+  "defeat_order_note": "",
+  "rationale": "I downloaded and extracted the DLS PDFs myself, and the quote and the 2019 (FY2020) date are correct. The FY2019 analysis (2018 session) lists no Queen Anne's project, so the FY2020 $678K is the first state authorization. The FY2022 statement of '$5.5 million' in prior funding ($678K + $4.852M) shows it was enacted. The FY2024 table shows $1.356M in planning appropriation, which means the county matched the $678K, presumably in its own FY2020 budget adopted in 2019. Three caveats keep this at concern rather than ok. (1) The coded event is a State General Assembly bond authorization, not a vote of a county body. It sits at the edge of the rule. (2) Because the project appears in the Governor's January 2019 budget, the county almost certainly applied for the state matching grant and committed its match in 2018. Under the rule, that application would count and could make the year 2018, but I found no dated county vote (1 search). (3) Vera's 'Jail Expansion: Amount unknown (2022)' probably refers to the 2021-22 re-scoped version of this project (152 to 252 beds, construction from FY2023). That project was later cancelled and deauthorized and never built. Vera calling it 'passed' is defensible only as an approved but unbuilt project. 2019 remains the earliest documented approval, and I propose no change."
+ },
+ "judge_votes": {}
+}

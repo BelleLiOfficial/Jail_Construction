@@ -1,0 +1,59 @@
+[
+ {
+  "fips": "45003",
+  "id": "1142",
+  "state": "SC",
+  "county": "Aiken County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: Amount unknown (2002) | Jail Expansion: $16.1M (2022)",
+  "pass1_notes": "The Aiken County Detention Center at 435 Wire Road opened in June 2002 (sheriff's office and Post and Courier). Vera's 2002 therefore appears to be the opening year, and the approval was almost certainly earlier (late 1990s to 2000), but no dated source was found. The 2022 expansion ($9M of ARPA set aside by council in 2021, contract in 2023, completed 2025) was approved after any approval for the original jail, so first_project need not change.",
+  "pass1_urls": [
+   "https://aikencountysheriff.net/acdc",
+   "https://www.postandcourier.com/aikenstandard/news/local-government/aiken-county-detention-center-expansion/article_00724f8e-110b-4ffe-a42f-8e96a88f2b3d.html"
+  ]
+ },
+ {
+  "fips": "45035",
+  "id": "1150",
+  "state": "SC",
+  "county": "Dorchester County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $25.3M (2015)",
+  "pass1_notes": "Planning began in 2012 (~$14M estimate) per Post and Courier snippet; council later added $5M (cost >$23M) and awarded construction contract to H.G. Reynolds; 2015 ordinance list has $4.5M GO bond 'to provide additional funds for the construction of the Detention Center' adopted 04/06/2015 (supplemental). Groundbreaking ~late 2014/early 2015 'after spending years trying to find the funding'; opened Aug 2016. Original approval vote/year not found (likely 2013-2014). P&C article fetch blocked (429).",
+  "pass1_urls": [
+   "https://www.postandcourier.com/archives/cost-of-new-dorchester-county-jail-grows-to-23-million/article_24b6428b-bb40-5f6f-b722-f7b7f6ee7fce.html",
+   "https://dorchestercountysc.gov/government/county-council/ordinances-resolutions/2015-ordinances",
+   "https://www.live5news.com/story/32734657/officials-to-mark-completion-of-new-dorchester-county-detention-center/"
+  ]
+ },
+ {
+  "fips": "45045",
+  "id": "1153",
+  "state": "SC",
+  "county": "Greenville County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: Amount unknown (2007)",
+  "pass1_notes": "448-bed, $13.5M design-build addition ('Building Four', completed 2007). County FY2006/FY2007 Operating and Capital Budget (adopted 2005) already funds staff 'in conjunction with the construction of the new detention facility' with completion targeted March 2007, implying approval no later than mid-2005 (likely 2004-2005), but no source explicitly dating a council approval vote was found. Vera 2007 likely = completion.",
+  "pass1_urls": [
+   "https://greenvillecountysc.gov/ManagementandBudget/pdf/2006/final_A015_generalfund2_pages110-156.pdf",
+   "https://greenvillecountysc.gov/DetentionCenter/AdultFacility.aspx"
+  ]
+ },
+ {
+  "fips": "45075",
+  "id": "1158",
+  "state": "SC",
+  "county": "Orangeburg County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $35.1M (2020)",
+  "pass1_notes": "WACH (May 21, 2018) says the county was 'in the process of building a new $30 million county jail' next to the current facility. Approval therefore came before 2018, and Vera's 2020 is likely the completion year. I found no dated council vote or bond approval (4 searches used).",
+  "pass1_urls": [
+   "https://int.wach.com/news/local/officials-calling-for-investigation-into-orangeburg-prison-escape",
+   "https://www.mcknightconstructionco.com/case-studies/orangeburg-detention-center/"
+  ]
+ }
+]

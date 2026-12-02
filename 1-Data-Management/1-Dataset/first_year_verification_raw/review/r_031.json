@@ -1,0 +1,45 @@
+{
+ "status": "corrected",
+ "records": [
+  {
+   "fips": "56029",
+   "id": "1503",
+   "state": "WY",
+   "county": "Park County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $23.3M (2006) | Jail Expansion (Pending): Amount unknown (2018)",
+   "vera_year": 2006,
+   "final_year": 2002,
+   "final_status": "corrected",
+   "pass_": 2,
+   "upper_bound": null,
+   "approved_year": 2002,
+   "approval_event": "Park County voters passed a $7.4 million optional 1-cent capital facilities (specific purpose) sales tax in 2002 to fund the Park County jail / Law Enforcement Center in Cody.",
+   "approval_date": "",
+   "evidence_quote": "A $7.4 million capital facilities tax passed in 2002 helped build the Park County Law Enforcement Center in Cody (Powell Tribune, 'Another capital facilities tax pitched', posted July 14, 2011). | Successful measures in the past have been those that paid for countywide projects \u2014 such as 2002's tax for the Park County Jail and 2006's tax that went toward the Powell Aquatic Center, library in Cody and Meeteetse pool. (Powell Tribune, posted 1/26/10)",
+   "source_urls": [
+    "https://www.powelltribune.com/stories/another-capital-facilities-tax-pitched,7739",
+    "https://powelltribune.com/stories/additional-1-cent-sales-tax-a-tough-sell,11231"
+   ],
+   "confidence": "medium",
+   "verdict": "accept",
+   "verifier_final_year": 2002,
+   "verifier_reason": "I fetched both Powell Tribune pages directly with curl; WebFetch got a 403 and could not reach the archive. Both quotes are verbatim and the dates match: posted July 14, 2011 and posted January 26, 2010. A voter-approved specific-purpose (capital facilities) sales tax that passed in 2002 for the Park County Jail / Law Enforcement Center counts as a formal referendum approval of the project. The project is consistent with Vera's 2006 'Jail Expansion $23.3M'. The tax was $7.4M and only 'helped build' the facility, which fits a larger total cost completed around 2006, though the link between Vera's dollar figure and this tax is inferred. Two searches found no earlier passed vote or financing approval for this facility. The other Tribune pages I checked, a 2011 editorial and a 2008 piece, mention only the 2006 tax for pools and a library, and the 2007-09 tax. The exact 2002 election date (primary or general) is unconfirmed, but it does not affect the year.",
+   "verifier_quote": "Another capital facilities tax pitched Posted Thursday, July 14, 2011 4:48 pm By CJ Baker ... A $7.4 million capital facilities tax passed in 2002 helped build the Park County Law Enforcement Center in Cody | Additional 1-cent sales tax a tough sell Posted Tuesday, January 26, 2010 ... Successful measures in the past have been those that paid for countywide projects \u2014 such as 2002's tax for the Park County Jail and 2006's tax that went toward the Powell Aquatic Center, library in Cody and Meeteetse pool.",
+   "verifier_sources": [
+    "https://www.powelltribune.com/stories/another-capital-facilities-tax-pitched,7739",
+    "https://powelltribune.com/stories/additional-1-cent-sales-tax-a-tough-sell,11231"
+   ],
+   "bound_event": "",
+   "bound_quote": "",
+   "bound_urls": [],
+   "bound_verdict": "",
+   "bound_reason": "",
+   "notes": "No dated source on how the Park County Law Enforcement Center/jail in Cody was approved or financed. A Powell Tribune editorial mentions a 2006 1-cent capital facilities tax, but its listed projects (pools, library) do not include the jail.",
+   "notes_pass2": "Two Powell Tribune articles (2010 and 2011) separately describe the 2002 voter-approved capital facilities tax as the tax for the Park County Jail / Law Enforcement Center in Cody. Vera's 2006 'Jail Expansion $23.3M' is taken to be this LEC/jail project (built in the mid-2000s; the $7.4M tax 'helped build' it). The 2006 cap tax that pass 1 found was for pools and a library, not the jail. The WY SOS 2002 general-election Park County PDF lists only statewide amendments, not local propositions, so the exact election date (primary or general 2002) is not confirmed. Confidence is medium because both sources come from the same newspaper and the link to Vera's dollar figure is inferred.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  }
+ ]
+}

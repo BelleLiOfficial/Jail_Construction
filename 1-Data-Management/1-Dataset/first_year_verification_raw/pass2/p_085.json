@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "55127",
+  "id": "1496",
+  "state": "WI",
+  "county": "Walworth County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003)",
+  "pass1_notes": "Likely target: a Daily Reporter bid notice dated Nov. 27, 2001 reads 'Project: Expansion of the Huber Jail Facility, Highway NN, Elkhorn, Walworth County Overall cost estimate: $3.9 million ... Bids due: Dec. 20', for a '140-bed addition to the existing Walworth County Law Enforcement Center'. Going to bid in late 2001 suggests the county board approved it in 2001 or earlier, but no dated board vote or financing approval was found. It is also not certain that this is Vera's 2003 project, whose amount is unknown. Left unverified rather than inferring a year.",
+  "pass1_urls": [
+   "https://dailyreporter.com/?p=46132"
+  ]
+ },
+ {
+  "fips": "55133",
+  "id": "1497",
+  "state": "WI",
+  "county": "Waukesha County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $56.5M (2004)",
+  "pass1_notes": "The project existed well before 2004. Per a search snippet of a March 2002 Daily Reporter story, officials cut $10M from a proposed $60M jail expansion, reducing new beds from 362 to 170; the rest, valued at $48M, was 'going ahead as planned'. A May 2003 bid notice gives a $28M estimate for the Justice Center renovation and expansion. A March 11, 2004 article says 'Waukesha County taxpayers also are paying $34 million for a jail expansion'. This suggests approval in 2002 or earlier, possibly in a capital plan or budget, but no dated board vote or bond approval was found. The 2002 article timed out or returned a 502 error on direct fetch.",
+  "pass1_urls": [
+   "https://dailyreporter.com/?p=25548",
+   "https://dailyreporter.com/?p=46733",
+   "https://dailyreporter.com/?p=50923"
+  ]
+ },
+ {
+  "fips": "54011",
+  "id": "1457",
+  "state": "WV",
+  "county": "Cabell County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003)",
+  "pass1_notes": "The target is almost certainly the Western Regional Jail in Barboursville, built by the WV Regional Jail Authority, which opened in December 2003. Vera's 2003 is the opening year. I found no dated source for when the Authority approved the project or its financing. 1998 Regional Jail Authority refunding bonds are mentioned in WV Code 15A-8-1, but nothing links them to this facility. One low-quality site says construction began in 1994, which conflicts with the official sources, so I did not use it.",
+  "pass1_urls": [
+   "https://theclio.com/entry/103798",
+   "https://dcr.wv.gov/facilities/Pages/prisons-and-jails/wrjcf.aspx"
+  ]
+ },
+ {
+  "fips": "54039",
+  "id": "1458",
+  "state": "WV",
+  "county": "Kanawha County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $10.9M (2015)",
+  "pass1_notes": "I could not identify Vera's 'New Jail: $10.9M (2015)' project. No source mentions a 2014-2015 approval of a new Kanawha County jail or a South Central Regional Jail expansion. Kanawha houses its inmates at the state-run South Central Regional Jail. The Vera entry may be a misattribution.",
+  "pass1_urls": []
+ }
+]

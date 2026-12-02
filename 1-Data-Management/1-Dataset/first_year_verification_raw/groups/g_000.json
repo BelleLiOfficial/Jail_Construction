@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "04021",
+  "id": "42",
+  "state": "AZ",
+  "county": "Pinal County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $96.6M (2006)"
+ },
+ {
+  "fips": "05063",
+  "id": "62",
+  "state": "AR",
+  "county": "Independence County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $5.8M (2022)"
+ },
+ {
+  "fips": "05125",
+  "id": "85",
+  "state": "AR",
+  "county": "Saline County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $12.9M (2007) | Jail Expansion (Pending): $1.6M (2022)"
+ },
+ {
+  "fips": "05143",
+  "id": "92",
+  "state": "AR",
+  "county": "Washington County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $35.5M (2004) | Defeated Jail Expansion: $47.5M (2018) | Jail Expansion (Pending): $20.2M (2022)"
+ },
+ {
+  "fips": "08075",
+  "id": "165",
+  "state": "CO",
+  "county": "Logan County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $27.4M (2003)"
+ }
+]

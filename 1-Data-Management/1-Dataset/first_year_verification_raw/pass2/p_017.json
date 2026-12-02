@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "13255",
+  "id": "307",
+  "state": "GA",
+  "county": "Spalding County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: Amount unknown (2007)",
+  "pass1_notes": "No source was found for approval of a county jail expansion in 2000-2002 or 2007. The GDC page shows the Spalding County Correctional Institution (a state-county prison, not the jail) was built in 2000 with 384 beds. That is probably a different facility. Recent Griffin Daily News coverage only discusses a future new jail estimated at $60M.",
+  "pass1_urls": [
+   "https://gdc.georgia.gov/node/4091"
+  ]
+ },
+ {
+  "fips": "13285",
+  "id": "316",
+  "state": "GA",
+  "county": "Troup County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Jail Expansion: Amount unknown (2013)",
+  "pass1_notes": "4 searches found no source on a Troup County jail expansion approval. The only related item is an undated BOC approval of about $290K from SPLOST V for jail lighting, which is not an expansion.",
+  "pass1_urls": [
+   "https://www.wsbtv.com/news/local/troup-county-commissioners-approve-funding-new-lights-jail/IN4R234SVJD3LM2DSNSA7M27D4/",
+   "https://troupcountyga.gov/departments/finance/splost.php"
+  ]
+ },
+ {
+  "fips": "13297",
+  "id": "320",
+  "state": "GA",
+  "county": "Walton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: $47.6M (2003) | New Jail (Pending): Amount unknown (2021)",
+  "pass1_notes": "A Walton Tribune snippet from the search results (fetching the full article returned HTTP 429) says the '$9.2 million, 275-bed jail expansion was completed in December 2004 with funds raised from the county's first SPLOST'. I could not find the year of the SPLOST referendum or of a commission approval. A 2006 SPLOST also included a jail expansion, but that is later. 4 searches used.",
+  "pass1_urls": [
+   "https://www.waltontribune.com/news/article_bf728cf2-a98b-11e0-a4f0-001cc4c03286.html",
+   "https://www.waltontribune.com/article_91451034-deb4-11eb-9c2d-630714914c7f.html"
+  ]
+ },
+ {
+  "fips": "19061",
+  "id": "473",
+  "state": "IA",
+  "county": "Dubuque County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $14.2M (2003)",
+  "pass1_notes": "Found only that the newer jail building (Law Enforcement Center, 770 Iowa St.) was built in 2004. No dated evidence of a supervisors' vote or bond referendum. Five searches turned up nothing on a 2002-2003 referendum.",
+  "pass1_urls": [
+   "https://www.kcrg.com/content/news/Dubuque-County-Sheriff-says-old-jail-needs-new-upgrades-411000265.html"
+  ]
+ }
+]

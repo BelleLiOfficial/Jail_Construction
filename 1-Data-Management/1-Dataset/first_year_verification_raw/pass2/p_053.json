@@ -1,0 +1,54 @@
+[
+ {
+  "fips": "37133",
+  "id": "978",
+  "state": "NC",
+  "county": "Onslow County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $76.7M (2011)",
+  "pass1_notes": "4 searches found no source on approval, financing, or construction of the Onslow County new jail (Vera lists $76.7M, 2011). Results were only inmate-directory sites and an undated Clancy & Theys courthouse expansion page. The current jail capacity is reported as 526. Onslow BOC minutes or the Jacksonville Daily News archives from about 2007-2011 would be needed.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "37135",
+  "id": "979",
+  "state": "NC",
+  "county": "Orange County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $26.5M (2015)",
+  "pass1_notes": "I found no dated formal approval of the project. Timeline: a March 2013 draft 5-year Capital Investment Plan listed a ~$30M new jail, but that is planning only. Moseley Architects was selected around Oct 2015 (Correctional News, 10/7/2015), and the BOCC got a design progress update on 10/20/2015. The county later bought the land in 2018, and Hillsborough rezoned the site on 3/2018. Chapelboro (2/20/2019) says commissioners 'initially appropriated $28 million for the project' but gives no date for that appropriation. The approval year is probably 2014-2015 (CIP adoption or design funding), but I couldn't confirm it.",
+  "pass1_urls": [
+   "https://dailytarheel.com/article/2013/03/county-outlines-possible-projects",
+   "https://correctionalnews.com/tag/psa-dewberry/",
+   "https://www.orangecountync.gov/DocumentCenter/View/1280/Orange-County-Detention-Center---Commissioner-Update---October-2015-PDF",
+   "https://chapelboro.com/?p=275261"
+  ]
+ },
+ {
+  "fips": "37147",
+  "id": "983",
+  "state": "NC",
+  "county": "Pitt County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Jail Expansion: $30.4M (2009)",
+  "pass1_notes": "Four searches found no dated source on when commissioners approved the ~$30.4M Pitt County Detention Center expansion. The results covered only later items, such as a 596-bed capacity and roof and boiler contracts. The Daily Reflector archive and BOCC minutes from 2006-2009 would be the next places to check.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "37151",
+  "id": "985",
+  "state": "NC",
+  "county": "Randolph County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: Amount unknown (2011) | Jail Expansion: $28.2M (2019)",
+  "pass1_notes": "I found no evidence of a 2011 Randolph County (NC) jail expansion or any approval of one; this tooltip entry may be spurious. The second project in the tooltip, the 2019 expansion to ~420 beds (about $23M), started with discussions in August 2016 according to a county newsletter quoting a commissioner ('We started talking about this project in August of 2016'). It was therefore approved after 2011 and does not change the first project.",
+  "pass1_urls": [
+   "https://www.randolphcountync.gov/Archive.aspx?ADID=82",
+   "https://mynews13.com/fl/orlando/news/2019/07/13/randolph-county-jail-severely-overcrowded--expansion-in-works"
+  ]
+ }
+]

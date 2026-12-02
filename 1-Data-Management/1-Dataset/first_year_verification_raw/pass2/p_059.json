@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "35005",
+  "id": "895",
+  "state": "NM",
+  "county": "Chaves County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $20.0M (2015)",
+  "pass1_notes": "A search snippet of a 2015 Chaves County commission packet mentions ordinances re-dedicating the hold-harmless GRT to 'Chaves County Detention Center construction and operations ... reimbursement of depleted funds used to construct Detention Center, and securing revenue bonds'. It also mentions Ordinance O-094, which pledges revenues to the Series 2007 GRT revenue bonds. The county PDFs returned 403, so I could not read them or confirm which year the expansion was approved. I found no dated commission or voter approval of the roughly $20M expansion.",
+  "pass1_urls": [
+   "https://chavescounty.gov/home/showpublisheddocument/234/637991876171230000"
+  ]
+ },
+ {
+  "fips": "35017",
+  "id": "898",
+  "state": "NM",
+  "county": "Grant County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $13.9M (2011)",
+  "pass1_notes": "No dated approval of construction or construction financing found. Context only: Ordinance 06-01, adopted Sept 14, 2006, imposed a 0.125% correctional facility GRT for 'Operating the current and new County Correctional Facility'. That funds operations, not construction, so I did not code it as the approval, but it shows a new facility was planned by 2006. A 2005 state capital outlay request (a legislator's request, not a county approval) sought $10M to plan, design and construct a detention center in Grant County. The actual approval may predate 2011.",
+  "pass1_urls": [
+   "https://grantcountynm.gov/DocumentCenter/View/1131/Ordiance-06-01-Facility-Gross-Receipts-Tax",
+   "https://www.nmlegis.gov/Sessions/05%20Regular/capitaloutlays/senate/SCO0319.html"
+  ]
+ },
+ {
+  "fips": "35025",
+  "id": "899",
+  "state": "NM",
+  "county": "Lea County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005)",
+  "pass1_notes": "A 2003 Tradeline report (page returned 403; known only from search snippets) says White Construction 'has been awarded the $20-million contract to build a new detention center in Lea County'. The 432-bed facility was to start construction in June 2003 and finish in June 2004. So the project was approved by 2003 at the latest, earlier than vera_year 2005, but I found no dated commission or voter approval. 2001 state capital outlay requests sought $500K for a new Lea County jail. Likely candidate for a correction to 2003 or earlier if a primary source turns up.",
+  "pass1_urls": [
+   "https://www.tradelineinc.com/news/2003-2/new-mexico-detention-center-planned-lea-county",
+   "https://www.nmlegis.gov/Sessions/01%20Regular/capitaloutlays/house/HCO0318.HTML"
+  ]
+ },
+ {
+  "fips": "35045",
+  "id": "901",
+  "state": "NM",
+  "county": "San Juan County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $33.4M (2005)",
+  "pass1_notes": "Only found that construction of the new 1,044-bed adult detention facility in Farmington was completed in December 2005, so vera_year 2005 likely reflects completion and the approval probably came earlier. No dated commission, bond or GRT approval found. A sjcounty.net document returned 403.",
+  "pass1_urls": [
+   "https://sharenm.org/nm-correctional-facilities/san-juan-county-detention-center"
+  ]
+ }
+]

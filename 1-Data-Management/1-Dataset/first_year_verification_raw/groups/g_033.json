@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "28095",
+  "id": "766",
+  "state": "MS",
+  "county": "Monroe County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $6.8M (2003)"
+ },
+ {
+  "fips": "28109",
+  "id": "770",
+  "state": "MS",
+  "county": "Pearl River County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $15.3M (2004)"
+ },
+ {
+  "fips": "28121",
+  "id": "774",
+  "state": "MS",
+  "county": "Rankin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $3.6M (2020)"
+ },
+ {
+  "fips": "28147",
+  "id": "777",
+  "state": "MS",
+  "county": "Walthall County",
+  "first_project": "New Jail",
+  "vera_year": 2013,
+  "tooltip": "New Jail: $3.6M (2013)"
+ },
+ {
+  "fips": "28163",
+  "id": "781",
+  "state": "MS",
+  "county": "Yazoo County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: Amount unknown (2007)"
+ }
+]

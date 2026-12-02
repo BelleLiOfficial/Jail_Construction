@@ -1,0 +1,73 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "26147",
+  "id": "688",
+  "state": "MI",
+  "county": "St. Clair County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $77.8M (2006)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://stclaircounty.org/Uploads/Administrator Controller/forms/2006BudgetBook.pdf",
+   "https://wgrt.com/page/978/?p=contact"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Used all 4 searches and found no dated approval (board vote, bond or millage). The county's 2006 budget book says 'In 2005 the County opened its new Jail/Juvenile facility to house 400 adult inmates and 70 juvenile inmates'. So Vera's 2006 is after the opening, and the real approval was probably several years earlier (around 2001-2003), but no source shows it. Next step: Port Huron Times Herald archives or Board of Commissioners minutes from 2000-2003.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "Date Posted: April 30 2004 ... a $32 million facility that's currently under construction ... The 200,000 square-foot building will provide 384 adult beds and 70 juvenile beds ... Before groundbreaking on the new Detention and Intervention Center last summer ... Steve Ellery of Painters Local 1474 sat on the county commission when the PLA was approved 7-0.",
+  "verifier_sources": [
+   "https://michiganbuildingtrades.org/newspaper/pla-helps-construct-latest-generation-of-jail-in-st-clair-county"
+  ],
+  "final_status": "bounded",
+  "final_year": 2006,
+  "pass_": 2,
+  "upper_bound": 2003,
+  "bound_event": "The groundbreaking for the $32M St. Clair County Detention and Intervention Center (new jail/juvenile facility) was in summer 2003. The county commission had earlier approved a project labor agreement 7-0.",
+  "bound_quote": "Michigan Building Trades, posted April 30, 2004: \"the new St. Clair County Detention and Intervention Center ... the $32 million facility that's currently under construction... Before groundbreaking on the new Detention and Intervention Center last summer, the St. Clair County Commission had studied the issue for about five years... Steve Ellery of Painters Local 1474 sat on the county commission when the PLA was approved 7-0. He subsequently lost a re-election campaign\"",
+  "bound_urls": [
+   "https://michiganbuildingtrades.org/newspaper/pla-helps-construct-latest-generation-of-jail-in-st-clair-county"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "I confirmed the Michigan Building Trades page, posted April 30, 2004. It says the $32M Detention and Intervention Center (384 adult and 70 juvenile beds) was under construction and that groundbreaking was 'last summer', i.e. summer 2003. It also says the commission had already approved the PLA 7-0. This is the same combined jail/juvenile facility the county budget book says opened in 2005-06, which matches Vera's New Jail (2006). Construction started in 2003, so approval came by 2003. Vera's cost ($77.8M) is higher, possibly because it counts total or financing costs. The 2002 date suggested by Ellery's election loss is only an inference. My search found no exact approval.",
+  "notes_pass2": "Vera's 2006 is around the opening: the 2006 budget book says the jail opened in 2005, and the county sheriff page says 2006. Construction began in summer 2003 under general contractor PCSI, so the approval came no later than 2003. The PLA approval vote was taken while Commissioner Ellery was in office and before he lost re-election, which suggests the decision was made by 2002 (Michigan commissioner elections are in even years). That is an inference, so it is not recorded as a year. No exact board or bond approval was found. The 2006 and 2013 budget books show no jail debt fund. Searches for building authority bonds and millage found nothing.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "26147",
+  "county": "St. Clair County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Michigan Building Trades, \"Date Posted: April 30 2004\": \"$32 million facility that's currently under construction\" ... \"General contractor Project Control Systems, Inc. (PCSI) and the building trades have completed about 20 percent of the facility.\" ... \"Before groundbreaking on the new Detention and Intervention Center last summer\" ... \"Steve Ellery of Painters Local 1474 sat on the county commission when the PLA was approved 7-0.\" | St. Clair County 2006 Budget Book (PDF text extracted): \"In 2005 the County opened its new Jail/Juvenile facility to house 400 adult inmates and 70 juvenile inmates.\"",
+  "evidence_urls": [
+   "https://michiganbuildingtrades.org/newspaper/pla-helps-construct-latest-generation-of-jail-in-st-clair-county",
+   "https://stclaircounty.org/Uploads/Administrator Controller/forms/2006BudgetBook.pdf",
+   "https://stclaircounty.org/Uploads/Administrator Controller/forms/2010BudgetBook.pdf"
+  ],
+  "defeat_order_note": "The tooltip has no Defeated entries.",
+  "rationale": "I verified the 2003 bound. In an April 2004 post, the $32M jail/juvenile Detention and Intervention Center is 20% built, with groundbreaking 'last summer', i.e. 2003. It is the same facility the county says opened in 2005 (400 adult and 70 juvenile beds), matching Vera's New Jail (2006), which is after the opening. The 2006 and 2010 budget books (text I extracted) show no jail debt fund, only Administrative Building and Communications Tower debt, so the facility was probably cash-funded and no bond date exists to anchor an exact year. Concern: the same article says the county commission approved the project labor agreement 7-0 while Ellery was a commissioner, and he 'subsequently lost a re-election campaign' and was running again in 2004. Michigan county commissioners then served 2-year terms elected in even years, so the latest loss before April 2004 was the 2002 election, and the PLA vote must have come no later than December 2002. That supports a possible bound of 2002, but it rests on deduction, not a stated date, and a PLA vote is not explicitly a project or financing approval. I do not propose a change, but a reviewer could choose to tighten the bound to 2002. My one search found no 2001-2002 approval."
+ },
+ "judge_votes": {}
+}

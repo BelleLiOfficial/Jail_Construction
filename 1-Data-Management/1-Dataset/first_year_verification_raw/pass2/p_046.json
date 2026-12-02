@@ -1,0 +1,53 @@
+[
+ {
+  "fips": "28095",
+  "id": "766",
+  "state": "MS",
+  "county": "Monroe County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: $6.8M (2003)",
+  "pass1_notes": "No source found dating approval of the $6.8M new Monroe County Detention Center (700 N. Meridian St., Aberdeen). Searches returned mostly Monroe County, Indiana results.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "28109",
+  "id": "770",
+  "state": "MS",
+  "county": "Pearl River County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $15.3M (2004)",
+  "pass1_notes": "Vera's 2004 is the year the jail opened, not the approval year. WLOX (Jul. 14, 2004): 'The $9.2 million facility... expected to be ready to move into by mid August'; 'A rash of escapes in the late 90s pushed supervisors to build a new jail.' A 2017 op-ed in the Picayune Item says 'we spent $9,000,000 on the jail in 2002'. That points to spending or financing around 2002, but no source dates a supervisors' resolution or bond approval. The real approval was probably around 2000-2002, but it is not documented.",
+  "pass1_urls": [
+   "https://www.wlox.com/story/2040447/pearl-river-county-set-to-open-new-jail/",
+   "https://www.picayuneitem.com/?p=93884"
+  ]
+ },
+ {
+  "fips": "28121",
+  "id": "774",
+  "state": "MS",
+  "county": "Rankin County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $3.6M (2020)",
+  "pass1_notes": "An undated WJTV article (page shows '9 years ago', so about 2017) says: 'The jail extension is a part of a $25 million bond approved to build a new courthouse' (about $3M for the jail). Site clearing for the courthouse began in fall 2017 and it opened in July 2020. This suggests the jail expansion was approved through the courthouse bond around 2016-2017, earlier than Vera's 2020, but no source gives an exact approval date. Not corrected.",
+  "pass1_urls": [
+   "https://digital-release.wjtv.com/news/rankin-county-jail-to-be-expanded-new-courthouse-being-built/amp"
+  ]
+ },
+ {
+  "fips": "28147",
+  "id": "777",
+  "state": "MS",
+  "county": "Walthall County",
+  "first_project": "New Jail",
+  "vera_year": 2013,
+  "tooltip": "New Jail: $3.6M (2013)",
+  "pass1_notes": "WDAM (Dec. 19, 2013): the $2.7M jail was nearing completion and set to open early 2014. No dated source for a supervisors' approval or financing vote was found. Approval was probably before 2013, but this is undocumented.",
+  "pass1_urls": [
+   "https://www.wdam.com/story/24266582/new-walthal-county-jail-nears-completion/"
+  ]
+ }
+]

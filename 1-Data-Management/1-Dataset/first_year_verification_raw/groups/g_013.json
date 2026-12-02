@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "18059",
+  "id": "408",
+  "state": "IN",
+  "county": "Hancock County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $52.8M (2019)"
+ },
+ {
+  "fips": "18061",
+  "id": "409",
+  "state": "IN",
+  "county": "Harrison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: Amount unknown (2012) | Jail Expansion: Amount unknown (2020)"
+ },
+ {
+  "fips": "18063",
+  "id": "410",
+  "state": "IN",
+  "county": "Hendricks County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "New Jail: $85.7M (2022)"
+ },
+ {
+  "fips": "18067",
+  "id": "412",
+  "state": "IN",
+  "county": "Howard County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Defeated Jail Expansion: $12.1M (2007) | Jail Expansion: $0.0M (2013) | Jail Expansion (Pending): Amount unknown (2022)"
+ },
+ {
+  "fips": "18071",
+  "id": "414",
+  "state": "IN",
+  "county": "Jackson County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $12.9M (2019)"
+ }
+]

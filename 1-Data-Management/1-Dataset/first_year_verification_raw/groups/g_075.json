@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "48209",
+  "id": "1324",
+  "state": "TX",
+  "county": "Hays County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2020,
+  "tooltip": "Jail Expansion: $69.7M (2020)"
+ },
+ {
+  "fips": "48215",
+  "id": "1326",
+  "state": "TX",
+  "county": "Hidalgo County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003) | Jail Expansion (Pending): $130.2M (2021)"
+ },
+ {
+  "fips": "48303",
+  "id": "1346",
+  "state": "TX",
+  "county": "Lubbock County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $158.2M (2010) | Jail Expansion (Pending): $42.9M (2022)"
+ },
+ {
+  "fips": "48339",
+  "id": "1356",
+  "state": "TX",
+  "county": "Montgomery County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $24.9M (2004) | New Jail: $65.3M (2008) | Jail Expansion: Amount unknown (2010) | Defeated New Jail: $267.3M (2015) | Jail Expansion: $7.5M (2021)"
+ },
+ {
+  "fips": "48423",
+  "id": "1373",
+  "state": "TX",
+  "county": "Smith County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Defeated New Jail: $116.7M (2006) | Defeated New Jail: $189.1M (2007) | Defeated New Jail: $86.8M (2008) | Jail Expansion: $48.8M (2011) | Jail Expansion (Pending): Amount unknown (2022)"
+ }
+]

@@ -1,0 +1,310 @@
+{
+  "summary": "Research first formal approval year for a list of county groups and adversarially verify every correction",
+  "agentCount": 3,
+  "logs": [
+    "g_202: 0 confirmed, 0 corrected, 3 unverified — 1/3 groups, 0 corrections so far",
+    "g_200: 1 confirmed, 0 corrected, 3 unverified — 2/3 groups, 0 corrections so far",
+    "g_201: 0 confirmed, 0 corrected, 4 unverified — 3/3 groups, 0 corrections so far"
+  ],
+  "result": {
+    "results": [
+      {
+        "group": 200,
+        "rows": [
+          {
+            "fips": "26007",
+            "id": "648",
+            "county": "Alpena County",
+            "state": "MI",
+            "vera_year": 2017,
+            "approved_year": 2017,
+            "approval_date": "2017-11-07",
+            "approval_event": "Voters approved a jail millage to construct, operate, furnish and equip a new Alpena County Jail",
+            "evidence_quote": "On November 7th 2017 the citizens of Alpena County voted to Construct, Operate, Furnish and Equip a new Alpena County Jail.",
+            "source_urls": [
+              "https://alpenacounty.org/385/Location"
+            ],
+            "confidence": "high",
+            "status": "confirmed",
+            "first_project_should_change": false,
+            "notes": "The source is the county website. The jail was completed in 2021, and inmates moved in on Oct 31, 2021. I found no earlier approved version of the project."
+          },
+          {
+            "fips": "26047",
+            "id": "659",
+            "county": "Emmet County",
+            "state": "MI",
+            "vera_year": 2006,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "I used 4 searches and found no dated source for when Emmet County, MI approved the jail expansion by vote, bond or resolution. Results were about other counties, such as Washtenaw and Livingston, or about Emmet County, Iowa. A TowerPinkster page mentioning a 40-bed jail addition turned out to be the Calhoun County project, not Emmet. The board minutes from 2004-2006 or the Petoskey News-Review archives would be the place to check."
+          },
+          {
+            "fips": "26049",
+            "id": "660",
+            "county": "Genesee County",
+            "state": "MI",
+            "vera_year": 2012,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.michigan.gov/formergovernors/recent/snyder/press-releases/2012/08/01/snyder-applauds-local-state-partnership-to-enhance-protection-for-flint-residents",
+              "https://www.michiganpublic.org/politics-government/2012-09-20/genesee-county-jail-to-release-inmates-because-of-overcrowding-emergency"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "I found no source on a formal approval of a $3.0M Genesee County (MI) jail expansion. Most search results were about Genesee County, NY (Batavia), which is the wrong county. The only Michigan items from 2012 are a state, city and county partnership for a 110-bed Flint city lockup inside the Flint Police HQ (Snyder press release, Aug 1, 2012) and a jail overcrowding emergency in Sept 2012, when capacity was 580. The lockup is a city facility, so it is not clearly the Vera project, and neither item records a county vote approving a jail expansion."
+          },
+          {
+            "fips": "26055",
+            "id": "663",
+            "county": "Grand Traverse County",
+            "state": "MI",
+            "vera_year": 2005,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://gtcountymi.gov/Archive.aspx?ADID=114",
+              "https://gtcountymi.gov/Archive.aspx?ADID=108",
+              "https://www.traverseticker.com/news/a-look-inside-the-grand-traverse-county-jail"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "The 2005 date is construction or spending: a county administrator update (ADID=114, c.2009) says 'In 2005, the County spent approximately $2,000,000 to add 42 beds to the jail.' The same update suggests a possible 2003 approval: 'the large remodeling program the County Board initiated in 2003. That remodeling included ... expansion of the jail.' This is a single source that does not explicitly date a vote approving the jail expansion, so it does not meet the bar for a correction. Board minutes from 2003-2004 are needed. A 2018 Ticker article dates the reconstruction to 2004. The tooltip's other project (New Jail, Pending, 2019) is later, so first_project should not change."
+          }
+        ],
+        "verdicts": []
+      },
+      {
+        "group": 201,
+        "rows": [
+          {
+            "fips": "26147",
+            "id": "688",
+            "county": "St. Clair County",
+            "state": "MI",
+            "vera_year": 2006,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://stclaircounty.org/Uploads/Administrator Controller/forms/2006BudgetBook.pdf",
+              "https://wgrt.com/page/978/?p=contact"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Used all 4 searches and found no dated approval (board vote, bond or millage). The county's 2006 budget book says 'In 2005 the County opened its new Jail/Juvenile facility to house 400 adult inmates and 70 juvenile inmates'. So Vera's 2006 is after the opening, and the real approval was probably several years earlier (around 2001-2003), but no source shows it. Next step: Port Huron Times Herald archives or Board of Commissioners minutes from 2000-2003."
+          },
+          {
+            "fips": "32031",
+            "id": "873",
+            "county": "Washoe County",
+            "state": "NV",
+            "vera_year": 2004,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.washoecounty.gov/bcc/board_committees/2004/clerk_minutes/BCC - 2004-04-30 J Minutes.pdf"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Joint county/Reno/Sparks meeting minutes from April 30, 2004 record only a sheriff's presentation: 'the County is currently planning the next jail expansion... the proposed expansion will start in 2005 and be completed in 2007; it will be 52,000 square feet... estimated total project is $18.24-million.' That is planning, not approval. No 2004 approval of a $34.9M project was found. It is unclear whether Vera's 2004 'New Jail' and its 2008 'Jail Expansion' are the same project. Debt Management Commission agendas/minutes from 2004-05 had no jail bond items."
+          },
+          {
+            "fips": "33001",
+            "id": "877",
+            "county": "Belknap County",
+            "state": "NH",
+            "vera_year": 2017,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://cmsarchive.civicplus.com/Belknap%20County%20MA/belknapcounty_delegationmin/2014/06 16 14 final.pdf",
+              "https://cglcompanies.com/?p=5951"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Used all 4 searches. The only evidence is that the county Delegation voted down a $2.96M jail-planning bond in June 2014; a defeated vote does not count. No dated source was found for the Delegation approving the community corrections center / jail bond for the target project; from memory it may have been around 2015-2016, but this is unconfirmed. Next step: Laconia Daily Sun coverage or Delegation minutes from 2015-2016."
+          },
+          {
+            "fips": "33005",
+            "id": "878",
+            "county": "Cheshire County",
+            "state": "NH",
+            "vera_year": 2010,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://correctionalnews.com/2010/04/09/jailhouse-ready-rock/"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Correctional News (April 9, 2010) says 'after more than 10 years of debate and two years of construction' the Keene facility was almost ready. So 2010 is about when it opened, and construction began around 2008, meaning the Delegation's bond approval was probably around 2007. No dated source confirms the approval vote. Next step: Keene Sentinel archives or Cheshire County Delegation minutes from 2006-2008."
+          }
+        ],
+        "verdicts": []
+      },
+      {
+        "group": 202,
+        "rows": [
+          {
+            "fips": "33013",
+            "id": "881",
+            "county": "Merrimack County",
+            "state": "NH",
+            "vera_year": 2005,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://cglcompanies.com/?p=6020",
+              "https://www.concordmonitor.com/2016/06/07/boscawen-nh-merrimack-county-old-jail-to-become-rehab-transition-center-2655838/"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Target is the new $18M, 240-bed Merrimack County jail in Boscawen (CGL program manager page, which gives no dates). I found no dated source for the county delegation's approval or bond vote. The 2016 Concord Monitor article covers a later project: on a 22-6 delegation vote in June 2016, $6.8M went to converting the old 1983 jail into a community corrections center. It says nothing on when the new jail was approved. Used 4 searches."
+          },
+          {
+            "fips": "37171",
+            "id": "992",
+            "county": "Surry County",
+            "state": "NC",
+            "vera_year": 2002,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.surryedp.com/?p=15678",
+              "https://library.ncleg.net/EnactedLegislation/SessionLaws/HTML/1999-2000/SL2000-79.html"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Sources say the current jail has a 1970s section plus an addition completed in 2002, so 2002 looks like the completion year. I found no commissioner vote or financing approval for the addition. Session Law 2000-79 (ratified July 2000) exempted Surry County from bidding statutes to renovate/expand a building for a 'multipurpose facility'. It does not name a jail, so I did not use it. The later $41M new jail (2021) is not earlier. Used 4 searches."
+          },
+          {
+            "fips": "39139",
+            "id": "1053",
+            "county": "Richland County",
+            "state": "OH",
+            "vera_year": 2008,
+            "approved_year": null,
+            "approval_event": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.richlandcountyoh.gov/maps/location/RichlandCountyJail",
+              "https://correctionalnews.com/2019/11/26/renovations-considered-for-ohio-sheriffs-office-and-911-operations/"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "The county site says the 266-bed jail opened in 2008. A search snippet cites a Mansfield News Journal article dated 9/16/06 on the groundbreaking of the $21.4M jail. That means the approval came before the vera_year, probably 2005-2006, but I found no dated commissioner resolution or bond approval, and the Richland County jail was financed with GO bonds. Possibly correct to about 2006 or earlier once the 2005-2006 commissioner minutes are checked. Used 4 searches."
+          }
+        ],
+        "verdicts": []
+      }
+    ],
+    "prior_verdicts": []
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Research"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Verify"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "research:g_200",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "a8f59ee6238af7cff",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791765966820,
+      "queuedAt": 1791765966807,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nRead the JSON file /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/groups/g_200.json — a list of counties (fips, id, state, county, first_project, vera_year, tooltip).\n\nCODING RULE — \"approved_year\":\n- Target project = the coun…",
+      "promptFramed": true,
+      "lastProgressAt": 1791766058356,
+      "tokens": 56082,
+      "toolCalls": 21,
+      "durationMs": 91535,
+      "resultPreview": "{\"rows\":[{\"fips\":\"26007\",\"id\":\"648\",\"county\":\"Alpena County\",\"state\":\"MI\",\"vera_year\":2017,\"approved_year\":2017,\"approval_date\":\"2017-11-07\",\"approval_event\":\"Voters approved a jail millage to construct, operate, furnish and equip a new Alpena County Jail\",\"evidence_quote\":\"On November 7th 2017 the citizens of Alpena County voted to Construct, Operate, Furnish and Equip a new Alpena County Jail.\",…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "research:g_201",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "a0ce4b7cb96e0545b",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791765966820,
+      "queuedAt": 1791765966807,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nRead the JSON file /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/groups/g_201.json — a list of counties (fips, id, state, county, first_project, vera_year, tooltip).\n\nCODING RULE — \"approved_year\":\n- Target project = the coun…",
+      "promptFramed": true,
+      "lastProgressAt": 1791766116626,
+      "tokens": 67365,
+      "toolCalls": 32,
+      "durationMs": 148342,
+      "resultPreview": "{\"rows\":[{\"fips\":\"26147\",\"id\":\"688\",\"county\":\"St. Clair County\",\"state\":\"MI\",\"vera_year\":2006,\"approved_year\":null,\"approval_event\":\"\",\"approval_date\":\"\",\"evidence_quote\":\"\",\"source_urls\":[\"https://stclaircounty.org/Uploads/Administrator Controller/forms/2006BudgetBook.pdf\",\"https://wgrt.com/page/978/?p=contact\"],\"confidence\":\"low\",\"status\":\"unverified\",\"first_project_should_change\":false,\"notes\":…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "research:g_202",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "affbf3eb8cb584b40",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791765966820,
+      "queuedAt": 1791765966808,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nRead the JSON file /Users/yiyuanli/Documents/Document/Work/Public_Health/Jail_Construction/1-Data-Management/1-Dataset/first_year_verification_raw/groups/g_202.json — a list of counties (fips, id, state, county, first_project, vera_year, tooltip).\n\nCODING RULE — \"approved_year\":\n- Target project = the coun…",
+      "promptFramed": true,
+      "lastProgressAt": 1791766046089,
+      "tokens": 54299,
+      "toolCalls": 21,
+      "durationMs": 77806,
+      "resultPreview": "{\"rows\":[{\"fips\":\"33013\",\"id\":\"881\",\"county\":\"Merrimack County\",\"state\":\"NH\",\"vera_year\":2005,\"approved_year\":null,\"approval_event\":\"\",\"evidence_quote\":\"\",\"source_urls\":[\"https://cglcompanies.com/?p=6020\",\"https://www.concordmonitor.com/2016/06/07/boscawen-nh-merrimack-county-old-jail-to-become-rehab-transition-center-2655838/\"],\"confidence\":\"low\",\"status\":\"unverified\",\"first_project_should_change…"
+    }
+  ],
+  "totalTokens": 177746,
+  "totalToolCalls": 74
+}

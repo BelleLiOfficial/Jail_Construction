@@ -1,0 +1,59 @@
+[
+ {
+  "fips": "28059",
+  "id": "756",
+  "state": "MS",
+  "county": "Jackson County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $35.9M (2015)",
+  "pass1_notes": "History: in Oct 2008 supervisors approved a Kenneth Ave site 'if voters approve bond funding Nov. 4'. The $22M GO bond referendum then failed on Nov 4, 2008 (54% yes, 60% needed), so it does not count. In Aug 2012 the board dropped Pryor & Morrow's brick-and-mortar design. On Oct 1, 2012 it approved a Goldberg Group design contract with a $30M cap; this is an architect hire. Correctional News (May 2013) says the modular design was 'approved by the county\u2019s Board of Supervisors' and construction would begin that summer. Construction began early 2014 and the jail opened in 2015. No dated non-referendum financing or bond approval was found. The likely approval year is 2012-2013, but it is not explicitly dated. If the May 2013 design approval is accepted as project approval, the year would be 2013 (low confidence).",
+  "pass1_urls": [
+   "https://www.picayuneitem.com/?p=53693",
+   "https://www.bondbuyer.com/news/jail-gos-shot-down",
+   "https://correctionalnews.com/2012/10/03/the-goldberg-group-selected-design-new-mississippi-jail/",
+   "https://correctionalnews.com/tag/rhodes_tower/",
+   "https://correctionalnews.com/2014/07/09/jackson-county-jail-construction-underway/"
+  ]
+ },
+ {
+  "fips": "28083",
+  "id": "763",
+  "state": "MS",
+  "county": "Leflore County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $7.7M (2002)",
+  "pass1_notes": "No dated source for approval of a $7.7M new jail around 2002 found. County jail is housed in part of the former Delta Correctional Facility compound in Greenwood (county has lease-purchase agreement with MDOC per 2013 article); no approval date found. 2001 SB2880 concerned state bed capacity at Delta Correctional, died in committee - unrelated.",
+  "pass1_urls": [
+   "https://oxfordeagle.com/?p=65430",
+   "https://www.jacksonfreepress.com/news/2013/apr/09/governor-signs-bill-leflore-private-prison"
+  ]
+ },
+ {
+  "fips": "28089",
+  "id": "764",
+  "state": "MS",
+  "county": "Madison County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Defeated Jail Expansion: $28.4M (2008)",
+  "pass1_notes": "No dated source found for board of supervisors approval of the 2002 jail expansion at Madison County Detention Center (Canton). 2007 AP article gives 526-prisoner capacity and growth in federal inmates but no expansion approval date. Defeated 2008 project not relevant (defeated).",
+  "pass1_urls": [
+   "https://www.natchezdemocrat.com/2007/12/25/madison-jail-raises-big-bucks/"
+  ]
+ },
+ {
+  "fips": "28091",
+  "id": "765",
+  "state": "MS",
+  "county": "Marion County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $4.4M (2008)",
+  "pass1_notes": "No source found for the $4.4M 2008 jail expansion approval. Sheriff page says jail built 1979 with a 2005 office addition; MDOC 2011 report lists Marion County jail capacity 280. Possibly relates to Marion-Walthall Correctional Facility, but no dated approval found.",
+  "pass1_urls": [
+   "https://marioncountyms.com/sheriff"
+  ]
+ }
+]

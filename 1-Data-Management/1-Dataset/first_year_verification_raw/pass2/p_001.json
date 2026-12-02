@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "01101",
+  "id": "23",
+  "state": "AL",
+  "county": "Montgomery County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "New Jail: $77.8M (2006)",
+  "pass1_notes": "3 searches used. The architect GMC's project page confirms the project, saying 'GMC was retained by the Montgomery County Commission...' and 'New facilities include a new 696-bed facility built on the property across the street from the existing jail'. The page gives no dates. No dated commission vote or bond/warrant approval was found. Most search results concerned Montgomery County in TX, OH or MD. Next step: Montgomery Advertiser archives from 2003-2006.",
+  "pass1_urls": [
+   "https://www.gmcnetwork.com/projects/montgomery-county-detention-center/"
+  ]
+ },
+ {
+  "fips": "01103",
+  "id": "24",
+  "state": "AL",
+  "county": "Morgan County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $17.7M (2005) | Jail Expansion: $14.1M (2017)",
+  "pass1_notes": "3 searches used. No dated source was found for the approval of the 2005 new jail ($17.7M). Results cover only the 2017 $11M, 450-bed addition, which came from a 2013 city-county agreement. That is consistent with Vera's second project (2017) and is later than 2005, so there is no first-project change. Next step: Decatur Daily archives from 2001-2005.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2017/02/23/morgan-county-jail-opens-addition-houses-decatur-inmates/"
+  ]
+ },
+ {
+  "fips": "05063",
+  "id": "62",
+  "state": "AR",
+  "county": "Independence County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $5.8M (2022)",
+  "pass1_notes": "Used 4 searches. No Quorum Court approval of a county jail expansion was found for about 2021-2023. Two things in the county are easy to mix up with it. First, in August 2021 the Quorum Court approved selling the former juvenile detention center to the Arkansas Dept. of Corrections, which put $13.3M into a state parole-violator facility. That is a state project, not this one. Second, a KAIT 2024 'Quorum court approves jail expansion' article turned out to be about Izard County. Vera's $5.8M 2022 item could not be matched to a source.",
+  "pass1_urls": [
+   "https://www.kait8.com/2023/04/25/adc-holds-groundbreaking-new-independence-county-corrections-facility/"
+  ]
+ },
+ {
+  "fips": "05119",
+  "id": "82",
+  "state": "AR",
+  "county": "Pulaski County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2009,
+  "tooltip": "Defeated Jail Expansion: $28.0M (2006) | Jail Expansion: $1.9M (2009) | Jail Expansion: $0.0M (2010)",
+  "pass1_notes": "In July 2008 (Bond Buyer, 2008-07-15) County Judge Villines proposed a $4.5M, 240-bed addition and setting aside $1.9M of reserves for debt service in FY2009-10. That $1.9M likely matches Vera's figure. No Quorum Court vote approving the project was found. The expansion opened in Nov 2012 and was paid from the general fund. Approval was probably in 2008 or 2009, but this is unconfirmed.",
+  "pass1_urls": [
+   "https://www.bondbuyer.com/news/judge-wants-bigger-jail",
+   "https://www.ualrpublicradio.org/post/expansion-pulaski-county-jail-complete-inmates-moving"
+  ]
+ }
+]

@@ -1,0 +1,124 @@
+{
+ "why": "applied change with a dissenting judge naming another year",
+ "record": {
+  "fips": "06083",
+  "id": "129",
+  "state": "CA",
+  "county": "Santa Barbara County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "New Jail: $128.6M (2022)",
+  "research_status": "corrected",
+  "approved_year": 2015,
+  "approval_event": "Board of Supervisors voted 3-2 to move ahead with the new Northern Branch (North County) Jail and awarded construction contracts. Final approval at an increased budget came in May 2016.",
+  "approval_date": "2015-11-17",
+  "evidence_quote": "Noozhawk, posted Nov. 17, 2015: supervisors voted to 'move ahead with plans for the new jail' ... 'The vote was 3-2, with Supervisors Steve Lavagnino and Doreen Farr dissenting.' Correctional News (Oct. 2016): 'the Board of Supervisors finally approved the project in May 2016 at about $14.75 million over budget.'",
+  "source_urls": [
+   "https://www.noozhawk.com/?p=65822",
+   "https://correctionalnews.com/?p=41723"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Vera's 2022 reflects when the jail opened (2021-22), not when it was approved. 2015 is the earliest board approval I could date, but an earlier one very likely exists. The site was secured in April 2008, and 'In 2012, the Sheriff's Office received $80 million in grant funding from the state' (AB 900 Phase II), which would have required a board resolution committing the county match, probably around 2011-2012. I found no dated source for that resolution within the 3-search budget, so the true approved_year may be 2011 or 2012. The 2025-2026 votes (April 1, 2025 and July 2026) are for a separate later expansion and are not the target. Measure S (2012 sales tax) failed and does not count.",
+  "verdict": "accept",
+  "verifier_final_year": 2015,
+  "verifier_reason": "Noozhawk, posted November 17, 2015, confirms a 3-2 board vote 'to move ahead with plans for the new jail planned for northern Santa Barbara County'. That is a formal vote on the same Northern Branch Jail that Vera dates to 2022, the opening year. A later May 2016 4-1 vote 'reaffirm[ed] their earlier commitment'. An earlier approval very likely exists but I could not document one. The state had committed $56.3M in AB 900 Phase I funds by June 2010, and the county submitted a Phase II application after a December 6, 2011 board hearing, which won an award in March 2012. Both would normally require a board resolution. In two searches plus fetches I found no dated vote or resolution, so I cannot revise. The true approved_year may be 2008-2011; flag for manual check of 2008 and Dec 2011 board minutes.",
+  "verifier_quote": "voted Tuesday to move ahead with plans for the new jail planned for northern Santa Barbara County ... The vote was 3-2, with Supervisors Steve Lavagnino and Doreen Farr dissenting. (Noozhawk, November 17, 2015)",
+  "verifier_sources": [
+   "https://www.noozhawk.com/?p=65822",
+   "https://www.independent.com/?p=115475",
+   "https://www.independent.com/?p=106851",
+   "https://www.independent.com/2011/11/03/risk-vs-reward/"
+  ],
+  "final_year": 2011,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "earlier_approval_exists,missed_evidence",
+  "review_prev_status": "corrected",
+  "review_prev_year": 2015,
+  "review_prev_bound": null,
+  "review_quote": "Santa Maria Sun (originally published Dec 13, 2011): on Dec. 6 the Board of Supervisors \"unanimously\" approved Sheriff Bill Brown's request to pursue state funding; he would apply for \"an $80-million construction grant\"; if approved \"those funds would replace the $56 million the county was awarded in 2008\"; the 2008 award required the county to \"contribute 25 percent of the project's total cost.\" Noozhawk (September 18, 2008): the Corrections Standards Authority board \"voted to award Santa Barbara County a $56.3 million grant to construct a new 304-bed North County Jail Facility.\" Noozhawk (Nov 17, 2015): \"The vote was 3-2, with Supervisors Steve Lavagnino and Doreen Farr dissenting.\"",
+  "review_urls": [
+   "https://www.santamariasun.com/?p=18652",
+   "https://www.noozhawk.com/091808_csa_vote_keeps_santa_barbara_county_in_running_for_jail_grant/",
+   "https://www.noozhawk.com/?p=65822",
+   "https://www.independent.com/2012/03/10/state-gives-s-b-county-60-million-new-jail/",
+   "https://www.independent.com/?p=106851",
+   "https://correctionalnews.com/?p=41723"
+  ],
+  "review_rationale": "SOURCE: The Nov 2015 3-2 vote is verified, but it is not the earliest formal approval. The Santa Maria Sun (Dec 13, 2011) reports a unanimous BOS vote on Dec. 6, 2011 approving the sheriff's application for an $80M AB 900 Phase II construction grant with a county match. That vote counts under the coding rule. It produced the 2012 state award ($60M per the Independent, Mar 10, 2012; $80M per Correctional News) that financed the Northern Branch Jail, which Vera dates to its 2022 opening. So first_year should be at least 2011, not 2015. An even earlier approval is very likely. The state awarded $56.3M for a 304-bed North County Jail in Sept 2008 (Phase I), which required a county application and match commitment, presumably authorized by the BOS in early 2008 or late 2007. The project was later re-scoped to 376 beds under Phase II, and under the rule an approved earlier version counts. I found no dated board resolution for the Phase I application, so I propose 2011 as the documented year and recommend checking 2007-2008 BOS minutes manually for the Phase I application, which would move the year to about 2008. The 2025-2026 votes concern a later expansion and are not relevant.",
+  "review_judges": "2/3",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "06083",
+  "county": "Santa Barbara County",
+  "outcome": "change",
+  "issue_types": [
+   "earlier_approval_exists",
+   "missed_evidence"
+  ],
+  "source_check": "verified",
+  "proposed_status": "corrected",
+  "proposed_year": 2011,
+  "proposed_bound": null,
+  "evidence_quote": "Santa Maria Sun (originally published Dec 13, 2011): on Dec. 6 the Board of Supervisors \"unanimously\" approved Sheriff Bill Brown's request to pursue state funding; he would apply for \"an $80-million construction grant\"; if approved \"those funds would replace the $56 million the county was awarded in 2008\"; the 2008 award required the county to \"contribute 25 percent of the project's total cost.\" Noozhawk (September 18, 2008): the Corrections Standards Authority board \"voted to award Santa Barbara County a $56.3 million grant to construct a new 304-bed North County Jail Facility.\" Noozhawk (Nov 17, 2015): \"The vote was 3-2, with Supervisors Steve Lavagnino and Doreen Farr dissenting.\"",
+  "evidence_urls": [
+   "https://www.santamariasun.com/?p=18652",
+   "https://www.noozhawk.com/091808_csa_vote_keeps_santa_barbara_county_in_running_for_jail_grant/",
+   "https://www.noozhawk.com/?p=65822",
+   "https://www.independent.com/2012/03/10/state-gives-s-b-county-60-million-new-jail/",
+   "https://www.independent.com/?p=106851",
+   "https://correctionalnews.com/?p=41723"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip. Measure S (2012 sales tax, per notes) failed but does not appear in the tooltip and does not affect defeat_before_pass.",
+  "rationale": "SOURCE: The Nov 2015 3-2 vote is verified, but it is not the earliest formal approval. The Santa Maria Sun (Dec 13, 2011) reports a unanimous BOS vote on Dec. 6, 2011 approving the sheriff's application for an $80M AB 900 Phase II construction grant with a county match. That vote counts under the coding rule. It produced the 2012 state award ($60M per the Independent, Mar 10, 2012; $80M per Correctional News) that financed the Northern Branch Jail, which Vera dates to its 2022 opening. So first_year should be at least 2011, not 2015. An even earlier approval is very likely. The state awarded $56.3M for a 304-bed North County Jail in Sept 2008 (Phase I), which required a county application and match commitment, presumably authorized by the BOS in early 2008 or late 2007. The project was later re-scoped to 376 beds under Phase II, and under the rule an approved earlier version counts. I found no dated board resolution for the Phase I application, so I propose 2011 as the documented year and recommend checking 2007-2008 BOS minutes manually for the Phase I application, which would move the year to about 2008. The 2025-2026 votes concern a later expansion and are not relevant.",
+  "judge_votes": {
+   "rule": {
+    "support": true,
+    "alternative_year": null,
+    "reason": "I support the change. The Santa Maria Sun (Dec 13, 2011) confirms that on Dec 6, 2011 the Board of Supervisors unanimously voted to have the sheriff apply for an $80M AB 900 Phase II construction grant for the North County Jail. My fetch's summary of the same article adds that the county match would drop to 10%; I did not get that line verbatim from this article, but the Independent (Mar 10, 2012) says it directly. The coding rule counts \"a vote to apply for a state construction grant with a county match\", so this vote qualifies. That application won the 2012 award that paid for the Northern B",
+    "quote_read": "Santa Maria Sun, \"Supes sign off on new plan for North County jail\" (Dec 13, 2011): \"On Dec. 6, the Santa Barbara County Board of Supervisors unanimously approved Sheriff Bill Brown's request\" ... \"an $80-million construction grant to build the much-needed North County Jail.\" ... \"If successful, those funds would replace the $56 million the county was awarded in 2008\" ... \"that award required the "
+   },
+   "source": {
+    "support": true,
+    "alternative_year": null,
+    "reason": "I read the cited sources and they check out. The Santa Maria Sun (Dec 13, 2011) reports that on Dec. 6, 2011 the BOS unanimously approved the sheriff's request to apply for an $80M AB 900 Phase II construction grant with a county match (10%, down from 25%). That vote fits the coding rule's \"vote to apply for a state construction grant with a county match\". It is also how Riverside, San Diego and San Bernardino AB 900 application approvals are coded in the same review file. The application led to the March 2012 award: the Independent reports $60M under AB 900 phase two, with the Phase I $56M gi",
+    "quote_read": "Santa Maria Sun, \"Supes sign off on new plan for North County jail\" (Dec 13, 2011): \"On Dec. 6, the Santa Barbara County Board of Supervisors unanimously approved\" [the sheriff's request to apply for new state funding]; \"apply to the Corrections Standards Authority for an $80-million construction grant\"; \"If successful, those funds would replace the $56 million the county was awarded in 2008.\"; \"t"
+   },
+   "project": {
+    "support": false,
+    "alternative_year": 2008,
+    "reason": "I oppose the change to 2011 because a formal approval from three years earlier exists. The auditor is right that 2015 is too late, and the Dec 6, 2011 unanimous board vote is real: the Santa Maria Sun confirms it, and it was an AB 900 Phase II grant application with a 10% county match. But it is not the earliest approval.\n\nThe county's official Legistar record (webapi.legistar.com/v1/santabarbara/matters/9340 and its histories) shows that on March 11, 2008 the Board of Supervisors acted on matter 08-00131, \"County Jail - Northern Branch, AB 900 Proposal.\" It adopted Resolution No. 08-073 autho",
+    "quote_read": "Santa Barbara County Legistar, Matter 08-00131 (MatterId 9340), MatterTitle: \"County Jail - Northern Branch, AB 900 Proposal\" ... \"Final Subsequent Environmental Impact Report (SCN: 2007111099)\" ... \"Adopt a Resolution Authorizing the Submission of the Application for Local Jail Construction Grant funds\" ... \"Authorize the Sheriff to sign and submit the application\" ... \"to enter into an agreement"
+   }
+  }
+ },
+ "judge_votes": {
+  "rule": {
+   "support": true,
+   "alternative_year": null,
+   "reason": "I support the change. The Santa Maria Sun (Dec 13, 2011) confirms that on Dec 6, 2011 the Board of Supervisors unanimously voted to have the sheriff apply for an $80M AB 900 Phase II construction grant for the North County Jail. My fetch's summary of the same article adds that the county match would drop to 10%; I did not get that line verbatim from this article, but the Independent (Mar 10, 2012) says it directly. The coding rule counts \"a vote to apply for a state construction grant with a county match\", so this vote qualifies. That application won the 2012 award that paid for the Northern B",
+   "quote_read": "Santa Maria Sun, \"Supes sign off on new plan for North County jail\" (Dec 13, 2011): \"On Dec. 6, the Santa Barbara County Board of Supervisors unanimously approved Sheriff Bill Brown's request\" ... \"an $80-million construction grant to build the much-needed North County Jail.\" ... \"If successful, those funds would replace the $56 million the county was awarded in 2008\" ... \"that award required the "
+  },
+  "source": {
+   "support": true,
+   "alternative_year": null,
+   "reason": "I read the cited sources and they check out. The Santa Maria Sun (Dec 13, 2011) reports that on Dec. 6, 2011 the BOS unanimously approved the sheriff's request to apply for an $80M AB 900 Phase II construction grant with a county match (10%, down from 25%). That vote fits the coding rule's \"vote to apply for a state construction grant with a county match\". It is also how Riverside, San Diego and San Bernardino AB 900 application approvals are coded in the same review file. The application led to the March 2012 award: the Independent reports $60M under AB 900 phase two, with the Phase I $56M gi",
+   "quote_read": "Santa Maria Sun, \"Supes sign off on new plan for North County jail\" (Dec 13, 2011): \"On Dec. 6, the Santa Barbara County Board of Supervisors unanimously approved\" [the sheriff's request to apply for new state funding]; \"apply to the Corrections Standards Authority for an $80-million construction grant\"; \"If successful, those funds would replace the $56 million the county was awarded in 2008.\"; \"t"
+  },
+  "project": {
+   "support": false,
+   "alternative_year": 2008,
+   "reason": "I oppose the change to 2011 because a formal approval from three years earlier exists. The auditor is right that 2015 is too late, and the Dec 6, 2011 unanimous board vote is real: the Santa Maria Sun confirms it, and it was an AB 900 Phase II grant application with a 10% county match. But it is not the earliest approval.\n\nThe county's official Legistar record (webapi.legistar.com/v1/santabarbara/matters/9340 and its histories) shows that on March 11, 2008 the Board of Supervisors acted on matter 08-00131, \"County Jail - Northern Branch, AB 900 Proposal.\" It adopted Resolution No. 08-073 autho",
+   "quote_read": "Santa Barbara County Legistar, Matter 08-00131 (MatterId 9340), MatterTitle: \"County Jail - Northern Branch, AB 900 Proposal\" ... \"Final Subsequent Environmental Impact Report (SCN: 2007111099)\" ... \"Adopt a Resolution Authorizing the Submission of the Application for Local Jail Construction Grant funds\" ... \"Authorize the Sheriff to sign and submit the application\" ... \"to enter into an agreement"
+  }
+ }
+}

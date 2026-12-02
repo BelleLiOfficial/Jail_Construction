@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "23019",
+  "id": "623",
+  "state": "ME",
+  "county": "Penobscot County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: Amount unknown (2022)"
+ },
+ {
+  "fips": "23025",
+  "id": "624",
+  "state": "ME",
+  "county": "Somerset County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $7.0M (2008)"
+ },
+ {
+  "fips": "23031",
+  "id": "626",
+  "state": "ME",
+  "county": "York County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: $32.1M (2005)"
+ },
+ {
+  "fips": "24001",
+  "id": "627",
+  "state": "MD",
+  "county": "Allegany County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $17.0M (2002)"
+ },
+ {
+  "fips": "24005",
+  "id": "628",
+  "state": "MD",
+  "county": "Baltimore County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $134.3M (2002)"
+ }
+]

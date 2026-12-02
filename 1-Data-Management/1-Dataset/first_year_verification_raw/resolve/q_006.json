@@ -1,0 +1,75 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "04027",
+  "id": "45",
+  "state": "AZ",
+  "county": "Yuma County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $17.5M (2007)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://yumacountysheriff.org/PDF/articles/jail_tax_5172011.pdf"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "I found no dated approval for the $17.5M project dated 2007. A 2011 Yuma Sun article says 'The Jail District and tax was first voted into creation in 1995' to fund jail construction and operations, but that is a general funding mechanism and not tied to this project. The Detention Annex built by Layton Construction may be the target project, but I found no approval date for it. 3 searches were used.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "[FY2006 CAFR, Note 6] Yuma County is engaged in various construction projects as of June 30, 2006. ... At year end the County's commitments with contractors are as follows: ... Sheriff Detention Additions $ 633,415 $ 13,000,000 $ 12,366,585. [FY2007 CAFR] A new sheriff annex also started construction during the fiscal year. ... During the year ending June 30, 2007, the county issued $10,000,000 additional Revenue Bonds with an interest rate of 3.75 \u2013 4.75 percent to fund the building of the Jail Annex.",
+  "verifier_sources": [
+   "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_06_CAFR.pdf",
+   "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_07_CAFR.pdf"
+  ],
+  "final_status": "bounded",
+  "final_year": 2007,
+  "pass_": 2,
+  "upper_bound": 2006,
+  "bound_event": "By June 30, 2005 the Jail District had reserved $4.17M for 'the expansion of the detention facility', and additions to the sheriff detention facility (underground tunnels and an expansion) were under contract and under construction. By June 30, 2006 there was a $13,000,000 contractor commitment for 'Sheriff Detention Additions'. The Jail District issued $10M Series 2007 revenue bonds in FY2007, which is Vera's year.",
+  "bound_quote": "Also, the additions to the sheriff detention facility consisting of two underground tunnels and an expansion to the facility are under construction. ... An additional $4,165,097 (19%) is reserved for the expansion of the detention facility and is reported in the Jail District Capital Projects fund. (Yuma County CAFR FY ended June 30, 2005). FY2006 CAFR: 'Sheriff Detention Additions $633,415 [to date] $13,000,000 [total project cost] $12,366,585 [remaining commitments]'.",
+  "bound_urls": [
+   "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_County_June_30_2005_CAFR.pdf",
+   "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_06_CAFR.pdf",
+   "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_07_CAFR.pdf"
+  ],
+  "bound_verdict": "revise",
+  "bound_reason": "The FY2005 evidence does not prove the target project was approved by 2005. The CAFR describes Jail District transfers and reserves as 'in preparation for the expansion of the detention facility', which is saving money, not a project approval. The contracts under construction at June 30, 2005 were a $900,788 'Sheriff detention addition' and $3.5M 'underground tunnels'. Those are small, separate line items, and nothing ties them to the later Jail Annex: the tunnels may serve the voter-approved Justice Center. The FY2007 CAFR says the 'new sheriff annex' (the $10M Series 2007 bonds 'to fund the building of the Jail Annex') 'started construction during the fiscal year' 2007. The earliest solid proof is the $13,000,000 contractor commitment for 'Sheriff Detention Additions' at June 30, 2006 (FY2006 CAFR). The same $13M line appears in FY2007 as the annex, so the bound is 2006.",
+  "notes_pass2": "Vera's 2007 matches the Jail District's $10M Series 2007 revenue bond issue. The FY2007 CAFR says: 'The Jail District issued bonds to pay for needed additional jail space in an amount of $10,000,000 in fiscal year 2007.' The target project appears to be the Detention Center Annex (81 cells, built with a tunnel complex under 3rd Ave linking it to the main jail). The 2005 bound assumes the FY2005 'tunnels and expansion' work belongs to the same annex project. If not, the solid bound is 2006, from the $13M Sheriff Detention Additions commitment at June 30, 2006. The 1995 jail district tax funded the 1996 revenue-bond expansion of the main jail, which is a separate earlier project. I found no exact Board/Jail District vote date.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "04027",
+  "county": "Yuma County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": "bounded",
+  "proposed_year": null,
+  "proposed_bound": 2006,
+  "evidence_quote": "FY2006 CAFR Note 6: \"At year end the County's commitments with contractors are as follows: ... Sheriff Detention Additions $ 633,415 $ 13,000,000 $ 12,366,585\"; FY2006 MD&A: \"the Jail District is looking to issue bonds to pay for needed additional jail space in an amount approximating $10 million in FY 08\". FY2007 CAFR: \"A new sheriff annex also started construction during the fiscal year.\" ... \"Sheriff Detention Additions 2,286,173 13,000,000 10,713,827\" ... \"During the year ending June 30, 2007, the county issued $10,000,000 additional Revenue Bonds with an interest rate of 3.75 \u2013 4.75 percent to fund the building of the Jail Annex.\"",
+  "evidence_urls": [
+   "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_06_CAFR.pdf",
+   "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_Cty_6_30_07_CAFR.pdf",
+   "https://www.azauditor.gov/sites/default/files/2023-11/Yuma_County_June_30_2005_CAFR.pdf"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip.",
+  "rationale": "I extracted the FY2005, FY2006 and FY2007 CAFRs myself. The FY2006 $13,000,000 'Sheriff Detention Additions' contractor commitment at June 30, 2006 is the same line that FY2007 carries forward, with the 'new sheriff annex' starting construction and $10M bonds issued 'to fund the building of the Jail Annex'. That is a valid bound of 2006 for Vera's 'New Jail: $17.5M (2007)', which is the Detention Annex. I agree with the reviewer's decision to reject 2005. The FY2005 lines are a $900,788 'Sheriff detention addition' and a $3.5M 'Sheriff underground tunnels' item that was 94% spent by June 2005. Jail District reserves 'in preparation for the expansion' are savings, not an approval. Nothing ties those lines to the $13M annex contract, although the annex does include a tunnel under 3rd Ave. The concern is about documentation only: bound_event and bound_quote still open with the rejected FY2005 material ('$4.17M reserved', 'tunnels ... under construction'). They should be rewritten so they rest on the FY2006 $13M commitment quote above, so the evidence matches upper_bound 2006. One search, which found Layton's annex project page, gave no Board or Jail District vote date. The value stays bounded 2006."
+ },
+ "judge_votes": {}
+}

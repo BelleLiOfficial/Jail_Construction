@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "40013",
+  "id": "1066",
+  "state": "OK",
+  "county": "Bryan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2011,
+  "tooltip": "Jail Expansion: $3.8M (2011)"
+ },
+ {
+  "fips": "40015",
+  "id": "1067",
+  "state": "OK",
+  "county": "Caddo County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "New Jail: Amount unknown (2009)"
+ },
+ {
+  "fips": "40017",
+  "id": "1068",
+  "state": "OK",
+  "county": "Canadian County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Defeated New Jail: Amount unknown (2011) | Jail Expansion: $6.6M (2013) | Defeated New Jail: $36.4M (2008)"
+ },
+ {
+  "fips": "40027",
+  "id": "1069",
+  "state": "OK",
+  "county": "Cleveland County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006) | New Jail: $35.5M (2012)"
+ },
+ {
+  "fips": "40031",
+  "id": "1070",
+  "state": "OK",
+  "county": "Comanche County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003)"
+ }
+]

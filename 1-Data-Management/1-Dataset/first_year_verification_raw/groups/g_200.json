@@ -1,0 +1,38 @@
+[
+ {
+  "fips": "26007",
+  "id": "648",
+  "state": "MI",
+  "county": "Alpena County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $14.8M (2017)"
+ },
+ {
+  "fips": "26047",
+  "id": "659",
+  "state": "MI",
+  "county": "Emmet County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $20.7M (2006)"
+ },
+ {
+  "fips": "26049",
+  "id": "660",
+  "state": "MI",
+  "county": "Genesee County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2012,
+  "tooltip": "Jail Expansion: $3.0M (2012)"
+ },
+ {
+  "fips": "26055",
+  "id": "663",
+  "state": "MI",
+  "county": "Grand Traverse County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: $1.8M (2005) | New Jail (Pending): $36.8M (2019)"
+ }
+]

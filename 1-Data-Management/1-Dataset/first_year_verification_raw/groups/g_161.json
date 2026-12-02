@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "47157",
+  "id": "1247",
+  "state": "TN",
+  "county": "Shelby County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $30.7M (2019)"
+ },
+ {
+  "fips": "47163",
+  "id": "1250",
+  "state": "TN",
+  "county": "Sullivan County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $8.3M (2002) | Jail Expansion: Amount unknown (2005) | New Jail: $116.4M (2020)"
+ },
+ {
+  "fips": "47165",
+  "id": "1251",
+  "state": "TN",
+  "county": "Sumner County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2004,
+  "tooltip": "Jail Expansion: $17.4M (2004) | Jail Expansion: Amount unknown (2013) | Jail Expansion: $6.1M (2019)"
+ },
+ {
+  "fips": "47179",
+  "id": "1258",
+  "state": "TN",
+  "county": "Washington County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $21.9M (2002) | Jail Expansion: Amount unknown (2009)"
+ },
+ {
+  "fips": "47189",
+  "id": "1262",
+  "state": "TN",
+  "county": "Wilson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2007,
+  "tooltip": "Jail Expansion: $28.7M (2007) | Jail Expansion: Amount unknown (2010) | Jail Expansion: $47.9M (2020)"
+ }
+]

@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "42091",
+  "id": "1136",
+  "state": "PA",
+  "county": "Montgomery County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $37.8M (2007)",
+  "research_status": "pass2_confirmed",
+  "approved_year": 2007,
+  "approval_event": "County borrowed the money for the 512-bed minimum-security prison expansion at Eagleville in 2007; the bond financing was approved and executed that year, following the commissioners' plan reported Oct 2007.",
+  "approval_date": "",
+  "evidence_quote": "Correctional News, Oct 7, 2010: the county treasurer questioned why the county was planning to borrow $25 million to fund a prison expansion \"when it had already borrowed the money in 2007\". Correctional News, Oct 17, 2007: commissioners plan to \"spend more than $20 million\" to add 512 minimum-security beds to the county jail.",
+  "source_urls": [
+   "https://correctionalnews.com/2010/10/07/montco-prison-money-had-be-spent/",
+   "https://correctionalnews.com/2007/10/17/county-spend-more-20-million-on-new-facility/"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "The target is likely the 512-bed minimum-security addition at the Eagleville correctional facility (about $23-25M). Correctional News (Oct 17, 2007) reports commissioners 'plan to spend' on it, but no formal vote is documented. The project was stalled by a sewer-permit dispute in June 2009, contract awards were approved in 2010, and it was dedicated about 2011. This is consistent with Vera's 2007 date, but no formal approval vote was found.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2007,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "I found no record of the commissioners' 2007 bond ordinance vote itself. The 2007 date rests on the 2010 report that the prison-expansion money was already borrowed in 2007, which means financing was approved by 2007. The Oct 2007 article still calls the project a plan, which is consistent with approval in 2007 rather than earlier. A sewer-authority dispute delayed the project in 2009, contracts were awarded in May 2010, and it opened in 2011.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "42091",
+  "county": "Montgomery County",
+  "outcome": "concern",
+  "issue_types": [
+   "unsupported_confirmation"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Correctional News, Oct 7, 2010: \"Stung by the county treasurer questioning why the county was planning to borrow $25 million to fund a prison expansion when it had already borrowed the money in 2007\". Correctional News, Oct 17, 2007: \"Commissioners in Montgomery County plan to spend more than $20 million to add 512 minimum-security beds to the county jail.\" Inquirer, Jun 26, 2009: \"a $25 million, 512-bed jail expansion\".",
+  "evidence_urls": [
+   "https://correctionalnews.com/2010/10/07/montco-prison-money-had-be-spent/",
+   "https://correctionalnews.com/2007/10/17/county-spend-more-20-million-on-new-facility/",
+   "https://www.inquirer.com/philly/news/local/20090626_Montco_prison__sewer_authority_spar_over_expansion.html"
+  ],
+  "defeat_order_note": "",
+  "rationale": "Both quotes exist. The project matches Vera: $25M in 2007 dollars is about $37.8M in 2024 dollars, exactly Vera's figure. But no approval event is documented. The 2007 date rests only on the treasurer's secondhand claim, in a single lead paragraph, that the money was 'already borrowed in 2007'. The bond ordinance, its date and its stated purposes were not found. The Oct 2007 article describes a plan and does not say whether a vote occurred. The 2007 borrowing proves financing by 2007, which is a bound equal to vera_year, not below it. Since the plan first appeared publicly in Oct 2007, a 2007 approval is the most likely reading. However, an authorizing ordinance in late 2006 cannot be ruled out, and the money was apparently spent on other things and re-borrowed in 2010 (contracts May 2010, dedicated 2011). Two searches found no earlier approval. I am not proposing a change, but confirmed 2007 should be treated as medium-to-low confidence."
+ },
+ "judge_votes": {}
+}

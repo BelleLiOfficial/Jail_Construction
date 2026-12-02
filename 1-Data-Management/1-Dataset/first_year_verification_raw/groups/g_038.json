@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "32007",
+  "id": "867",
+  "state": "NV",
+  "county": "Elko County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2015,
+  "tooltip": "Jail Expansion: $4.8M (2015)"
+ },
+ {
+  "fips": "32015",
+  "id": "869",
+  "state": "NV",
+  "county": "Lander County",
+  "first_project": "New Jail",
+  "vera_year": 2016,
+  "tooltip": "New Jail: $13.1M (2016)"
+ },
+ {
+  "fips": "32023",
+  "id": "871",
+  "state": "NV",
+  "county": "Nye County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $24.2M (2012)"
+ },
+ {
+  "fips": "32027",
+  "id": "872",
+  "state": "NV",
+  "county": "Pershing County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $6.6M (2015)"
+ },
+ {
+  "fips": "32031",
+  "id": "873",
+  "state": "NV",
+  "county": "Washoe County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $34.9M (2004) | Jail Expansion: $29.1M (2008)"
+ }
+]

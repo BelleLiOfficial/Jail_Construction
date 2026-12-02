@@ -1,0 +1,50 @@
+[
+ {
+  "fips": "20191",
+  "id": "544",
+  "state": "KS",
+  "county": "Sumner County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $15.8M (2004)",
+  "pass1_notes": "4 searches found only Kansas statutes listing Sumner County among counties authorized to hold a jail sales-tax election; no dated evidence of a commission vote, bond, or referendum for the new jail.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "21009",
+  "id": "547",
+  "state": "KY",
+  "county": "Barren County",
+  "first_project": "New Jail",
+  "vera_year": 2011,
+  "tooltip": "New Jail: $10.3M (2011)",
+  "pass1_notes": "Glasgow News 1 states the current jail at 201 Samson St. began construction in 2010 and is financed by a 2010B bond series (plus 2015 refunding), suggesting approval in or before 2010, but no source dating the fiscal court's approval vote was found. Not inferring from construction/bond dates.",
+  "pass1_urls": [
+   "https://glasgownews1.com/?p=46725"
+  ]
+ },
+ {
+  "fips": "21015",
+  "id": "548",
+  "state": "KY",
+  "county": "Boone County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $34.9M (2002)",
+  "pass1_notes": "Search results dominated by Boone County IN/MO. A search snippet referenced Boone County KY general obligation bonds Series 2002 (dated April 18, 2002) for a 'public safety complex', but the PSC PDF is a scanned image and could not be verified as funding the jail expansion; no dated approval found.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "21019",
+  "id": "550",
+  "state": "KY",
+  "county": "Boyd County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: $5.4M (2006) | Defeated New Jail: Amount unknown (2012) | Defeated Jail Expansion: $0.0M (2015)",
+  "pass1_notes": "Sources (Daily Independent citing jail website; jail-info sites) say the detention center has an original 1991 section and 'an addition built in 2006', which more than doubled beds. 2006 looks like the construction/completion year, and approval was probably earlier, but no dated fiscal court vote or bond approval was found. Used 4 searches. Other tooltip projects were defeated, so they're irrelevant.",
+  "pass1_urls": [
+   "https://www.dailyindependent.com/news/boyd-fiscal-looks-into-new-jail/article_637f9bfe-41c6-11ec-ab05-d75ad3b03298.html"
+  ]
+ }
+]

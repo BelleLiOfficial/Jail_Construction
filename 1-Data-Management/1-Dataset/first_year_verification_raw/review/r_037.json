@@ -1,0 +1,243 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "18163",
+   "id": "444",
+   "state": "IN",
+   "county": "Vanderburgh County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $56.2M (2005) | Jail Expansion: $17.4M (2021)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Operation and Reserve 2003 Jail ... Capitalized Interest 2003  2,706  2,559,037  2,561,729  14 ... Proceeds used to refund bonds issued to construct the Vanderburgh County jail  33,440,000  2,552,150",
+   "verifier_sources": [
+    "https://www.in.gov/sboa/WebReports/B33649.pdf"
+   ],
+   "bound_event": "The Evansville-Vanderburgh County Building Authority issued 2003 lease-rental bonds for the new jail. Its 2006-2007 state examination report lists 2003-series funds, including an 'Operation and Reserve 2003 Jail' fund and a 'Capitalized Interest 2003' fund that was still paying out during construction in 2006-07. The same report says the outstanding bonds refund 'bonds issued to construct the Vanderburgh County jail'. Issuing bonds in 2003 means the project had been approved by 2003.",
+   "bound_quote": "Lease Rental 2003 ... Operation and Reserve 2003 Jail ... Capitalized Interest 2003 ... Depreciation Fund Jail ... Proceeds used to refund bonds issued to construct the Vanderburgh County jail 33,440,000",
+   "bound_urls": [
+    "https://www.in.gov/sboa/WebReports/B33649.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I downloaded SBOA report B33649 (Evansville-Vanderburgh County Building Authority, 2006-2007, filed 12/31/2008) and extracted its text, which confirms the quoted lines. The 2003 series is tied to the jail by the 'Operation and Reserve 2003 Jail' fund. The 'Capitalized Interest 2003' fund paid out $2.04M in 2006 and $2.56M in 2007, which points to new construction rather than a refinancing of an existing building. A new 'Depreciation Fund Jail' was seeded with $100,000 at 1/1/06, consistent with the new jail opening around 2005-06. The debt schedule shows $33.44M of bonds that refunded 'bonds issued to construct the Vanderburgh County jail'. Jail lease-rental bonds therefore existed by 2003, so the project (Vera's 'New Jail $56.2M (2005)') was approved by 2003. Caveat: the report never states outright that the 2003 issue financed the new Harlan Ave jail rather than the old Civic Center jail. The link rests on the fund names and the capitalized-interest pattern. No exact approval year was found.",
+   "notes": "4 searches found no dated source for when the commissioners, council or the Evansville-Vanderburgh building authority approved the new jail (a county planning doc says the existing jail opened around 2006). Results covered only the 2019-2023 expansion, which is the tooltip's 2021 project and is later. Courier & Press archives or council minutes from about 2001-2004 would be needed.",
+   "notes_pass2": "Source: Indiana State Board of Accounts Examination Report B33649 for the Evansville-Vanderburgh County Building Authority, covering Jan 1, 2006-Dec 31, 2007 (filed 12/31/2008). The report never states in one sentence that the 2003 series paid for the jail. The link is inferred from the fund named 'Operation and Reserve 2003 Jail', from capitalized interest being drawn while the jail was being built (it opened about 2006), and from the jail refunding-bond line. The exact year the county council or commissioners approved the jail (probably 2001-2002) was not found. Courier & Press archives or the 2003 official statement on EMMA would settle it. The 2019-2023 expansion is a later project. The Building Authority's 2003 lease-rental bonds are an upper bound only.",
+   "auto_flags": []
+  },
+  {
+   "fips": "21009",
+   "id": "547",
+   "state": "KY",
+   "county": "Barren County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $10.3M (2011)",
+   "vera_year": 2011,
+   "final_year": 2011,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2010,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://glasgownews1.com/?p=46725"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "On March 18, 2010, the Barren County Fiscal Court issued Taxable General Obligation Bonds (Build America Bonds), Series 2010A, in the amount of $8,395,000 ... and Taxable General Obligation Bonds (Recovery Zone Economic Development Bonds), Series 2010B, in the amount of $510,000 ... These bonds were issued for the purpose of the acquisition, construction, and equipping of a new Barren County Corrections Center.",
+   "verifier_sources": [
+    "https://www.auditor.ky.gov/Auditreports/Barren/2009BarrenFCaudit.pdf",
+    "https://www.auditor.ky.gov/Auditreports/Barren/2010BarrenFCaudit.pdf",
+    "https://auditor.ky.gov/Auditreports/Barren/2020BarrenFC-audit.pdf"
+   ],
+   "bound_event": "Barren County Fiscal Court issued Series 2010A Build America Bonds ($8,395,000) and Series 2010B Recovery Zone bonds ($510,000) to acquire, build and equip a new Barren County Corrections Center",
+   "bound_quote": "On March 18, 2010, the Barren County Fiscal Court issued Taxable General Obligation Bonds (Build America Bonds), Series 2010A, in the amount of $8,395,000 ... and Taxable General Obligation Bonds (Recovery Zone Economic Development Bonds), Series 2010B, in the amount of $510,000 ... These bonds were issued for the purpose of the acquisition, construction, and equipping of a new Barren County Corrections Center.",
+   "bound_urls": [
+    "https://www.auditor.ky.gov/Auditreports/Barren/2009BarrenFCaudit.pdf",
+    "https://auditor.ky.gov/Auditreports/Barren/2020BarrenFC-audit.pdf",
+    "https://glasgownews1.com/2025/09/17/barren-fiscal-court-approves-bond-payments-on-county-jail/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the KY Auditor FY2009 Barren County audit PDF (Note 9, Subsequent Events B), and it contains the quote word for word: on March 18, 2010 the fiscal court issued $8,395,000 in Series 2010A and $510,000 in Series 2010B GO bonds for a new Barren County Corrections Center. The FY2010 and FY2020 audits name the same corrections-center bonds. Bond issuance is a valid upper bound, so the approval came in 2010 or earlier. The project matches Vera's 'New Jail: $10.3M (2011)', since about $8.9M in bonds plus other funds is consistent with $10.3M and construction ran 2010\u20132011. The FY2008 audit has no jail notes, and its only subsequent event is a library bond. One search found no earlier dated approval, so I cannot tighten the bound or give an exact year.",
+   "notes": "Glasgow News 1 states the current jail at 201 Samson St. began construction in 2010 and is financed by a 2010B bond series (plus 2015 refunding), suggesting approval in or before 2010, but no source dating the fiscal court's approval vote was found. Not inferring from construction/bond dates.",
+   "notes_pass2": "The quote comes from the subsequent-events note of the Kentucky Auditor's FY2009 audit of the fiscal court. The FY2020 audit dates the same issue April 22, 2010; both dates fall in 2010. Bond issuance is an upper bound, so the approval came in 2010 or earlier. The fiscal court's bond ordinance, or an earlier project vote likely in 2009, was not found. The FY2007 audit's 'Corrections Center' 1998 bonds paid for renovation of the old jail, a different project. Glasgow News 1 says construction at 201 Samson St. began in 2010.",
+   "auto_flags": []
+  },
+  {
+   "fips": "21019",
+   "id": "550",
+   "state": "KY",
+   "county": "Boyd County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $5.4M (2006) | Defeated New Jail: Amount unknown (2012) | Defeated Jail Expansion: $0.0M (2015)",
+   "vera_year": 2006,
+   "final_year": 2006,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2002,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.dailyindependent.com/news/boyd-fiscal-looks-into-new-jail/article_637f9bfe-41c6-11ec-ab05-d75ad3b03298.html"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "On May 16, 2002, Boyd County entered into a financing obligation agreement with the Kentucky Area Development District Financing Trust (KADD) to finance the expansion of the county detention center. The agreement was for $500,000 at an average interest rate of 5.04%. ... On June 20, 2002, Boyd County entered into a financing obligation agreement with KADD for additional financing for the detention center project. The agreement was for $2,165,000",
+   "verifier_sources": [
+    "https://www.auditor.ky.gov/Auditreports/Boyd/2006BoydFCaudit.pdf",
+    "https://www.auditor.ky.gov/Auditreports/Boyd/2007BoydFCaudit.pdf"
+   ],
+   "bound_event": "Boyd County entered a $500,000 KADD financing obligation on May 16, 2002, and a $2,165,000 one on June 20, 2002, to finance the detention center expansion. Later 2004 and 2005 bonds paid for completing it.",
+   "bound_quote": "On May 16, 2002, Boyd County entered into a financing obligation agreement with the Kentucky Area Development District Financing Trust (KADD) to finance the expansion of the county detention center.",
+   "bound_urls": [
+    "https://www.auditor.ky.gov/Auditreports/Boyd/2006BoydFCaudit.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the KY Auditor FY2006 Boyd County audit PDF (Note 6, Long-term Debt A and B), and it confirms the quote word for word. It shows a $500,000 KADD financing agreement dated May 16, 2002 'to finance the expansion of the county detention center' and a $2,165,000 one dated June 20, 2002 'for additional financing for the detention center project'. The same note shows Series 2004 bonds that partly paid for the detention center and Series 2005 bonds 'used to finance the completion of the detention center'. The FY2007 audit adds a July 2006 KADD loan 'for the completion of the jail and prisoner pedway project'. These read as one expansion project financed from 2002 that ended with Vera's 2006 'Jail Expansion: $5.4M' (the 2006 addition to the 1991 jail). Signing a financing agreement is valid proof that approval came by 2002. One caveat: summed over 2002\u20132006 the financing is larger than Vera's $5.4M, though the 2004 bonds also covered other projects. The OCR of the FY2002 audit mentions only the 1997 KADD lease and older jail bonds for the original facility, not an earlier approval of this expansion.",
+   "notes": "Sources (Daily Independent citing jail website; jail-info sites) say the detention center has an original 1991 section and 'an addition built in 2006', which more than doubled beds. 2006 looks like the construction/completion year, and approval was probably earlier, but no dated fiscal court vote or bond approval was found. Used 4 searches. Other tooltip projects were defeated, so they're irrelevant.",
+   "notes_pass2": "The quote is from the Kentucky Auditor's FY2006 Boyd County Fiscal Court audit, Note on long-term debt. The same note shows a June 20, 2002 KADD agreement 'for additional financing for the detention center project'. It also shows May 28, 2004 Series 2004 bonds 'to finance various projects including the detention center' and March 1, 2005 Series 2005 bonds 'used to finance the completion of the detention center'. The DOJ report and the jail website say the jail opened in 1991 with 93 beds and was expanded in 2006 to 206 beds. So Vera's 2006 is the completion year, and financing was approved by 2002. Signing a financing agreement is an upper bound, so the approval came in 2002 or earlier. The exact fiscal court ordinance date was not found; the OCR of the FY2002 audit did not include the KADD note. The 2012 and 2015 projects in the tooltip were defeated and are irrelevant.",
+   "auto_flags": [
+    "A defeated proposal in the tooltip ([2012, 2015]) is in or after the coded approval year 2006: check ordering / whether the approval is really after the defeat (affects defeat_before_pass).",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "21059",
+   "id": "559",
+   "state": "KY",
+   "county": "Daviess County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $14.9M (2003)",
+   "vera_year": 2003,
+   "final_year": 2003,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 1999,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.messenger-inquirer.com/news/local/daviess-jail-to-undergo-renovation-expansion-project/article_89b58cfa-e023-564a-9994-a1287d873308.html"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "We were made aware of the following related party transactions that have occurred subsequent to June 30, 1999. ... The fiscal court awarded the roofing bid for the new detention facility to Tri-State Roofing Company in the amount of $363,888. ... On December 7, 1999, the Daviess County Fiscal Court had a first reading of Ordinance B 40 (99) approving a lease for the financing of a new 423-bed detention facility. [Audit fieldwork completed - December 10, 1999]",
+   "verifier_sources": [
+    "https://www.auditor.ky.gov/Auditreports/Daviess/1999DaviessFCaudit.pdf",
+    "https://www.auditor.ky.gov/Auditreports/Daviess/2003DaviessFCaudit.pdf"
+   ],
+   "bound_event": "In FY ended June 30, 1999 the Daviess County Fiscal Court awarded the roofing bid for the new detention facility ($363,888), so the new jail project was already approved and under contract by mid-1999. On Dec 7, 1999 the fiscal court gave first reading to Ordinance B 40 (99) approving lease financing (up to $10M) for the new 423-bed detention facility. The KACo Leasing Trust lease was executed Jan 21, 2000. The Series 2003A bonds (Sept 1, 2003), which are probably the source of Vera's 2003 date, only refinanced that lease.",
+   "bound_quote": "The fiscal court awarded the roofing bid for the new detention facility to Tri-State Roofing Company in the amount of $363,888. ... On December 7, 1999, the Daviess County Fiscal Court had a first reading of Ordinance B 40 (99) approving a lease for the financing of a new 423-bed detention facility. The second reading is scheduled for December 21, 1999. The lease shall be a full general obligation of the county with an amount not to exceed $10,000,000.",
+   "bound_urls": [
+    "https://www.auditor.ky.gov/Auditreports/Daviess/1999DaviessFCaudit.pdf",
+    "https://www.auditor.ky.gov/Auditreports/Daviess/2003DaviessFCaudit.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read the FY1999 Daviess audit text, which I extracted from the PDF myself. It contains the quoted Note 6 and Note 8 text word for word. One correction to the researcher's notes: Note 6 says these related-party transactions 'occurred subsequent to June 30, 1999', so the roofing bid was awarded between July 1 and December 10, 1999 (the date audit fieldwork ended), not during FY1998-99. That is still calendar 1999. A construction bid award for the new detention facility plus the December 7, 1999 first reading of a financing ordinance (up to $10M, 423 beds) show the project was approved by 1999. The FY2003 audit confirms that the January 21, 2000 KACo $8M lease financed the 'acquisition, construction, and installation of a detention facility' and was refinanced by the Series 2003A bonds ($8,720,000, dated September 1, 2003). So Vera's 2003 date ($14.9M new jail) is the refinancing of the same facility, which opened in 2001. One search found no earlier exact approval year, and the FY1998 and earlier audits were not checked. 1999 stays an upper bound.",
+   "notes": "4 searches. Current sources say the main Daviess County Detention Center building (70,800 sq ft) was built in 2001, and its capacity rose to 482 in 2005. That suggests the new jail was approved around 1998-2000, before Vera's 2003. No dated approval source found: the 1999-2001 Messenger-Inquirer archives are not indexed. All indexed coverage is about the 2023-2026 renovation/expansion ($60.55M contract, Aug 2026).",
+   "notes_pass2": "Source is the KY APA audit of the Daviess County Fiscal Court for FY ended June 30, 1999 (Note 6 related-party contracts and Note 8 subsequent events). The FY2003 audit (Note 5 and Note 12) confirms the Jan 21, 2000 KACo Leasing Trust lease of $8,000,000 for the detention center. It also confirms that the Series 2003A GO bonds of $8,720,000, dated Sept 1, 2003, refunded 'a Lease Agreement dated as of January 21, 2000 ... the proceeds of which were used to finance on an interim basis the costs of the acquisition, construction, and installation of a detention facility'. So Vera's 2003 date reflects the refinancing. The original approval of the new jail came before the FY1999 roofing contract award, possibly in 1998 or earlier, but the FY1998 and earlier audits are not online (404), so no exact year was found. The bound is 1999 (contract award during FY July 1998-June 1999; financing ordinance Dec 1999). Pass-1 note: the jail was built/opened in 2001.",
+   "auto_flags": []
+  },
+  {
+   "fips": "21101",
+   "id": "565",
+   "state": "KY",
+   "county": "Henderson County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $8.6M (2004)",
+   "vera_year": 2004,
+   "final_year": 2004,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://correctionalnews.com/2017/03/22/henderson-county-breaks-ground-addition/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "The County of Henderson, Kentucky issued bonds dated August 1, 2003, for the purpose of (i) refunding the outstanding Henderson County Public Properties Corporation Lease Revenue Bonds (Detention Facility Project) Series 1995 maturing on June 1, 2007 through June 1, 2015, (ii) paying the costs associated with the expansion, renovation, improvement, and equipping of the Detention Facility located in Henderson, Kentucky. The issue amount of the bonds was $7,080,000. [FY2004 audit:] Debt additions were $7,080,000 for jail addition",
+   "verifier_sources": [
+    "https://www.auditor.ky.gov/Auditreports/Henderson/2003HendersonFCaudit.pdf",
+    "https://www.auditor.ky.gov/Auditreports/Henderson/2004HendersonFCaudit.pdf"
+   ],
+   "bound_event": "On August 1, 2003 the County of Henderson issued $7,080,000 in General Obligation Refunding and Improvement Bonds (Detention Center Project), Series 2003. Part of the proceeds paid for the expansion, renovation, improvement and equipping of the Detention Facility, so the fiscal court had authorized the jail expansion financing by 2003.",
+   "bound_quote": "The County of Henderson, Kentucky issued bonds dated August 1, 2003, for the purpose of (i) refunding the outstanding Henderson County Public Properties Corporation Lease Revenue Bonds (Detention Facility Project) Series 1995 maturing on June 1, 2007 through June 1, 2015, (ii) paying the costs associated with the expansion, renovation, improvement, and equipping of the Detention Facility located in Henderson, Kentucky. The issue amount of the bonds was $7,080,000.",
+   "bound_urls": [
+    "https://www.auditor.ky.gov/Auditreports/Henderson/2003HendersonFCaudit.pdf",
+    "https://www.auditor.ky.gov/Auditreports/Henderson/2004HendersonFCaudit.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I read Note 12 (Subsequent Events) of the FY2003 Henderson audit, extracted from the PDF myself, and it contains the quote word for word: $7,080,000 in bonds dated August 1, 2003, partly to pay for 'expansion, renovation, improvement, and equipping of the Detention Facility'. The FY2004 audit MD&A says 'Debt additions were $7,080,000 for jail addition' and names 'construction in progress at the Detention Center' as the key element of the increase. That matches Vera's 2004 'Jail Expansion: $8.6M'. The cost difference is plausible because only part of the bond proceeds were new money and other funds may have been used. Bonds issued in August 2003 for the jail addition prove the fiscal court authorized the financing by 2003. No exact ordinance date was found, so 2003 stays an upper bound.",
+   "notes": "4 searches. No source found for an approximately 2004 $8.6M expansion of the Henderson County (KY) Detention Center, which opened in 1996. The search found only later projects: a roughly $2M kitchen/dorm addition (groundbreaking 2017, bonds approved by fiscal court, 'in the works for more than three years') and a proposed 100-bed $7.5M addition in 2025. Neither is the Vera 2004 project. ENR and Las Vegas Sun results are about Henderson, NV.",
+   "notes_pass2": "Source is the KY APA audit of the Henderson County Fiscal Court for FY ended June 30, 2003 (Note 12, Subsequent Events). The FY2004 audit MD&A says 'Debt additions were $7,080,000 for jail addition' and reports 'construction in progress at the Detention Center'. Vera's 2004 $8.6M likely reflects construction. The bond ordinance itself would have been adopted in 2003 or earlier, but the exact ordinance date was not found, so this row is bounded at 2003. The FY2018 audit also refers to the '2003 Detention Center Bond' later refunded in 2012 and 2013. This is a different project from the 2017 kitchen/dorm addition (Series 2017 bonds).",
+   "auto_flags": []
+  },
+  {
+   "fips": "21117",
+   "id": "570",
+   "state": "KY",
+   "county": "Kenton County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $59.0M (2010)",
+   "vera_year": 2010,
+   "final_year": 2010,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2009,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://urbanohio.com/topic/90-northern-kentucky-random-development-and-news/page/6/"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "D. General Obligation Bonds, Series 2009 - Detention Center The Kenton County Public Properties Corporation issued bonds dated May 1, 2009 in the amount of $36,540,000. Proceeds from the sale of the bonds were used for the construction of a new detention facility.",
+   "verifier_sources": [
+    "https://www.auditor.ky.gov/Auditreports/Kenton/2017kentonfc-audit.pdf"
+   ],
+   "bound_event": "Kenton County Public Properties Corporation issued $36.54M Series 2009 bonds dated May 1, 2009 to build the new detention facility. Bond issuance is an upper bound.",
+   "bound_quote": "D. General Obligation Bonds, Series 2009 - Detention Center The Kenton County Public Properties Corporation issued bonds dated May 1, 2009 in the amount of $36,540,000. Proceeds from the sale of the bonds were used for the construction of a new detention facility.",
+   "bound_urls": [
+    "https://www.auditor.ky.gov/Auditreports/Kenton/2017kentonfc-audit.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I extracted the text of the KY APA FY2017 Kenton County audit PDF, and Note 5D matches the quote verbatim. Bonds dated May 1, 2009 for construction of a new detention facility prove the project was financed, and so approved, by 2009. That is before Vera's 2010 date for the $59.0M New Jail. Same project: the county's single new detention center, which opened around 2010; the bond covers part of the total cost. I found no dated earlier approval of this project. The 2006 vote was a site purchase for a site later dropped, and the 1999 Elsmere vote is unverified. The bound stands.",
+   "notes": "4 searches. Lead: a forum repost of late-2006 Kentucky Post coverage says Elsmere residents 'were caught off guard when the county voted seven years ago to build a jail there'. That implies a fiscal court vote around 1999 to build a new jail at an Elsmere site, later dropped after opposition. The repost also says that in late 2006 the fiscal court unanimously authorized up to $750,000 to buy a site for 'a county detention center/public safety complex' (a site purchase, which does not count on its own). The final site is outside Independence, and the jail opened around 2010. The urbanohio page returned 403 on fetch, and its dates are approximate, so this does not meet the bar for a correction. Original Kentucky Post or Enquirer articles from about 1999 and 2006-2008 (bond approval) are needed. If verified, the 1999 Elsmere vote could count as an earlier approved version of the same new-jail project.",
+   "notes_pass2": "Source is the Note 5D debt note in the KY Auditor of Public Accounts audit of Kenton County Fiscal Court for FY ended June 30, 2017. The bonds dated May 2009 prove the project was approved and financed before the 2010 vera_year. The exact bond ordinance or approval year was not found. Pass-1 lead (urbanohio repost of 2006 Kentucky Post coverage): the fiscal court voted about 1999 to build a jail at an Elsmere site, later dropped, and in late 2006 authorized $750K to buy the Independence-area site (site purchase alone does not count). Both are unverified, so the 1999 vote is not used. The fiscal court's original 2007-2009 bond or project vote may be earlier than 2009. Check the bond ordinance date in the Series 2009 official statement on EMMA.",
+   "auto_flags": []
+  }
+ ]
+}

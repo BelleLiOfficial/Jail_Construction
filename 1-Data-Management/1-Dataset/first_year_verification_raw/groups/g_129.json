@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "33001",
+  "id": "877",
+  "state": "NH",
+  "county": "Belknap County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "Defeated New Jail: $53.9M (2013) | New Jail: $10.2M (2017)"
+ },
+ {
+  "fips": "33005",
+  "id": "878",
+  "state": "NH",
+  "county": "Cheshire County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: Amount unknown (2010)"
+ },
+ {
+  "fips": "33009",
+  "id": "880",
+  "state": "NH",
+  "county": "Grafton County",
+  "first_project": "New Jail",
+  "vera_year": 2012,
+  "tooltip": "New Jail: $41.0M (2012)"
+ },
+ {
+  "fips": "33013",
+  "id": "881",
+  "state": "NH",
+  "county": "Merrimack County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005) | New Jail: $8.7M (2018)"
+ },
+ {
+  "fips": "33015",
+  "id": "882",
+  "state": "NH",
+  "county": "Rockingham County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2021,
+  "tooltip": "Jail Expansion: $78.7M (2021)"
+ }
+]

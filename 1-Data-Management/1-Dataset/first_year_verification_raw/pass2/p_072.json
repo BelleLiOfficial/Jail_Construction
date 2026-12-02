@@ -1,0 +1,50 @@
+[
+ {
+  "fips": "45079",
+  "id": "1160",
+  "state": "SC",
+  "county": "Richland County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005)",
+  "pass1_notes": "Could not identify Vera's 2005 'New Jail' project. Search snippets show that on June 26, 2001, the A&F Committee recommended Council authorize a contract (about $652,397) with CGA for 'engineering design and construction for the expansion of the Alvin S. Glenn Detention Center'. The page now returns 404, and I could not tie that expansion to the 2005 project. Results otherwise covered only the 2024-2025 expansion. 4 searches used.",
+  "pass1_urls": [
+   "https://www.richlandcountysc.gov/Portals/0/Departments/CountyCouncil/Committees/Administration%20and%20Finance%20Committee/actions/af20010626.htm"
+  ]
+ },
+ {
+  "fips": "45091",
+  "id": "1164",
+  "state": "SC",
+  "county": "York County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $14.3M (2008)",
+  "pass1_notes": "I found no source on the roughly 2008 $14.3M Moss Justice Center detention expansion or its council approval. Results covered only the 1995 jail opening, the 2015 $89.7M bond for the justice center/courts expansion (a different project), and recent booking-center plans. 4 searches used.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "46065",
+  "id": "1170",
+  "state": "SD",
+  "county": "Hughes County",
+  "first_project": "New Jail",
+  "vera_year": 2010,
+  "tooltip": "New Jail: $12.8M (2010)",
+  "pass1_notes": "Four searches found no dated source for a commission vote or bond approval for the Hughes County Jail (3100 E Hwy 34, Pierre). Results were mostly about Hughes County, Oklahoma. Pierre Capital Journal archives or 2007-2010 commission minutes would be needed.",
+  "pass1_urls": []
+ },
+ {
+  "fips": "46099",
+  "id": "1174",
+  "state": "SD",
+  "county": "Minnehaha County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003) | Jail Expansion: $53.2M (2016)",
+  "pass1_notes": "The target is the 400-bed downtown jail addition, which sources say opened around 2002. I found no source dating its approval, which was likely around 1999-2001. The second project, a jail expansion, had its $46M financing approved by the commission on Nov 22, 2016, which is later than the target, so the first project should not change.",
+  "pass1_urls": [
+   "https://jlgarchitects.com/county-approves-46-million-in-financing-for-jail-expansion/"
+  ]
+ }
+]

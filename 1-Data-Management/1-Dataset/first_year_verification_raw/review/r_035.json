@@ -1,0 +1,255 @@
+{
+ "status": "bounded",
+ "records": [
+  {
+   "fips": "19153",
+   "id": "498",
+   "state": "IA",
+   "county": "Polk County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $99.1M (2008)",
+   "vera_year": 2008,
+   "final_year": 2008,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2006,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://councildocs.dsm.city/communications/2017/17-026.pdf"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Total Project Cost: $68 million ... Start Date: May 2006 ... Completion Date: March 2008 ... Number of Beds: 1,500",
+   "verifier_sources": [
+    "https://correctionalnews.com/2008/11/15/facility-the-month-novdec-2008-county-corrections-the-numbers/"
+   ],
+   "bound_event": "Construction of the new Polk County Jail started in May 2006, and in November 2006 S&P rated the county's $116M Series 2006C/2006D GO bonds, whose proceeds were to build the new jail (sale Dec. 4, 2006). A voter referendum, which the architect says passed with 69%, must have come earlier.",
+   "bound_quote": "Correctional News (Nov. 15, 2008), Polk County Jail facility profile: \"Total Project Cost: $68 million\" ... \"Start Date: May 2006\" ... \"Completion Date: March 2008\". S&P (Nov. 2006) on Polk County, Iowa's Series 2006C and 2006D GO bonds: \"The proceeds of the bonds will be used to construct a new jail, for improvements at the Iowa Events Center's Hy-Vee Hall, and for other capital projects.\"",
+   "bound_urls": [
+    "https://correctionalnews.com/2008/11/15/facility-the-month-novdec-2008-county-corrections-the-numbers/",
+    "https://www.alacrastore.com/s-and-p-credit-research/Polk-County-Iowa-s-Series-2006C-And-2006D-GO-Bonds-Rated-AA-Outlook-Positive-546454"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "The Correctional News facility profile (Nov 2008) is readable and confirms that construction of the 1,500-bed Polk County Jail started in May 2006 and finished in March 2008. That is the same facility as Vera's 2008 'New Jail' (the architect's 1,512-bed jail; the cost difference of $68M vs $99.1M probably comes down to what each figure includes). A construction start is a valid upper bound, so approval had happened by 2006. The S&P bond page returns 404 and could not be checked, but the bound does not depend on it. Two searches found no dated referendum. The exact year of the 69% referendum is still unknown and could be earlier.",
+   "notes": "4 searches found no dated board of supervisors vote or financing approval for the new Polk County Jail (1985 NE 51st Place). A Des Moines council document only says the jail moved outside city limits in 2008. Search results were dominated by the 2008 and 2020 courts bond votes, which are unrelated to the jail.",
+   "notes_pass2": "The Shive-Hattery project page says 'The first public referendum vote passed by an unprecedented 69 percent' and that the Board of Supervisors chose to build a new 1,512-bed jail, but it gives no date. That undated referendum is the true approval and is probably 2003-2005. It is not in Correctional News' 2004 jail ballot results list. The 2008 and later Polk bond votes (courts, Public Measure A) are unrelated. The S&P page returned 404 on fetch, so its quote comes from the search-result summary. The upper bound of 2006 rests on construction starting in May 2006 (Correctional News). Search budget for this county used up.",
+   "auto_flags": []
+  },
+  {
+   "fips": "31157",
+   "id": "862",
+   "state": "IA",
+   "county": "Scotts Bluff County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $23.0M (2007) | Jail Expansion: $5.5M (2018)",
+   "vera_year": 2007,
+   "final_year": 2007,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2006,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://scottsbluffcountyne.gov/sheriff-office/a-look-back-in-history/",
+    "https://www.suntelegraph.com:443/article/1602,commissioners-support-plan-to-address-juvenile-detention-shortage"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Discussion was held with Bruce Lefler, Ameritas, concerning the Series 2006 Jail Bonds. Consensus of the Board was to refinance the Series 2006 Jail Bonds. ... Management Accountant Jerry Crable received a notice from Ameritas regarding the re-funding of the Detention Center bond.",
+   "verifier_sources": [
+    "https://scottsbluffcountyne.gov/wp-content/uploads/sites/4/2024/04/all-meeting-minutes-2010.pdf"
+   ],
+   "bound_event": "The county issued Series 2006 general obligation jail bonds for the new detention center in Gering. The board refinanced them in 2010, so the jail financing had been authorized by 2006.",
+   "bound_quote": "Scotts Bluff County Board minutes, 2010: \"Discussion was held with Bruce Lefler, Ameritas, concerning the Series 2006 Jail Bonds. Consensus of the Board was to refinance the Series 2006 Jail Bonds.\" ... \"Moved by Meyer, seconded by Marker to approve the Resolution, Bond Purchase Agreement and Escrow Agreement for Series 2006 General Obligation Bonds\" ... \"Management Accountant Jerry Crable received a notice from Ameritas regarding the re-funding of the Detention Center bond.\"",
+   "bound_urls": [
+    "https://scottsbluffcountyne.gov/wp-content/uploads/sites/4/2024/04/all-meeting-minutes-2010.pdf"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I extracted the text of the 2010 Scotts Bluff County (NE; the input's 'IA' is wrong) board minutes PDF myself. It contains the quoted wording about refinancing the 'Series 2006 Jail Bonds' and the 'Detention Center bond'. A jail bond series dated 2006 shows the detention center (opened 2007, Vera's 2007 New Jail) was financed by 2006, so 2006 is a valid upper bound. One search found no dated approval vote. The only bond-election hit was a defeated bond from a mid-1990s legislative transcript, which is unrelated.",
+   "notes": "The state in the input is wrong: FIPS 31157 is Scotts Bluff County, NEBRASKA. The county's history page says the new Detention facility in Gering 'is scheduled to open in the fall of 2007', and the Sun-Telegraph says it was built in 2007. Approval was therefore probably around 2004-2006, but I found no dated commissioner approval or financing vote. Online county minutes start in 2010. The 2018 expansion is a later project and does not affect the first project. Used 4 searches.",
+   "notes_pass2": "The input state 'IA' is wrong: FIPS 31157 is Scotts Bluff County, NEBRASKA (state echoed as given). The county site says the detention center was built in 2007 with 186 beds, and the 2018 expansion is a later project. The 2006 GO bonds for the jail were most likely voter-approved, and Nebraska county building bonds usually go to an election. The election or authorizing resolution date (probably 2005-2006) was not found, and online minutes start in 2010. Three searches used.",
+   "auto_flags": []
+  },
+  {
+   "fips": "16001",
+   "id": "328",
+   "state": "ID",
+   "county": "Ada County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: Amount unknown (2004) | Jail Expansion: $8.8M (2007) | Jail Expansion (Pending): $53.9M (2020) | Jail Expansion (Pending): $44.0M (2021)",
+   "vera_year": 2004,
+   "final_year": 2004,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2003,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://idahobusinessreview.com/?p=2489"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "March 17, 2003 ... 'Ada County plans to break ground this week on a $6 million, 308-bed addition' ... 'Ada County is funding the addition from a construction fund set aside by the county.' ... 'Ada County has already been granted a conditional use permit for the addition.'",
+   "verifier_sources": [
+    "https://idahobusinessreview.com/?p=2489"
+   ],
+   "bound_event": "Construction of the $6M, 308-bed jail addition started in March 2003. It was paid for from a construction fund the county had already set aside for the expansion, and a conditional use permit had been granted.",
+   "bound_quote": "Idaho Business Review, March 17, 2003: 'Ada County plans to break ground this week on a $6 million, 308-bed addition to its existing jail facility on Barrister Drive... The county is funding the addition from a construction fund set aside by the county specifically for the expansion project.' Also: 'Ada County has already been granted a conditional use permit for the addition.'",
+   "bound_urls": [
+    "https://idahobusinessreview.com/?p=2489"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I fetched the IBR article dated March 17, 2003. It says groundbreaking was planned that week for the $6M, 308-bed addition. It was paid for from a construction fund the county had already set aside for the expansion, and a conditional use permit had already been granted. This is the 2004 'Jail Expansion' in Vera's tooltip (amount unknown), with completion slated for May 2004. Construction start plus committed funding in 2003 is a valid upper bound. No dated commission vote was found, so 2003 remains a bound, not an exact year.",
+   "notes": "Idaho Business Review (Mar 17, 2003): 'Ada County plans to break ground this week on a $6 million, 308-bed addition... Completion is slated in May 2004', funded 'from a construction fund set aside by the county specifically for the expansion project'. A conditional use permit had already been granted. I found no dated commission vote approving the addition; it was probably 2002-2003, but that is not confirmed. 3 searches used.",
+   "notes_pass2": "No dated commission vote was found. The IBR article says CH2M Hill worked with the sheriff and commissioners on expansion options, but it does not date a formal approval. Construction started in March 2003, which is an upper bound below Vera's 2004 (the completion year). Ada County materials say the 308-bed medium custody unit was built in 2004. Pass 2 used 2 searches.",
+   "auto_flags": [
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "17037",
+   "id": "355",
+   "state": "IL",
+   "county": "DeKalb County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: $43.7M (2018) | Defeated Jail Expansion: $45.0M (2018)",
+   "vera_year": 2018,
+   "final_year": 2018,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2016,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.shawlocal.com/2018/09/05/dekalb-county-jail-inmates-talk-move-into-expanded-facility/a5tes1a",
+    "https://correctionalnews.com/2015/06/02/dekalb-county-anticipates-jail-expansion/",
+    "https://www.northernpublicradio.org/government/2016-01-20/dekalb-county-jail-expansion-on-track-for-spring-groundbreaking",
+    "https://www.waste360.com/operations/dekalb-county-ill-formalizing-landfill-fees"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Shaw Local, Sept 20, 2016: \"the $35 million project has stayed within its budget so far\" ... \"Excavation of the expansion site was completed in June and July\" ... \"the installation of footings and basement walls began in August and will continue into October\". Correctional News, June 18, 2018: \"The project broke ground in spring 2016\". Correctional News, Feb 10, 2016: \"The county will be in the bidding process for contractors until March.\" \"The jail is being mostly paid by fees from the expanded landfill near Cortland, Ill.\"",
+   "verifier_sources": [
+    "https://shawlocal.com/2016/09/20/construction-on-schedule-for-dekalb-county-jail-expansion/asrhzte",
+    "https://correctionalnews.com/2018/06/18/new-addition-expands-dekalb-county-jail/",
+    "https://correctionalnews.com/?p=40329"
+   ],
+   "bound_event": "Construction of the $35M Sycamore jail expansion began in 2016: excavation in June-July 2016, footings in Aug 2016, and a spring 2016 groundbreaking. Formal approval must precede this.",
+   "bound_quote": "Shaw Local/Daily Chronicle, Sept 20, 2016: \"the $35 million project has stayed within its budget so far\" ... \"the installation of footings and basement walls began in August.\" Correctional News, June 18, 2018: \"The project broke ground in spring 2016\"",
+   "bound_urls": [
+    "https://shawlocal.com/2016/09/20/construction-on-schedule-for-dekalb-county-jail-expansion/asrhzte",
+    "https://correctionalnews.com/2018/06/18/new-addition-expands-dekalb-county-jail/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Both cited sources were fetched and confirmed. Shaw Local (Sept 20, 2016) says excavation was completed in June and July 2016, footings began in August 2016, and the $35M project 'has stayed within its budget so far'. Correctional News (June 18, 2018) says the project 'broke ground in spring 2016'. Physical construction under budget in 2016 proves the project had been formally approved and funded by 2016. This is the same project Vera lists: the Sycamore jail expansion, completed and opened in 2018. Vera's $43.7M likely reflects a different cost basis (bonds plus other costs) for the same facility. A Correctional News article dated Feb 10, 2016 confirms contractor bidding was underway early in 2016 and that funding came from landfill fees, but I found no dated County Board vote, so an exact year or an earlier (2015) bound is still unproven. The 2016 bound holds.",
+   "notes": "No dated source found for the County Board vote that approved the ~$35M Sycamore jail expansion. The evidence puts approval well before 2018. Correctional News (June 2, 2015) said 'Funding for the project is not yet guaranteed' and that the Jail Solutions Committee was preparing recommendations, so there was no approval as of mid-2015. NPR (Jan 20, 2016) said the $35M plan, funded by landfill fees, was on track for a 2016 groundbreaking. Construction began in June 2016. Shaw Local (2018) said 'In June 2017, the county issued about $33 million in bonds at a 3.6 percent interest rate for the project.' The actual approval was most likely in late 2015, and in any case no later than 2017 (the bond issue). The 2018 year in Vera's data reflects completion. The 'Defeated' 2018 entry in the tooltip is unclear. DeKalb voters defeated jail sales-tax referenda in 2004 and 2006, but those are defeats and don't count.",
+   "notes_pass2": "Pass 2 used 5 searches. No dated County Board approval vote was found. As of June 2, 2015, Correctional News said 'Funding for the project is not yet guaranteed,' so approval came between mid-2015 and spring 2016, most likely late 2015. Correctional News (Feb 10, 2016) says 'Plans are underway for the $35 million DeKalb County Jail expansion' and that it is 'mostly paid by fees from the expanded landfill.' Bonds of about $33M were issued in June 2017 (Shaw Local 2018, from pass 1), which is a weaker upper bound. The county approved extra landfill tonnage in 2014 'to fund the jail expansion' (Shaw Local 2019 snippet). That was a landfill decision, not a jail approval. The Northern Public Radio fetch was rate-limited, and waste360 returned 403. Exclude the DeKalb TN, MO and IN results, which are different counties.",
+   "auto_flags": [
+    "A defeated proposal in the tooltip ([2018]) is in or after the coded approval year 2018: check ordering / whether the approval is really after the defeat (affects defeat_before_pass)."
+   ]
+  },
+  {
+   "fips": "17093",
+   "id": "363",
+   "state": "IL",
+   "county": "Kendall County",
+   "first_project": "Jail Expansion",
+   "tooltip": "Jail Expansion: Amount unknown (2005)",
+   "vera_year": 2005,
+   "final_year": 2005,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2004,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://www.kendallcountyil.gov/offices/sheriff/corrections"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "He also was instrumental in overseeing the completion of a 121 bed expansion of the Kendall County Jail in 2003-2004.",
+   "verifier_sources": [
+    "https://shawlocal.com/kendall-county-now/2024/08/07/kendall-county-public-safety-center-renamed-in-honor-of-former-sheriff",
+    "https://www.kendallcountyil.gov/offices/sheriff/corrections"
+   ],
+   "bound_event": "The 121-bed jail expansion was completed in 2003-2004, so the county must have approved it by 2004 at the latest. Work in 2003 suggests approval by 2003.",
+   "bound_quote": "He also was instrumental in overseeing the completion of a 121 bed expansion of the Kendall County Jail in 2003-2004.",
+   "bound_urls": [
+    "https://shawlocal.com/kendall-county-now/2024/08/07/kendall-county-public-safety-center-renamed-in-honor-of-former-sheriff"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "I fetched the Shaw Local article (Aug 7, 2024) and it contains the quote exactly. A 121-bed jail expansion completed in 2003-2004 means formal approval and funding happened no later than 2004, so 2004 is a valid, conservative upper bound. Vera's tooltip ('Jail Expansion: Amount unknown (2005)') gives no scope. The sheriff's page says renovations were 'completed in 2000 and 2005'. The 2005 expansion most plausibly matches this 121-bed addition, about a year off in completion timing, and no other mid-2000s Kendall jail expansion turned up. I couldn't confirm an exact approval year. The Nov 2002 bond ordinances have no stated purpose, and the county PDFs return 403. The CBS Chicago article and two searches turned up nothing earlier or contradictory. I didn't tighten the bound to 2003 because the '2003-2004' range doesn't prove the work was done or approved in 2003.",
+   "notes": "The Sheriff's Office says the Yorkville jail (1102 Cornell Lane) 'originally opened in 1992 with a capacity of 60 beds' and that 'renovations completed in 2000 and 2005 expanded its capacity.' That text came from the search-result summary because the page returned 403 when fetched. So 2005 looks like the completion year of the expansion. No board approval date was found. Results for Kendall County, TX are unrelated.",
+   "notes_pass2": "The 2024 Shaw Local article on renaming the Public Safety Center for Sheriff Richard Randall dates completion of the 121-bed expansion to 2003-2004. The Sheriff's corrections page instead says 'renovations completed in 2000 and 2005', so it is uncertain whether Vera's 2005 project is this 121-bed expansion. No board vote was found. A search snippet showed bond ordinances adopted Nov 19, 2002 (Series 2002A GO Alternate Revenue up to $7M; Series 2002B $4.5M), but the purpose was not stated. The kendallcountyil.gov PDFs (showpublisheddocument/8918, 8982, 12900, 12902) return 403 (Akamai) and are not archived. A good next step is to check whether the 2002A/2002B bonds financed the jail addition, which could make the approval year 2002. Kendall County, TX results are unrelated.",
+   "auto_flags": [
+    "Bound rests on completion/opening: valid only as a weak bound; check for a stronger (earlier) bound or exact year.",
+    "Vera amount is $0.0M/unknown: project identity may be ambiguous."
+   ]
+  },
+  {
+   "fips": "17179",
+   "id": "381",
+   "state": "IL",
+   "county": "Tazewell County",
+   "first_project": "New Jail",
+   "tooltip": "New Jail: $28.1M (2003)",
+   "vera_year": 2003,
+   "final_year": 2003,
+   "final_status": "bounded",
+   "pass_": 2,
+   "upper_bound": 2002,
+   "approved_year": null,
+   "approval_event": "",
+   "approval_date": "",
+   "evidence_quote": "",
+   "source_urls": [
+    "https://pekinpubliclibrary.org/the-tazewell-county-jail-of-1892/",
+    "https://www.jailexchange.com/city-and-county-jails/illinois/tazewell-county/tazewell-county-jail",
+    "https://www.dewberry.com/projects/tazewell-county-justice-complex"
+   ],
+   "confidence": "low",
+   "verdict": "",
+   "verifier_final_year": null,
+   "verifier_reason": "",
+   "verifier_quote": "Built: 2002 \u2013 2003 ... Architect: Phillips, Swager Associates Inc. of Peoria ... Contractor: River City Construction of East Peoria | The Justice Center was built and first occupied in 2002. | In 2003 the jail and sheriff's department moved to the current $16.5 million Tazewell County Justice Center",
+   "verifier_sources": [
+    "https://courthouses.co/?p=7448",
+    "https://www.jailexchange.com/city-and-county-jails/illinois/tazewell-county/tazewell-county-jail",
+    "https://pekinpubliclibrary.org/the-tazewell-county-jail-of-1892/"
+   ],
+   "bound_event": "Construction of the Tazewell County Justice Center (jail) was under way in 2002 (built 2002-2003; JailExchange says built and first occupied in 2002), so approval came by 2002 at the latest",
+   "bound_quote": "Built: 2002 \u2013 2003 ... Architect: Phillips, Swager Associates Inc. of Peoria ... Contractor: River City Construction of East Peoria",
+   "bound_urls": [
+    "https://courthouses.co/?p=7448",
+    "https://www.jailexchange.com/city-and-county-jails/illinois/tazewell-county/tazewell-county-jail",
+    "https://pekinpubliclibrary.org/the-tazewell-county-jail-of-1892/"
+   ],
+   "bound_verdict": "accept",
+   "bound_reason": "Verified that courthouses.co gives 'Built: 2002 \u2013 2003' and names the architect (Phillips, Swager) and contractor (River City Construction). JailExchange says 'built and first occupied in 2002'. Pekin Public Library says the jail moved into the $16.5M Justice Center in 2003. These agree that construction was under way by 2002, and a jail opening in 2003 could not have been built from scratch any later, so approval came by 2002. It is the same project as Vera's 'New Jail (2003)': a new jail opened in 2003 at the Pekin Justice Center. Vera's $28.1M differs from the $16.5M figure, which probably reflects total-cost accounting. The sources are aggregators, but they are consistent with each other. One search found no dated board or bond vote; results covered only the separate 2024 Annex.",
+   "notes": "Target is the $16.5M Tazewell County Justice Center in Pekin (196-bed jail, designed by Dewberry, built as a joint city/county public safety complex). Sources date only occupancy, not approval: Pekin Public Library says 'In 2003 the jail and sheriff's department moved to the current $16.5 million Tazewell County Justice Center', and JailExchange says 'built and first occupied in 2002'. So Vera's 2003 is probably the opening year, and the actual approval was likely around 1999-2001. No dated county board vote or bond authorization was found (4 searches). The 2024-25 Justice Center Annex is a separate, later project.",
+   "notes_pass2": "Target is the $14.7-16.5M, 196-bed Tazewell County Justice Center in Pekin, a joint county/City of Pekin facility; Pekin library says the jail moved in during 2003. Vera's 2003 is the move-in/completion year. Courthouses.co dates construction to 2002-2003 and JailExchange says built and first occupied in 2002, so approval preceded 2002 (likely about 1999-2001). The bound rests on hobbyist/aggregator sources, hence low confidence. No dated county board vote or bond ordinance was found. The 2024 $44M Justice Center Annex is a separate, later project.",
+   "auto_flags": []
+  }
+ ]
+}

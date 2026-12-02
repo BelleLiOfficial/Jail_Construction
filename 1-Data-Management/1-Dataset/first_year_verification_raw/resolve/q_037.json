@@ -1,0 +1,69 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "18067",
+  "id": "412",
+  "state": "IN",
+  "county": "Howard County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Defeated Jail Expansion: $12.1M (2007) | Jail Expansion: $0.0M (2013) | Jail Expansion (Pending): Amount unknown (2022)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://secure.in.gov/counties/howard/files/Timeline_4-1-25.pdf"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "The county timeline (updated Apr 1, 2025) lists under 2013: 'Converted indoor recreation area into a dormitory-style housing unit to add 36 beds, bringing the facility total to 364 beds.' That dates the conversion, not a formal approval vote, and no commissioner or council approval was found for it. This $0 conversion may not be a construction project needing formal approval. The 2007 expansion was defeated and does not count. The 2022 pending project relates to the new-jail process of 2024-25 (council approved $2.2M for land Dec 2024; RFPQ for a build-operate-transfer contract approved Jan 2025).",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "unverified",
+  "final_year": 2013,
+  "pass_": "",
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "The 2013 'Jail Expansion' ($0.0M) is an in-house conversion of the indoor recreation area into a 36-bed dorm (total 364 beds). The county timeline and jail page say: '2013 Facility Improvements: Converted indoor recreation space into dormitory housing, adding 36 beds.' A Kokomo Tribune search snippet also says a dorm-style overflow area was set up in 2012. No commissioner or council vote approving the conversion was found. The county's online minutes archive covers only 2022 onward, so 2012-13 minutes are not online. Kokomo Tribune searches surfaced no approval article. The conversion may never have needed a formal construction approval. The 2007 project was defeated and the 2022 one is the later new-jail process, so neither counts.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "18067",
+  "county": "Howard County",
+  "outcome": "concern",
+  "issue_types": [
+   "vera_entry_questionable",
+   "not_formal_approval"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "County timeline (updated Apr. 1, 2025), 2013: \"Converted indoor recreation area into a dormitory-style housing unit to add 36 beds, bringing the facility total to 364 beds\". County jail page: \"Over time, expansions added 108 beds, bringing the current capacity to 364.\" WFYI/AP (Dec 14, 2015): \"In Howard County, the indoor recreation room inside a jail constructed in 1993 was converted into a 36-bed cell\" ... \"for non-violent offenders in 2013.\"",
+  "evidence_urls": [
+   "https://secure.in.gov/counties/howard/files/Timeline_4-1-25.pdf",
+   "https://www.in.gov/counties/howard/the-future-of-the-howard-county-jail/",
+   "https://wfyi.org/news/articles/counties-in-central-indiana-address-jail-overcrowding"
+  ],
+  "defeat_order_note": "The Defeated Jail Expansion ($12.1M, 2007) comes before the 2013 passed entry, so defeat_before_pass=1 depends on treating the 2013 $0.0M conversion as a passed project. No approval vote for the 2013 conversion was found, so the order cannot be checked against an approval date.",
+  "rationale": "I read the cited timeline PDF (text extracted): it dates the conversion to 2013 and records no commissioner or council vote. Two searches (conversion approval; Kokomo Tribune 2012 overflow dorm) found only the timeline, the county jail page and the 2015 AP/WFYI story, none with an approval. Gateway debt and lease data for 2012-2020 show no jail debt, consistent with an in-house $0 conversion paid from operating funds. Vera's 2013 'Jail Expansion: $0.0M' is identifiable as this 36-bed conversion of recreation space, but it may never have needed a formal construction approval. That makes it a weak 'passed project' and also affects how defeat_before_pass is read after the 2007 defeat. The county page also mentions an earlier 72-bed addition of unknown date, not in Vera's tooltip. Status stays unverified, with this flagged for the analyst."
+ },
+ "judge_votes": {}
+}

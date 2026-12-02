@@ -1,0 +1,302 @@
+{
+  "summary": "Research formal approval year for one chunk of counties (search-budget aware) and adversarially verify corrections",
+  "agentCount": 4,
+  "logs": [
+    "group 0: 0 confirmed, 1 corrected, 4 unverified",
+    "group 1: 1 confirmed, 1 corrected, 1 unverified"
+  ],
+  "result": {
+    "results": [
+      {
+        "rows": [
+          {
+            "fips": "01083",
+            "id": "18",
+            "county": "Limestone County",
+            "state": "AL",
+            "vera_year": 2004,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.waff.com/2026/02/20/limestone-county-commissioners-discuss-jail-capacity-expansion-plans/",
+              "https://enewscourier.com/?p=312710"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "3 searches used. No dated source found for the commission's approval of the new jail (101 W. Elm St., Athens). A 2026 WAFF report says only that the jail was 'built more than 20 years ago', and search snippets suggest it opened around 2004. Opening and construction dates cannot be used. The 2015 expansion is later, so the first project is not in question. Next step: News Courier (enewscourier.com) archives for 2000-2003, or the commission minutes."
+          },
+          {
+            "fips": "01089",
+            "id": "19",
+            "county": "Madison County",
+            "state": "AL",
+            "vera_year": 2009,
+            "approved_year": 2002,
+            "approval_event": "Huntsville city and Madison County leaders voted in July 2002 to merge the city and county jails. That consolidation produced the city-county jail addition (8 stories, 900 beds). The construction contract was awarded in February 2004, and construction is reported to have begun in 2003.",
+            "approval_date": "2002-07",
+            "evidence_quote": "City and county leaders voted in July 2002 to merge the county and city jails, which held 702 inmates at the time. ... A 24-point-36 (m) million dollar contract was awarded in February 2004 to build an eight-story jail addition with 900 inmate beds.",
+            "source_urls": [
+              "https://www.apr.org/2007-03-01/madison-co-sheriff-is-moving-inmates",
+              "https://www.apr.org/2010-05-05/visitors-to-tour-expanded-80-million-ala-jail"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Vera's 2009 most likely reflects late financing or cost overruns, or completion (the expansion opened in 2010). Two AP/APR reports (2007, 2010) show the project was formally under way years before 2009. The 2010 report says: 'The 900-bed, $80 million city-county facility is ready for occupancy after a construction project that began in 2003.' The July 2002 vote is described as a vote to merge the jails, not explicitly to approve the addition. If that vote is not accepted as project approval, the firm fallback is 2004 (the dated $24.36M construction contract award), which still contradicts 2009. The 2021 pending new jail has not passed and is not relevant."
+          },
+          {
+            "fips": "01097",
+            "id": "21",
+            "county": "Mobile County",
+            "state": "AL",
+            "vera_year": 2002,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://digital-release.wkrg.com/?p=85797",
+              "https://www.lagniappemobile.com/news/local/15-million-mobile-metro-jail-upgrade-may-resolve-doj-concerns/article_75602b87-d1f6-5721-9208-5da30464c39c.html"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "3 searches used. No source was found for the 2001-2002 commission approval of the $4.6M Metro Jail expansion. Results cover only recent expansions (the $15M earmark and an architect selection) and the jail's original 1991 construction. Next step: Press-Register or Mobile County Commission minutes for 2000-2002."
+          },
+          {
+            "fips": "01101",
+            "id": "23",
+            "county": "Montgomery County",
+            "state": "AL",
+            "vera_year": 2006,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://www.gmcnetwork.com/projects/montgomery-county-detention-center/"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "3 searches used. The architect GMC's project page confirms the project, saying 'GMC was retained by the Montgomery County Commission...' and 'New facilities include a new 696-bed facility built on the property across the street from the existing jail'. The page gives no dates. No dated commission vote or bond/warrant approval was found. Most search results concerned Montgomery County in TX, OH or MD. Next step: Montgomery Advertiser archives from 2003-2006."
+          },
+          {
+            "fips": "01103",
+            "id": "24",
+            "county": "Morgan County",
+            "state": "AL",
+            "vera_year": 2005,
+            "approved_year": null,
+            "approval_event": "",
+            "approval_date": "",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://correctionalnews.com/2017/02/23/morgan-county-jail-opens-addition-houses-decatur-inmates/"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "3 searches used. No dated source was found for the approval of the 2005 new jail ($17.7M). Results cover only the 2017 $11M, 450-bed addition, which came from a 2013 city-county agreement. That is consistent with Vera's second project (2017) and is later than 2005, so there is no first-project change. Next step: Decatur Daily archives from 2001-2005."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "01089",
+            "verdict": "accept",
+            "final_year": 2002,
+            "reason": "Both cited APR/AP sources load and match the quotes. The 2007 AP report says city and county leaders voted in July 2002 to merge the jails, and that a $24.36M contract was awarded in February 2004 for the 8-story, 900-bed addition. The 2010 AP report describes the 900-bed, $80M city-county facility as 'a construction project that began in 2003', and Lee Builders finished it in September 2009. This is the same project as Vera's 2009 'Jail Expansion' ($117M). Vera's figure likely includes the more than $50M in overruns and financing, and Vera's 2009 is the completion year, not the approval. The July 2002 vote is a formal joint vote by the governing bodies, and the addition is described as following from it, so 2002 is accepted as the earliest approval. Caveat: no source I read says explicitly that the 2002 vote approved building the addition. If a stricter reading is applied, the fallback is 2003 (construction began) or 2004 (the dated contract award). Every reading contradicts 2009. Two searches found no earlier approval. The 2010 county commission '30-year deal' is an operating agreement, not the project approval.",
+            "extra_sources": [
+              "https://www.apr.org/2007-03-01/madison-co-sheriff-is-moving-inmates",
+              "https://www.apr.org/2010-05-05/visitors-to-tour-expanded-80-million-ala-jail",
+              "https://www.apr.org/2010-05-10/sheriff-ready-to-run-newly-expanded-ala-jail",
+              "https://correctionalnews.com/2010/04/05/madison-county-commission-approves-30-year-deal-city-new-bjailb/"
+            ],
+            "extra_quote": "City and county leaders voted in July 2002 to merge the county and city jails, which held 702 inmates at the time. ... A 24-point-36 (m) million dollar contract was awarded in February 2004 ... to build an eight-story jail addition with 900 inmate beds. [APR 2010-05-10:] The 900-bed, $80 million city-county facility is ready for occupancy after a construction project that began in 2003."
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "fips": "01117",
+            "id": "30",
+            "county": "Shelby County",
+            "state": "AL",
+            "vera_year": 2002,
+            "approved_year": 2002,
+            "approval_date": "2002 (search index dates the article to July 2002; it says the bid was awarded 'Monday night')",
+            "approval_event": "Shelby County Commission awarded the construction bid (~$14.673M, B.L. Harbert) for a new adult jail and Sheriff's Operation Center on McDow Road, Columbiana. The project was paid from money the county had set aside, with no borrowing.",
+            "evidence_quote": "the county commission granted a bid Monday night to B.L. Harbert for the jail and SOC, which will be located at the end of McDow Road near the Juvenile Detention Center in Columbiana",
+            "source_urls": [
+              "https://www.shelbycountyreporter.com/?p=14969",
+              "https://www.shelbycountyreporter.com/?p=14973"
+            ],
+            "confidence": "low",
+            "status": "confirmed",
+            "first_project_should_change": false,
+            "notes": "The Shelby County Reporter page returned 403, so the quote and the 2002 date come from the search engine's index of the article, not a direct read. The approval found is a construction contract award. A commissioner said the county had 'set aside money to do this years earlier', so a formal project decision before 2002 is possible but was not found. The ~$14.7M contract is smaller than Vera's $34.9M, which may cover the full jail plus SOC. The 2020 expansion in the tooltip is pending and later, so no first-project change."
+          },
+          {
+            "fips": "01125",
+            "id": "33",
+            "county": "Tuscaloosa County",
+            "state": "AL",
+            "vera_year": 2022,
+            "approved_year": 2021,
+            "approval_date": "2021-11 (Tuscaloosa Thread article dated November 11, 2021)",
+            "approval_event": "Tuscaloosa County Commission unanimously voted to proceed with a $13.1M expansion of the jail's medical and mental-health facilities, funded with American Rescue Plan Act funds (planning and design phase). In Feb 2022 the commission voted to move forward on bids for the '$13 million expansion of the county jail'.",
+            "evidence_quote": "The Tuscaloosa County Commission unanimously approved to proceed on preliminary planning of a $13.1 million expansion of the medical and mental health facilities at the Tuscaloosa County Jail.",
+            "source_urls": [
+              "https://tuscaloosathread.com/commission-proceeding-13-million-county-jail-expansion/",
+              "https://patch.com/alabama/tuscaloosa/county-oks-bids-jail-expansion-architect-35th-st-project",
+              "https://www.wbrc.com/2022/09/07/tuscaloosa-county-makes-plans-new-partial-jail"
+            ],
+            "confidence": "medium",
+            "status": "corrected",
+            "first_project_should_change": false,
+            "notes": "Evidence for the correction: (1) Tuscaloosa Thread, Nov 11, 2021: a unanimous commission vote to proceed with the $13.1M expansion using American Rescue Act funds. The commissioner also said 'The Commission unanimously felt it was time to proceed.' (2) Patch, Feb 16, 2022: the commission 'voted to move forward on bids' for 'a $13 million expansion of the county jail', a 34,000 sq ft medical/psychiatric and minimum-security dormitory. The two sources describe the same project, which matches Vera's $13.9M (2022). Caveat: the commissioner described the 2021 vote as approving 'to start the process of planning and designing architectural work' and called the $13.1M figure 'very preliminary'. If the coding treats a planning/design go-ahead as short of formal project approval, keep 2022 (the Feb 2022 bids vote). Hence medium confidence. The Sept 2022 WBRC report puts the cost near $16M and mentions no new vote."
+          },
+          {
+            "fips": "04005",
+            "id": "37",
+            "county": "Coconino County",
+            "state": "AZ",
+            "vera_year": 2021,
+            "approved_year": null,
+            "approval_date": "",
+            "approval_event": "No 2021 (or earlier) approval of a ~$4.9M jail expansion found.",
+            "evidence_quote": "",
+            "source_urls": [
+              "https://citizenportal.ai/articles/6631429/Coconino-County/Arizona/Coconino-County-approves-steps-to-finance-new-jail-medical-unit-board-backs-10-million-bond-plan",
+              "https://azdailysun.com/news/local/coconino-board-of-supervisors-receives-updates-on-major-projects-across-the-county/article_4aa9cef4-a64b-48fb-986e-b55eba8722b3.html"
+            ],
+            "confidence": "low",
+            "status": "unverified",
+            "first_project_should_change": false,
+            "notes": "Searches turned up only the March 19, 2025 Board / Jail District vote authorizing up to $10M in district revenue bonds for a ~$20M, 24-bed medical housing unit and intake remodel at the Flagstaff jail. That source is an AI-generated meeting summary. The project differs from Vera's $4.9M (2021) entry in cost and is later, so it was not used. Whether the 2021 entry is an earlier, smaller version of the same project could not be determined. Used 3 WebSearch calls."
+          }
+        ],
+        "verdicts": [
+          {
+            "fips": "01125",
+            "verdict": "accept",
+            "final_year": 2021,
+            "reason": "I read both cited sources and they hold up. The Tuscaloosa Thread article, dated Nov 11, 2021, reports a unanimous Tuscaloosa County Commission vote at a specially called meeting to proceed with the $13.1M expansion of the jail's medical and mental-health facilities, using American Rescue Plan funds. The Patch article, posted Feb 16, 2022, reports the commission voting to move forward on bids for a '$13 million expansion of the county jail' (a 34,000 sq ft medical/psychiatric and minimum-security dormitory). Scope and cost match Vera's 'Jail Expansion: $13.9M (2022)', so the two articles cover the same project. The 2021 vote was a formal commission vote approving one specific project and committing a funding source to it, not a study, a statement or an architect hire on its own. That makes 2021 the earliest formal approval; the Feb 2022 bids vote is a later step. Caveat: the article says the vote was 'to start the process of planning and designing architectural work' and calls the cost 'very preliminary'. Someone coding strictly could argue for 2022. I found no earlier approval. The funding source, the American Rescue Plan, became law in March 2021, so an approval funded by it is unlikely before 2021.",
+            "extra_sources": [
+              "https://tuscaloosathread.com/commission-proceeding-13-million-county-jail-expansion/",
+              "https://patch.com/alabama/tuscaloosa/county-oks-bids-jail-expansion-architect-35th-st-project"
+            ],
+            "extra_quote": "The Tuscaloosa County Commission unanimously approved to proceed on preliminary planning of a $13.1 million expansion ... The Commission unanimously felt it was time to proceed."
+          }
+        ]
+      }
+    ],
+    "prior_verdicts": []
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Research"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Verify"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "research:Limestone County AL…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "ab6958ef3568753e5",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763572931,
+      "queuedAt": 1791763572916,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"01083\",\n  \"id\": \"18\",\n  \"state\": \"AL\",\n  \"county\": \"Limestone County\",\n  \"first_project\": \"New Jail\",\n  \"vera_year\": 2004,\n  \"tooltip\": \"New Jail: $6.3M (2004) | Jail Expansion: $4.4M (2015)\"\n },\n {\n  \"fips\": \"01089\",\n  \"id\": \"19\",\n  \"state\": \"AL\",\n  \"county\": \"Madison Coun…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763668266,
+      "tokens": 58867,
+      "toolCalls": 23,
+      "durationMs": 95335,
+      "resultPreview": "{\"rows\":[{\"fips\":\"01083\",\"id\":\"18\",\"county\":\"Limestone County\",\"state\":\"AL\",\"vera_year\":2004,\"approved_year\":null,\"approval_event\":\"\",\"approval_date\":\"\",\"evidence_quote\":\"\",\"source_urls\":[\"https://www.waff.com/2026/02/20/limestone-county-commissioners-discuss-jail-capacity-expansion-plans/\",\"https://enewscourier.com/?p=312710\"],\"confidence\":\"low\",\"status\":\"unverified\",\"first_project_should_change\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "research:Shelby County AL…",
+      "phaseIndex": 1,
+      "phaseTitle": "Research",
+      "agentId": "ae3527ff5ca5954e3",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763572931,
+      "queuedAt": 1791763572917,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are verifying when U.S. county jail construction projects were first formally approved.\n\nCounties (JSON):\n[\n {\n  \"fips\": \"01117\",\n  \"id\": \"30\",\n  \"state\": \"AL\",\n  \"county\": \"Shelby County\",\n  \"first_project\": \"New Jail\",\n  \"vera_year\": 2002,\n  \"tooltip\": \"Jail Expansion (Pending): $18.2M (2020) | Jail Expansion: Amount unknown (Unavailable) | New Jail: $34.9M (2002)\"\n },\n {\n  \"fips\": \"01125\",\n…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763679268,
+      "tokens": 52422,
+      "toolCalls": 16,
+      "durationMs": 104592,
+      "resultPreview": "{\"rows\":[{\"fips\":\"01117\",\"id\":\"30\",\"county\":\"Shelby County\",\"state\":\"AL\",\"vera_year\":2002,\"approved_year\":2002,\"approval_date\":\"2002 (search index dates the article to July 2002; it says the bid was awarded 'Monday night')\",\"approval_event\":\"Shelby County Commission awarded the construction bid (~$14.673M, B.L. Harbert) for a new adult jail and Sheriff's Operation Center on McDow Road, Columbiana.…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "verify:group 0",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "ab3c24e8505fd5ccb",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763671280,
+      "queuedAt": 1791763671271,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763725743,
+      "tokens": 41650,
+      "toolCalls": 8,
+      "durationMs": 54462,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"01089\",\"verdict\":\"accept\",\"final_year\":2002,\"reason\":\"Both cited APR/AP sources load and match the quotes. The 2007 AP report says city and county leaders voted in July 2002 to merge the jails, and that a $24.36M contract was awarded in February 2004 for the 8-story, 900-bed addition. The 2010 AP report describes the 900-bed, $80M city-county facility as 'a construction proje…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "verify:group 1",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "ac75bf910023a7568",
+      "agentType": "general-purpose",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1791763681181,
+      "queuedAt": 1791763681179,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical fact-checker. A researcher claims these U.S. county jail projects were first formally approved in a year DIFFERENT from the Vera Institute's year (vera_year). Try to REFUTE each.\n\nCODING RULE — \"approved_year\":\n- Target project = the county's first_project, i.e. the tooltip entry whose year equals vera_year (tooltip lists Vera Institute's projects; \"|\" separates multiple). Vera…",
+      "promptFramed": true,
+      "lastProgressAt": 1791763711090,
+      "tokens": 38603,
+      "toolCalls": 5,
+      "durationMs": 29909,
+      "resultPreview": "{\"verdicts\":[{\"fips\":\"01125\",\"verdict\":\"accept\",\"final_year\":2021,\"reason\":\"I read both cited sources and they hold up. The Tuscaloosa Thread article, dated Nov 11, 2021, reports a unanimous Tuscaloosa County Commission vote at a specially called meeting to proceed with the $13.1M expansion of the jail's medical and mental-health facilities, using American Rescue Plan funds. The Patch article, pos…"
+    }
+  ],
+  "totalTokens": 191542,
+  "totalToolCalls": 52
+}

@@ -1,0 +1,72 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "35001",
+  "id": "894",
+  "state": "NM",
+  "county": "Bernalillo County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $150.0M (2002) | Jail Expansion: Amount unknown (2006)",
+  "research_status": "unverified",
+  "approved_year": null,
+  "approval_event": "",
+  "approval_date": "",
+  "evidence_quote": "",
+  "source_urls": [
+   "https://correctionalnews.com/2005/12/09/desert-storm/",
+   "https://nmlegis.gov/Sessions/98%20Regular/capitaloutlays/senate/SCO0441.html"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "Vera's 2002 is the opening year of the Metropolitan Detention Center: 'The new $86 million Bernalillo County Metropolitan Detention Center began taking inmates in December 2002.' Correctional News also says: 'Finally, in 2000, the city and county released bonds to initiate designs for an all-new jail.' That is one ambiguous source. A 1998 state capital outlay request already refers to 'the county jail site' on the Southwest Mesa, so a formal approval probably came in 2000 or earlier. I found no dated commission vote or bond election. A likely candidate is 2000 or earlier, but this is not established. The 2006 expansion is a later project, so first_project does not change.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "Finally, in 2000, the city and county released bonds to initiate designs for an all-new jail. ... While both governments fund jail operations, the county alone was responsible for building the new facility ... The new $86 million Bernalillo County Metropolitan Detention Center began taking inmates in December 2002",
+  "verifier_sources": [
+   "https://correctionalnews.com/2005/12/09/desert-storm/"
+  ],
+  "final_status": "bounded",
+  "final_year": 2002,
+  "pass_": 2,
+  "upper_bound": 2000,
+  "bound_event": "Bonds released in 2000 by the city/county to begin designing the new Metropolitan Detention Center (county solely responsible for construction; opened Dec 2002).",
+  "bound_quote": "Finally, in 2000, the city and county released bonds to initiate designs for an all-new jail.",
+  "bound_urls": [
+   "https://correctionalnews.com/2005/12/09/desert-storm/"
+  ],
+  "bound_verdict": "accept",
+  "bound_reason": "The Correctional News article (Dec 2005) contains the quoted sentence. It says the county alone paid for building the facility, the $86M MDC opened in December 2002, and the 2000 bond release was for designing this same new jail, which matches Vera's 2002 'New Jail' entry. Releasing or issuing bonds for the project in 2000 shows it had been funded and approved by then, so 2000 is a valid upper bound. The wording is somewhat ambiguous and rests on a single trade-press source. Two searches and the NM legislative bills I checked (SB443 of 2000 and HB609 of 1996, both about water and sewer) produced no earlier dated commission vote or bond election, so I could not lower the bound.",
+  "notes_pass2": "Vera's 2002 is the year the MDC opened (Dec 2002, $86M). Correctional News (2005) says bonds were released in 2000 to start design, which sets the upper bound of 2000. That rests on a single trade-press source with ambiguous wording ('released bonds'). A 1998 state capital outlay request (SCO 441, Sen. Aragon) already refers to 'the Bernalillo county jail site' on the Southwest Mesa, so planning was under way by 1998. However, it is not proof of formal approval. I found no dated commission vote, GRT bond resolution or bond election. The 2005 LFC FIR (SB 882) says only that the county pays all MDC debt service (about $8M a year). An attempt to read the county CAFRs on saonm.org failed with a connection error. The 2006 expansion is a later project.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "35001",
+  "county": "Bernalillo County",
+  "outcome": "concern",
+  "issue_types": [
+   "bound_improvable"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Correctional News (Dec 2005): \"Finally, in 2000, the city and county released bonds to initiate designs for an all-new jail.\" ... \"While both governments fund jail operations, the county alone was responsible for building the new facility\" ... \"The new $86 million Bernalillo County Metropolitan Detention Center began taking inmates in December 2002.\" 2017 Bernalillo GRT bond OS: \"Bernalillo County, New Mexico Gross Receipts Tax Revenue Bonds, Series 1996B, issued in the aggregate principal amount of $61,260,000, dated December 1, 1996 and issued December 12, 1996\"",
+  "evidence_urls": [
+   "https://correctionalnews.com/2005/12/09/desert-storm/",
+   "https://emma.msrb.org/ER1090555-ER853500-ER1254093.pdf"
+  ],
+  "defeat_order_note": "No Defeated entries in the tooltip. The 2006 'Jail Expansion' is a later passed project.",
+  "rationale": "The Correctional News sentence and the Dec 2002 opening of the $86M MDC are confirmed. Both auto_flags are misplaced. The 2000 bound rests on a bond release, not on the opening. The 'Amount unknown' refers to the 2006 expansion, not to the $150M 2002 New Jail, which clearly matches the MDC. The bound is valid but rests on one trade-press sentence ('released bonds'). Possible improvement: the 2017 GRT official statement I extracted lists Series 1996B GRT revenue bonds ($61.26M, issued Dec 12, 1996) and Series 1997 ($17.9M). Together, about $79M is close to the $86M MDC cost, and the notes say the county pays all MDC debt service. However, no text I read states the 1996B or 1997 purpose, so I cannot lower the bound to 1996. Recommend checking the 1996B purpose in a late-1990s Bernalillo CAFR or official statement. If it financed the MDC, the bound or exact year would move to 1996. Two WebSearches found no dated commission vote or bond election."
+ },
+ "judge_votes": {}
+}

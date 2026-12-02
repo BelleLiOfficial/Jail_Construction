@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "30111",
+  "id": "840",
+  "state": "MT",
+  "county": "Yellowstone County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Defeated New Jail: $9.3M (2015) | Jail Expansion: $19.8M (2017)"
+ },
+ {
+  "fips": "31001",
+  "id": "841",
+  "state": "NE",
+  "county": "Adams County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "New Jail: $40.7M (2022)"
+ },
+ {
+  "fips": "31019",
+  "id": "843",
+  "state": "NE",
+  "county": "Buffalo County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $35.7M (2008)"
+ },
+ {
+  "fips": "31109",
+  "id": "852",
+  "state": "NE",
+  "county": "Lancaster County",
+  "first_project": "New Jail",
+  "vera_year": 2009,
+  "tooltip": "Defeated New Jail: $94.7M (2008) | New Jail: $95.0M (2009) | Jail Expansion (Pending): $78.8M (2020)"
+ },
+ {
+  "fips": "31153",
+  "id": "860",
+  "state": "NE",
+  "county": "Sarpy County",
+  "first_project": "New Jail",
+  "vera_year": 2021,
+  "tooltip": "Defeated Jail Expansion: $27.0M (2002) | New Jail: $80.3M (2021)"
+ }
+]

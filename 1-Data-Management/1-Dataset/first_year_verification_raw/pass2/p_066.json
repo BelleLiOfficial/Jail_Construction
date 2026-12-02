@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "40017",
+  "id": "1068",
+  "state": "OK",
+  "county": "Canadian County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2013,
+  "tooltip": "Defeated New Jail: Amount unknown (2011) | Jail Expansion: $6.6M (2013) | Defeated New Jail: $36.4M (2008)",
+  "pass1_notes": "Voters defeated the 2008 and later tax/bond jail proposals. Commissioners then scaled down to a roughly $5M facility paid from the existing county budget, which opened in November 2013 with 120 beds. I found no dated source for the commissioners' vote approving the scaled-down project; it was likely 2011-2012, but that is unconfirmed. No passed project in the tooltip was approved earlier.",
+  "pass1_urls": [
+   "https://www.news9.com/story/5e34d824e0c96e774b355b7a/new-jail-opens-in-canadian-county",
+   "https://okcfox.com/archive/new-jail-to-open-in-canadian-co-to-address-overcrowding"
+  ]
+ },
+ {
+  "fips": "40027",
+  "id": "1069",
+  "state": "OK",
+  "county": "Cleveland County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2006,
+  "tooltip": "Jail Expansion: Amount unknown (2006) | New Jail: $35.5M (2012)",
+  "pass1_notes": "I found no 2005-2006 approval of a jail expansion. A March 11, 2007 AP story says commissioners were only 'considering whether to purchase land in north Norman for a possible jail expansion' under state Health Department pressure. That effort apparently became the new jail: voters approved a 1/4% sales tax for a new $40M jail on Dec 9, 2008 (5,610-3,661). That is the tooltip's New Jail $35.5M (2012), which opened 2012. If Vera's 2006 'Jail Expansion' is just the early stage of that same facility, the first approval would be 2008. That is not established, so I left this unverified.",
+  "pass1_urls": [
+   "https://newson6.com/story/5e3688db2f69d76f6209f2ae/commissioners-considering-land-buy-for-jail",
+   "https://www.news9.com/story/5e35067fe0c96e774b36e412/cleveland-county-voters-approve-sales-tax-increase"
+  ]
+ },
+ {
+  "fips": "40031",
+  "id": "1070",
+  "state": "OK",
+  "county": "Comanche County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003)",
+  "pass1_notes": "Search snippets (NonDoc) say the Comanche County Detention Center, run by the County Facilities Authority, 'was built in 2003'. The approval was likely earlier, before 2002, but I found no dated source for the authority/commission approval or any jail tax or bond election. The sales tax votes found (June 24, 2014; March 2, 2021) are for jail operations, not construction. All 4 searches used.",
+  "pass1_urls": [
+   "https://dev.nondoc.com/?p=32968",
+   "https://www.southwestledger.news/node/15824"
+  ]
+ },
+ {
+  "fips": "40051",
+  "id": "1076",
+  "state": "OK",
+  "county": "Grady County",
+  "first_project": "New Jail",
+  "vera_year": 2002,
+  "tooltip": "New Jail: $30.5M (2002) | Defeated Jail Expansion: $43.2M (2004) | Jail Expansion: $4.7M (2019)",
+  "pass1_notes": "4 searches found no dated record of a Grady County jail sales tax election, bond, or commission approval for the ~2002 new jail. State Auditor (sai.ok.gov) and OSU county sales-tax summary PDFs return 403 to WebFetch, and search snippets did not show a Grady jail tax entry.",
+  "pass1_urls": []
+ }
+]

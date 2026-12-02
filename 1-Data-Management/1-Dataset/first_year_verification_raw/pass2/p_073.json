@@ -1,0 +1,56 @@
+[
+ {
+  "fips": "46109",
+  "id": "1175",
+  "state": "SD",
+  "county": "Roberts County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $10.2M (2008)",
+  "pass1_notes": "The county history page says only that 'the County built a $7,000,000 Jail/Juvenile Detention Center which opened in April of 2008'. That is an opening date, not an approval date. I found no commission or bond approval date.",
+  "pass1_urls": [
+   "https://robertscosd.gov/"
+  ]
+ },
+ {
+  "fips": "47001",
+  "id": "1179",
+  "state": "TN",
+  "county": "Anderson County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: $3.6M (2008) | Jail Expansion: $34.4M (2011) | Jail Expansion: $20.2M (2012) | Jail Expansion: $13.5M (2013)",
+  "pass1_notes": "I found no source for the 2008 $3.6M project. The 2006 OREA report says Anderson was in the 'early planning or talking stages of new jail construction projects' as of a July 2005 survey. The main 212-bed expansion is a different project from the 2008 one. A Nov 2013 Iwanski column on Oak Ridge Today says 'the decision to expand the jail was made in 2011', which matches the 2011 $34.4M Vera entry, not the 2008 target. I could not identify what the 2008 $3.6M entry refers to or date its approval.",
+  "pass1_urls": [
+   "https://oakridgetoday.com/tag/jail-expansion/",
+   "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf"
+  ]
+ },
+ {
+  "fips": "47011",
+  "id": "1184",
+  "state": "TN",
+  "county": "Bradley County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005) | Jail Expansion: $3.9M (2018)",
+  "pass1_notes": "The 2006 OREA report (Appendix A, projects built or started since July 2002) lists Bradley as a totally new jail with a justice center ($39,215 per bed). The TDOC July 2005 jail summary notes a 'New Justice Center' with 408 certified beds, up from 117 in 2003-04. That supports a new jail opening around 2005. I found no dated commission vote or bond approval, and approval was likely earlier (around 2001-2003).",
+  "pass1_urls": [
+   "https://www.tennessee.gov/content/dam/tn/correction/documents/JailJuly2005.pdf",
+   "https://www.comptroller.tn.gov/content/dam/cot/orea/advanced-search/orea-reports-2006/2006_OREA_JailConstr.pdf"
+  ]
+ },
+ {
+  "fips": "47035",
+  "id": "1194",
+  "state": "TN",
+  "county": "Cumberland County",
+  "first_project": "New Jail",
+  "vera_year": 2004,
+  "tooltip": "New Jail: $59.8M (2004) | Defeated Jail Expansion: $18.4M (2010) | Jail Expansion: $20.0M (2014)",
+  "pass1_notes": "I found no dated approval source. Wikipedia says the old courthouse served until 2009, 'when a new justice center was built'. The jail is at 90 Justice Center Dr, Crossville. Cumberland was not listed in the 2006 OREA survey appendix. Search results about a 1999 groundbreaking and 2003 opening concern Cumberland County, NC, not TN.",
+  "pass1_urls": [
+   "https://en.wikipedia.org/wiki/Cumberland_County_Courthouse_(Tennessee)"
+  ]
+ }
+]

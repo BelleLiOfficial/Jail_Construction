@@ -1,0 +1,55 @@
+[
+ {
+  "fips": "27109",
+  "id": "727",
+  "state": "MN",
+  "county": "Olmsted County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2003,
+  "tooltip": "Jail Expansion: Amount unknown (2003)",
+  "pass1_notes": "The county site says the Adult Detention Center opened in 1993 with 100 beds and has since expanded to 202 beds. It gives no date for the expansion or its approval, and I found no record of the board vote.",
+  "pass1_urls": [
+   "https://www.olmstedcounty.gov/government/county-departments/sheriffs-office/adult-detention-center-adc/about-adult-detention-center-adc"
+  ]
+ },
+ {
+  "fips": "27115",
+  "id": "729",
+  "state": "MN",
+  "county": "Pine County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: Amount unknown (2008)",
+  "pass1_notes": "In June 2003 MPR reported the board was deadlocked on a justice center site. The new courthouse/government center, which includes a 137-bed jail designed by BKV, opened on October 22, 2007 according to MN Judicial Branch search snippets. That suggests approval came around 2003-2005, but I found no dated board vote. Vera's 2008 date may be too late.",
+  "pass1_urls": [
+   "https://archive.mpr.org/stories/2003/06/13/pine-county-might-become-only-county"
+  ]
+ },
+ {
+  "fips": "27119",
+  "id": "731",
+  "state": "MN",
+  "county": "Polk County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $37.2M (2008)",
+  "pass1_notes": "A 2000 state bond bill (HF 2705) proposed $3.25M for a Polk County regional jail in Crookston, but it is unclear whether it passed or is the same project. I found no dated county board approval of the $37.2M justice center/jail.",
+  "pass1_urls": [
+   "https://www.revisor.mn.gov/bills/81/2000/0/HF/2705"
+  ]
+ },
+ {
+  "fips": "27123",
+  "id": "732",
+  "state": "MN",
+  "county": "Ramsey County",
+  "first_project": "New Jail",
+  "vera_year": 2003,
+  "tooltip": "New Jail: Amount unknown (2003)",
+  "pass1_notes": "The new Law Enforcement Center jail ($47M, about 414-486 beds) was 'Completed in October 2003', so Vera's 2003 is the completion year and approval was almost certainly earlier (late 1990s to 2000). No dated source for the board approval or bond vote was found. The county newsletter PDF link returned 404. Used 3 searches.",
+  "pass1_urls": [
+   "https://correctionalnews.com/2005/12/09/saving-design/",
+   "https://mcgough.com/?p=8107"
+  ]
+ }
+]

@@ -1,0 +1,73 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "18059",
+  "id": "408",
+  "state": "IN",
+  "county": "Hancock County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $52.8M (2019)",
+  "research_status": "confirmed",
+  "approved_year": 2019,
+  "approval_event": "Hancock County Council approved a county income tax increase (1.74% to 1.94%) to fund the new 400-bed jail",
+  "approval_date": "week of 2019-07-12",
+  "evidence_quote": "The Hancock County Council this week approved an increase in the county income tax to fund a new 400-bed jail",
+  "source_urls": [
+   "https://wrtv.com/news/local-news/hancock-county-residents-face-tax-hike-to-fund-new-jail",
+   "https://www.wfyi.org/news/articles/hancock-co-still-weighing-how-to-address-jail-overcrowding",
+   "https://www.ibj.com/articles/68747-local-voters-approve-tax-hikes-for-schools-but-not-for-jail-expansion"
+  ],
+  "confidence": "high",
+  "first_project_should_change": false,
+  "notes": "The WRTV article is dated July 12, 2019. Voters defeated a $55M property-tax referendum for a justice complex/jail package in May 2018, which does not count. A WFYI article from Nov 30, 2018 says the county was 'still weighing' options, so no formal approval was found before 2019.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2019,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "18059",
+  "county": "Hancock County",
+  "outcome": "concern",
+  "issue_types": [
+   "defeat_ordering",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "WRTV (posted July 12, 2019): \"The Hancock County Council this week approved an increase in the county income tax to fund a new 400-bed jail\". IPM (Feb 6, 2019): \"The county council could vote on the proposed tax hike as early as next week.\" WFYI (Nov 30, 2018): the article headline describes the county as \"Still Weighing How To Address Jail Overcrowding\". IBJ (May 9, 2018): \"Voters rejected a referendum designed to raise $55 million\".",
+  "evidence_urls": [
+   "https://www.wrtv.com/news/local-news/hancock-county-residents-face-tax-hike-to-fund-new-jail",
+   "https://www.ipm.org/2019-02-06/hancock-co-residents-weigh-in-on-proposed-income-tax-hike-to-fund-new-jail",
+   "https://www.wfyi.org/news/articles/hancock-co-still-weighing-how-to-address-jail-overcrowding",
+   "https://wfyi.org/news/articles/hancock-county-officials-say-theyll-build-jail-despite-failed-referendum",
+   "https://www.ibj.com/articles/68747-local-voters-approve-tax-hikes-for-schools-but-not-for-jail-expansion"
+  ],
+  "defeat_order_note": "The tooltip lists no Defeated entry. In reality, a property-tax referendum for a $55M safety and security project that included a new jail was defeated in May 2018, before the 2019 approval. If defeat_before_pass were based on actual events, it would be 1. Coded from Vera's tooltip, it is 0.",
+  "rationale": "The quote and the 2019 date are verified (the WRTV article is dated July 12, 2019). Adopting a dedicated jail income tax counts as a formal approval. The Feb 2019 coverage shows the vote was still pending, and the Nov 2018 and May 2018 coverage shows only officials' stated intent plus a defeated referendum. The state's enabling authorization for a tax of up to 0.2% is state legislation, not a county approval. I found no earlier formal county approval, so first_year = 2019 holds. The concern is only that the May 2018 defeated referendum for the same jail is missing from Vera's tooltip, which affects defeat_before_pass. Searches used: 1 of 2."
+ },
+ "judge_votes": {}
+}

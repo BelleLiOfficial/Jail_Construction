@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "38035",
+  "id": "1004",
+  "state": "ND",
+  "county": "Grand Forks County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $24.2M (2007) | New Jail: $21.4M (2022)"
+ },
+ {
+  "fips": "38053",
+  "id": "1005",
+  "state": "ND",
+  "county": "McKenzie County",
+  "first_project": "New Jail",
+  "vera_year": 2017,
+  "tooltip": "New Jail: $72.9M (2017)"
+ },
+ {
+  "fips": "38057",
+  "id": "1006",
+  "state": "ND",
+  "county": "Mercer County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2017,
+  "tooltip": "Jail Expansion: $14.1M (2017)"
+ },
+ {
+  "fips": "38061",
+  "id": "1007",
+  "state": "ND",
+  "county": "Mountrail County",
+  "first_project": "New Jail",
+  "vera_year": 2016,
+  "tooltip": "New Jail: $26.1M (2016)"
+ },
+ {
+  "fips": "38079",
+  "id": "1009",
+  "state": "ND",
+  "county": "Rolette County",
+  "first_project": "New Jail",
+  "vera_year": 2018,
+  "tooltip": "New Jail: $10.2M (2018)"
+ }
+]

@@ -1,0 +1,80 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "13115",
+  "id": "259",
+  "state": "GA",
+  "county": "Floyd County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2022,
+  "tooltip": "Jail Expansion: $6.4M (2022)",
+  "research_status": "corrected",
+  "approved_year": 2013,
+  "approval_event": "Voters passed the 2013 SPLOST referendum (Nov 2013). It included the first phase of the Jail Medical/Mental Health Facility Expansion. Phase II was funded by the 2017 SPLOST, which passed 6,624-4,278, and the project was completed in March 2022.",
+  "approval_date": "2013-11",
+  "evidence_quote": "2013 SPLOST Projects ... PASSED: 6,885 - 6,801 (50.3%) ... $65 M; [2017 SPLOST project page:] includes completion of Jail Medical from 2013 SPLOST",
+  "source_urls": [
+   "https://floydcountyga.gov/splost/splost_projects/2013_splost_projects.php",
+   "https://floydcountyga.gov/splost/splost_projects/2017_splost_projects.php",
+   "https://www.floydcountyga.gov/node/19626",
+   "https://www.georgiahealthnews.com/?p=43035",
+   "https://www.pressreader.com/usa/rome-news-tribune/20190415/281831465123152"
+  ],
+  "confidence": "medium",
+  "first_project_should_change": false,
+  "notes": "Vera's 2022 $6.4M Jail Expansion appears to be the jail medical/mental health wing. Search excerpts said it grand-opened in March 2022 and was funded with $2.2M from the 2013 SPLOST plus $5.2M from the 2017 SPLOST. The 2017 ballot list showed 'Jail medical facility Phase II, $5,200,000'. Georgia Health News reported on July 31, 2018 that a contract award was expected that September. The county SPLOST pages I could fetch give the 2013 and 2017 vote results but not the project lines. The link between the 2013 SPLOST and the jail project comes from search-result excerpts of county project pages and the Rome News-Tribune, which I could not fetch (404/403). That is why confidence is medium. The 1996 SPLOST also had a jail upgrade, but that is a separate, unrelated earlier project.",
+  "verdict": "accept",
+  "verifier_final_year": 2013,
+  "verifier_reason": "Voters approved the 2013 Floyd County SPLOST in Nov 2013. The county page I fetched confirms the result: 'PASSED: 6,885 - 6,801 (50.3%)', $65M, multi-purpose. That page does not list projects, and the county project and finance-report pages return 404 to fetch. The link between the 2013 SPLOST and the jail project therefore rests on search-result excerpts, which agree with each other. The county project page 'Jail Medical / Mental Health Facility Expansion' is listed as a 2013 SPLOST capital project, marked approved, $2.2M budget, completed 2021. A 2017 Rome News-Tribune excerpt says the 2013 SPLOST held $2.2M to add beds to the jail's 4-bed infirmary. The 2017 SPLOST later added $5.2M for 'Jail Medical Phase II'. That combined medical and mental health wing is Vera's 2022 project, and $2.2M + $5.2M is roughly Vera's $6.4M figure. The 2013 version was later re-scoped, which the coding rule says counts, so 2013 is the earliest formal approval. I found nothing earlier: the 1996 SPLOST jail work is unrelated. Georgia Health News (Jul 31, 2018) shows the commission still 'moving forward with plans' in 2018, which fits a project already funded earlier. Confidence: medium.",
+  "verifier_quote": "[floydcountyga.gov 2013 SPLOST page] 'PASSED: 6,885 - 6,801 (50.3%)'; [search result title at floydcountyga.gov/splost/project/...] 'Jail Medical / Mental Health Facility Expansion' (listed under 2013 SPLOST capital projects, approved, $2,200,000); [Georgia Health News, Jul 31, 2018] 'The Floyd County Commission is moving forward with plans for a new medical and mental health wing at the jail'",
+  "verifier_sources": [
+   "https://floydcountyga.gov/splost/splost_projects/2013_splost_projects.php",
+   "https://floydcountyga.gov/splost/splost_projects/2017_splost_projects.php",
+   "https://www.floydcountyga.gov/splost/project/jail-medical-mental-health-facility-expansion",
+   "https://www.georgiahealthnews.com/?p=43035",
+   "https://www.pressreader.com/usa/rome-news-tribune/20170702/281543700944537"
+  ],
+  "final_year": 2013,
+  "final_status": "corrected",
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "13115",
+  "county": "Floyd County",
+  "outcome": "concern",
+  "issue_types": [
+   "other"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "[floydcountyga.gov 2013 SPLOST page, read directly] 'PASSED: 6,885 - 6,801 (50.3%)' '$65 M'; [2017 SPLOST page, read directly] 'PASSED: 6,624 - 4,278 (60.8%)'; [Georgia Health News, July 31, 2018, read directly] 'The Floyd County Commission is moving forward with plans for a new medical and mental health wing at the jail'; [search excerpt only, Rome News-Tribune 2017] 'The 2013 SPLOST contains $2.2 million that will be used to add six to eight beds to the existing fourbed infirmary'",
+  "evidence_urls": [
+   "https://floydcountyga.gov/splost/splost_projects/2013_splost_projects.php",
+   "https://floydcountyga.gov/splost/splost_projects/2017_splost_projects.php",
+   "https://www.georgiahealthnews.com/?p=43035",
+   "https://www.pressreader.com/usa/rome-news-tribune/20170702/281543700944537"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "SOURCE: I confirmed the 2013 SPLOST result (passed 6,885-6,801, $65M) and the 2017 result from the county pages. Neither page lists projects, so the coded evidence fragment '[2017 SPLOST project page:] includes completion of Jail Medical from 2013 SPLOST' is not on the cited 2017_splost_projects.php page. It appears only in search excerpts of a county project page (node/19626), which returns 404. The county project pages, the SPLOST finance reports and the PressReader articles all return 404 or 403. Every statement that the 2013 SPLOST funded the jail medical project is therefore a search-engine excerpt that no one in this pipeline has fetched. The excerpts do agree with each other: the 2013 SPLOST held $2.2M for the jail infirmary, the 2017 SPLOST held $5.2M for 'Jail Medical Phase II', and a 2019 RNT piece describes the facility as combining both. RULE: The coded event is the Nov 2013 SPLOST referendum, a formal voter approval. The auto-flag word 'completed' refers only to the 2022 completion context, not to the coded event. PROJECT/SCOPE: The 2013 line was for a much smaller project, 6-8 beds added to a 4-bed infirmary at $2.2M. Vera's $6.4M wing is the ~60-bed medical/mental health unit, funded mostly by the 2017 SPLOST. The county treats the two as phases of one project ('completion of Jail Medical from 2013 SPLOST'), so under the 're-scoped earlier version counts' rule 2013 is defensible. If the 2013 infirmary add-on were judged a different project, the first approval would be the Nov 2017 SPLOST. EARLIER: No earlier approval found, and the 1996 SPLOST jail work is unrelated. I do not propose a change, but the 2013 link rests entirely on unfetched search excerpts, and the 2013-vs-2017 scope question should be noted.",
+  "fips_note": ""
+ },
+ "judge_votes": {}
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "47059",
+  "id": "1206",
+  "state": "TN",
+  "county": "Greene County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | Jail Expansion: Amount unknown (2014)"
+ },
+ {
+  "fips": "47063",
+  "id": "1208",
+  "state": "TN",
+  "county": "Hamblen County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2005,
+  "tooltip": "Jail Expansion: Amount unknown (2005) | Jail Expansion: Amount unknown (2009) | New Jail: $89.6M (2019)"
+ },
+ {
+  "fips": "47065",
+  "id": "1209",
+  "state": "TN",
+  "county": "Hamilton County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: $7.0M (2002) | Jail Expansion: Amount unknown (2007) | Jail Expansion: $25.6M (2017)"
+ },
+ {
+  "fips": "47079",
+  "id": "1214",
+  "state": "TN",
+  "county": "Henry County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: Amount unknown (2008)"
+ },
+ {
+  "fips": "47093",
+  "id": "1221",
+  "state": "TN",
+  "county": "Knox County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2008,
+  "tooltip": "Jail Expansion: Amount unknown (2008) | Jail Expansion: Amount unknown (2011) | Jail Expansion: Amount unknown (2017)"
+ }
+]

@@ -1,0 +1,82 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "19193",
+  "id": "511",
+  "state": "IA",
+  "county": "Woodbury County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $79.9M (2021)",
+  "research_status": "pass2_corrected",
+  "approved_year": 2006,
+  "approval_event": "Board of Supervisors awarded the jail expansion contract to Chris Hansen Construction and directed $800,000 GO Capital Loan Notes to fund it (Feb. 14, 2006). Note issuance was authorized by Resolutions #10,036/#10,037 on Mar. 28, 2006.",
+  "approval_date": "",
+  "evidence_quote": "Woodbury County Board minutes 2/14/2006: \"Bob Lee of RML Architects presented his recommendations on the jail expansion bids. Motion by Boykin second by Monson to award the contract for the jail expansion project base bid and alternatives 1 and 2 to Chris Hansen Construction.\" ... \"Motion by Boykin second by Batcheller to request the Treasurer to proceed with an $800,000.00 Capital Loan Note to fund the contract for the Jail Expansion Project and others to be determined.\"",
+  "source_urls": [
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2006-02-14/",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2006-03-28/",
+   "https://woodburycountyiowa.gov/supervisors/meetings/minutes/2002-10-22",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2004-08-31/"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "10/22/2002 board minutes record only an architect agreement: 'approve an agreement with RML Architects not to exceed $250,000.00 to provide a design and information on an expansion of the county jail. Carried 5-0.' This does not count as project approval. 5/27/2003 minutes show the board reviewed 'plans for a jail addition'. 8/31/2004 minutes say the county 'is in the process of expanding the jail facilities' and accept a $250K city grant. No dated formal project, bond, or financing approval was found; it was likely 2003-2004, but this is unconfirmed. The 2021 new jail (2020 referendum) is later and does not affect first_project.",
+  "verdict": "accept",
+  "verifier_final_year": 2006,
+  "verifier_reason": "The 2/14/2006 minutes are verified: the contract award and the $800K capital loan note for the Jail Expansion Project. The 3/28/2006 Resolutions #10,036 and #10,037 authorized the Series 2006 notes. I re-checked the Woodbury minutes from June 2002 to March 2006 for an earlier formal approval and found none. The 10/22/2002 item is an architect design agreement only, and there was a reconsideration request on 10/29/2002. The 2003 entries are discussions or plan reviews with no vote. The 2003 and 2004 capital loan notes were for courthouse/district health and general public buildings. The 8/31/2004 Res. 9840 accepted a city grant for site purchase only. The 10/4/2005 vote covered architect fees only. The 2/7/2006 bid opening is the first construction step. Confidence is moderate, because the 2006 project may be a scaled-down version of the 2002 concept, but it is the same RML-designed jail expansion.",
+  "verifier_quote": "Motion by Boykin second by Monson to award the contract for the jail expansion project base bid and alternatives 1 and 2 to Chris Hansen Construction. Carried 3-1; Clausen opposed. ... Motion by Boykin second by Batcheller to request the Treasurer to proceed with an $800,000.00 Capital Loan Note to fund the contract for the Jail Expansion Project and others to be determined.",
+  "verifier_sources": [
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2006-02-14/",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2006-03-28/",
+   "https://woodburycountyiowa.gov/supervisors/meetings/minutes/2002-10-22",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2004-08-31/",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2006-02-07/"
+  ],
+  "final_status": "corrected",
+  "final_year": 2006,
+  "pass_": 2,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "I crawled every board minute from June 2002 through 2006 directly on the county site. The 2002 entry Vera records matches the 10/22/2002 RML architect agreement, which is design only. Later steps: 4/2003, jail decision process and architectural proposal discussed; 5/27/2003, plans for a jail addition reviewed; 8/31/2004 Resolution 9840 accepted a $250K Sioux City grant 'for the purpose of purchasing an additional site needed for the construction of such facility' (site purchase only); 10/4/2005, Riverboat funds used for architect fees for LEC alterations. Bid opening for 'Jail expansion work' was 2/7/2006, and the contract award and financing came 2/14/2006, with notes authorized 3/28/2006 (Iowa Code 331.441(2)(b)(5) essential purpose, no referendum). No formal approval of the expansion before 2006 was found, and none at all in 2002. Low confidence because the 2006 project (about $800K in-building jail alterations) may be a scaled-down version of the 2002-2004 expansion concept. If the 2004 grant resolution were counted as approval, the year would be 2004. The 2021 new jail is unrelated. No web searches used.",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "19193",
+  "county": "Woodbury County",
+  "outcome": "concern",
+  "issue_types": [
+   "wrong_project",
+   "other"
+  ],
+  "source_check": "verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "Minutes 2/14/2006: \"Motion by Boykin second by Monson to award the contract for the jail expansion project base bid and alternatives 1 and 2 to Chris Hansen Construction. Carried 3-1; Clausen opposed.\" ... \"Motion by Boykin second by Batcheller to request the Treasurer to proceed with an $800,000.00 Capital Loan Note to fund the contract for the Jail Expansion Project and others to be determined.\" Minutes 10/22/2002: \"approve an agreement with RML Architects not to exceed $250,000.00 to provide a design and information on an expansion of the county jail. Carried 5-0.\" Resolution 9840 (8/31/2004): \"Woodbury County, Iowa is in the process of expanding the jail facilities ... seeking a grant from the City of Sioux City for the purpose of purchasing an additional site needed for the construction of such facility\". County LEC Expansion Committee report (7/23/2019): \"Expanded (Twice) 1999 & 2006 by Double Bunking Cells \u2013 234 Beds\"; \"Inmate housing expanded (1999/2006 State grants requests to double-bunk beds in cells)- to 234\".",
+  "evidence_urls": [
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2006-02-14/",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2006-03-28/",
+   "https://woodburycountyiowa.gov/supervisors/meetings/minutes/2002-10-22",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2004-08-31/",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2006-02-07/",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2003-05-27/",
+   "https://filearchive.woodburycountyiowa.gov/documents/images/Employees/9d_LEC_Expansion_committee__citizen_advisory_group_recommendation_07-23-19.pdf"
+  ],
+  "defeat_order_note": "",
+  "rationale": "SOURCE: I verified the 2/14/2006 contract award and $800K capital loan note, the 3/28/2006 Res. #10,036/#10,037 for the $800,000 GO Capital Loan Notes Series 2006 (for public building additions), the 2/7/2006 bid opening for 'Jail expansion work', the 10/22/2002 RML design agreement (design only, so excluded) and the 8/31/2004 Res. 9840 (grant for land purchase only, so excluded). I re-scanned the cached 2003-2006 minutes. The 2003 items (CADR corrective action, programming report, jail decision process, 5/27/2003 plan review) contain no vote approving the expansion. The 5/3/2005 item on 40 extra bunks costing $11,743 was only a board consensus. The 10/4/2005 item covered architect fees only. So 2006 is the first formal approval of the project that was actually carried out. CONCERN (project identity): Vera's 2002 'Jail Expansion: Amount unknown' almost certainly reflects the 2002 RML design agreement for a jail addition. Through 2004 that concept needed a new site. What the board approved in 2006 was a much smaller in-building double-bunking alteration, about $800K shared with 'others to be determined'. The county's 2019 report describes it as double-bunking that took the jail to 234 beds and was tied to 2006 state grant requests. Coding 2006 assumes the 2006 alteration is a re-scoped version of the 2002 project. If it is instead a different project and the 2002 addition was abandoned, the record would be unverified, or arguably not a passed project at all. In either reading, first_year moves 4 years after Vera's year, which matters for treatment timing. The 2004 site-grant resolution is excluded under the rule as site purchase. The report also mentions '2006 State grants requests'. If the board voted in 2005 to apply for a state grant with a county match, that would be an earlier approval under the rule, but I found no such vote in the 2005 minutes I scanned. One search added nothing earlier. I propose no change; the record should stay low-confidence and be reviewed by hand."
+ },
+ "judge_votes": {}
+}

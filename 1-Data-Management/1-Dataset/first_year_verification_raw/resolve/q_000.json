@@ -1,0 +1,71 @@
+{
+ "why": "reviewer concern",
+ "record": {
+  "fips": "01003",
+  "id": "1",
+  "state": "AL",
+  "county": "Baldwin County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $78.8M (2020)",
+  "research_status": "confirmed",
+  "approved_year": 2020,
+  "approval_event": "Baldwin County Commission financed the Corrections Center expansion (Jail Tower B) with the first of two bond issues",
+  "approval_date": "2020",
+  "evidence_quote": "funded by a pair of bond issues in 2020 and 2021",
+  "source_urls": [
+   "https://www.lagniappemobile.com/news/construction-begins-on-baldwin-county-jail-addition/article_7307ce3b-f060-5296-8f4e-3117147f1cea.amp.html",
+   "https://mynbc15.com/news/local/65-million-new-corrections-center-in-bay-minette-breaks-ground",
+   "https://www.fox10tv.com/2025/10/21/ribbon-cutting-baldwin-county-jail-expansion-close-hand"
+  ],
+  "confidence": "low",
+  "first_project_should_change": false,
+  "notes": "The quote comes from a search-result summary attributed to the Lagniappe article. The Lagniappe page returned HTTP 429 and could not be fetched directly. The NBC15 article (groundbreaking Jan 2022) says only 'Bond issues will pay for the new $65 million expansion.' Coverage says the project was planned for about five years and an earlier $40M proposal existed, so a commission vote before 2020 is possible but was not found.",
+  "verdict": "",
+  "verifier_final_year": null,
+  "verifier_reason": "",
+  "verifier_quote": "",
+  "verifier_sources": [],
+  "final_status": "confirmed",
+  "final_year": 2020,
+  "pass_": 1,
+  "upper_bound": null,
+  "bound_event": "",
+  "bound_quote": "",
+  "bound_urls": [],
+  "bound_verdict": "",
+  "bound_reason": "",
+  "notes_pass2": "",
+  "review_change": "",
+  "review_prev_status": "",
+  "review_prev_year": null,
+  "review_prev_bound": null,
+  "review_quote": "",
+  "review_urls": [],
+  "review_rationale": "",
+  "review_judges": "",
+  "pre2002": 0
+ },
+ "review": {
+  "fips": "01003",
+  "county": "Baldwin County",
+  "outcome": "concern",
+  "issue_types": [
+   "unsupported_confirmation",
+   "earlier_approval_exists"
+  ],
+  "source_check": "partially_verified",
+  "proposed_status": null,
+  "proposed_year": null,
+  "proposed_bound": null,
+  "evidence_quote": "NBC15 (Jan 4, 2022): \"Bond issues will pay for the new $65 million expansion.\" ... \"It's been in the planning stage for five years now.\" Fox10 (Oct 21, 2025): \"the county borrowed $64-million dollars to add a new cell block tower\"; \"The vision of a new jail in Baldwin County was first talked about 10 years ago.\"",
+  "evidence_urls": [
+   "https://mynbc15.com/news/local/65-million-new-corrections-center-in-bay-minette-breaks-ground",
+   "https://www.fox10tv.com/2025/10/21/ribbon-cutting-baldwin-county-jail-expansion-close-hand",
+   "https://www.lagniappemobile.com/news/construction-begins-on-baldwin-county-jail-addition/article_7307ce3b-f060-5296-8f4e-3117147f1cea.amp.html"
+  ],
+  "defeat_order_note": "No Defeated entries in tooltip.",
+  "rationale": "The quote used for the confirmation, 'funded by a pair of bond issues in 2020 and 2021', still comes only from search-engine summaries. The Lagniappe article returned HTTP 429 again (both the amp and non-amp URLs), so nobody has read the 2020 date on a source page. The pages I could read (NBC15, Fox10 2025, Fox10 2023, WKRG) confirm bond financing of about $64-65M but give no bond or approval year. The project fits Vera's entry: $78.8M in Vera's dollars is about $65-67M nominal for 2020, given the ~1.2x inflation factor Vera's amounts appear to carry. Search summaries also mention an earlier '$40 million' expansion proposal and about five years of planning, so a commission vote approving the project before the 2020 bond issue is plausible, but I found none in 2 searches. first_year stays 2020 either way. The 'confirmed' status rests on an unread quote and should be downgraded to unverified unless the Lagniappe text or the 2020 warrant resolution can be read directly."
+ },
+ "judge_votes": {}
+}

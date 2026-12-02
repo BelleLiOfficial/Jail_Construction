@@ -1,0 +1,57 @@
+[
+ {
+  "fips": "19153",
+  "id": "498",
+  "state": "IA",
+  "county": "Polk County",
+  "first_project": "New Jail",
+  "vera_year": 2008,
+  "tooltip": "New Jail: $99.1M (2008)",
+  "pass1_notes": "4 searches found no dated board of supervisors vote or financing approval for the new Polk County Jail (1985 NE 51st Place). A Des Moines council document only says the jail moved outside city limits in 2008. Search results were dominated by the 2008 and 2020 courts bond votes, which are unrelated to the jail.",
+  "pass1_urls": [
+   "https://councildocs.dsm.city/communications/2017/17-026.pdf"
+  ]
+ },
+ {
+  "fips": "31157",
+  "id": "862",
+  "state": "IA",
+  "county": "Scotts Bluff County",
+  "first_project": "New Jail",
+  "vera_year": 2007,
+  "tooltip": "New Jail: $23.0M (2007) | Jail Expansion: $5.5M (2018)",
+  "pass1_notes": "The state in the input is wrong: FIPS 31157 is Scotts Bluff County, NEBRASKA. The county's history page says the new Detention facility in Gering 'is scheduled to open in the fall of 2007', and the Sun-Telegraph says it was built in 2007. Approval was therefore probably around 2004-2006, but I found no dated commissioner approval or financing vote. Online county minutes start in 2010. The 2018 expansion is a later project and does not affect the first project. Used 4 searches.",
+  "pass1_urls": [
+   "https://scottsbluffcountyne.gov/sheriff-office/a-look-back-in-history/",
+   "https://www.suntelegraph.com:443/article/1602,commissioners-support-plan-to-address-juvenile-detention-shortage"
+  ]
+ },
+ {
+  "fips": "19183",
+  "id": "507",
+  "state": "IA",
+  "county": "Washington County",
+  "first_project": "New Jail",
+  "vera_year": 2006,
+  "tooltip": "Defeated New Jail: $7.5M (2004) | New Jail: Amount unknown (2006)",
+  "pass1_notes": "The county jail page says the county was 'attempting to pass new jail referendums' after the old jail reopened March 1, 2005, and that 'In September of 2006 construction began on the new Washington County Jail at 2185 Lexington Boulevard'. A search snippet from a Washington Evening Journal 'Glance Back' column refers to a $4.2M project and a bond not to exceed $4.5M on the Nov. 2 (2004) ballot needing 60%; that is the defeated 2004 measure. Another snippet mentions a $5.1M bond referendum, but it is undated. The date of the referendum that passed (likely 2005 or 2006) could not be confirmed because southeastiowaunion.com returned HTTP 429 on every fetch.",
+  "pass1_urls": [
+   "https://www.washingtoncounty.iowa.gov/175/Jail"
+  ]
+ },
+ {
+  "fips": "19193",
+  "id": "511",
+  "state": "IA",
+  "county": "Woodbury County",
+  "first_project": "Jail Expansion",
+  "vera_year": 2002,
+  "tooltip": "Jail Expansion: Amount unknown (2002) | New Jail: $79.9M (2021)",
+  "pass1_notes": "10/22/2002 board minutes record only an architect agreement: 'approve an agreement with RML Architects not to exceed $250,000.00 to provide a design and information on an expansion of the county jail. Carried 5-0.' This does not count as project approval. 5/27/2003 minutes show the board reviewed 'plans for a jail addition'. 8/31/2004 minutes say the county 'is in the process of expanding the jail facilities' and accept a $250K city grant. No dated formal project, bond, or financing approval was found; it was likely 2003-2004, but this is unconfirmed. The 2021 new jail (2020 referendum) is later and does not affect first_project.",
+  "pass1_urls": [
+   "https://woodburycountyiowa.gov/supervisors/meetings/minutes/2002-10-22",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2003-05-27/",
+   "https://www.woodburycountyiowa.gov/supervisors/meetings/minutes/2004-08-31/"
+  ]
+ }
+]

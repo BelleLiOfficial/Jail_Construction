@@ -1,0 +1,47 @@
+[
+ {
+  "fips": "45057",
+  "id": "1154",
+  "state": "SC",
+  "county": "Lancaster County",
+  "first_project": "New Jail",
+  "vera_year": 2022,
+  "tooltip": "New Jail: $50.4M (2022)"
+ },
+ {
+  "fips": "45073",
+  "id": "1157",
+  "state": "SC",
+  "county": "Oconee County",
+  "first_project": "New Jail",
+  "vera_year": 2015,
+  "tooltip": "New Jail: $21.2M (2015)"
+ },
+ {
+  "fips": "45075",
+  "id": "1158",
+  "state": "SC",
+  "county": "Orangeburg County",
+  "first_project": "New Jail",
+  "vera_year": 2020,
+  "tooltip": "New Jail: $35.1M (2020)"
+ },
+ {
+  "fips": "45077",
+  "id": "1159",
+  "state": "SC",
+  "county": "Pickens County",
+  "first_project": "New Jail",
+  "vera_year": 2019,
+  "tooltip": "New Jail: $30.7M (2019)"
+ },
+ {
+  "fips": "45079",
+  "id": "1160",
+  "state": "SC",
+  "county": "Richland County",
+  "first_project": "New Jail",
+  "vera_year": 2005,
+  "tooltip": "New Jail: Amount unknown (2005)"
+ }
+]
