@@ -5,7 +5,7 @@ Authors: Beier Li & Dr. Yiran Liu
 This project investigates whether jail construction and expansion crowd out county government spending on public health and social services in the United States. 
 
 ## Data Sources
-- **Vera Institute of Justice:** County-level jail construction and expansion projects.
+- **Vera Institute of Justice:** County-level jail construction projects: https://github.com/vera-institute/incarceration-trends/blob/main/incarceration_trends_jail_construction.csv
 - **Government Finance Database (GFD):** Longitudinal county government financial data derived from the U.S. Census Bureau.
 
 ## Methods
